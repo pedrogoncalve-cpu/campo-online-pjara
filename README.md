@@ -2,7 +2,7 @@
 
 **Educação do campo, no campo e para o campo.**
 
-43 simulações interativas de Física, Química, Biologia e Matemática que caem no Enem, ligadas à vida no campo: caixa d'água, cisterna, roçado, feira, biodigestor, queijo coalho, cajueiro e muito mais.
+51 simulações interativas de Física, Química, Biologia e Matemática que caem no Enem, ligadas à vida no campo: caixa d'água, cisterna, roçado, feira, biodigestor, queijo coalho, cajueiro e muito mais.
 
 Cada experimento tem uma cena que reage aos controles, as contas passo a passo, um resumo do conteúdo, uma dica do mascote Campina e uma 5 questões no estilo Enem com correção.
 
@@ -27,6 +27,14 @@ Cada experimento tem uma cena que reage aos controles, as contas passo a passo, 
 | Física | Pífano e berrante: o som dos tubos | Tubos sonoros |
 | Física | O barulho do trator e o ouvido | Intensidade sonora (dB) |
 | Física | O arco-íris depois da chuva | Refração e dispersão |
+| Física | A carroça descendo a ladeira | Conservação da energia mecânica |
+| Física | O cata-vento puxando água | Energia eólica e potência |
+| Física | O bate-estaca da cerca | Trabalho e força média |
+| Física | A mini-usina na sangria do açude | Energia hidrelétrica |
+| Física | O jumento puxando a carroça | Leis de Newton |
+| Física | Subindo a saca pela rampa | Plano inclinado |
+| Física | Roldanas para tirar água do poço | Tração e polias |
+| Física | Arrastando a saca no chão | Atrito estático e cinético |
 | Química | Calagem: corrigindo o solo ácido | pH, ácidos, bases e neutralização |
 | Química | Biodigestor: gás de cozinha do esterco | Combustão e estequiometria |
 | Química | Água salobra e o solo que vira sal | Concentração comum |
