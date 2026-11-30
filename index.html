@@ -156,6 +156,7 @@ footer .disp{color:var(--gold);font-size:24px;margin-bottom:6px}
 .qq{padding:12px 0 14px;border-top:2px dashed var(--line)}.qq:first-of-type{border-top:0}.qq p{margin:0 0 10px}.qsc{font-family:var(--font,inherit);font-size:16px;background:#16100c;color:#f2b705;padding:2px 10px;border-radius:4px;vertical-align:middle;margin-left:6px;letter-spacing:0}
 .ent h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:21px;letter-spacing:.5px;margin:20px 0 6px;display:flex;align-items:center;gap:8px}.ent h3 span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--dc,#c8102e);color:var(--don,#fff);font-family:system-ui;font-size:15px;border:2px solid #16100c}.ent p{margin:0 0 6px}
 .num{position:absolute;left:72px;top:22px;background:#16100c;color:#f2b705;font-family:var(--disp);font-size:18px;padding:2px 9px;border-radius:4px;border:2px solid #f2b705;letter-spacing:.5px}
+.rel{background:var(--paper);border:3px solid #16100c;border-radius:6px;padding:16px;margin:0 0 30px;box-shadow:6px 6px 0 var(--gold)}.rel h2{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:28px;margin:0 0 6px}.relp{margin:0 0 12px;color:var(--soft)}.relf{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.relf label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:14px}.relf input{font:inherit;font-size:16px;min-height:44px;padding:0 10px;border:2px solid #16100c;border-radius:6px;background:var(--bg);color:var(--ink)}.relb{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.btn.sec{background:var(--paper);color:var(--ink)}
 </style>
 </head>
 <body>
@@ -777,7 +778,7 @@ function page(s){
  <div class="dica">${MASC}<div class="bubble"><b>Dica do Campina:</b> ${DICA[s.id]||'Mexa nos controles e observe o que muda!'}</div></div>
  <div class="two"><div class="ent"><h2>Entenda</h2><p class="ctx2">${s.ctx}</p><p>${s.con}</p>${EXT[s.id]?`<h3><span>✎</span> Exemplo resolvido</h3><p>${EXT[s.id][0]}</p><h3><span>☀</span> No dia a dia</h3><p>${EXT[s.id][1]}</p><h3><span>★</span> Fique de olho no Enem</h3><p>${EXT[s.id][2]}</p>`:''}</div>
  <div class="q"><h2>★ Questões estilo Enem <span class="qsc" id="qsc">${nOK(s.id)} de ${QS(s).length}</span></h2>${QS(s).map((q,k)=>`<div class="qq${(OK[s.id]||[]).includes(k)?' feita':''}" data-q="${k}"><p><b>${k+1}.</b> ${q.p}</p>${q.o.map((o,j)=>`<button class="op${(OK[s.id]||[]).includes(k)&&j===q.a?' certo':''}" data-o="${j}"><b>${'ABCDE'[j]})</b><span>${o}</span></button>`).join('')}<div class="fb" role="status">${(OK[s.id]||[]).includes(k)?'<b>Acertou!</b> '+q.e:''}</div></div>`).join('')}</div></div>
- <div class="nav2"><a href="#${pv.id}">← ${pv.t}</a><a href="#${nx.id}">${nx.t} →</a></div></main>`+foot;
+ <div class="rel"><h2>★ Relatório de desempenho</h2><p class="relp">Gere um PDF com o seu resultado neste experimento: questões certas, tentativas, tempo e a simulação explorada. Depois é só enviar para o professor.</p><div class="relf"><label>Nome do estudante<input id="al-n" autocomplete="name" value="${ALUNO.n.replace(/"/g,'&quot;')}" placeholder="Maria da Silva"></label><label>Turma<input id="al-t" value="${ALUNO.t.replace(/"/g,'&quot;')}" placeholder="2ª Série B"></label></div><div class="relb"><button class="btn" id="rel-env">⬆ Gerar e enviar PDF</button><button class="btn sec" id="rel-bx">⬇ Baixar PDF</button></div><div class="fb" id="relmsg" role="status"></div></div><div class="nav2"><a href="#${pv.id}">← ${pv.t}</a><a href="#${nx.id}">${nx.t} →</a></div></main>`+foot;
  lastTxt={};frame(s,true);loop();
 }
 let lastTxt={};
@@ -799,6 +800,49 @@ function loop(){cancelAnimationFrame(raf);let acc=0,prev=0;const tick=ts=>{const
 function upd(s){if(RM)frame(s)}
 const cur=()=>SIMS.find(x=>x.id===location.hash.slice(1));
 const restart=s=>{T0[s.id]=performance.now()/1000};
+let STAT={};try{STAT=JSON.parse(localStorage.getItem('pjara-stat')||'{}')||{}}catch(e){}
+const ST=id=>(STAT[id]=STAT[id]||{a:{},sec:0});
+const saveST=()=>{try{localStorage.setItem('pjara-stat',JSON.stringify(STAT))}catch(e){}};
+setInterval(()=>{const s=cur();if(s&&!document.hidden&&document.getElementById('sc')){ST(s.id).sec+=5;saveST()}},5000);
+let ALUNO={n:'',t:''};try{ALUNO=JSON.parse(localStorage.getItem('pjara-aluno')||'{"n":"","t":""}')}catch(e){}
+const PDFTX=x=>String(x).replace(/<sup>(.*?)<\/sup>/g,'^$1').replace(/<sub>(.*?)<\/sub>/g,'$1').replace(/<[^>]+>/g,'').replace(/&nbsp;/g,' ').replace(/[₀-₉]/g,c=>'0123456789'['₀₁₂₃₄₅₆₇₈₉'.indexOf(c)]).replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g,c=>'^'+'0123456789'['⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)]).replace(/ⁿ/g,'^n').replace(/⁺/g,'+').replace(/⁻/g,'-').replace(/√/g,'raiz').replace(/λ/g,'lambda').replace(/μ/g,'mi').replace(/ρ/g,'rho').replace(/η/g,'eta').replace(/θ/g,'theta').replace(/β/g,'beta').replace(/Δ/g,'Delta').replace(/π/g,'pi').replace(/≈/g,'~').replace(/∓/g,'-/+').replace(/→/g,'->').replace(/≤/g,'<=').replace(/≥/g,'>=').replace(/−/g,'-').replace(/[’‘]/g,"'").replace(/[“”]/g,'"').replace(/[★☀✎♪☠☝↔↕⬇]/g,'').replace(/\s+/g,' ').trim();
+function loadPDF(){return window.jspdf?Promise.resolve():new Promise((ok,no)=>{const sc=document.createElement('script');sc.src='jspdf.umd.min.js';sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)})}
+async function gerarPDF(s,share){
+ const msg=document.getElementById('relmsg'),nome=(document.getElementById('al-n').value||'').trim(),turma=(document.getElementById('al-t').value||'').trim();
+ if(!nome){msg.style.color='var(--redt)';msg.textContent='Digite o nome do estudante primeiro.';document.getElementById('al-n').focus();return}
+ ALUNO={n:nome,t:turma};try{localStorage.setItem('pjara-aluno',JSON.stringify(ALUNO))}catch(e){}
+ msg.style.color='var(--soft)';msg.textContent='Gerando o PDF...';
+ try{await loadPDF()}catch(e){msg.style.color='var(--redt)';msg.textContent='Não foi possível carregar o gerador de PDF. Abra o site com internet uma vez e tente de novo.';return}
+ const {jsPDF}=window.jspdf,doc=new jsPDF({unit:'mm',format:'a4'}),W=210,M=16,qs=QS(s),okl=OK[s.id]||[],st=ST(s.id),n=SIMS.indexOf(s)+1,v=S[s.id],r=s.run(v);
+ const acert=okl.length,prim=qs.filter((q,k)=>okl.includes(k)&&(st.a[k]||1)===1).length,tent=Object.values(st.a).reduce((a,b)=>a+b,0),pct=Math.round(acert/qs.length*100),min=Math.max(1,Math.round(st.sec/60));
+ let y=0;const RED=[200,16,46],GOLD=[242,183,5],INK=[22,16,12],GRAY=[95,85,75];
+ const txt=(t,x,yy,o={})=>{doc.setFont('helvetica',o.b?'bold':'normal');doc.setFontSize(o.s||11);doc.setTextColor(...(o.c||INK));const L=doc.splitTextToSize(PDFTX(t),o.w||W-2*M);doc.text(L,x,yy,{align:o.a||'left'});return L.length*(o.s||11)*.42};
+ const need=h=>{if(y+h>282){doc.addPage();y=18}};
+ doc.setFillColor(...RED);doc.rect(0,0,W,30,'F');doc.setFillColor(...GOLD);doc.rect(0,30,W,2,'F');
+ txt('CAMPO ONLINE PJARA',M,13,{b:1,s:18,c:[255,255,255]});txt('Relatório de desempenho',M,22,{s:12,c:[255,243,214]});
+ const d=new Date();txt(d.toLocaleDateString('pt-BR')+' '+d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}),W-M,22,{s:10,c:[255,243,214],a:'right'});
+ y=42;txt('Estudante: '+nome,M,y,{b:1,s:13});y+=7;txt('Turma: '+(turma||'não informada'),M,y,{s:11});y+=10;
+ doc.setDrawColor(...INK);doc.setLineWidth(.5);doc.roundedRect(M,y-5,W-2*M,18,2,2);
+ txt('Experimento '+n+': '+s.t,M+4,y+1,{b:1,s:12,w:W-2*M-8});txt(s.d+'  ·  Enem: '+s.enem,M+4,y+8,{s:10,c:GRAY,w:W-2*M-8});y+=22;
+ const cards=[[acert+'/'+qs.length,'questões certas'],[pct+'%','aproveitamento'],[prim+'','acertos de primeira'],[min+' min','tempo no experimento']],cw=(W-2*M-9)/4;
+ cards.forEach((c,i)=>{const x=M+i*(cw+3);doc.setFillColor(i===1?255:247,i===1?240:239,i===1?214:225);doc.roundedRect(x,y,cw,22,2,2,'F');txt(c[0],x+cw/2,y+10,{b:1,s:16,c:i===1?RED:INK,a:'center',w:cw});txt(c[1],x+cw/2,y+17,{s:8.5,c:GRAY,a:'center',w:cw-2})});y+=30;
+ const conc=pct===100?(prim===qs.length?'Excelente! Acertou todas as questões de primeira.':'Muito bom! Acertou todas as questões.'):pct>=60?'Bom desempenho. Vale revisar as questões que faltam.':pct>0?'Precisa revisar o conteúdo: releia o Entenda e use a simulação.':'Ainda não respondeu as questões deste experimento.';
+ txt('Avaliação: '+conc,M,y,{b:1,s:11,c:pct>=60?[45,90,18]:RED});y+=9;
+ txt('Simulação explorada',M,y,{b:1,s:12,c:RED});y+=6;
+ s.c.forEach(c=>{need(6);txt('• '+c.l+': '+fv(c,v[c.id]),M+2,y,{s:10});y+=5});need(6);txt('• Resultado: '+r.bl+' = '+r.big,M+2,y,{s:10,b:1});y+=5;need(6);y+=txt('• '+r.st[1],M+2,y,{s:10,c:GRAY})+4;
+ need(12);txt('Questões',M,y,{b:1,s:12,c:RED});y+=6;
+ qs.forEach((q,k)=>{const ok=okl.includes(k),a=st.a[k]||0,stt=ok?(a<=1?'Acertou de primeira':'Acertou após '+a+' tentativas'):a?'Ainda não acertou ('+a+' tentativa'+(a>1?'s':'')+')':'Não respondida';
+  const lines=doc.splitTextToSize(PDFTX((k+1)+'. '+q.p),W-2*M-6),h=lines.length*4.3+(ok?14:9);need(h+3);
+  doc.setFillColor(ok?232:252,ok?244:235,ok?224:228);doc.roundedRect(M,y-4,W-2*M,h,1.5,1.5,'F');
+  doc.setFont('helvetica','normal');doc.setFontSize(10);doc.setTextColor(...INK);doc.text(lines,M+3,y+1);let yy=y+1+lines.length*4.3+1;
+  txt(stt,M+3,yy,{b:1,s:10,c:ok?[45,90,18]:RED});if(ok){yy+=4.6;txt('Resposta: '+'ABCDE'[q.a]+') '+q.o[q.a],M+3,yy,{s:9.5,c:GRAY,w:W-2*M-6})}y+=h+3});
+ if(y+10>290){doc.addPage();y=18}y+=2;doc.setDrawColor(...GOLD);doc.line(M,y,W-M,y);y+=6;txt('Total de tentativas nas questões: '+tent+'. Relatório gerado pelo Campo Online PJARA, educação do campo, no campo e para o campo.',M,y,{s:8.5,c:GRAY});
+ const fn=('relatorio-exp'+n+'-'+nome).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase()+'.pdf',blob=doc.output('blob'),file=new File([blob],fn,{type:'application/pdf'});
+ if(share&&navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:'Relatório: '+s.t,text:'Relatório de desempenho de '+nome+' no experimento '+n+' do Campo Online PJARA'});msg.style.color='var(--leaft)';msg.textContent='Relatório pronto para enviar.';return}catch(e){if(e.name==='AbortError'){msg.textContent='Envio cancelado.';return}}}
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=fn;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+ msg.style.color='var(--leaft)';msg.textContent='PDF salvo: '+fn+'. Agora é só enviar.';
+}
+
 app.addEventListener('input',e=>{const k=e.target.dataset.k,s=cur();if(!k||!s)return;S[s.id][k]=+e.target.value;document.getElementById('hint')?.classList.add('off');upd(s)});
 app.addEventListener('change',e=>{const k=e.target.dataset.k,s=cur();if(!k||!s)return;S[s.id][k]=+e.target.value;restart(s);upd(s)});
 app.addEventListener('pointerdown',e=>{const sc=e.target.closest('#sc'),s=cur();if(!sc||!s)return;const dg=DRAG[s.id];if(!dg)return;e.preventDefault();sc.setPointerCapture?.(e.pointerId);const rc=sc.getBoundingClientRect();drag={s,x0:e.clientX,y0:e.clientY,w:rc.width,h:rc.height,vx:dg.x?S[s.id][dg.x]:0,vy:dg.y?S[s.id][dg.y]:0,dg};dragging=true;document.getElementById('hint')?.classList.add('off')});
@@ -808,7 +852,8 @@ app.addEventListener('pointerup',endDrag);app.addEventListener('pointercancel',e
 app.addEventListener('click',e=>{
  const f=e.target.closest('[data-f]');if(f){filtro=f.dataset.f;home();return}
  if(e.target.closest('#act')){const s=cur();S[s.id].seed++;restart(s);upd(s);return}
- const o=e.target.closest('[data-o]');if(o){const s=cur(),bx=o.closest('[data-q]'),k=+bx.dataset.q,q=QS(s)[k],j=+o.dataset.o,fb=bx.querySelector('.fb');
+ if(e.target.closest('#rel-env')){gerarPDF(cur(),true);return}if(e.target.closest('#rel-bx')){gerarPDF(cur(),false);return}
+ const o=e.target.closest('[data-o]');if(o){const s=cur(),bx=o.closest('[data-q]'),k=+bx.dataset.q,q=QS(s)[k],j=+o.dataset.o,fb=bx.querySelector('.fb');if(!(OK[s.id]||[]).includes(k)){const st=ST(s.id);st.a[k]=(st.a[k]||0)+1;saveST()}
   bx.querySelectorAll('.op').forEach(b=>b.classList.remove('errado'));
   if(j===q.a){o.classList.add('certo');bx.classList.add('feita');fb.style.color='var(--leaft)';fb.innerHTML='<b>Acertou!</b> '+q.e;OK[s.id]=OK[s.id]||[];if(!OK[s.id].includes(k))OK[s.id].push(k);if(nOK(s.id)>=QS(s).length)done.add(s.id);save();const sc=document.getElementById('qsc');if(sc)sc.textContent=nOK(s.id)+' de '+QS(s).length}
   else{o.classList.add('errado');fb.style.color='var(--redt)';fb.textContent='Ainda não. Use a simulação para pensar e tente outra alternativa.'}}
