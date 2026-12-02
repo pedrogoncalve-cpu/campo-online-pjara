@@ -2,7 +2,7 @@
 
 **Educação do campo, no campo e para o campo.**
 
-51 simulações interativas de Física, Química, Biologia e Matemática que caem no Enem, ligadas à vida no campo: caixa d'água, cisterna, roçado, feira, biodigestor, queijo coalho, cajueiro e muito mais.
+56 simulações interativas de Física, Química, Biologia e Matemática que caem no Enem, ligadas à vida no campo: caixa d'água, cisterna, roçado, feira, biodigestor, queijo coalho, cajueiro e muito mais.
 
 Cada experimento tem uma cena que reage aos controles, as contas passo a passo, um resumo do conteúdo, uma dica do mascote Campina e uma 5 questões no estilo Enem com correção.
 
@@ -27,6 +27,11 @@ Cada experimento tem uma cena que reage aos controles, as contas passo a passo, 
 | Física | Pífano e berrante: o som dos tubos | Tubos sonoros |
 | Física | O barulho do trator e o ouvido | Intensidade sonora (dB) |
 | Física | O arco-íris depois da chuva | Refração e dispersão |
+| Física | O balanço de pneu e a ressonância | Pêndulo e ressonância |
+| Física | Duas pedras no açude: interferência | Interferência de ondas |
+| Física | Ouvindo atrás do muro do curral | Difração |
+| Física | O sol na roça: luz, UV e calor | Espectro eletromagnético |
+| Física | Afinando duas violas: batimentos | Batimentos |
 | Física | A carroça descendo a ladeira | Conservação da energia mecânica |
 | Física | O cata-vento puxando água | Energia eólica e potência |
 | Física | O bate-estaca da cerca | Trabalho e força média |
