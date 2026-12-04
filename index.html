@@ -158,6 +158,7 @@ footer .disp{color:var(--gold);font-size:24px;margin-bottom:6px}
 .num{position:absolute;left:72px;top:22px;background:#16100c;color:#f2b705;font-family:var(--disp);font-size:18px;padding:2px 9px;border-radius:4px;border:2px solid #f2b705;letter-spacing:.5px}
 .rel{background:var(--paper);border:3px solid #16100c;border-radius:6px;padding:16px;margin:0 0 30px;box-shadow:6px 6px 0 var(--gold)}.rel h2{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:28px;margin:0 0 6px}.relp{margin:0 0 12px;color:var(--soft)}.relf{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.relf label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:14px}.relf input{font:inherit;font-size:16px;min-height:44px;padding:0 10px;border:2px solid #16100c;border-radius:6px;background:var(--bg);color:var(--ink)}.relb{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.btn.sec{background:var(--paper);color:var(--ink)}
 .bar2{margin:6px 0 6px;padding:14px;border:3px solid #16100c;border-radius:8px;background:var(--paper);box-shadow:5px 5px 0 var(--dc,#16100c);scroll-margin-top:10px;animation:abre .25s ease-out}@keyframes abre{from{opacity:0;transform:translateY(-6px)}}.b2l{margin:0 0 10px;font-family:var(--disp);text-transform:uppercase;font-size:22px;letter-spacing:.5px}.b2g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:8px}.t{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;font:inherit;font-size:14px;font-weight:700;min-height:48px;padding:6px 12px;border-radius:8px;border:2px solid #16100c;background:var(--bg);color:var(--ink);cursor:pointer}.t small{flex:none;font-size:12px;background:#16100c;color:#f2b705;border-radius:999px;padding:1px 8px}.t[aria-pressed=true]{background:var(--dc,var(--red));color:var(--don,#fff)}@media(prefers-reduced-motion:reduce){.bar2{animation:none}}.cnt{margin:2px 0 0;font-size:14px;color:var(--soft);font-weight:700}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .12em;font-size:.9em;line-height:1.12}.fr>.nu{padding:0 .2em .05em}.fr>.de{border-top:1.5px solid currentColor;padding:.08em .2em 0}.fx .fr{font-size:.85em}
 </style>
 </head>
 <body>
@@ -767,6 +768,49 @@ q:{p:'Duas cordas de viola vibram com frequências de 440 Hz e 444 Hz ao mesmo t
 Object.assign(DRAG,{balanco:{x:'Te',y:'L'},'duas-pedras':{x:'L',y:'d'},difracao:{x:'f',y:'a'},'espectro-sol':{x:'l',y:'h'},batimento:{x:'f2',y:'f1'}});
 SIMS.sort((a,b)=>ORD[a.d]-ORD[b.d]);
 
+const FR=(()=>{const memo=new Map();
+const UN=new Set(['s','h','m','min','kg','g','L','km','m²','m³','s²','kWh','kW','W','J','kJ','MJ','cal','kcal','mol','Hz','ano','mês','dia','dias','°C','N','cm','mm','R$','ha','t','dm³','mL','kPa','Pa','mca']);
+const STOP=new Set(['de','da','do','em','a','o','e','é','ou','se','no','na','os','as','ao','dá','há','só','já','um']);
+const REL=/^(=|≈|→|≤|≥|<|>|:|;|e|\+|−|-|×)$/,SP='\u202F';
+const plain=t=>t.replace(/<[^>]+>/g,'');
+const cnt=(t,c)=>t.split(c).length-1;
+const mathy=t=>{const p=plain(t);if(!p||REL.test(p)||STOP.has(p.toLowerCase()))return false;if(/[,;:.]$/.test(p))return false;const L=(p.match(/[A-Za-zÀ-ÿ]/g)||[]).length;return L<=2||/[0-9·]/.test(p)&&L<=4};
+const strip=x=>{x=x.trim();if(x[0]==='('&&x.endsWith(')')){let d=0,ok=true;for(let i=0;i<x.length;i++){if(x[i]==='(')d++;else if(x[i]===')')d--;if(d===0&&i<x.length-1){ok=false;break}}if(ok)return x.slice(1,-1)}return x};
+const box=(a,b)=>`<span class="fr"><span class="nu">${strip(a)}</span><span class="de">${strip(b)}</span></span>`;
+const CH=/[0-9A-Za-zÀ-ÿα-ωΔ²³⁰¹⁴⁵⁶⁷⁸⁹₀-₉ⁿ·\u202F⁻]/;
+function inTok(tok){let out='',i=0;
+ while(true){const k=tok.indexOf('/',i);if(k<0){out+=tok.slice(i);break}
+  if(tok[k-1]==='<'||tok[k+1]==='>'){out+=tok.slice(i,k+1);i=k+1;continue}
+  let a=k-1,dep=0;if(tok[a]===')'){for(;a>=i;a--){if(tok[a]===')')dep++;else if(tok[a]==='('){dep--;if(dep===0)break}}}else{while(a>=i&&(CH.test(tok[a])||(/[.,]/.test(tok[a])&&/[0-9]/.test(tok[a-1]||'')&&/[0-9]/.test(tok[a+1]||''))))a--;a++}
+  let b=k+1;dep=0;if(tok[b]==='('){for(;b<tok.length;b++){if(tok[b]==='(')dep++;else if(tok[b]===')'){dep--;if(dep===0){b++;break}}}}else{if(tok[b]==='−'||tok[b]==='-')b++;while(b<tok.length&&(CH.test(tok[b])||(/[.,]/.test(tok[b])&&/[0-9]/.test(tok[b-1]||'')&&/[0-9]/.test(tok[b+1]||''))))b++}
+  const L=tok.slice(a,k),R=tok.slice(k+1,b),Lp=plain(L),Rp=plain(R),root=tok.slice(Math.max(0,a-2),a)==='√(';
+  const Rh=Rp.split('·')[0],Lt=(Lp.match(/[A-Za-z$°²³]+$/)||[''])[0];
+  const unit=!root&&UN.has(Rh)&&(Lt===''||UN.has(Lt));
+  if(!L||!R||a<i||unit||(R[0]==='('&&cnt(R,'(')!==cnt(R,')'))){out+=tok.slice(i,k+1);i=k+1;continue}
+  out+=tok.slice(i,a)+box(L,R);i=b}
+ return out}
+function run(s){if(typeof s!=='string'||(s.indexOf('/')<0&&s.indexOf('÷')<0))return s;
+ let s2=s;for(let r=0;r<3;r++)s2=s2.replace(/(\d) (\d{3})(?!\d)/g,'$1'+SP+'$2');s2=s2.replace(/([^\s>\/])\/\((?=[^)]* )/g,'$1 / (');
+ const parts=s2.split(/(<\/?b>|<\/?p>|<h3>|<\/h3>|<br>)/);
+ return parts.map(seg=>{if(/^<\/?(b|p|h3|br)>$/.test(seg))return seg;
+  let tk=seg.split(/( +)/);
+  for(let i=0;i<tk.length;i++){const t=tk[i];if(t!=='/'&&t!=='÷')continue;
+    let a=i-1;while(a>=0&&/^ +$/.test(tk[a]))a--;let st=a,dep=0;
+    while(st>=0){const x=tk[st];if(/^ +$/.test(x)){st--;continue}const p=plain(x);dep+=cnt(p,')')-cnt(p,'(');if(dep>0||mathy(x)||/^[(]/.test(p)&&dep>=0&&st===a){st--;if(dep<=0&&!mathy(x)&&!/^\(/.test(p))break;continue}if(dep<0){break}break}
+    st++;while(st<a&&/^ +$/.test(tk[st]))st++;
+    let b=i+1;while(b<tk.length&&/^ +$/.test(tk[b]))b++;let en=b;dep=0;
+    while(en<tk.length){const x=tk[en];if(/^ +$/.test(x)){en++;continue}const p=plain(x);const d2=dep+cnt(p,'(')-cnt(p,')');if(dep>0||mathy(x)||(en===b&&/^\(/.test(p))){dep=d2;en++;if(dep<=0&&!(mathy(x)||en-1===b))break;if(dep<=0&&/[,;:.]$/.test(p)){break}continue}break}
+    en--;while(en>b&&/^ +$/.test(tk[en]))en--;
+    if(st>a||en<b)continue;
+    let num=tk.slice(st,a+1).join(''),den=tk.slice(b,en+1).join(''),pre='',post='';
+    let ex=cnt(plain(num),'(')-cnt(plain(num),')');if(ex>0){let d=0,cut=-1;for(let q=num.length-1;q>=0;q--){if(num[q]===')')d++;else if(num[q]==='('){if(d===0){cut=q;break}d--}}if(cut>=0){pre=num.slice(0,cut+1);num=num.slice(cut+1)}}
+    ex=cnt(plain(den),')')-cnt(plain(den),'(');if(ex>0){let d=0,cut=-1;for(let q=0;q<den.length;q++){if(den[q]==='(')d++;else if(den[q]===')'){if(d===0){cut=q;break}d--}}if(cut>=0){post=den.slice(cut);den=den.slice(0,cut)}}
+    const m=den.match(/^(.*?)([,;:.]+)$/);if(m&&m[1]){den=m[1];post=m[2]+post}
+    if(!plain(num).trim()||!plain(den).trim())continue;
+    tk.splice(st,en-st+1,pre+box(num,den)+post);i=st}
+  return tk.map(t=>/^ +$/.test(t)||t.indexOf('class="fr"')>=0?t:inTok(t)).join('')}).join('')}
+return s=>{if(memo.has(s))return memo.get(s);const r=run(s);if(memo.size<4000)memo.set(s,r);return r}})();
+
 // ---DOM---
 const DC={'Física':'fis','Química':'qui','Biologia':'bio','Matemática':'mat'};
 const app=document.getElementById('app');let filtro='Todas',tema='Todos';
@@ -833,8 +877,8 @@ function page(s){
  <div class="res"><div class="lbl" id="bl"></div><div class="big" id="big"></div><div id="st" class="st"></div><div class="g2" id="mm"></div><div class="fx" id="fx"></div></div>
  </div>
  <div class="dica">${MASC}<div class="bubble"><b>Dica do Campina:</b> ${DICA[s.id]||'Mexa nos controles e observe o que muda!'}</div></div>
- <div class="two"><div class="ent"><h2>Entenda</h2><p class="ctx2">${s.ctx}</p><p>${s.con}</p>${EXT[s.id]?`<h3><span>✎</span> Exemplo resolvido</h3><p>${EXT[s.id][0]}</p><h3><span>☀</span> No dia a dia</h3><p>${EXT[s.id][1]}</p><h3><span>★</span> Fique de olho no Enem</h3><p>${EXT[s.id][2]}</p>`:''}</div>
- <div class="q"><h2>★ Questões estilo Enem <span class="qsc" id="qsc">${nOK(s.id)} de ${QS(s).length}</span></h2>${QS(s).map((q,k)=>`<div class="qq${(OK[s.id]||[]).includes(k)?' feita':''}" data-q="${k}"><p><b>${k+1}.</b> ${q.p}</p>${q.o.map((o,j)=>`<button class="op${(OK[s.id]||[]).includes(k)&&j===q.a?' certo':''}" data-o="${j}"><b>${'ABCDE'[j]})</b><span>${o}</span></button>`).join('')}<div class="fb" role="status">${(OK[s.id]||[]).includes(k)?'<b>Acertou!</b> '+q.e:''}</div></div>`).join('')}</div></div>
+ <div class="two"><div class="ent"><h2>Entenda</h2><p class="ctx2">${s.ctx}</p><p>${FR(s.con)}</p>${EXT[s.id]?`<h3><span>✎</span> Exemplo resolvido</h3><p>${FR(EXT[s.id][0])}</p><h3><span>☀</span> No dia a dia</h3><p>${FR(EXT[s.id][1])}</p><h3><span>★</span> Fique de olho no Enem</h3><p>${FR(EXT[s.id][2])}</p>`:''}</div>
+ <div class="q"><h2>★ Questões estilo Enem <span class="qsc" id="qsc">${nOK(s.id)} de ${QS(s).length}</span></h2>${QS(s).map((q,k)=>`<div class="qq${(OK[s.id]||[]).includes(k)?' feita':''}" data-q="${k}"><p><b>${k+1}.</b> ${FR(q.p)}</p>${q.o.map((o,j)=>`<button class="op${(OK[s.id]||[]).includes(k)&&j===q.a?' certo':''}" data-o="${j}"><b>${'ABCDE'[j]})</b><span>${FR(o)}</span></button>`).join('')}<div class="fb" role="status">${(OK[s.id]||[]).includes(k)?'<b>Acertou!</b> '+FR(q.e):''}</div></div>`).join('')}</div></div>
  <div class="rel"><h2>★ Relatório de desempenho</h2><p class="relp">Gere um PDF com o seu resultado neste experimento: questões certas, tentativas, tempo e a simulação explorada. Depois é só enviar para o professor.</p><div class="relf"><label>Nome do estudante<input id="al-n" autocomplete="name" value="${ALUNO.n.replace(/"/g,'&quot;')}" placeholder="Maria da Silva"></label><label>Turma<input id="al-t" value="${ALUNO.t.replace(/"/g,'&quot;')}" placeholder="2ª Série B"></label></div><div class="relb"><button class="btn" id="rel-env">⬆ Gerar e enviar PDF</button><button class="btn sec" id="rel-bx">⬇ Baixar PDF</button></div><div class="fb" id="relmsg" role="status"></div></div><div class="nav2"><a href="#${pv.id}">← ${pv.t}</a><a href="#${nx.id}">${nx.t} →</a></div></main>`+foot;
  lastTxt={};frame(s,true);loop();
 }
@@ -848,9 +892,9 @@ function frame(s,force){
  const r=s.run(d),t=RM?0:now,k=RM?99:now-T0[s.id];
  const sc=document.getElementById('sc');if(!sc)return;
  sc.innerHTML=wrapS(s,s.draw(d,r,t,k));
- setT('fx',r.fx,true);setT('bl',r.bl);setT('big',r.big);setT('big2',r.big);setT('st',r.st[1]);setT('st2',r.st[1]);
+ setT('fx',FR(r.fx),true);setT('bl',r.bl);setT('big',r.big);setT('big2',r.big);setT('st',r.st[1]);setT('st2',r.st[1]);
  const st=document.getElementById('st');if(st)st.className='st '+r.st[0];const s2=document.getElementById('st2');if(s2)s2.className=r.st[0];
- setT('mm',r.m.map(m=>`<div class="m"><span class="lbl">${m[0]}</span><b>${m[1]}</b></div>`).join(''),true);
+ setT('mm',r.m.map(m=>`<div class="m"><span class="lbl">${FR(String(m[0]))}</span><b>${FR(String(m[1]))}</b></div>`).join(''),true);
  s.c.forEach(c=>{if(!c.opts)setT('o-'+c.id,fv(c,v[c.id]))});
 }
 function loop(){cancelAnimationFrame(raf);let acc=0,prev=0;const tick=ts=>{const s=cur();if(!s)return;raf=requestAnimationFrame(tick);if(document.hidden)return;if(ts-prev<33)return;prev=ts;frame(s)};if(RM){return}raf=requestAnimationFrame(tick)}
@@ -913,7 +957,7 @@ app.addEventListener('click',e=>{
  if(e.target.closest('#rel-env')){gerarPDF(cur(),true);return}if(e.target.closest('#rel-bx')){gerarPDF(cur(),false);return}
  const o=e.target.closest('[data-o]');if(o){const s=cur(),bx=o.closest('[data-q]'),k=+bx.dataset.q,q=QS(s)[k],j=+o.dataset.o,fb=bx.querySelector('.fb');if(!(OK[s.id]||[]).includes(k)){const st=ST(s.id);st.a[k]=(st.a[k]||0)+1;saveST()}
   bx.querySelectorAll('.op').forEach(b=>b.classList.remove('errado'));
-  if(j===q.a){o.classList.add('certo');bx.classList.add('feita');fb.style.color='var(--leaft)';fb.innerHTML='<b>Acertou!</b> '+q.e;OK[s.id]=OK[s.id]||[];if(!OK[s.id].includes(k))OK[s.id].push(k);if(nOK(s.id)>=QS(s).length)done.add(s.id);save();const sc=document.getElementById('qsc');if(sc)sc.textContent=nOK(s.id)+' de '+QS(s).length}
+  if(j===q.a){o.classList.add('certo');bx.classList.add('feita');fb.style.color='var(--leaft)';fb.innerHTML='<b>Acertou!</b> '+FR(q.e);OK[s.id]=OK[s.id]||[];if(!OK[s.id].includes(k))OK[s.id].push(k);if(nOK(s.id)>=QS(s).length)done.add(s.id);save();const sc=document.getElementById('qsc');if(sc)sc.textContent=nOK(s.id)+' de '+QS(s).length}
   else{o.classList.add('errado');fb.style.color='var(--redt)';fb.textContent='Ainda não. Use a simulação para pensar e tente outra alternativa.'}}
 });
 
