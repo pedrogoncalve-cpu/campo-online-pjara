@@ -1,4 +1,4 @@
-const CACHE = 'campo-online-v15';
+const CACHE = 'campo-online-v16';
 const FILES = ['./', './index.html', './manifest.json', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './jspdf.umd.min.js'];
 
 self.addEventListener('install', e => {
