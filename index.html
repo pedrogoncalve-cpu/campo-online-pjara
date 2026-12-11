@@ -187,6 +187,11 @@ html.big #app{zoom:1.16}html.hc{--bg:#ffffff}html.hc body{background:#fff;color:
 .xbars{display:flex;flex-direction:column;gap:6px;margin:12px auto;max-width:460px}.xbr{display:grid;grid-template-columns:90px 1fr 50px;align-items:center;gap:8px;font-size:14px;text-align:left}.xbr i{display:block;height:14px;background:var(--dc,#c8102e);border-radius:7px;min-width:3px}
 .xrev.okk{border-color:#3f7a35}.xrev.bad{border-color:#c8102e}.xh2{margin-top:26px}
 .xt{width:100%;border-collapse:collapse;font-size:14px}.xt th,.xt td{border-bottom:1px solid #d8cbb0;padding:6px;text-align:left}
+.inv{background:#fffaf0;border:3px solid #16100c;border-radius:10px;padding:16px;margin:18px 0;box-shadow:5px 5px 0 var(--dc,#16100c)}.inv h2{margin:0 0 4px}
+.invp{border-top:2px dashed #d8cbb0;padding:12px 0 4px}.invp p{margin:.3em 0}.invo{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.ib{flex:1;min-width:96px;font:700 15px system-ui,sans-serif;padding:10px;border:2px solid #16100c;border-radius:8px;background:#fff;cursor:pointer}.ib.on{background:#f2b705}
+.ibt{margin:4px 0}.ibt[disabled]{opacity:.45}.ifb{margin-top:8px;font-size:15px;line-height:1.45}.iok{color:#2f6a2a}.ino{color:#a35a00}
+#invx{width:100%;box-sizing:border-box;font:16px system-ui,sans-serif;padding:10px;border:2px solid #16100c;border-radius:8px}
 </style>
 </head>
 <body>
@@ -1988,11 +1993,11 @@ function page(s){
  <div class="ctrl"><h2>Mexa aqui</h2>${s.c.map(c=>c.opts?`<div class="row sel"><label for="k-${c.id}">${c.l}</label><select id="k-${c.id}" data-k="${c.id}">${c.opts.map(o=>`<option value="${o[0]}"${o[0]==v[c.id]?' selected':''}>${o[1]}</option>`).join('')}</select></div>`:`<div class="row"><label for="k-${c.id}">${c.l}</label><output id="o-${c.id}">${fv(c,v[c.id])}</output><input type="range" id="k-${c.id}" data-k="${c.id}" min="${c.min}" max="${c.max}" step="${c.s}" value="${v[c.id]}"></div>`).join('')}${s.act?`<button class="btn" id="act">↻ ${s.act}</button>`:''}</div>
  <div class="res"><div class="lbl" id="bl"></div><div class="big" id="big"></div><div id="st" class="st"></div><div class="g2" id="mm"></div><div class="fx" id="fx"></div></div>
  </div>
- <div class="dica">${MASC}<div class="bubble"><b>Dica do Campina:</b> ${DICA[s.id]||'Mexa nos controles e observe o que muda!'}</div></div>
+ <div class="dica">${MASC}<div class="bubble"><b>Dica do Campina:</b> ${DICA[s.id]||'Mexa nos controles e observe o que muda!'}</div></div><section class="inv" id="inv"></section>
  <div class="two"><div class="ent"><h2>Entenda</h2><p class="ctx2">${s.ctx}</p><p>${FR(s.con)}</p>${EXT[s.id]?`<h3><span>✎</span> Exemplo resolvido</h3><p>${FR(EXT[s.id][0])}</p><h3><span>☀</span> No dia a dia</h3><p>${FR(EXT[s.id][1])}</p><h3><span>★</span> Fique de olho no Enem</h3><p>${FR(EXT[s.id][2])}</p>`:''}</div>
  <div class="q"><h2>★ Questões estilo Enem <span class="qsc" id="qsc">${nOK(s.id)} de ${QS(s).length}</span></h2>${QS(s).map((q,k)=>`<div class="qq${(OK[s.id]||[]).includes(k)?' feita':''}" data-q="${k}"><p><b>${k+1}.</b> ${FR(q.p)} <button class="ouvq2" data-ouvq="${k}" aria-label="Ouvir a questão ${k+1}">🔊</button></p>${XORD(s.id,k,q.o.length).map((j,pi)=>`<button class="op${(OK[s.id]||[]).includes(k)&&j===q.a?' certo':''}" data-o="${j}"><b>${'ABCDE'[pi]})</b><span>${FR(q.o[j])}</span></button>`).join('')}<div class="fb" role="status">${(OK[s.id]||[]).includes(k)?'<b>Acertou!</b> '+FR(q.e):''}</div></div>`).join('')}</div></div>
  <div class="rel"><h2>★ Relatório de desempenho</h2><p class="relp">Gere um PDF com o seu resultado neste experimento: questões certas, tentativas, tempo e a simulação explorada. Depois é só enviar para o professor.</p><div class="relf"><label>Nome do estudante<input id="al-n" autocomplete="name" value="${ALUNO.n.replace(/"/g,'&quot;')}" placeholder="Maria da Silva"></label><label>Turma<input id="al-t" value="${ALUNO.t.replace(/"/g,'&quot;')}" placeholder="2ª Série B"></label></div><div class="relb"><button class="btn" id="rel-env">⬆ Gerar e enviar PDF</button><button class="btn sec" id="rel-bx">⬇ Baixar PDF</button></div><div class="fb" id="relmsg" role="status"></div></div><div class="nav2"><a href="#${pv.id}">← ${pv.t}</a><a href="#${nx.id}">${nx.t} →</a></div></main>`+foot;
- lastTxt={};frame(s,true);loop();if(on3(s))setup3(s);
+ lastTxt={};frame(s,true);loop();if(on3(s))setup3(s);invRender(s);
 }
 let lastTxt={};
 function setT(id,val,html){if(lastTxt[id]===val)return;const first=!(id in lastTxt);lastTxt[id]=val;const e=document.getElementById(id);if(e){if(html)e.innerHTML=val;else e.textContent=val;if(!first&&(id==='big'||id==='big2')&&!RM){e.classList.add('muda');clearTimeout(e._m);e._m=setTimeout(()=>e.classList.remove('muda'),450)}}}
@@ -2001,14 +2006,14 @@ function frame(s,force){
  const dtE=lastF?Math.min(.1,now-lastF):.016,a=RM?1:1-Math.exp(-dtE*8);
  s.c.forEach(c=>{if(c.opts){d[c.id]=v[c.id];return}const df=v[c.id]-d[c.id];if(Math.abs(df)>(c.max-c.min)*.001){d[c.id]+=df*a;moving=true}else d[c.id]=v[c.id]});d.seed=v.seed;
  lastF=now;
- const r=s.run(d),t=RM?0:now,k=RM?99:now-T0[s.id];
+ let dd=d;if(moving){dd={...d};s.c.forEach(c=>{if(!c.opts&&c.s>=1&&Number.isInteger(c.s))dd[c.id]=Math.round(d[c.id])})}let r;try{r=s.run(dd)}catch(err){Object.assign(d,v);dd=d;r=s.run(d)}const t=RM?0:now,k=RM?99:now-T0[s.id];
  const sc=document.getElementById('sc');if(!sc)return;
- if(R3&&R3.id===s.id){try{S3[s.id].upd(R3.T,R3.o,d,r,t,k);cam3(s,d,r,t);R3.ren.render(R3.scene,R3.cam)}catch(err){console.error(err);M3D=false;kill3();b3dUI(s);sc.innerHTML=wrapS(s,s.draw(d,r,t,k))}}else sc.innerHTML=wrapS(s,s.draw(d,r,t,k));
+ if(R3&&R3.id===s.id){try{S3[s.id].upd(R3.T,R3.o,dd,r,t,k);cam3(s,dd,r,t);R3.ren.render(R3.scene,R3.cam)}catch(err){console.error(err);M3D=false;kill3();b3dUI(s);sc.innerHTML=wrapS(s,s.draw(dd,r,t,k))}}else{try{sc.innerHTML=wrapS(s,s.draw(dd,r,t,k))}catch(err){console.error(err)}}
  setT('fx',FR(r.fx),true);setT('bl',r.bl);setT('big',r.big);setT('big2',r.big);setT('st',r.st[1]);setT('st2',r.st[1]);
  const st=document.getElementById('st');if(st)st.className='st '+r.st[0];const s2=document.getElementById('st2');if(s2)s2.className=r.st[0];
  setT('mm',r.m.map(m=>`<div class="m"><span class="lbl">${FR(String(m[0]))}</span><b>${FR(String(m[1]))}</b></div>`).join(''),true);
  s.c.forEach(c=>{if(!c.opts)setT('o-'+c.id,fv(c,v[c.id]))});
- if(!moving)setT('desc',descCena(s,d,r));
+ if(!moving)setT('desc',descCena(s,dd,r));
 }
 const HINT=s=>{const dg=DRAG[s.id]||{};return dg.x&&dg.y?'☝ Arraste a cena ↔ ↕':dg.x?'☝ Arraste a cena ↔':'☝ Arraste a cena ↕'};
 let M3D=false;try{M3D=localStorage.getItem('pjara-3d')==='1'}catch(e){}
@@ -2068,6 +2073,7 @@ async function gerarPDF(s,share){
  txt('Avaliação: '+conc,M,y,{b:1,s:11,c:pct>=60?[45,90,18]:RED});y+=9;
  txt('Simulação explorada',M,y,{b:1,s:12,c:RED});y+=6;
  s.c.forEach(c=>{need(6);txt('• '+c.l+': '+fv(c,v[c.id]),M+2,y,{s:10});y+=5});need(6);txt('• Resultado: '+r.bl+' = '+r.big,M+2,y,{s:10,b:1});y+=5;need(6);y+=txt('• '+r.st[1],M+2,y,{s:10,c:GRAY})+4;
+ {const inv=XLS('pjara-prev',{})[s.id]||{},ex=(XLS('pjara-exp',{})[s.id]||'').trim(),iv=Object.values(inv).filter(o=>o.r);if(iv.length||ex){need(12);txt('Investigação (preveja, teste e explique)',M,y,{b:1,s:12,c:RED});y+=6;iv.forEach(o=>{need(10);y+=txt('• '+o.t+' Previsão: '+o.p+'. Na simulação: '+o.res+'. '+(o.ok?'Previsão certa.':'Previsão diferente do resultado.'),M+2,y,{s:10,w:W-2*M-4})+2});if(ex){need(10);y+=txt('Explicação do estudante: '+ex,M+2,y,{s:10,w:W-2*M-4})+2}y+=3}}
  need(12);txt('Questões',M,y,{b:1,s:12,c:RED});y+=6;
  qs.forEach((q,k)=>{const ok=okl.includes(k),a=st.a[k]||0,stt=ok?(a<=1?'Acertou de primeira':'Acertou após '+a+' tentativas'):a?'Ainda não acertou ('+a+' tentativa'+(a>1?'s':'')+')':'Não respondida';
   const lines=doc.splitTextToSize(PDFTX((k+1)+'. '+q.p),W-2*M-6),h=lines.length*4.3+(ok?14:9);need(h+3);
@@ -2821,6 +2827,22 @@ document.addEventListener('click',e=>{if(location.hash!=='#simulado')return;cons
 
 /* ---------- dias de estudo (usado pela jornada) ---------- */
 function marcaDia(){const d=new Date(),k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),a=XLS('pjara-dias',[]);if(!a.includes(k)){a.push(k);XSV('pjara-dias',a.slice(-400))}}
+
+/*XTRA2*/
+const XNUM=b=>{const t=String(b).replace(/<[^>]+>/g,'').trim(),m=t.match(/-?\d[\d. ]*(,\d+)?/);if(!m)return null;const suf=t.slice(m.index+m[0].length).trim();return{v:parseFloat(m[0].replace(/[. ]/g,'').replace(',','.')),suf,txt:t}};
+const INVC={};
+function invPlan(s){if(INVC[s.id])return INVC[s.id];const base={seed:7};s.c.forEach(c=>base[c.id]=c.v);const out=[],dg=DRAG[s.id]||{},pref=[dg.x,dg.y].filter(Boolean);const ord=[...s.c].sort((a,b)=>(pref.includes(b.id)?1:0)-(pref.includes(a.id)?1:0));
+ for(const c of ord){if(c.opts||out.length>=2)continue;const ys=[];let ok=true;for(let i=0;i<=4;i++){const v={...base,[c.id]:cl(+(Math.round((c.min+(c.max-c.min)*i/4)/c.s)*c.s).toFixed(4),c.min,c.max)};let r;try{r=s.run(v)}catch(e){ok=false;break}const n=XNUM(r.big);if(!n||!isFinite(n.v)){ok=false;break}ys.push(n)}if(!ok)continue;if(ys.some(y=>y.suf!==ys[0].suf))continue;const v=ys.map(y=>y.v),d=v.slice(1).map((x,i)=>x-v[i]),span=Math.max(...v.map(Math.abs),1e-9),tot=v[4]-v[0];let tr=null;if(Math.abs(tot)<span*.005&&d.every(x=>Math.abs(x)<span*.005))tr='Fica igual';else if(d.every(x=>x>=-span*.002)&&tot>0)tr='Aumenta';else if(d.every(x=>x<=span*.002)&&tot<0)tr='Diminui';if(!tr)continue;const r0=s.run({...base,[c.id]:c.min}),r1=s.run({...base,[c.id]:c.max});out.push({c,tr,b0:XNUM(r0.big).txt,b1:XNUM(r1.big).txt,bl:r0.bl})}
+ return INVC[s.id]=out}
+const INVP=XLS('pjara-prev',{}),INVX=XLS('pjara-exp',{});
+function invRender(s){const el=document.getElementById('inv');if(!el)return;const P=invPlan(s);if(!P.length){el.remove();return}const pv=INVP[s.id]||{};
+ el.innerHTML=`<h2>🔎 Investigue: preveja, teste e explique</h2><p class="xmut">Antes de mexer, faça sua aposta. Depois a simulação mostra o que acontece de verdade.</p>`+P.map((o,i)=>{const p=pv[o.c.id];return `<div class="invp" data-ip="${i}"><p><b>${i+1}. Preveja:</b> se você aumentar <b>${o.c.l.toLowerCase()}</b> (de ${fv(o.c,o.c.min)} para ${fv(o.c,o.c.max)}), o que acontece com <b>${o.bl.toLowerCase()}</b>?</p><div class="invo">${['Aumenta','Diminui','Fica igual'].map(x=>`<button type="button" class="ib${p&&p.p===x?' on':''}" data-ipo="${x}">${x==='Aumenta'?'⬆':x==='Diminui'?'⬇':'⟷'} ${x}</button>`).join('')}</div><button type="button" class="btn ibt" data-ipt="${i}"${p?'':' disabled'}>▶ Testar na simulação</button><div class="ifb" role="status">${p&&p.r?invFB(o,p):''}</div></div>`}).join('')+`<div class="invp"><p><b>${P.length+1}. Explique:</b> com suas palavras, por que isso acontece? Use o que você viu na cena e a conta do resultado.</p><textarea id="invx" rows="3" placeholder="Eu acho que isso acontece porque...">${XE(INVX[s.id]||'')}</textarea><p class="xmut" id="invxs">${INVX[s.id]?'Sua explicação fica salva e vai no relatório em PDF.':'Sua explicação vai no relatório em PDF.'}</p></div>`}
+function invFB(o,p){const ok=p.p===o.tr;return `<b class="${ok?'iok':'ino'}">${ok?'✔ Sua previsão bateu!':'✘ A previsão não bateu, e tudo bem: é testando que a ciência avança.'}</b><br>${o.bl}: de <b>${o.b0}</b> para <b>${o.b1}</b>, ou seja, <b>${o.tr==='Fica igual'?'ficou igual':o.tr==='Aumenta'?'aumentou':'diminuiu'}</b>.${p.fx?`<br><span class="xmut">Confira na conta: ${FR(p.fx)}</span>`:''}`}
+let invAn=null;
+document.addEventListener('click',e=>{const s=cur();if(!s)return;const b=e.target.closest('[data-ipo]');if(b){const box=b.closest('[data-ip]'),o=invPlan(s)[+box.dataset.ip];INVP[s.id]=INVP[s.id]||{};INVP[s.id][o.c.id]={p:b.dataset.ipo,t:'Ao aumentar '+o.c.l.toLowerCase()+', '+o.bl.toLowerCase()+'?'};XSV('pjara-prev',INVP);box.querySelectorAll('.ib').forEach(x=>x.classList.toggle('on',x===b));box.querySelector('.ibt').disabled=false;box.querySelector('.ifb').innerHTML='';return}
+ const t=e.target.closest('[data-ipt]');if(t){const i=+t.dataset.ipt,o=invPlan(s)[i],box=t.closest('[data-ip]'),c=o.c;clearInterval(invAn);t.disabled=true;document.querySelector('.stage')?.scrollIntoView({behavior:'smooth',block:'start'});let k=0;const N=RM?1:26,inp=document.getElementById('k-'+c.id);s.c.forEach(cc=>{S[s.id][cc.id]=cc.v;const el=document.getElementById('k-'+cc.id);if(el)el.value=cc.v});S[s.id][c.id]=c.min;if(inp)inp.value=c.min;upd(s);
+  invAn=setInterval(()=>{k++;let nv=c.min+(c.max-c.min)*k/N;nv=Math.round(nv/c.s)*c.s;nv=cl(+nv.toFixed(4),c.min,c.max);S[s.id][c.id]=nv;if(inp){inp.value=nv;const out=document.getElementById('o-'+c.id);if(out)out.textContent=fv(c,nv)}upd(s);if(k>=N){clearInterval(invAn);restart(s);const r=s.run(S[s.id]),p=INVP[s.id][c.id];p.r=o.tr;p.ok=p.p===o.tr;p.res=o.bl+' '+(o.tr==='Fica igual'?'ficou igual':o.tr==='Aumenta'?'aumentou':'diminuiu')+' (de '+o.b0+' para '+o.b1+')';p.fx=r.fx;XSV('pjara-prev',INVP);marcaDia();setTimeout(()=>{box.querySelector('.ifb').innerHTML=invFB(o,p);t.disabled=false;t.textContent='↻ Testar de novo';box.scrollIntoView({behavior:'smooth',block:'center'})},500)}},110);return}});
+document.addEventListener('input',e=>{if(e.target.id!=='invx')return;const s=cur();if(!s)return;INVX[s.id]=e.target.value;XSV('pjara-exp',INVX);const m=document.getElementById('invxs');if(m)m.textContent='Salvo. Vai no relatório em PDF.'});
 
 function route(){cancelAnimationFrame(raf);const s=cur(),h=location.hash.slice(1).split('?')[0];if(!s&&XROUTES[h]){XROUTES[h]();window.scrollTo(0,0);return}s?page(s):home();window.scrollTo(0,0)}
 window.addEventListener('hashchange',()=>{const s=cur();if(R3&&(!s||s.id!==R3.id))kill3();route()});route();
