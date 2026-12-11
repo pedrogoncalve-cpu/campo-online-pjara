@@ -166,6 +166,27 @@ footer .disp{color:var(--gold);font-size:24px;margin-bottom:6px}
 #big,#big2{transition:color .35s,transform .35s;transform-origin:left center}#big{display:inline-block}.muda{color:var(--red)!important;transform:scale(1.06)}
 main.wrap{animation:entra .35s ease-out}@keyframes entra{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){main.wrap{animation:none}}
+.thumb .ph{aspect-ratio:800/420;background:linear-gradient(90deg,#efe4cc 30%,#f7efdd 50%,#efe4cc 70%);background-size:200% 100%;animation:shim 1.4s linear infinite}@keyframes shim{to{background-position:-200% 0}}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+body{padding-bottom:72px}.a11y{position:fixed;left:10px;bottom:10px;z-index:60}.a11b{width:46px;height:46px;opacity:.92;border-radius:50%;background:#16100c;color:#f2b705;border:3px solid #f2b705;font:800 18px system-ui,sans-serif;box-shadow:0 3px 0 #0006;cursor:pointer}
+.a11p{position:absolute;bottom:60px;left:0;background:#fffaf0;border:3px solid #16100c;border-radius:12px;padding:8px;display:flex;flex-direction:column;gap:6px;width:max-content;box-shadow:4px 4px 0 #16100c}.a11p[hidden]{display:none}
+.a11p button{font:700 15px system-ui,sans-serif;padding:11px 14px;border:2px solid #16100c;border-radius:8px;background:#fff;color:#16100c;text-align:left;cursor:pointer}.a11p button[aria-pressed="true"]{background:#f2b705}
+html.big #app{zoom:1.16}html.hc{--bg:#ffffff}html.hc body{background:#fff;color:#000}html.hc #app{filter:contrast(1.3) saturate(1.1)}html.hc .ctx,html.hc .ent p,html.hc .cb p,html.hc .xmut{color:#000!important}
+.ouvq2{border:0;background:none;font-size:17px;cursor:pointer;padding:0 4px;vertical-align:middle}
+.xacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:18px 0 6px}.xa{display:flex;flex-direction:column;gap:2px;background:#16100c;color:#f2b705;text-decoration:none;border-radius:10px;padding:12px 14px;border:3px solid #f2b705;font-size:17px;box-shadow:4px 4px 0 #c8102e}.xa small{color:#f6e7c1;font-size:12.5px}.xa:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #c8102e}
+.xh .wrap{display:block}.xh h1{margin:.2em 0}
+.xbox{background:#fffaf0;border:3px solid #16100c;border-radius:10px;padding:16px;margin:16px 0;box-shadow:5px 5px 0 #16100c}.xbox h2{margin-top:0}
+.xg{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.xg label,.xbox label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:14px}.xbox select,.xbox input[type=text],.xbox input[type=password],.xbox textarea{font:16px system-ui,sans-serif;padding:9px;border:2px solid #16100c;border-radius:8px;background:#fff}
+.xck{flex-direction:row!important;align-items:center;gap:8px!important;margin:12px 0}.xmut{color:#5a4a3a;font-size:14px}
+.xsbar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:14px 0;font-size:15px;flex-wrap:wrap}.xtimer{font-weight:800;background:#16100c;color:#f2b705;padding:4px 10px;border-radius:999px}.xtimer.xwarn{background:#c8102e;color:#fff}
+.xqp{font-size:17px;line-height:1.45}.op.xsel{background:#f2b705!important;border-color:#16100c!important}
+.xnav{display:flex;gap:10px;justify-content:space-between;margin:12px 0}.xnav .btn{flex:1;text-align:center;text-decoration:none}
+.xgrid{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.xn{width:40px;height:40px;border:2px solid #16100c;border-radius:8px;background:#fff;font-weight:700;cursor:pointer}.xn.ok{background:#e3efcf}.xn.cur{outline:3px solid #c8102e}
+.lnk{background:none;border:0;color:#c8102e;text-decoration:underline;font:inherit;cursor:pointer}
+.xres{text-align:center}.xbig{font:800 64px var(--disp);color:#c8102e}.xbig small{font-size:28px;color:#16100c}
+.xbars{display:flex;flex-direction:column;gap:6px;margin:12px auto;max-width:460px}.xbr{display:grid;grid-template-columns:90px 1fr 50px;align-items:center;gap:8px;font-size:14px;text-align:left}.xbr i{display:block;height:14px;background:var(--dc,#c8102e);border-radius:7px;min-width:3px}
+.xrev.okk{border-color:#3f7a35}.xrev.bad{border-color:#c8102e}.xh2{margin-top:26px}
+.xt{width:100%;border-collapse:collapse;font-size:14px}.xt th,.xt td{border-bottom:1px solid #d8cbb0;padding:6px;text-align:left}
 </style>
 </head>
 <body>
@@ -1950,8 +1971,8 @@ function home(){
  const nq=totOK(),tq=totQ();const fala=nq===0?'Oi! Eu sou o Campina, galo-de-campina do sertão. Bora aprender ciência com a nossa roça?':nq<tq?`Você já acertou ${nq} questões. Bora pra próxima, companheiro!`:'Você acertou tudo! O campo tem ciência e tem gente sabida!';
  app.innerHTML=`<header class="hero"><div class="wrap">${LOGO}<div><h1 class="brand disp">Campo Online <span>PJARA</span></h1><p class="tag">Educação do campo, no campo e para o campo. ${SIMS.length} experimentos de Ciências da Natureza e Matemática que caem no Enem.</p><button class="inst${standalone?'':' on'}" id="inst">⬇ Instalar app</button><div class="ajuda" id="ajuda"></div></div><div class="masc"><div class="bubble">${fala}</div>${MASC}</div></div></header>
  <div class="ticker" aria-hidden="true"><span>★ Física ★ Química ★ Biologia ★ Matemática ★ Ciência que nasce da roça ★ Enem ★ Caixa d’água ★ Cisterna ★ Roçado ★ Feira ★ Biodigestor ★ Queijo coalho ★ Cajueiro ★ Açude ★ Repolho roxo ★ Carcará ★ Viola ★ Pífano ★ Arco-íris ★ Cata-vento ★ Carroça ★ Roldanas ★ Balanço ★ Batimentos ★ Física ★ Química ★ Biologia ★ Matemática ★ Ciência que nasce da roça ★ Enem ★ Caixa d’água ★ Cisterna ★ Roçado ★ Feira ★ Biodigestor ★ Queijo coalho ★ Cajueiro ★ Açude ★ Repolho roxo ★ Carcará ★ Viola ★ Pífano ★ Arco-íris ★ Cata-vento ★ Carroça ★ Roldanas ★ Balanço ★ Batimentos </span></div>
- <main class="wrap"><div class="bar" role="group" aria-label="Filtrar por disciplina">${['Todas','Física','Química','Biologia','Matemática'].map(f=>`<button class="f ${DC[f]||''}" data-f="${f}" aria-pressed="${f===filtro}">${f}</button>`).join('')}<span class="prog">★ ${nq} de ${tq} questões</span></div>
- ${filtro==='Todas'?'':`<div class="bar2 ${DC[filtro]}" role="group" aria-label="Escolha o conteúdo"><p class="b2l">Escolha o conteúdo de ${filtro}:</p><div class="b2g">${['Todos',...TEMAS(filtro)].map(t=>`<button class="t" data-t="${t}" aria-pressed="${t===tema}">${t==='Todos'?'Todos os conteúdos':t}<small>${t==='Todos'?SIMS.filter(s=>s.d===filtro).length:SIMS.filter(s=>TM[s.id]===t).length}</small></button>`).join('')}</div></div>`}<p class="cnt">${list.length} experimento${list.length===1?'':'s'}${tema!=='Todos'?' de '+tema:''}</p><div class="grid">${list.map(s=>{const v=S[s.id],r=s.run(v);return `<a class="card ${DC[s.d]}" href="#${s.id}"><div class="thumb">${wrapS(s,s.draw(v,r,0,99)).replace(/class="(drop|bub)"/g,'')}</div><span class="ico">${ICO(s.id)}</span><span class="num">Nº ${SIMS.indexOf(s)+1}</span>${S3[s.id]?'<span class="tag3d">3D</span>':''}${nOK(s.id)?`<span class="feito">★ ${nOK(s.id)}/${QS(s).length}</span>`:''}<div class="cb"><span class="chip">${s.d}</span><h3 class="disp">${s.t}</h3><p><b>${TM[s.id]}</b> · Enem: ${s.enem}</p></div></a>`}).join('')}</div></main>`+foot;
+ <main class="wrap"><div class="xacts">${XACTS()}</div><div class="bar" role="group" aria-label="Filtrar por disciplina">${['Todas','Física','Química','Biologia','Matemática'].map(f=>`<button class="f ${DC[f]||''}" data-f="${f}" aria-pressed="${f===filtro}">${f}</button>`).join('')}<span class="prog">★ ${nq} de ${tq} questões</span></div>
+ ${filtro==='Todas'?'':`<div class="bar2 ${DC[filtro]}" role="group" aria-label="Escolha o conteúdo"><p class="b2l">Escolha o conteúdo de ${filtro}:</p><div class="b2g">${['Todos',...TEMAS(filtro)].map(t=>`<button class="t" data-t="${t}" aria-pressed="${t===tema}">${t==='Todos'?'Todos os conteúdos':t}<small>${t==='Todos'?SIMS.filter(s=>s.d===filtro).length:SIMS.filter(s=>TM[s.id]===t).length}</small></button>`).join('')}</div></div>`}<p class="cnt">${list.length} experimento${list.length===1?'':'s'}${tema!=='Todos'?' de '+tema:''}</p><div class="grid">${list.map(s=>{return `<a class="card ${DC[s.d]}" href="#${s.id}"><div class="thumb" data-th="${s.id}"><div class="ph"></div></div><span class="ico">${ICO(s.id)}</span><span class="num">Nº ${SIMS.indexOf(s)+1}</span>${S3[s.id]?'<span class="tag3d">3D</span>':''}${nOK(s.id)?`<span class="feito">★ ${nOK(s.id)}/${QS(s).length}</span>`:''}<div class="cb"><span class="chip">${s.d}</span><h3 class="disp">${s.t}</h3><p><b>${TM[s.id]}</b> · Enem: ${s.enem}</p></div></a>`}).join('')}</div></main>`+foot;lazyThumbs();
 }
 
 const D={};const T0={};let raf=0,lastF=0,drag=null,dragging=false;
@@ -1963,13 +1984,13 @@ function page(s){
  const hint=on3(s)?'☝ Gire com o dedo · pinça para zoom':HINT(s);
  app.innerHTML=`<header class="shead ${DC[s.d]}"><div class="wrap"><a class="back" href="#inicio">← Campo Online PJARA</a><span class="ico">${ICO(s.id)}</span><div><span class="chip" style="background:#16100c;color:#f2b705">${s.d}</span> <span class="enem">Experimento ${i+1} de ${SIMS.length}</span> <span class="enem">Enem: ${s.enem}</span><h1 class="disp">${s.t}</h1><p class="ctx">${s.ctx}</p></div></div></header>
  <main class="wrap ${DC[s.d]}"><div class="lab">
- <div class="stage"><div class="sw"><div class="scene" id="sc"></div>${has3(s)?`<button class="b3d${M3D?' on':''}" id="b3d" type="button" aria-label="Alternar 2D e 3D">${M3D?'◧ 2D':'🧊 3D'}</button>`:''}</div><div class="readout"><b id="big2"></b><span id="st2"></span></div><div class="hint" id="hint">${hint}</div></div>
+ <div class="stage"><div class="sw"><div class="scene" id="sc"></div>${has3(s)?`<button class="b3d${M3D?' on':''}" id="b3d" type="button" aria-label="Alternar 2D e 3D">${M3D?'◧ 2D':'🧊 3D'}</button>`:''}</div><div class="readout"><b id="big2"></b><span id="st2"></span></div><p class="sr" id="desc" aria-live="polite"></p><div class="hint" id="hint">${hint}</div></div>
  <div class="ctrl"><h2>Mexa aqui</h2>${s.c.map(c=>c.opts?`<div class="row sel"><label for="k-${c.id}">${c.l}</label><select id="k-${c.id}" data-k="${c.id}">${c.opts.map(o=>`<option value="${o[0]}"${o[0]==v[c.id]?' selected':''}>${o[1]}</option>`).join('')}</select></div>`:`<div class="row"><label for="k-${c.id}">${c.l}</label><output id="o-${c.id}">${fv(c,v[c.id])}</output><input type="range" id="k-${c.id}" data-k="${c.id}" min="${c.min}" max="${c.max}" step="${c.s}" value="${v[c.id]}"></div>`).join('')}${s.act?`<button class="btn" id="act">↻ ${s.act}</button>`:''}</div>
  <div class="res"><div class="lbl" id="bl"></div><div class="big" id="big"></div><div id="st" class="st"></div><div class="g2" id="mm"></div><div class="fx" id="fx"></div></div>
  </div>
  <div class="dica">${MASC}<div class="bubble"><b>Dica do Campina:</b> ${DICA[s.id]||'Mexa nos controles e observe o que muda!'}</div></div>
  <div class="two"><div class="ent"><h2>Entenda</h2><p class="ctx2">${s.ctx}</p><p>${FR(s.con)}</p>${EXT[s.id]?`<h3><span>✎</span> Exemplo resolvido</h3><p>${FR(EXT[s.id][0])}</p><h3><span>☀</span> No dia a dia</h3><p>${FR(EXT[s.id][1])}</p><h3><span>★</span> Fique de olho no Enem</h3><p>${FR(EXT[s.id][2])}</p>`:''}</div>
- <div class="q"><h2>★ Questões estilo Enem <span class="qsc" id="qsc">${nOK(s.id)} de ${QS(s).length}</span></h2>${QS(s).map((q,k)=>`<div class="qq${(OK[s.id]||[]).includes(k)?' feita':''}" data-q="${k}"><p><b>${k+1}.</b> ${FR(q.p)}</p>${q.o.map((o,j)=>`<button class="op${(OK[s.id]||[]).includes(k)&&j===q.a?' certo':''}" data-o="${j}"><b>${'ABCDE'[j]})</b><span>${FR(o)}</span></button>`).join('')}<div class="fb" role="status">${(OK[s.id]||[]).includes(k)?'<b>Acertou!</b> '+FR(q.e):''}</div></div>`).join('')}</div></div>
+ <div class="q"><h2>★ Questões estilo Enem <span class="qsc" id="qsc">${nOK(s.id)} de ${QS(s).length}</span></h2>${QS(s).map((q,k)=>`<div class="qq${(OK[s.id]||[]).includes(k)?' feita':''}" data-q="${k}"><p><b>${k+1}.</b> ${FR(q.p)} <button class="ouvq2" data-ouvq="${k}" aria-label="Ouvir a questão ${k+1}">🔊</button></p>${XORD(s.id,k,q.o.length).map((j,pi)=>`<button class="op${(OK[s.id]||[]).includes(k)&&j===q.a?' certo':''}" data-o="${j}"><b>${'ABCDE'[pi]})</b><span>${FR(q.o[j])}</span></button>`).join('')}<div class="fb" role="status">${(OK[s.id]||[]).includes(k)?'<b>Acertou!</b> '+FR(q.e):''}</div></div>`).join('')}</div></div>
  <div class="rel"><h2>★ Relatório de desempenho</h2><p class="relp">Gere um PDF com o seu resultado neste experimento: questões certas, tentativas, tempo e a simulação explorada. Depois é só enviar para o professor.</p><div class="relf"><label>Nome do estudante<input id="al-n" autocomplete="name" value="${ALUNO.n.replace(/"/g,'&quot;')}" placeholder="Maria da Silva"></label><label>Turma<input id="al-t" value="${ALUNO.t.replace(/"/g,'&quot;')}" placeholder="2ª Série B"></label></div><div class="relb"><button class="btn" id="rel-env">⬆ Gerar e enviar PDF</button><button class="btn sec" id="rel-bx">⬇ Baixar PDF</button></div><div class="fb" id="relmsg" role="status"></div></div><div class="nav2"><a href="#${pv.id}">← ${pv.t}</a><a href="#${nx.id}">${nx.t} →</a></div></main>`+foot;
  lastTxt={};frame(s,true);loop();if(on3(s))setup3(s);
 }
@@ -1987,6 +2008,7 @@ function frame(s,force){
  const st=document.getElementById('st');if(st)st.className='st '+r.st[0];const s2=document.getElementById('st2');if(s2)s2.className=r.st[0];
  setT('mm',r.m.map(m=>`<div class="m"><span class="lbl">${FR(String(m[0]))}</span><b>${FR(String(m[1]))}</b></div>`).join(''),true);
  s.c.forEach(c=>{if(!c.opts)setT('o-'+c.id,fv(c,v[c.id]))});
+ if(!moving)setT('desc',descCena(s,d,r));
 }
 const HINT=s=>{const dg=DRAG[s.id]||{};return dg.x&&dg.y?'☝ Arraste a cena ↔ ↕':dg.x?'☝ Arraste a cena ↔':'☝ Arraste a cena ↕'};
 let M3D=false;try{M3D=localStorage.getItem('pjara-3d')==='1'}catch(e){}
@@ -2051,7 +2073,7 @@ async function gerarPDF(s,share){
   const lines=doc.splitTextToSize(PDFTX((k+1)+'. '+q.p),W-2*M-6),h=lines.length*4.3+(ok?14:9);need(h+3);
   doc.setFillColor(ok?232:252,ok?244:235,ok?224:228);doc.roundedRect(M,y-4,W-2*M,h,1.5,1.5,'F');
   doc.setFont('helvetica','normal');doc.setFontSize(10);doc.setTextColor(...INK);doc.text(lines,M+3,y+1);let yy=y+1+lines.length*4.3+1;
-  txt(stt,M+3,yy,{b:1,s:10,c:ok?[45,90,18]:RED});if(ok){yy+=4.6;txt('Resposta: '+'ABCDE'[q.a]+') '+q.o[q.a],M+3,yy,{s:9.5,c:GRAY,w:W-2*M-6})}y+=h+3});
+  txt(stt,M+3,yy,{b:1,s:10,c:ok?[45,90,18]:RED});if(ok){yy+=4.6;txt('Resposta: '+q.o[q.a],M+3,yy,{s:9.5,c:GRAY,w:W-2*M-6})}y+=h+3});
  if(y+10>290){doc.addPage();y=18}y+=2;doc.setDrawColor(...GOLD);doc.line(M,y,W-M,y);y+=6;txt('Total de tentativas nas questões: '+tent+'. Relatório gerado pelo Campo Online PJARA, educação do campo, no campo e para o campo.',M,y,{s:8.5,c:GRAY});
  const fn=('relatorio-exp'+n+'-'+nome).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase()+'.pdf',blob=doc.output('blob'),file=new File([blob],fn,{type:'application/pdf'});
  if(share&&navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:'Relatório: '+s.t,text:'Relatório de desempenho de '+nome+' no experimento '+n+' do Campo Online PJARA'});msg.style.color='var(--leaft)';msg.textContent='Relatório pronto para enviar.';return}catch(e){if(e.name==='AbortError'){msg.textContent='Envio cancelado.';return}}}
@@ -2074,7 +2096,7 @@ app.addEventListener('click',e=>{
  if(e.target.closest('#rel-env')){gerarPDF(cur(),true);return}if(e.target.closest('#rel-bx')){gerarPDF(cur(),false);return}
  const o=e.target.closest('[data-o]');if(o){const s=cur(),bx=o.closest('[data-q]'),k=+bx.dataset.q,q=QS(s)[k],j=+o.dataset.o,fb=bx.querySelector('.fb');if(!(OK[s.id]||[]).includes(k)){const st=ST(s.id);st.a[k]=(st.a[k]||0)+1;saveST()}
   bx.querySelectorAll('.op').forEach(b=>b.classList.remove('errado'));
-  if(j===q.a){o.classList.add('certo');bx.classList.add('feita');fb.style.color='var(--leaft)';fb.innerHTML='<b>Acertou!</b> '+FR(q.e);OK[s.id]=OK[s.id]||[];if(!OK[s.id].includes(k))OK[s.id].push(k);if(nOK(s.id)>=QS(s).length)done.add(s.id);save();const sc=document.getElementById('qsc');if(sc)sc.textContent=nOK(s.id)+' de '+QS(s).length}
+  if(j===q.a){o.classList.add('certo');bx.classList.add('feita');fb.style.color='var(--leaft)';fb.innerHTML='<b>Acertou!</b> '+FR(q.e);OK[s.id]=OK[s.id]||[];if(!OK[s.id].includes(k))OK[s.id].push(k);if(nOK(s.id)>=QS(s).length)done.add(s.id);save();marcaDia();const sc=document.getElementById('qsc');if(sc)sc.textContent=nOK(s.id)+' de '+QS(s).length}
   else{o.classList.add('errado');fb.style.color='var(--redt)';fb.textContent='Ainda não. Use a simulação para pensar e tente outra alternativa.'}}
 });
 
@@ -2728,7 +2750,79 @@ Object.assign(EXT,{
 'regra-de-tres-colheita':['3 ha precisam de 180 horas-pessoa. Com 6 pessoas a 6 h por dia: 180/36 = 5 dias. Com 12 pessoas, 2,5 dias.','É a lógica do mutirão: dividir o trabalho encurta o prazo. Também se usa para dosar ração, calcular combustível e prever colheitas.','No Enem: grandezas direta e inversamente proporcionais, regra de três simples e composta e porcentagens.']
 });
 
-function route(){cancelAnimationFrame(raf);const s=cur();s?page(s):home();window.scrollTo(0,0)}
+/*XTRA1*/
+const XROUTES={};
+const XACTS=()=>`<a class="xa" href="#simulado">📝 <b>Simulado Enem</b><small>Questões sorteadas, com cronômetro e nota</small></a>`;
+const SERIE={'Física':{'Cinemática':1,'Leis de Newton e estática':1,'Energia':1,'Impulso e quantidade de movimento':1,'Gravitação':1,'Hidrostática':1,'Termologia':2,'Óptica':2,'Ondulatória':2,'Eletricidade':3,'Magnetismo':3,'Física moderna':3},'Química':{'Estrutura atômica':1,'Tabela periódica e ligações':1,'Ácidos e bases':1,'Estequiometria':1,'Soluções e misturas':2,'Combustão e termoquímica':2,'Cinética química':2,'Equilíbrio químico':2,'Eletroquímica':2,'Oxirredução':2,'Radioatividade':2,'Química orgânica':3},'Biologia':{'Citologia':1,'Metabolismo':1,'Divisão celular':1,'Botânica':2,'Zoologia':2,'Fisiologia humana':2,'Saúde e ambiente':2,'Genética':3,'Evolução':3,'Ecologia':3},'Matemática':{'Conjuntos e lógica':1,'Funções':1,'Sequências (PA e PG)':1,'Razão, porcentagem e juros':1,'Trigonometria':2,'Matrizes e sistemas':2,'Análise combinatória':2,'Estatística e probabilidade':2,'Geometria':2,'Geometria analítica':3}};
+const serieDe=s=>(SERIE[s.d]||{})[TM[s.id]]||2;
+const XLS=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}};
+const XSV=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const XE=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const XORD=(id,k,n)=>{let h=7;for(const ch of id+':'+k)h=(h*31+ch.charCodeAt(0))>>>0;const a=[...Array(n).keys()],R=rng(h%99991+1);for(let i=n-1;i>0;i--){const j=Math.floor(R()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const SHEAD=(t,sub,ic='')=>`<header class="shead xh"><div class="wrap"><a class="back" href="#inicio">← Campo Online PJARA</a><div><h1 class="disp">${ic} ${t}</h1>${sub?`<p class="ctx">${sub}</p>`:''}</div></div></header>`;
+
+/* ---------- leveza: miniaturas sob demanda ---------- */
+let thObs=null;
+function lazyThumbs(){if(thObs)thObs.disconnect();const fill=el=>{const s=SIMS.find(x=>x.id===el.dataset.th);if(!s||el.dataset.ok)return;el.dataset.ok=1;const v=S[s.id],r=s.run(v);el.innerHTML=wrapS(s,s.draw(v,r,0,99)).replace(/class="(drop|bub)"/g,'')};const els=document.querySelectorAll('[data-th]');if(!('IntersectionObserver' in window)){els.forEach(fill);return}thObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){fill(en.target);thObs.unobserve(en.target)}}),{rootMargin:'500px 0px'});els.forEach(e=>thObs.observe(e))}
+
+/* ---------- acessibilidade ---------- */
+let PREF=Object.assign({big:0,hc:0},XLS('pjara-pref',{}));
+const applyPref=()=>{const h=document.documentElement;h.classList.toggle('big',!!PREF.big);h.classList.toggle('hc',!!PREF.hc);document.querySelectorAll('#a11yp [data-a]').forEach(b=>{if(b.dataset.a!=='voz')b.setAttribute('aria-pressed',!!PREF[b.dataset.a])})};
+const VOZ={on:false};
+function vozUI(){document.querySelectorAll('[data-a="voz"]').forEach(b=>{b.textContent=VOZ.on?'■ Parar a leitura':'🔊 Ouvir esta página';b.setAttribute('aria-pressed',VOZ.on)})}
+function falar(txt){if(!('speechSynthesis' in window)){alert('Este navegador não tem leitura em voz alta.');return}speechSynthesis.cancel();if(VOZ.on||!txt){VOZ.on=false;vozUI();return}const vs=speechSynthesis.getVoices(),vv=vs.find(v=>/pt[-_]BR/i.test(v.lang))||vs.find(v=>/^pt/i.test(v.lang));const partes=txt.replace(/\s+/g,' ').match(/[^.!?]+[.!?]*/g)||[txt];VOZ.on=true;vozUI();partes.forEach((p,i)=>{const u=new SpeechSynthesisUtterance(p);u.lang='pt-BR';if(vv)u.voice=vv;u.rate=.95;if(i===partes.length-1)u.onend=()=>{VOZ.on=false;vozUI()};u.onerror=()=>{VOZ.on=false;vozUI()};speechSynthesis.speak(u)})}
+const limpa=t=>String(t).replace(/<[^>]+>/g,'').replace(/·/g,' vezes ').replace(/−/g,' menos ').replace(/≈/g,' aproximadamente ');
+function descCena(s,v,r){return 'Na simulação: '+s.c.map(c=>c.l+', '+(c.opts?(c.opts.find(o=>o[0]==v[c.id])||['',v[c.id]])[1]:fv(c,v[c.id]))).join('; ')+'. Resultado: '+r.bl+', '+limpa(r.big)+'. '+limpa(r.st[1])+'.'}
+function textoPagina(){const s=cur(),q=sel=>[...document.querySelectorAll(sel)].map(e=>e.innerText).join('. ');if(s){const v=S[s.id];return limpa([s.t,s.ctx,descCena(s,v,s.run(v)),'Dica do Campina: '+(DICA[s.id]||''),'Entenda. '+q('.ent p')].join('. '))}return limpa(q('main h1, main h2, main p, .hero h1, .hero .tag'))}
+(()=>{const a=document.createElement('div');a.className='a11y';a.innerHTML='<div class="a11p" id="a11yp" hidden><button type="button" data-a="voz">🔊 Ouvir esta página</button><button type="button" data-a="big" aria-pressed="false">🔠 Letra maior</button><button type="button" data-a="hc" aria-pressed="false">◐ Alto contraste</button></div><button type="button" class="a11b" id="a11b" aria-expanded="false" aria-label="Acessibilidade: ouvir, letra maior e contraste">Aa</button>';document.body.appendChild(a);applyPref()})();
+document.addEventListener('click',e=>{const b=e.target.closest('#a11b');if(b){const p=document.getElementById('a11yp');p.hidden=!p.hidden;b.setAttribute('aria-expanded',!p.hidden);return}const a=e.target.closest('[data-a]');if(a){const k=a.dataset.a;if(k==='voz')falar(VOZ.on?'':textoPagina());else{PREF[k]=PREF[k]?0:1;XSV('pjara-pref',PREF);applyPref()}return}const oq=e.target.closest('[data-ouvq]');if(oq){const s=cur();if(!s)return;const k=+oq.dataset.ouvq,q=QS(s)[k];falar(VOZ.on?'':limpa('Questão '+(k+1)+'. '+q.p+'. '+XORD(s.id,k,q.o.length).map((j,pi)=>'Alternativa '+'ABCDE'[pi]+': '+q.o[j]).join('. ')))}});
+window.addEventListener('hashchange',()=>{if(VOZ.on&&'speechSynthesis' in window){speechSynthesis.cancel();VOZ.on=false;vozUI()}});
+
+/* ---------- simulado ---------- */
+let SIMU=XLS('pjara-simu',null),simT=null;
+const simSave=()=>XSV('pjara-simu',SIMU);
+function simPool(d,tm,se){const P=[];SIMS.forEach(s=>{if(d!=='Todas'&&s.d!==d)return;if(tm!=='Todos'&&TM[s.id]!==tm)return;if(se!=='0'&&String(serieDe(s))!==se)return;QS(s).forEach((q,k)=>P.push({sid:s.id,k}))});return P}
+function simFiltros(){const d=document.getElementById('sd')?.value||'Todas',tm=document.getElementById('stm'),se=document.getElementById('sse')?.value||'0';if(tm){const ts=d==='Todas'?[]:TEMAS(d);const old=tm.value;tm.innerHTML='<option value="Todos">Todos os conteúdos</option>'+ts.map(t=>`<option${t===old?' selected':''}>${t}</option>`).join('');tm.disabled=d==='Todas'}const n=simPool(d,tm?.value||'Todos',se).length,inf=document.getElementById('sinfo');if(inf)inf.textContent=n+' questões disponíveis com esses filtros.'}
+XROUTES['simulado']=()=>{clearInterval(simT);if(SIMU&&!SIMU.fim)return simRun();if(SIMU&&SIMU.fim&&location.hash==='#simulado'&&SIMU.ver)return simRes();const hist=XLS('pjara-simh',[]);
+ app.innerHTML=SHEAD('Simulado Enem','Questões sorteadas dos experimentos, no estilo do Enem. Você só vê a correção no final, como na prova.','📝')+`<main class="wrap"><div class="xbox"><div class="xg">
+ <label>Disciplina<select id="sd">${['Todas','Física','Química','Biologia','Matemática'].map(d=>`<option>${d}</option>`).join('')}</select></label>
+ <label>Conteúdo<select id="stm" disabled><option value="Todos">Todos os conteúdos</option></select></label>
+ <label>Série<select id="sse"><option value="0">Todas as séries</option><option value="1">1ª série</option><option value="2">2ª série</option><option value="3">3ª série</option></select></label>
+ <label>Número de questões<select id="sn"><option>10</option><option selected>20</option><option>30</option><option>45</option></select></label></div>
+ <label class="xck"><input type="checkbox" id="sct" checked> Cronômetro no ritmo do Enem (3 minutos por questão)</label>
+ <p id="sinfo" class="xmut"></p><button class="btn" id="sgo">▶ Começar simulado</button></div>
+ ${hist.length?`<div class="xbox"><h2>Seus simulados</h2><table class="xt"><tr><th>Data</th><th>Filtro</th><th>Acertos</th></tr>${hist.slice(-10).reverse().map(h=>`<tr><td>${h.data}</td><td>${XE(h.f)}</td><td><b>${h.ok}/${h.n}</b> (${Math.round(h.ok/h.n*100)}%)</td></tr>`).join('')}</table></div>`:''}</main>`+foot;simFiltros()};
+function simStart(){const d=document.getElementById('sd').value,tm=document.getElementById('stm').value,se=document.getElementById('sse').value,n=+document.getElementById('sn').value,ct=document.getElementById('sct').checked;const P=simPool(d,tm,se);if(!P.length){document.getElementById('sinfo').textContent='Nenhuma questão com esses filtros.';return}const R=rng((Date.now()%99991)+1);for(let i=P.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[P[i],P[j]]=[P[j],P[i]]}const qs=P.slice(0,Math.min(n,P.length));SIMU={qs,ans:{},i:0,t0:Date.now(),lim:ct?qs.length*180:0,f:[d,tm!=='Todos'?tm:'',se!=='0'?se+'ª série':''].filter(Boolean).join(' · ')};simSave();simRun()}
+function simQ(it){const s=SIMS.find(x=>x.id===it.sid);return{s,q:QS(s)[it.k]}}
+function simTimer(){const el=document.getElementById('stimer');if(!el||!SIMU)return;const pas=Math.floor((Date.now()-SIMU.t0)/1000);if(SIMU.lim){const rest=SIMU.lim-pas;if(rest<=0){simEnd();return}el.textContent='⏱ '+Math.floor(rest/60)+':'+String(rest%60).padStart(2,'0');el.classList.toggle('xwarn',rest<300)}else el.textContent='⏱ '+Math.floor(pas/60)+':'+String(pas%60).padStart(2,'0')}
+function simRun(){const it=SIMU.qs[SIMU.i],{s,q}=simQ(it),ord=XORD(it.sid,it.k,q.o.length),mine=SIMU.ans[SIMU.i],n=SIMU.qs.length,resp=Object.keys(SIMU.ans).length;
+ app.innerHTML=SHEAD('Simulado Enem',SIMU.f||'Todas as disciplinas','📝')+`<main class="wrap"><div class="xsbar"><b>Questão ${SIMU.i+1} de ${n}</b><span id="stimer" class="xtimer"></span><span>${resp} respondidas</span></div>
+ <div class="xbox q"><p class="xmut"><span class="chip ${DC[s.d]}">${s.d}</span> ${TM[s.id]} · do experimento “${s.t}”</p><p class="xqp">${FR(q.p)} <button class="ouvq2" data-sq="1" aria-label="Ouvir a questão">🔊</button></p>${ord.map((j,pi)=>`<button class="op${mine===j?' xsel':''}" data-sa="${j}"><b>${'ABCDE'[pi]})</b><span>${FR(q.o[j])}</span></button>`).join('')}</div>
+ <div class="xnav"><button class="btn sec" data-sv="-1"${SIMU.i?'':' disabled'}>◀ Anterior</button>${SIMU.i<n-1?'<button class="btn" data-sv="1">Próxima ▶</button>':'<button class="btn" id="sfim">✔ Finalizar</button>'}</div>
+ <div class="xgrid">${SIMU.qs.map((_,i)=>`<button class="xn${i===SIMU.i?' cur':''}${SIMU.ans[i]!=null?' ok':''}" data-sj="${i}">${i+1}</button>`).join('')}</div>
+ <p class="xmut" style="text-align:center"><button class="lnk" id="sfim2">Finalizar agora</button> · <button class="lnk" id="sdesist">Desistir</button></p></main>`+foot;
+ simTimer();clearInterval(simT);simT=setInterval(()=>{if(location.hash!=='#simulado'){clearInterval(simT);return}simTimer()},1000)}
+function simEnd(){clearInterval(simT);if(!SIMU)return;SIMU.fim=Date.now();SIMU.ver=1;let ok=0;SIMU.qs.forEach((it,i)=>{const{q}=simQ(it);if(SIMU.ans[i]===q.a)ok++});SIMU.ok=ok;const h=XLS('pjara-simh',[]);const dt=new Date();h.push({data:dt.toLocaleDateString('pt-BR'),f:SIMU.f||'Todas',n:SIMU.qs.length,ok});XSV('pjara-simh',h.slice(-50));simSave();marcaDia();simRes()}
+function simRes(){clearInterval(simT);const n=SIMU.qs.length,ok=SIMU.ok,pc=Math.round(ok/n*100),dur=Math.round(((SIMU.fim||Date.now())-SIMU.t0)/60000),por={};SIMU.qs.forEach((it,i)=>{const{s,q}=simQ(it);por[s.d]=por[s.d]||[0,0];por[s.d][1]++;if(SIMU.ans[i]===q.a)por[s.d][0]++});
+ app.innerHTML=SHEAD('Resultado do simulado',SIMU.f||'Todas as disciplinas','📝')+`<main class="wrap"><div class="xbox xres"><div class="xbig">${ok}<small>/${n}</small></div><p><b>${pc}% de acertos</b> em ${dur} min.</p><p>${pc>=80?'Excelente! Você está pronto para o Enem nesses conteúdos.':pc>=60?'Muito bom! Revise as questões que errou.':pc>=40?'No caminho certo. Volte nos experimentos das questões erradas.':'Bora treinar: abra os experimentos das questões erradas e mexa nas simulações.'}</p>
+ <div class="xbars">${Object.entries(por).map(([d,[a,b]])=>`<div class="xbr ${DC[d]}"><span>${d}</span><i style="width:${Math.round(a/b*100)}%"></i><b>${a}/${b}</b></div>`).join('')}</div>
+ <div class="xnav"><button class="btn" id="snovo">↻ Novo simulado</button><a class="btn sec" href="#inicio">Início</a></div></div>
+ <h2 class="xh2">Revisão das questões</h2>${SIMU.qs.map((it,i)=>{const{s,q}=simQ(it),m=SIMU.ans[i],c=m===q.a;return `<div class="xbox xrev ${c?'okk':'bad'}"><p><b>${i+1}.</b> ${FR(q.p)}</p><p>${m==null?'<b>Não respondida.</b>':c?'<b>✔ Acertou:</b> '+FR(q.o[m]):'<b>✘ Você marcou:</b> '+FR(q.o[m])}</p>${c?'':`<p><b>Resposta certa:</b> ${FR(q.o[q.a])}</p>`}<p class="xmut">${FR(q.e)}</p><a href="#${s.id}">Abrir o experimento “${s.t}” →</a></div>`}).join('')}</main>`+foot}
+document.addEventListener('change',e=>{if(e.target.closest('#sd,#stm,#sse'))simFiltros()});
+document.addEventListener('click',e=>{if(location.hash!=='#simulado')return;const t=e.target;
+ if(t.closest('#sgo'))return simStart();
+ const a=t.closest('[data-sa]');if(a){SIMU.ans[SIMU.i]=+a.dataset.sa;simSave();simRun();return}
+ const v=t.closest('[data-sv]');if(v){SIMU.i=cl(SIMU.i+ +v.dataset.sv,0,SIMU.qs.length-1);simSave();simRun();window.scrollTo(0,0);return}
+ const j=t.closest('[data-sj]');if(j){SIMU.i=+j.dataset.sj;simSave();simRun();return}
+ if(t.closest('#sfim,#sfim2')){const falt=SIMU.qs.length-Object.keys(SIMU.ans).length;if(falt&&!confirm('Ainda faltam '+falt+' questões. Finalizar mesmo assim?'))return;simEnd();window.scrollTo(0,0);return}
+ if(t.closest('#sdesist')){if(!confirm('Desistir deste simulado?'))return;SIMU=null;simSave();XROUTES.simulado();return}
+ if(t.closest('#snovo')){SIMU=null;simSave();XROUTES.simulado();window.scrollTo(0,0);return}
+ if(t.closest('[data-sq]')){const{q}=simQ(SIMU.qs[SIMU.i]),it=SIMU.qs[SIMU.i];falar(VOZ.on?'':limpa(q.p+'. '+XORD(it.sid,it.k,q.o.length).map((jj,pi)=>'Alternativa '+'ABCDE'[pi]+': '+q.o[jj]).join('. ')));return}});
+
+/* ---------- dias de estudo (usado pela jornada) ---------- */
+function marcaDia(){const d=new Date(),k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),a=XLS('pjara-dias',[]);if(!a.includes(k)){a.push(k);XSV('pjara-dias',a.slice(-400))}}
+
+function route(){cancelAnimationFrame(raf);const s=cur(),h=location.hash.slice(1).split('?')[0];if(!s&&XROUTES[h]){XROUTES[h]();window.scrollTo(0,0);return}s?page(s):home();window.scrollTo(0,0)}
 window.addEventListener('hashchange',()=>{const s=cur();if(R3&&(!s||s.id!==R3.id))kill3();route()});route();
 if('serviceWorker' in navigator&&location.protocol==='https:'){window.addEventListener('load',()=>{try{navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{})}catch(e){}})}
 }
