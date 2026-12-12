@@ -1,4 +1,4 @@
-// Campo Online PJARA: acompanhamento da turma
+// Campo Online: acompanhamento da turma
 // Cole este código em Extensões > Apps Script da sua planilha Google.
 // 1) Troque a SENHA abaixo por uma senha só sua.
 // 2) Implantar > Nova implantação > Tipo: App da Web

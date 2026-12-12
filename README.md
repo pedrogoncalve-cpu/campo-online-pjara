@@ -1,4 +1,4 @@
-# ★ Campo Online PJARA
+# ★ Campo Online
 
 **Educação do campo, no campo e para o campo.**
 
