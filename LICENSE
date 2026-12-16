@@ -1,0 +1,16 @@
+Lab do Campo
+Copyright © 2026 Pedro Gonçalves de Oliveira Silva. Todos os direitos reservados.
+
+Este software (código, textos, questões, ilustrações, simulações, logo e
+mascote "Campina") é de autoria de Pedro Gonçalves de Oliveira Silva e está
+protegido pela Lei nº 9.610/1998 (direitos autorais) e pela Lei nº 9.609/1998
+(programas de computador).
+
+É permitido usar o aplicativo em sala de aula e para estudo pessoal.
+Não é permitido copiar, modificar, redistribuir, revender ou publicar este
+software, no todo ou em parte, sem autorização por escrito do autor.
+
+Componentes de terceiros incluídos, que seguem suas próprias licenças:
+- three.js (MIT), jsPDF (MIT), qrcode.js (MIT), jsQR (Apache 2.0)
+- Mapas: Natural Earth / world-atlas (domínio público / ISC) e
+  @svg-maps/brazil (CC BY 4.0)

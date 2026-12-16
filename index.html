@@ -5597,7 +5597,7 @@ const totQ=()=>SIMS.reduce((a,s)=>a+QS(s).length,0),totOK=()=>SIMS.reduce((a,s)=
 const save=()=>{try{localStorage.setItem('pjara-q',JSON.stringify(OK))}catch(e){}};
 const dec=s=>s>=1?0:Number.isInteger(Math.round(s*1000)/100)?1:2;
 const fv=(c,x)=>c.opts?c.opts.find(o=>o[0]==x)[1]:c.u==='R$'?'R$ '+br(x,dec(c.s)):br(x,dec(c.s))+(c.u?' '+c.u:'');
-const foot=`<footer><div class="wrap"><div class="fl">${LOGO}</div><p>Educação do campo, no campo e para o campo. Simulações e laboratórios de todas as disciplinas do ensino médio para o Enem. Os modelos são simplificados para fins didáticos.</p><p class="fe"><span>★</span> feito no sertão, por quem trabalha a terra · v1.917</p></div></footer>`;
+const foot=`<footer><div class="wrap"><div class="fl">${LOGO}</div><p>Educação do campo, no campo e para o campo. Simulações e laboratórios de todas as disciplinas do ensino médio para o Enem. Os modelos são simplificados para fins didáticos.</p><p class="fe"><span>★</span> feito no sertão, por quem trabalha a terra · v1.917</p><p class="fe">© 2026 Pedro Gonçalves de Oliveira Silva. Todos os direitos reservados.</p></div></footer>`;
 const S={};SIMS.forEach(s=>{S[s.id]={seed:7};s.c.forEach(c=>S[s.id][c.id]=c.v)});
 
 
