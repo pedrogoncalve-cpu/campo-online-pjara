@@ -1,7 +1,7 @@
 {
-  "name": "Campo Online",
-  "short_name": "Campo Online",
-  "description": "Simulações de Ciências da Natureza e Matemática para o Enem, ligadas à educação do campo.",
+  "name": "Lab do Campo",
+  "short_name": "Lab do Campo",
+  "description": "Simulações e experimentos de todas as disciplinas do ensino médio para o Enem, ligados à educação do campo.",
   "lang": "pt-BR",
   "id": "./",
   "start_url": "./",
