@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#c8102e">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#121010" media="(prefers-color-scheme: dark)">
 <meta name="description" content="Simulações e laboratórios interativos de todas as disciplinas do ensino médio para o Enem, ligados à educação do campo.">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
@@ -12,7 +12,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Campo Online">
 <title>Campo Online</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 /* VOICE: cartaz da educação do campo: forte, coletivo, alegre, feito para estudante
    IDEA: o mural da escola do campo, com faixas, estrelas, raios de sol e carimbos
@@ -258,6 +258,110 @@ html.big #app{zoom:1.16}html.hc{--bg:#ffffff}html.hc body{background:#fff;color:
 .passos{margin:6px 0 12px;padding-left:22px}.passos li{margin:4px 0}.xen{font-style:italic}.erros{margin:6px 0 12px;padding-left:20px}.erros li{margin:5px 0}
 .tb{display:block;background:rgba(242,183,5,.13);border-left:4px solid var(--gold);padding:8px 12px;margin:0 0 10px;border-radius:4px;font-size:.95em}.tb small{display:block;opacity:.75;font-size:.82em;margin-top:4px}
 html.hc .ideia{background:#000;color:#fff}
+/* ===== SKIN 2026: minimalista, Inter, vermelho/dourado/preto com estrelas ===== */
+:root{--bg:light-dark(#ffffff,#121010);--paper:light-dark(#ffffff,#1c1817);--card:light-dark(#ffffff,#1c1817);--line:light-dark(#ebe5dc,#332b27);--soft:light-dark(#6f665d,#b9ab9b);--ln2:light-dark(#ebe5dc,#332b27);--sh:0 1px 2px rgba(22,16,12,.05),0 6px 18px rgba(22,16,12,.07);--disp:"Inter","Segoe UI",system-ui,sans-serif;--r:18px}
+body{font-family:"Inter","Segoe UI",system-ui,sans-serif;font-size:16px;letter-spacing:-.005em}
+.disp,h1,h2,h3{font-family:var(--disp)}
+.disp{font-weight:800;text-transform:none;letter-spacing:-.025em;line-height:1.08}
+/* logo */
+.logo{display:inline-flex;align-items:center;gap:9px;width:auto;height:auto}
+.logo .lgm{width:38px;height:38px;flex:none}
+.logo .wm{font:800 25px/1 var(--disp);letter-spacing:-.05em;color:var(--ink)}
+.logo .wm b{color:var(--red);font-weight:800}
+.logo .wm i{font-style:normal;position:relative;display:inline-block}
+.logo .wm i::before{content:"★";position:absolute;left:50%;top:-.42em;transform:translateX(-50%);font-size:.55em;color:#f2b705;line-height:1}
+/* hero */
+.hero{background:var(--bg);color:var(--ink);border-bottom:0;overflow:visible}
+.hero::before{display:none}
+.hero .wrap{display:flex;flex-direction:column;align-items:stretch;gap:0;padding-top:18px;padding-bottom:6px;max-width:1180px}
+.htop{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hero .inst{margin:0;min-height:40px;padding:0 14px;font-size:14px;font-weight:700;border-radius:999px;border:0;background:var(--ink);color:var(--bg);box-shadow:none}
+.brand{font:800 clamp(34px,8.5vw,56px)/1.03 var(--disp);letter-spacing:-.045em;color:var(--ink);margin:26px 0 0;text-transform:none}
+.brand span{display:inline;color:var(--red)}
+.tag{color:var(--soft);font-weight:500;font-size:15px;margin:10px 0 0;max-width:34em}
+.ajuda{border:1px solid var(--ln2);border-radius:14px;box-shadow:var(--sh);background:var(--card);color:var(--ink)}
+.masc{position:relative;isolation:isolate;display:flex;flex-direction:row;align-items:center;justify-content:space-between;max-width:none;margin:22px 0 4px;min-height:190px;background:#16100c;border-radius:28px;padding:20px 0 20px 20px;overflow:hidden;gap:0}
+.masc::before{content:"";position:absolute;z-index:-1;right:-50px;bottom:-70px;width:270px;height:270px;border-radius:50%;background:#f3e9d2}
+.masc::after{content:"";position:absolute;z-index:-1;right:10px;bottom:-34px;width:200px;height:200px;background:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50 5 L61 38 L96 38 L68 59 L79 93 L50 72 L21 93 L32 59 L4 38 L39 38Z" fill="%23c8102e" opacity=".13"/></svg>') no-repeat center/contain}
+.masc .mtx{flex:1;max-width:58%;z-index:1}
+.masc .mtx small{display:block;color:#f2b705;font-weight:800;font-size:11px;letter-spacing:.14em;margin-bottom:6px}
+.masc .bubble{background:none;border:0;color:#fff;padding:0;font:700 clamp(16px,4.4vw,22px)/1.25 var(--disp);letter-spacing:-.02em;box-shadow:none}
+.masc .bubble::after{display:none}
+.mimg{display:block;height:auto}
+.masc .mimg{width:clamp(150px,42vw,230px);margin:-28px -14px -24px 0;flex:none;z-index:1}
+/* ticker */
+.ticker{background:var(--bg);color:var(--soft);font:700 12px/1 var(--disp);text-transform:uppercase;letter-spacing:.12em;border:0;border-top:1px solid var(--ln2);border-bottom:1px solid var(--ln2);padding:11px 0;margin-top:14px}
+/* ações */
+.xacts{grid-template-columns:1fr;gap:0;margin:8px 0 6px}
+.xacts .xa,.xacts .xa:first-child{display:grid;grid-template-columns:48px 1fr auto;column-gap:14px;row-gap:0;align-items:center;min-height:0;padding:13px 2px;background:none;border:0;border-bottom:1px solid var(--ln2);border-radius:0;box-shadow:none;color:var(--ink)}
+.xacts .xa .xi,.xacts .xa:first-child .xi{grid-row:1/3;width:48px;height:48px;border-radius:15px;border:0;box-shadow:none;background:light-dark(#fbeef0,#2c1d1f);font-size:23px}
+.xacts .xa:nth-child(2) .xi{background:light-dark(#fdf3d6,#2c2616)}.xacts .xa:nth-child(3) .xi{background:light-dark(#e6f4ea,#18291e)}.xacts .xa:nth-child(4) .xi{background:light-dark(#e8f0fb,#18212d)}.xacts .xa:nth-child(5) .xi{background:light-dark(#f1ece6,#2a2420)}
+.xacts .xa b,.xacts .xa:first-child b{font:700 16.5px/1.2 var(--disp);text-transform:none;letter-spacing:-.01em;color:var(--ink)}
+.xacts .xa small,.xacts .xa:first-child small{grid-column:2;color:var(--soft);font-size:13px}
+.xacts .xa::after,.xacts .xa:first-child::after{content:"›";position:static;grid-row:1/3;grid-column:3;color:light-dark(#b8b0a8,#6f665d);font-size:24px;font-weight:400;opacity:1}
+.xacts .xa:first-child b{color:var(--red)}
+.xacts .xa:hover,.xacts .xa:active{transform:none;box-shadow:none;background:light-dark(#faf7f3,#1a1615)}
+/* filtros */
+.bar{padding:18px 0 6px;gap:8px}
+.f{min-height:40px;padding:0 15px;border-radius:999px;border:1.5px solid var(--ln2);background:var(--card);font-weight:600;font-size:14px}
+.f[aria-pressed=true]{background:var(--dc,var(--ink));color:var(--don,var(--bg));border-color:transparent}
+.prog{font:700 14px/1 var(--disp);text-transform:none;color:var(--red)}
+.bar2{border:1px solid var(--ln2);border-radius:var(--r);box-shadow:var(--sh)}
+.t{border:1.5px solid var(--ln2);border-radius:12px;background:var(--card)}
+.t[aria-pressed=true]{border-color:transparent}
+/* cartões */
+.grid{gap:18px}
+.card{border:1px solid var(--ln2);border-radius:22px;box-shadow:var(--sh)}
+.card:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(22,16,12,.06),0 14px 30px rgba(22,16,12,.12)}
+.thumb{border-bottom:1px solid var(--ln2)}
+.card .ico{width:44px;height:44px;border:0;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.num{left:62px;top:18px;font:700 12px/1 var(--disp);padding:6px 9px;border-radius:999px;border:0;background:rgba(22,16,12,.78);color:#fff;letter-spacing:0}
+.chip{border-radius:999px;font-weight:700;letter-spacing:.04em;font-size:11px}
+.card h3.disp{font-size:19px}
+.feito{border:0;border-radius:999px;background:#16100c;color:#f2b705}
+.tag3d{border:0;border-radius:999px}
+.cnt{font-weight:600}
+/* página do experimento */
+.shead{border-bottom:0}
+.shead::before{opacity:.5}
+.shead h1.disp{letter-spacing:-.035em}
+.stage,.scene,.res,.ctrl,.q,.rel,.inv,.fx,.bar2{border-width:1px;border-color:var(--ln2);border-radius:var(--r);box-shadow:var(--sh)}
+.op,.btn,select,.relf input,.nav2 a{border-width:1.5px;border-color:var(--ln2);border-radius:12px;box-shadow:none}
+.btn{background:var(--ink);color:var(--bg);border-color:transparent}
+.btn.sec{background:var(--card);color:var(--ink);border-color:var(--ln2)}
+.bubble{border:1px solid var(--ln2);border-radius:18px;box-shadow:var(--sh);font-weight:600}
+.dica .bubble::after{border-right-color:var(--ln2)}
+.dica .mimg{width:92px;flex:none}
+.ent h3 span{border:0;border-radius:10px}
+.xbox,.xn,.ib,#invx,.tcom,.fogo,.wd,.jc,.jd,.mdc,.tc,.qrw,#camv,#pcola,.ptw,.xsbar,.a11p{border-width:1px;border-color:var(--ln2);border-radius:var(--r);box-shadow:var(--sh)}
+.xa2{border-width:1.5px;border-color:var(--ln2)}
+.xa2.on{border-color:transparent}
+.a11p button,.xl input,.code,.xbox select,.xbox input[type=text],.xbox input[type=password],.xbox textarea{border-width:1.5px;border-color:var(--ln2);border-radius:12px;box-shadow:none}
+/* rodapé */
+footer{background:var(--bg);color:var(--soft);border-top:1px solid var(--ln2);padding:26px 0 34px;font-size:13px}
+footer .logo .lgm{width:30px;height:30px}footer .logo .wm{font-size:20px}
+footer p{margin:10px 0 0;max-width:46em}
+footer .fe{color:light-dark(#a89f96,#7d7168);font-size:12px}
+footer .fe span{color:var(--red)}
+.a11b{border:0;background:var(--ink);color:var(--bg);box-shadow:0 4px 14px rgba(0,0,0,.25);font:800 16px/1 var(--disp);opacity:.95}
+.masc .mtx{max-width:54%}
+.masc .bubble{font-size:clamp(15px,4vw,21px)}
+.masc .mimg{width:clamp(140px,40vw,230px)}
+.b2l,.big,.ctrl h2,.disp,.ent h3,.ideia b,.inv h2,.jc b,.jd,.jh,.num,.prog,.q h2,.readout b,.rel h2,.tcom h3,.two h2,.xacts .xa b,.xbig,.xbox h2,.xbox h3,h1,h2,h3{font-weight:800;text-transform:none;letter-spacing:-.02em}
+.masc{min-height:200px}
+.masc .mtx{max-width:55%}
+.masc .mimg{position:absolute;right:-4%;bottom:-6%;width:auto;height:112%;margin:0}
+.masc .mtx{max-width:50%}
+.masc .mimg{height:96%;right:-6%;bottom:-2%}
+.xh{--dc:var(--bg);--don:var(--ink);background:var(--bg);color:var(--ink);border-bottom:1px solid var(--ln2)}
+.xh::before{display:none}
+.xh h1{color:var(--ink);text-shadow:none;font-size:clamp(28px,7vw,44px);letter-spacing:-.04em}
+.xh .ctx{color:var(--soft)}
+.xh .back{color:var(--red)}
+.shead{border-radius:0 0 26px 26px}
+@media(max-width:899px){.masc .mtx{max-width:47%}}
+@media(min-width:900px){.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:28px;align-items:end}.htop{grid-column:1/-1}.masc{margin-top:26px}}
+@media(max-width:380px){.masc .mtx{max-width:62%}.masc .bubble{font-size:15px}}
 </style>
 </head>
 <body>
@@ -5467,8 +5571,8 @@ const DISCS=()=>Object.values(AREAS).flat().filter(d=>SIMS.some(s=>s.d===d)),ARE
 const app=document.getElementById('app');let filtro='Todas',tema='Todos';
 const TM={"irrigacao": "Hidrostática", "canoa-no-acude": "Hidrostática", "bomba-solar": "Energia", "ladeira": "Energia", "catavento": "Energia", "bate-estaca": "Energia", "roda-dagua": "Energia", "alavanca": "Leis de Newton e estática", "carroca-jumento": "Leis de Newton e estática", "rampa": "Leis de Newton e estática", "roldanas": "Leis de Newton e estática", "arrastar-saca": "Leis de Newton e estática", "frenagem": "Cinemática", "trovao": "Ondulatória", "ondas-no-acude": "Ondulatória", "radio-do-sitio": "Ondulatória", "viola": "Ondulatória", "eco-na-serra": "Ondulatória", "doppler": "Ondulatória", "pifano": "Ondulatória", "barulho-do-trator": "Ondulatória", "balanco": "Ondulatória", "duas-pedras": "Ondulatória", "difracao": "Ondulatória", "espectro-sol": "Ondulatória", "batimento": "Ondulatória", "fogao-solar": "Óptica", "arco-iris": "Óptica", "pote-de-barro": "Termologia", "conta-de-luz": "Eletricidade", "calagem": "Ácidos e bases", "repolho-roxo": "Ácidos e bases", "biodigestor": "Combustão e termoquímica", "lenha-ou-gas": "Combustão e termoquímica", "salinizacao": "Soluções e misturas", "dessalinizador": "Soluções e misturas", "leite-azedo": "Cinética química", "ferrugem": "Oxirredução", "genetica": "Genética", "galinha-andaluza": "Genética", "controle-biologico": "Ecologia", "piramide-energia": "Ecologia", "compostagem": "Ecologia", "fotossintese": "Metabolismo", "resistencia": "Evolução", "dengue": "Saúde e ambiente", "cerca-do-rocado": "Geometria", "volume-cisterna": "Geometria", "sombra-do-cajueiro": "Geometria", "agua-do-rebanho": "Razão, porcentagem e juros", "feira-ou-atravessador": "Razão, porcentagem e juros", "financiamento": "Razão, porcentagem e juros", "aluguel-trator": "Funções", "preco-do-queijo": "Funções", "chuvas": "Estatística e probabilidade", "germinacao": "Estatística e probabilidade"};
 const TEMAS=d=>[...new Set(SIMS.filter(s=>d==='Todas'||s.d===d).map(s=>TM[s.id]))];
-const LOGO=`<svg class="logo" viewBox="0 0 160 160" role="img" aria-label="Logo do Campo Online: estrela com enxada e lápis cruzados"><circle cx="80" cy="80" r="76" fill="#16100c"/><circle cx="80" cy="80" r="66" fill="#f2b705"/><circle cx="80" cy="80" r="58" fill="none" stroke="#16100c" stroke-width="3" stroke-dasharray="2 6"/><g transform="rotate(-38 80 80)"><rect x="76" y="22" width="8" height="112" rx="3" fill="#7a4a21" stroke="#16100c" stroke-width="2"/><path d="M84 22 L114 26 L110 46 L84 34z" fill="#4a4744" stroke="#16100c" stroke-width="3" stroke-linejoin="round"/></g><g transform="rotate(38 80 80)"><rect x="73" y="30" width="14" height="88" fill="#c8102e" stroke="#16100c" stroke-width="3"/><path d="M73 118 h14 l-7 18z" fill="#f3dcb0" stroke="#16100c" stroke-width="3"/><path d="M77.5 129 h5 l-2.5 7z" fill="#16100c"/><rect x="73" y="24" width="14" height="8" fill="#e9c46a" stroke="#16100c" stroke-width="3"/></g><path d="M80 44 l10.6 21.5 23.7 3.4 -17.1 16.7 4 23.6 -21.2 -11.1 -21.2 11.1 4 -23.6 -17.1 -16.7 23.7 -3.4z" fill="#c8102e" stroke="#16100c" stroke-width="4" stroke-linejoin="round"/></svg>`;
-const MASC=`<svg viewBox="0 0 120 124" role="img" aria-label="Campina, o galo-de-campina mascote do site"><path d="M22 72 L2 90 L28 84z" fill="#3d3a37" stroke="#16100c" stroke-width="2.5"/><path d="M48 98 v16 M62 98 v16 M42 114 h12 M56 114 h12" stroke="#f2b705" stroke-width="4" stroke-linecap="round"/><ellipse cx="54" cy="76" rx="36" ry="27" fill="#8a8782" stroke="#16100c" stroke-width="3"/><ellipse cx="62" cy="84" rx="23" ry="16" fill="#fffaf0"/><path d="M28 70 q22 -10 42 6 q-22 12 -42 -6z" fill="#5f5c58" stroke="#16100c" stroke-width="2.5"/><path d="M70 28 L72 6 L80 24 L88 4 L90 26z" fill="#c8102e" stroke="#16100c" stroke-width="2.5" stroke-linejoin="round"/><circle cx="80" cy="44" r="22" fill="#c8102e" stroke="#16100c" stroke-width="3"/><circle cx="87" cy="40" r="6.5" fill="#fffaf0"/><circle cx="88.5" cy="40" r="3.4" fill="#16100c"/><path d="M99 45 L116 50 L99 56z" fill="#d9d2c5" stroke="#16100c" stroke-width="2.5" stroke-linejoin="round"/><path d="M58 60 q10 6 22 4" stroke="#16100c" stroke-width="2.5" fill="none"/></svg>`;
+const LOGO=`<span class="logo" role="img" aria-label="Campo Online"><svg class="lgm" viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="30" fill="#c8102e"/><path transform="translate(60 62) scale(3)" d="M0 -14 L3.3 -4.6 13.3 -4.3 5.4 1.8 8.2 11.3 0 5.7 -8.2 11.3 -5.4 1.8 -13.3 -4.3 -3.3 -4.6Z" fill="#f2b705" stroke="#f2b705" stroke-width="1.6" stroke-linejoin="round"/><path d="M60 84 V62" stroke="#c8102e" stroke-width="4" stroke-linecap="round"/><path d="M60 68 C50 68 42 60 42 50 C52 50 60 58 60 68Z" fill="#c8102e"/><path d="M60 64 C60 54 68 46 78 47 C77 57 70 64 60 64Z" fill="#c8102e"/></svg><span class="wm" aria-hidden="true">campo<b>onl<i>ı</i>ne</b></span></span>`;
+const MASC=`<img class="mimg" src="campina.webp" alt="Campina, o galo-de-campina mascote do site" width="603" height="640" decoding="async">`;
 const IP={'irrigacao':'<path d="M24 6C24 6 12 22 12 30a12 12 0 0 0 24 0C36 22 24 6 24 6z"/><path d="M18 30a6 6 0 0 0 6 6"/>','bomba-solar':'<circle cx="14" cy="12" r="6"/><path d="M14 2v2M4 12h2M7 5l1.5 1.5M10 40l8-16h22l-8 16z"/><path d="M14 32h22M25 24l-4 16"/>','pote-de-barro':'<path d="M18 10h12v5c8 3 12 9 12 17 0 8-8 10-18 10S6 40 6 32c0-8 4-14 12-17z"/><path d="M15 10h18"/>','alavanca':'<path d="M4 32l40-10"/><path d="M20 42l6-16 6 16z"/><circle cx="10" cy="22" r="6"/><path d="M40 6v10l-3-3m3 3 3-3"/>','calagem':'<path d="M18 6v30a6 6 0 0 0 12 0V6M14 6h20M18 24h12"/>','biodigestor':'<path d="M24 4c6 8 12 12 12 22a12 12 0 0 1-24 0c0-6 4-10 6-14 2 4 4 6 6 6 0-6-2-10 0-14z"/>','salinizacao':'<path d="M8 30h13v12H8zM27 26h13v14H27zM17 10h12v12H17z"/>','genetica':'<path d="M14 18c-6 0-9-5-9-11M34 18c6 0 9-5 9-11"/><path d="M13 16h22v14c0 7-5 12-11 12s-11-5-11-12z"/><circle cx="19" cy="25" r="1.5"/><circle cx="29" cy="25" r="1.5"/>','controle-biologico':'<circle cx="24" cy="29" r="13"/><circle cx="24" cy="12" r="5"/><path d="M24 16v26M17 25h0M31 25h0M18 34h0M30 34h0M20 9l-4-5M28 9l4-5"/>','fotossintese':'<path d="M8 40C8 20 20 8 40 8c0 20-12 32-32 32z"/><path d="M8 40l22-22"/>','cerca-do-rocado':'<path d="M8 10v32M24 10v32M40 10v32M8 10l-3 4M24 10l-3 4M40 10l-3 4M6 20h36M6 32h36"/>','agua-do-rebanho':'<rect x="6" y="10" width="36" height="30" rx="3"/><path d="M6 18h36M15 6v8M33 6v8M24 23s-5 6-5 9a5 5 0 0 0 10 0c0-3-5-9-5-9z"/>','feira-ou-atravessador':'<path d="M5 18l6-10h26l6 10z"/><path d="M9 18v24M39 18v24M9 30h30"/><circle cx="18" cy="25" r="2"/><circle cx="28" cy="25" r="2"/>','financiamento':'<circle cx="14" cy="14" r="5"/><circle cx="34" cy="34" r="5"/><path d="M38 8L10 40"/>','chuvas':'<path d="M14 30a8 8 0 0 1 1-16 10 10 0 0 1 19 3 7 7 0 0 1 0 13z"/><path d="M16 35l-2 7M24 35l-2 7M32 35l-2 7"/>','volume-cisterna':'<ellipse cx="24" cy="11" rx="15" ry="5"/><path d="M9 11v25c0 3 7 5 15 5s15-2 15-5V11"/><path d="M9 22c0 3 7 5 15 5s15-2 15-5"/>','aluguel-trator':'<circle cx="14" cy="34" r="8"/><circle cx="37" cy="37" r="5"/><path d="M8 26V14h14l4 12h14v8M30 14v-6"/>','preco-do-queijo':'<path d="M5 32l33-18 5 18z"/><path d="M5 32v8h38v-8"/><circle cx="18" cy="36" r="1.5"/><circle cx="30" cy="26" r="2"/>','germinacao':'<path d="M24 42V22M24 28c-10 0-14-8-14-14 8 0 14 4 14 14M24 22c0-8 6-14 14-14 0 8-6 14-14 14M14 42h20"/>','sombra-do-cajueiro':'<circle cx="18" cy="16" r="11"/><path d="M18 27v15M18 42h26"/><path d="M18 5l26 37" stroke-dasharray="3 4"/>'};
 const ICO=id=>`<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IP[id]||''}</svg>`;
 const DICA={'irrigacao':'Dobrar a altura dobra a pressão, mas a vazão não dobra. Teste e descubra quanto ela cresce!','bomba-solar':'Mande a água para o dobro da altura. O que acontece com os litros por dia?','pote-de-barro':'Coloque a umidade em 85%. É por isso que no inverno a água do pote fica menos fresca!','alavanca':'Aproxime a pedra do apoio. Cada centímetro faz diferença na força!','calagem':'De pH 5 para 6 parece pouco, mas o H⁺ cai 10 vezes. A escala é logarítmica!','biodigestor':'Uma vaca rende muito mais gás que uma cabra. Quantas vacas garantem um botijão por mês?','salinizacao':'Deixe a chuva bem fraca e veja o sal subir ano após ano.','genetica':'Com 4 bezerros o resultado engana. Aumente para 100 e aperte “Nova geração” várias vezes.','controle-biologico':'Solte joaninhas e depois passe veneno. A praga fica mais fraca ou mais forte?','fotossintese':'Ponha a luz no máximo e aumente o CO₂ aos poucos. Quando ele para de ajudar?','cerca-do-rocado':'Com o mesmo arame, tente chegar no quadrado tracejado.','agua-do-rebanho':'Dobre as pessoas e os bichos e veja a duração cair pela metade.','feira-ou-atravessador':'Ache o desconto do atravessador em que a feira deixa de valer a pena.','financiamento':'Coloque 10 anos e compare as linhas: a vermelha dispara!','chuvas':'Jogue uma chuvarada em março. A média pula. E a mediana?','volume-cisterna':'Dobre o diâmetro. A cisterna guarda o dobro ou o quádruplo?','aluguel-trator':'Arraste as horas até o empate e confira a conta no caderno.','preco-do-queijo':'Mude o custo do queijo e veja o vértice andar.','germinacao':'Com semente boa, de 90%, vale a pena botar 3 por cova?','sombra-do-cajueiro':'Aumente a sombra da vara: o sol baixou, e a conta continua dando certo.'};
@@ -5490,7 +5594,7 @@ const totQ=()=>SIMS.reduce((a,s)=>a+QS(s).length,0),totOK=()=>SIMS.reduce((a,s)=
 const save=()=>{try{localStorage.setItem('pjara-q',JSON.stringify(OK))}catch(e){}};
 const dec=s=>s>=1?0:Number.isInteger(Math.round(s*1000)/100)?1:2;
 const fv=(c,x)=>c.opts?c.opts.find(o=>o[0]==x)[1]:c.u==='R$'?'R$ '+br(x,dec(c.s)):br(x,dec(c.s))+(c.u?' '+c.u:'');
-const foot=`<footer><div class="wrap"><div class="disp">★ Campo Online ★</div>Educação do campo, no campo e para o campo. Simulações e laboratórios de todas as disciplinas do ensino médio para o Enem. Os modelos são simplificados para fins didáticos.</div></footer>`;
+const foot=`<footer><div class="wrap"><div class="fl">${LOGO}</div><p>Educação do campo, no campo e para o campo. Simulações e laboratórios de todas as disciplinas do ensino médio para o Enem. Os modelos são simplificados para fins didáticos.</p><p class="fe"><span>★</span> feito no sertão, por quem trabalha a terra · v1.917</p></div></footer>`;
 const S={};SIMS.forEach(s=>{S[s.id]={seed:7};s.c.forEach(c=>S[s.id][c.id]=c.v)});
 
 
@@ -5508,7 +5612,7 @@ document.addEventListener('click',async e=>{if(!e.target.closest('#inst'))return
 function home(){
  const list=SIMS.filter(s=>(area==='Todas'||AREA_OF(s.d)===area)&&(filtro==='Todas'||s.d===filtro)&&(tema==='Todos'||TM[s.id]===tema)),n=done.size;
  const nq=totOK(),tq=totQ();const fala=nq===0?'Oi! Eu sou o Campina, galo-de-campina do sertão. Bora aprender ciência com a nossa roça?':nq<tq?`Você já acertou ${nq} questões. Bora pra próxima, companheiro!`:'Você acertou tudo! O campo tem ciência e tem gente sabida!';
- app.innerHTML=`<header class="hero"><div class="wrap">${LOGO}<div><h1 class="brand disp">Campo <span>Online</span></h1><p class="tag">Educação do campo, no campo e para o campo. ${SIMS.length} experimentos de todas as disciplinas do ensino médio que caem no Enem.</p><button class="inst${standalone?'':' on'}" id="inst">⬇ Instalar app</button><div class="ajuda" id="ajuda"></div></div><div class="masc"><div class="bubble">${fala}</div>${MASC}</div></div></header>
+ app.innerHTML=`<header class="hero"><div class="wrap"><div class="htop">${LOGO}<button class="inst${standalone?'':' on'}" id="inst">⬇ Instalar app</button></div><div><h1 class="brand">O que vamos aprender <span>hoje?</span></h1><p class="tag">Educação do campo, no campo e para o campo. ${SIMS.length} experimentos de todas as disciplinas do ensino médio que caem no Enem.</p><div class="ajuda" id="ajuda"></div></div><div class="masc"><div class="mtx"><small>CAMPINA DIZ</small><div class="bubble">${fala}</div></div>${MASC}</div></div></header>
  <div class="ticker" aria-hidden="true"><span>★ Física ★ Química ★ Biologia ★ Matemática ★ História ★ Geografia ★ Filosofia ★ Sociologia ★ Português ★ Inglês ★ Espanhol ★ Artes ★ Educação Física ★ Conhecimento que nasce da roça ★ Enem ★ Caixa d’água ★ Cisterna ★ Roçado ★ Feira ★ Biodigestor ★ Queijo coalho ★ Cajueiro ★ Açude ★ Repolho roxo ★ Carcará ★ Viola ★ Pífano ★ Arco-íris ★ Cata-vento ★ Carroça ★ Roldanas ★ Balanço ★ Batimentos ★ Física ★ Química ★ Biologia ★ Matemática ★ Ciência que nasce da roça ★ Enem ★ Caixa d’água ★ Cisterna ★ Roçado ★ Feira ★ Biodigestor ★ Queijo coalho ★ Cajueiro ★ Açude ★ Repolho roxo ★ Carcará ★ Viola ★ Pífano ★ Arco-íris ★ Cata-vento ★ Carroça ★ Roldanas ★ Balanço ★ Batimentos </span></div>
  <main class="wrap"><div class="xacts">${XACTS()}</div><div class="bar" role="group" aria-label="Filtrar por área">${['Todas',...Object.keys(AREAS).filter(a=>AREAS[a].some(d=>SIMS.some(s=>s.d===d)))].map(a=>`<button class="f ar" data-ar="${a}" aria-pressed="${a===area}">${a==='Todas'?'Todas':AREA_LBL[a]}</button>`).join('')}<span class="prog">★ ${nq} de ${tq} questões</span></div>${area!=='Todas'&&AREAS[area].length>1?`<div class="bar bar1" role="group" aria-label="Filtrar por disciplina">${['Todas',...AREAS[area].filter(d=>SIMS.some(s=>s.d===d))].map(f=>`<button class="f ${DC[f]||''}" data-f="${f}" aria-pressed="${f===filtro}">${f==='Todas'?'Todas de '+AREA_LBL[area]:f}</button>`).join('')}</div>`:''}
  ${filtro==='Todas'?'':`<div class="bar2 ${DC[filtro]}" role="group" aria-label="Escolha o conteúdo"><p class="b2l">Escolha o conteúdo de ${filtro}:</p><div class="b2g">${['Todos',...TEMAS(filtro)].map(t=>`<button class="t" data-t="${t}" aria-pressed="${t===tema}">${t==='Todos'?'Todos os conteúdos':t}<small>${t==='Todos'?SIMS.filter(s=>s.d===filtro).length:SIMS.filter(s=>TM[s.id]===t).length}</small></button>`).join('')}</div></div>`}<p class="cnt">${list.length} experimento${list.length===1?'':'s'}${tema!=='Todos'?' de '+tema:''}</p><div class="grid">${list.map(s=>{return `<a class="card ${DC[s.d]}" href="#${s.id}"><div class="thumb" data-th="${s.id}"><div class="ph"></div></div><span class="ico">${ICO(s.id)}</span><span class="num">Nº ${SIMS.indexOf(s)+1}</span>${S3[s.id]?'<span class="tag3d">3D</span>':''}${nOK(s.id)?`<span class="feito">★ ${nOK(s.id)}/${QS(s).length}</span>`:''}<div class="cb"><span class="chip">${s.d}</span><h3 class="disp">${s.t}</h3><p><b>${TM[s.id]}</b> · Enem: ${s.enem}</p></div></a>`}).join('')}</div></main>`+foot;lazyThumbs();
