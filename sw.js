@@ -1,5 +1,5 @@
-const CACHE = 'campo-online-v89';
-const FILES = ['./', './index.html', './manifest.json', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './campina.webp', './jspdf.umd.min.js', './three.module.min.js', './qrcode.min.js', './jsQR.min.js', './turma-apps-script.gs', './aprofunda/fisica.js', './aprofunda/quimica.js', './aprofunda/biologia.js', './aprofunda/matematica.js', './aprofunda/historia.js', './aprofunda/geografia.js', './aprofunda/filosofia.js', './aprofunda/sociologia.js', './aprofunda/portugues.js', './aprofunda/ingles.js', './aprofunda/espanhol.js', './aprofunda/artes.js', './aprofunda/edfisica.js'];
+const CACHE = 'campo-online-v90';
+const FILES = ['./', './index.html', './app.html', './manifest.json', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './campina.webp', './jspdf.umd.min.js', './three.module.min.js', './qrcode.min.js', './jsQR.min.js', './turma-apps-script.gs', './aprofunda/fisica.js', './aprofunda/quimica.js', './aprofunda/biologia.js', './aprofunda/matematica.js', './aprofunda/historia.js', './aprofunda/geografia.js', './aprofunda/filosofia.js', './aprofunda/sociologia.js', './aprofunda/portugues.js', './aprofunda/ingles.js', './aprofunda/espanhol.js', './aprofunda/artes.js', './aprofunda/edfisica.js'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(u => new Request(u, {cache: 'reload'})))).then(() => self.skipWaiting()));
@@ -14,7 +14,8 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (req.mode === 'navigate') {
-    e.respondWith(fetch(req).then(r => { const copy = r.clone(); caches.open(CACHE).then(c => c.put('./index.html', copy)); return r; }).catch(() => caches.match('./index.html')));
+    const key = url.pathname.endsWith('/') ? './index.html' : url.pathname;
+    e.respondWith(fetch(req).then(r => { if (r.ok) { const copy = r.clone(); caches.open(CACHE).then(c => c.put(key, copy)); } return r; }).catch(() => caches.match(key).then(h => h || caches.match('./app.html'))));
     return;
   }
   if (url.origin === location.origin || url.hostname.endsWith('fonts.googleapis.com') || url.hostname.endsWith('fonts.gstatic.com')) {

@@ -4,7 +4,7 @@
   "description": "Simulações e experimentos de todas as disciplinas do ensino médio para o Enem, ligados à educação do campo.",
   "lang": "pt-BR",
   "id": "./",
-  "start_url": "./",
+  "start_url": "./app.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
