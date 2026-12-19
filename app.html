@@ -6106,6 +6106,133 @@ s+=VZTH(560,G-30,170,v.T/80,Math.round(v.T)+' °C',cold?'#3a8ad8':'#d62f2f');
 s+=`<g transform="translate(680 ${G-130})"><rect x="-70" y="-50" width="140" height="100" rx="12" fill="#fff" stroke="#d8c8a8" stroke-width="2"/><text y="-24" font-size="13" font-weight="800" text-anchor="middle" fill="#5a4630">dissolvendo</text><text y="10" font-size="28" font-weight="900" text-anchor="middle" fill="#3a2a1a">${br(pr*r.tr,0)} s</text><rect x="-54" y="22" width="108" height="10" rx="5" fill="#eee"/><rect x="-54" y="22" width="${(108*pr).toFixed(1)}" height="10" rx="5" fill="#2d8a5a"/></g>`;
 s+=VZCHIP(bx,G+50,['inteiro','partido em 4','em pó'][[1,3,9].indexOf(v.sup)]+' · CO₂ saindo','#3a6fb5');return s});
 
+/* ===== LOTE 2 ===== */
+const VZSERTAO=(G,t,o={})=>KBG('sertao',t,{G,sx:o.sx});
+const VZSACK=(x,y,s=1,a=0)=>`<g transform="translate(${x} ${y}) scale(${s}) rotate(${a})"><path d="M-34 0 Q-40 -40 -26 -62 Q-30 -74 -18 -76 L18 -76 Q30 -74 26 -62 Q40 -40 34 0Z" fill="#d8b878" stroke="#8a6a3a" stroke-width="2"/><path d="M-22 -66 Q0 -60 22 -66" stroke="#8a6a3a" stroke-width="3" fill="none"/>`+[-20,-8,4,16].map(x=>`<path d="M${x} -50 v40" stroke="#c4a060" stroke-width="1.5"/>`).join('')+`<text x="0" y="-26" font-size="11" font-weight="900" text-anchor="middle" fill="#7a5a2a">MILHO</text></g>`;
+const VZARROW=(x1,y1,x2,y2,c,lab,lx=0,ly=-8)=>{const a=Math.atan2(y2-y1,x2-x1),L=Math.hypot(x2-x1,y2-y1);if(L<2)return '';const hx=x2-Math.cos(a)*12,hy=y2-Math.sin(a)*12;return `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)} L${hx.toFixed(1)} ${hy.toFixed(1)}" stroke="${c}" stroke-width="5" stroke-linecap="round"/><path d="M${x2.toFixed(1)} ${y2.toFixed(1)} L${(hx+Math.sin(a)*8).toFixed(1)} ${(hy-Math.cos(a)*8).toFixed(1)} L${(hx-Math.sin(a)*8).toFixed(1)} ${(hy+Math.cos(a)*8).toFixed(1)}Z" fill="${c}"/>`+(lab?`<text x="${((x1+x2)/2+lx).toFixed(1)}" y="${((y1+y2)/2+ly).toFixed(1)}" font-size="14" font-weight="900" text-anchor="middle" fill="${c}" stroke="#fff" stroke-width="3" paint-order="stroke">${lab}</text>`:'')};
+
+/* ECO NA SERRA */
+WRD('eco-na-serra',(v,r,t,k)=>{const G=320;let s=KSKY('#ffc77a','#fdebd0','vzes')+`<rect width="800" height="420" fill="url(#vzes)"/><circle cx="120" cy="80" r="34" fill="#fff1a8"/>`;
+const xs=170+cl(v.d/600,0,1)*520;s+=WHILL(G-50,'#d9a96a',26,3)+`<path d="M${xs} ${G} L${xs+10} ${G-210} Q${xs+60} ${G-250} ${xs+120} ${G-230} L800 ${G-260} V${G}Z" fill="#8a5f3e" stroke="#6a432a" stroke-width="3"/>`;for(let i=0;i<6;i++)s+=`<path d="M${xs+14+i*20} ${G-200+i*18} l${30+i*8} -6" stroke="#6a432a" stroke-width="2" opacity=".6"/>`;
+s+=KGROUND(G,'#c9a06a',3)+WCAAT(110,G-2,1)+WMAND(xs-40,G-2,.9);
+const px=120,per=Math.max(2.2,r.tm*1.2+1.4),ph=(k||0)%per,sp=(xs-px)/Math.max(r.tm/2,.05)/ (r.tm>2.5?r.tm/2.5:1),tt=ph-.3;
+if(tt>0){const go=Math.min(tt*sp*(r.tm>2.5?2.5/r.tm:1),xs-px);const d1=(xs-px),pos=tt*(d1/Math.max(r.tm/2,.05))*(r.tm>4?r.tm/4:1)/ (r.tm>4?r.tm/4:1);}
+const prog=tt<=0?0:Math.min(2,tt/Math.max(per-1.4,.8)*2);
+if(prog>0&&prog<1){const R=(xs-px)*prog;for(let q=0;q<3;q++){const rr=R-q*14;if(rr>0)s+=`<path d="M${(px+rr).toFixed(1)} ${G-170} A${(rr*.35).toFixed(1)} 80 0 0 1 ${(px+rr).toFixed(1)} ${G-30}" stroke="#c8102e" stroke-width="${3-q}" fill="none" opacity="${(.9-q*.25).toFixed(2)}"/>`}}
+if(prog>=1&&prog<2){const R=(xs-px)*(2-prog);for(let q=0;q<3;q++){const rr=R+q*14;if(rr<xs-px)s+=`<path d="M${(px+rr).toFixed(1)} ${G-170} A${(rr*.25+10).toFixed(1)} 80 0 0 0 ${(px+rr).toFixed(1)} ${G-30}" stroke="#3a6fb5" stroke-width="${3-q}" fill="none" opacity="${(.9-q*.25).toFixed(2)}" stroke-dasharray="8 4"/>`}}
+s+=KP(px-20,G,{s:.95,sh:'#c8102e',ht:'couro',ex:prog<.4?4:1,p:[8,6,150,-150],t});
+if(prog<.4)s+=`<g transform="translate(${px+40} ${G-210})"><rect x="-20" y="-24" width="90" height="40" rx="14" fill="#fff"/><text x="25" y="4" font-size="22" font-weight="900" text-anchor="middle" fill="#c8102e">ÔÔÔ!</text></g>`;
+if(prog>=2||(prog>1.9))s+=`<g transform="translate(${px+50} ${G-210})"><rect x="-24" y="-24" width="110" height="40" rx="14" fill="#fff" stroke="#3a6fb5" stroke-dasharray="5 3"/><text x="31" y="4" font-size="20" font-weight="900" text-anchor="middle" fill="#3a6fb5" font-style="italic">...ôôô</text></g>`;
+s+=`<path d="M${px} ${G+40} H${xs}" stroke="#3a2a1a" stroke-width="3"/><path d="M${px} ${G+32} v16 M${xs} ${G+32} v16" stroke="#3a2a1a" stroke-width="3"/><text x="${(px+xs)/2}" y="${G+68}" font-size="17" font-weight="900" text-anchor="middle" fill="#3a2a1a">d = ${Math.round(v.d)} m · eco em ${br(r.tm,2)} s</text>`;return s});
+
+/* ESPELHO DO QUARTO */
+WRD('espelho-do-quarto',(v,r,t)=>{const G=340,mx=420,pm=95;let s=KBG('sala',t,{G,wx:600,wc:'#efe2d0'});
+const H=v.H,sc=H*100*1.05/176,gx=mx-v.d*pm,ix=mx+v.d*pm,hp=H*105,eye=G-hp*.93,mh=hp/2,mtop=G-hp*.93-(hp*.07)/2;
+s+=`<rect x="${mx}" y="${G-330}" width="${400}" height="330" fill="#d6e6ee" opacity=".55"/><text x="${mx+200}" y="${G-300}" font-size="13" font-weight="800" text-anchor="middle" fill="#5a7080">imagem virtual (atrás do espelho)</text>`;
+s+=KP(ix,G,{s:sc,sh:'#e06080',dr:'#e06080',hs:2,f:1,ex:1,p:[8,6,30,20],t});s+=`<rect x="${mx}" y="${G-330}" width="400" height="330" fill="#d6e6ee" opacity=".35"/>`;
+s+=KP(gx,G,{s:sc,sh:'#e06080',dr:'#e06080',hs:2,ex:1,p:[8,6,30,20],t});
+s+=`<rect x="${mx-6}" y="${(mtop).toFixed(1)}" width="12" height="${mh.toFixed(1)}" fill="#bfe3f2" stroke="#7a5a3a" stroke-width="4"/><rect x="${mx-3}" y="${(mtop+6).toFixed(1)}" width="3" height="${(mh-12).toFixed(1)}" fill="#fff" opacity=".8"/>`;
+s+=`<path d="M${gx+8} ${eye.toFixed(1)} L${mx} ${mtop.toFixed(1)} L${ix-4} ${(G-hp).toFixed(1)}" stroke="#f0a020" stroke-width="2.5" fill="none"/><path d="M${gx+8} ${eye.toFixed(1)} L${mx} ${(mtop+mh).toFixed(1)} L${ix} ${G}" stroke="#f0a020" stroke-width="2.5" fill="none"/><path d="M${mx} ${mtop.toFixed(1)} L${ix-4} ${(G-hp).toFixed(1)} M${mx} ${(mtop+mh).toFixed(1)} L${ix} ${G}" stroke="#f0a020" stroke-width="2.5" stroke-dasharray="6 4"/>`;
+s+=`<path d="M${mx+20} ${mtop.toFixed(1)} v${mh.toFixed(1)}" stroke="#2d8a5a" stroke-width="3"/><text x="${mx+28}" y="${(mtop+mh/2).toFixed(1)}" font-size="13" font-weight="900" fill="#2d8a5a">${br(H/2*100,0)} cm</text>`;
+s+=`<path d="M${gx} ${G+30} H${ix}" stroke="#3a2a1a" stroke-width="2.5"/><path d="M${gx} ${G+22} v16 M${mx} ${G+24} v12 M${ix} ${G+22} v16" stroke="#3a2a1a" stroke-width="2.5"/><text x="${(gx+mx)/2}" y="${G+52}" font-size="14" font-weight="800" text-anchor="middle" fill="#3a2a1a">${br(v.d,1)} m</text><text x="${(mx+ix)/2}" y="${G+52}" font-size="14" font-weight="800" text-anchor="middle" fill="#3a2a1a">${br(v.d,1)} m</text>`;return s});
+
+/* ARRASTAR SACA */
+WRD('arrastar-saca',(v,r,t,k)=>{const G=330;let s=VZSERTAO(G,t);const gc=[['#c9a06a',0],['#bdbdb6',1],['#3a6fb5',2]][v.ch];if(v.ch===1)s+=`<rect y="${G}" width="800" height="90" fill="#bdbdb6"/><rect y="${G}" width="800" height="5" fill="#d8d8d2"/>`;else if(v.ch===2)s+=`<rect y="${G}" width="800" height="90" fill="#c9a06a"/><path d="M120 ${G} H780 V${G+14} H140Z" fill="#3a7fc5" opacity=".85"/>`;
+const off=r.mov?((k||0)*r.a*20)%200:0,sx=330+off,ms=.75+v.m/100*.5;
+s+=VZSACK(sx,G,ms,r.mov?-4:0);const hx=sx+180+(r.mov?0:0);
+s+=`<path d="M${sx+26*ms} ${G-50*ms} Q${(sx+hx)/2} ${G-50*ms+10} ${hx-14} ${G-120}" stroke="#a07a3a" stroke-width="4" fill="none"/>`;
+s+=KP(hx,G,{s:1,sh:'#2d8a5a',ht:'palha',ex:r.mov?1:4,lk:1,p:[8,6,240,-20],t,wk:r.mov?.6:0});
+if(r.mov)for(let i=0;i<6;i++){const p=(t*1.5+i/6)%1;s+=`<circle cx="${(sx-30-p*40).toFixed(1)}" cy="${(G-6-p*20).toFixed(1)}" r="${(4+p*8).toFixed(1)}" fill="#d8c0a0" opacity="${(.6*(1-p)).toFixed(2)}"/>`}
+const fs=.25;s+=VZARROW(sx+40,G-60,sx+40+v.F*fs,G-60,'#c8102e','F = '+Math.round(v.F)+' N',0,-12)+VZARROW(sx-10,G-8,sx-10-r.at*fs,G-8,'#d4880f','atrito '+Math.round(r.at)+' N',0,24)+VZARROW(sx,G-40*ms,sx,G-40*ms+r.N*.12,'#6a4a8a','')+VZARROW(sx-50,G-40*ms,sx-50,G-40*ms-r.N*.12,'#2d8a5a','');
+s+=`<text x="${sx+12}" y="${G-40*ms+r.N*.12+4}" font-size="13" font-weight="900" fill="#6a4a8a">P</text><text x="${sx-64}" y="${G-40*ms-r.N*.12+4}" font-size="13" font-weight="900" text-anchor="end" fill="#2d8a5a">N</text>`;
+s+=VZCHIP(400,G+50,r.mov?'deslizando · atrito cinético':'parada · atrito estático segura',r.mov?'#2d8a5a':'#d4880f');return s});
+
+/* RAMPA */
+WRD('rampa',(v,r,t,k)=>{const G=340;let s=VZSERTAO(G,t,{sx:120});const a=r.a,base=1.2/Math.tan(a),sc=Math.min(110,400/base),hp=1.2*sc,x1=620,x0=x1-base*sc;
+s+=`<g transform="translate(${x1} ${G})"><rect x="0" y="${-hp-10}" width="120" height="14" fill="#7a5a3a"/><rect x="0" y="${-hp-80}" width="120" height="70" fill="#c8102e" stroke="#7a0a16" stroke-width="2"/><rect x="60" y="${-hp-4}" width="40" height="${hp-30}" fill="#333"/><circle cx="80" cy="-26" r="26" fill="#2a2a2a"/><circle cx="80" cy="-26" r="11" fill="#999"/></g>`;
+s+=`<path d="M${x0.toFixed(1)} ${G} L${x1} ${(G-hp).toFixed(1)} L${x1} ${(G-hp+12).toFixed(1)} L${(x0+12).toFixed(1)} ${G}Z" fill="${v.mu===0?'#d8c8a8':v.mu<.3?'#c49a5e':'#9a6a3a'}" stroke="#6a4a2a" stroke-width="2"/>`;
+for(let i=0;i<Math.round(base*sc/40);i++){const q=i/(base*sc/40);s+=`<path d="M${(x0+(x1-x0)*q).toFixed(1)} ${(G-hp*q).toFixed(1)} l${(6*Math.sin(a)).toFixed(1)} ${(6*Math.cos(a)).toFixed(1)}" stroke="#6a4a2a" stroke-width="2"/>`}
+const q=.25+.55*(((k||0)*.08)%1),bx=x0+(x1-x0)*q,by=G-hp*q,deg=-a*180/Math.PI;
+s+=`<g transform="translate(${bx.toFixed(1)} ${by.toFixed(1)}) rotate(${deg.toFixed(1)})">${VZSACK(0,0,.8)}</g>`;
+const px=bx-Math.cos(a)*60,py=by+Math.sin(a)*60;s+=KP(px,py,{s:.9,sh:'#3a6fb5',ht:'palha',ex:4,lk:1,p:[8,6,250,-40],t,wk:.5});
+const fs=.12,ux=Math.cos(a),uy=-Math.sin(a),cx=bx-Math.sin(a)*30,cy=by-Math.cos(a)*30;
+s+=VZARROW(cx,cy,cx+ux*r.F*fs,cy+uy*r.F*fs,'#c8102e','F '+Math.round(r.F)+' N',0,-14)+VZARROW(cx,cy,cx,cy+r.P*fs,'#6a4a8a','P '+Math.round(r.P)+' N',46,0);
+s+=`<path d="M${(x0+40).toFixed(1)} ${G} A40 40 0 0 0 ${(x0+40*Math.cos(a)).toFixed(1)} ${(G-40*Math.sin(a)).toFixed(1)}" stroke="#3a2a1a" stroke-width="2" fill="none"/><text x="${(x0+50).toFixed(1)}" y="${G-8}" font-size="15" font-weight="900" fill="#3a2a1a">${Math.round(v.th)}°</text><text x="${x1+130}" y="${(G-hp/2).toFixed(1)}" font-size="14" font-weight="800" text-anchor="end" fill="#3a2a1a">1,2 m</text>`;return s});
+
+/* PESCA DE ZAGAIA */
+WRD('pesca-de-zagaia',(v,r,t)=>{const W=200,pm=100;let s=KSKY('#9fd3f2','#eef6f0','vzpz')+`<rect width="800" height="420" fill="url(#vzpz)"/>`+KCLOUD(500,60,.8)+WHILL(W-30,'#6f9a48',24,2)+`<path d="M0 ${W-10} L160 ${W-10} L200 420 H0Z" fill="#a8794a"/>`;
+const oil=v.n>1.4;s+=`<rect x="160" y="${W}" width="640" height="${420-W}" fill="${oil?'#d8b24a':'#3a8ac0'}" opacity=".85"/>`;for(let i=0;i<8;i++)s+=`<path d="M${200+i*80+Math.sin(t+i)*6} ${W+4} q20 -5 40 0" stroke="#fff" stroke-width="2" fill="none" opacity=".6"/>`;
+for(let i=0;i<14;i++)s+=`<path d="M${180+i*45} 420 q-6 -30 4 -${40+(i%3)*14}" stroke="#2f6a3a" stroke-width="4" fill="none" opacity=".6"/>`;
+const pm2=Math.min(100,(410-W)/v.h),ex=130,ey=W-140,ar=r.ar,aw=r.aw,xs=ex+140*Math.tan(ar),fx=xs+Math.tan(aw)*v.h*pm2,fy=W+v.h*pm2,ax=xs+Math.tan(ar)*r.ha*pm2,ay=W+r.ha*pm2;
+s+=KP(ex-20,W-10,{s:.95,sh:'#d4880f',ht:'palha',ex:1,lk:1,p:[8,6,210,-30],t});
+s+=`<path d="M${ex-10} ${W-110} L${ex+90} ${W-60}" stroke="#7a5a2a" stroke-width="4"/><path d="M${ex+90} ${W-60} l12 4 l-8 4z" fill="#999"/>`;
+const fish=(x,y,o,c)=>`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)})" opacity="${o}"><path d="M-26 0 Q0 -16 22 0 Q0 16 -26 0Z" fill="${c}" stroke="#5a3a1a" stroke-width="1.5"/><path d="M22 0 l14 -10 v20z" fill="${c}" stroke="#5a3a1a" stroke-width="1.5"/><circle cx="-16" cy="-3" r="2.5" fill="#222"/></g>`;
+s+=fish(fx+Math.sin(t)*2,fy,1,'#e8a040')+fish(ax,ay,.45,'#f6d090');
+s+=`<path d="M${ex+4} ${ey} L${xs.toFixed(1)} ${W}" stroke="#ffe27a" stroke-width="3"/><path d="M${xs.toFixed(1)} ${W} L${fx.toFixed(1)} ${fy.toFixed(1)}" stroke="#ffe27a" stroke-width="3"/><path d="M${xs.toFixed(1)} ${W} L${ax.toFixed(1)} ${ay.toFixed(1)}" stroke="#fff" stroke-width="2" stroke-dasharray="6 5"/><path d="M${xs.toFixed(1)} ${W-60} V${W+80}" stroke="#fff" stroke-width="1.5" stroke-dasharray="3 4" opacity=".8"/>`;
+s+=`<text x="${(ax+34).toFixed(1)}" y="${(ay-8).toFixed(1)}" font-size="13" font-weight="800" fill="#fff">onde parece (${br(r.ha*100,0)} cm)</text><text x="${(fx+40).toFixed(1)}" y="${(fy+5).toFixed(1)}" font-size="13" font-weight="900" fill="#fff">peixe de verdade (${br(v.h*100,0)} cm)</text>`;
+s+=`<text x="${(xs+10).toFixed(1)}" y="${W-40}" font-size="13" font-weight="800" fill="#3a2a1a">${Math.round(v.a)}° no ar</text><text x="${(xs+10).toFixed(1)}" y="${W+40}" font-size="13" font-weight="800" fill="#fff">${br(aw*180/Math.PI,1)}° na ${oil?'óleo':'água'}</text>`;return s});
+
+/* ESQUADRO DO PEDREIRO */
+WRD('esquadro-do-pedreiro',(v,r,t)=>{let s=`<rect width="800" height="420" fill="#c9a274"/>`;const RN=KR(5);for(let i=0;i<90;i++)s+=`<circle cx="${(RN()*800).toFixed(0)}" cy="${(RN()*420).toFixed(0)}" r="${(1+RN()*3).toFixed(1)}" fill="#a8825a" opacity=".6"/>`;
+s+=`<text x="24" y="34" font-size="13" font-weight="800" fill="#5a3a1a">vista de cima do terreno</text>`;
+const sc=Math.min(34,300/Math.max(v.b,v.c,1)),Ax=220,Ay=370;let ang=r.poss?r.ang*Math.PI/180:Math.PI/2;
+const Bx=Ax+v.b*sc,By=Ay,Cx=Ax+v.c*sc*Math.cos(ang),Cy=Ay-v.c*sc*Math.sin(ang);
+s+=`<rect x="${Ax-10}" y="${Ay-v.c*sc-10}" width="${v.b*sc+20}" height="${v.c*sc+20}" fill="none" stroke="#8a5a3a" stroke-width="10" opacity=".25"/>`;
+const stake=(x,y,l)=>`<rect x="${(x-6).toFixed(1)}" y="${(y-6).toFixed(1)}" width="12" height="12" fill="#7a4a2a" stroke="#4a2a12"/><text x="${(x+(l==='A'?-14:10)).toFixed(1)}" y="${(y+(l==='A'?18:-8)).toFixed(1)}" font-size="13" font-weight="900" fill="#3a2a1a">${l}</text>`;
+s+=`<path d="M${Ax} ${Ay} L${Bx.toFixed(1)} ${By}" stroke="#3a6fb5" stroke-width="3"/><path d="M${Ax} ${Ay} L${Cx.toFixed(1)} ${Cy.toFixed(1)}" stroke="#3a6fb5" stroke-width="3"/>`;
+if(r.poss)s+=`<path d="M${Bx.toFixed(1)} ${By} L${Cx.toFixed(1)} ${Cy.toFixed(1)}" stroke="${r.ok?'#2d8a5a':'#c8102e'}" stroke-width="3" stroke-dasharray="${r.ok?'0':'8 5'}"/>`;
+s+=r.ok?`<path d="M${Ax+22} ${Ay} V${Ay-22} H${Ax}" stroke="#2d8a5a" stroke-width="3" fill="none"/>`:`<path d="M${Ax+30} ${Ay} A30 30 0 0 0 ${(Ax+30*Math.cos(ang)).toFixed(1)} ${(Ay-30*Math.sin(ang)).toFixed(1)}" stroke="#c8102e" stroke-width="3" fill="none"/>`;
+s+=stake(Ax,Ay,'A')+stake(Bx,By,'B')+stake(Cx,Cy,'C');
+s+=`<text x="${((Ax+Bx)/2).toFixed(1)}" y="${Ay+24}" font-size="15" font-weight="900" text-anchor="middle" fill="#3a6fb5">b = ${br(v.b,1)} m</text><text x="${(Ax+Cx)/2-14}" y="${((Ay+Cy)/2).toFixed(1)}" font-size="15" font-weight="900" text-anchor="end" fill="#3a6fb5">c = ${br(v.c,1)} m</text>`;
+if(r.poss)s+=`<text x="${((Bx+Cx)/2+12).toFixed(1)}" y="${((By+Cy)/2).toFixed(1)}" font-size="15" font-weight="900" fill="${r.ok?'#2d8a5a':'#c8102e'}">a = ${br(v.a,1)} m</text>`;
+s+=KP(650,330,{s:1,sh:'#d4880f',ht:'palha',ex:r.ok?3:1,p:[8,6,120,-60],t,hd:''})+`<g transform="translate(700 120)"><rect x="-80" y="-34" width="160" height="70" rx="12" fill="#fff" opacity=".95"/><text y="-8" font-size="13" font-weight="800" text-anchor="middle" fill="#5a4630">ângulo em A</text><text y="24" font-size="28" font-weight="900" text-anchor="middle" fill="${r.ok?'#2d8a5a':'#c8102e'}">${r.poss?br(r.ang,1)+'°':'—'}</text></g>`;return s});
+
+/* SILO DE MILHO */
+WRD('silo-de-milho',(v,r,t)=>{const G=372;let s=KBG('campo',t,{G:G-30,hx:690,tx:740});s+=`<rect y="${G}" width="800" height="${420-G}" fill="#b88a5a"/>`;
+const sc=Math.min(24,300/(v.h+v.hc),150/v.r),R=v.r*sc,H=v.h*sc,Hc=v.hc*sc,cx=300;
+s+=`<defs><linearGradient id="vzsl" x1="0" x2="1"><stop offset="0" stop-color="#7d8792"/><stop offset=".35" stop-color="#e4e9ee"/><stop offset=".6" stop-color="#b9c1ca"/><stop offset="1" stop-color="#6a737d"/></linearGradient></defs>`;
+s+=`<ellipse cx="${cx}" cy="${G}" rx="${R+20}" ry="10" fill="#000" opacity=".18"/><rect x="${cx-R}" y="${G-H}" width="${2*R}" height="${H}" fill="url(#vzsl)" stroke="#555" stroke-width="2"/>`;
+for(let i=1;i<H/14;i++)s+=`<path d="M${cx-R} ${G-i*14} H${cx+R}" stroke="#6a737d" stroke-width="1" opacity=".5"/>`;
+for(let i=-4;i<=4;i++)s+=`<path d="M${(cx+i*R/5).toFixed(1)} ${G-H} V${G}" stroke="#fff" stroke-width="1" opacity=".18"/>`;
+const ww=Math.min(R*.9,60);s+=`<rect x="${cx-ww/2}" y="${G-H+20}" width="${ww}" height="${H-40}" fill="#f2c94c" stroke="#555" stroke-width="2"/>`;const RN=KR(3);for(let i=0;i<Math.min(140,(H-40)*ww/40);i++)s+=`<ellipse cx="${(cx-ww/2+4+RN()*(ww-8)).toFixed(1)}" cy="${(G-H+24+RN()*(H-48)).toFixed(1)}" rx="2.2" ry="1.6" fill="#d9a21e"/>`;
+s+=`<path d="M${cx-R-6} ${G-H} L${cx} ${G-H-Hc-4} L${cx+R+6} ${G-H}Z" fill="#c8102e" stroke="#7a0a16" stroke-width="2"/><rect x="${cx-8}" y="${G-H-Hc-18}" width="16" height="16" fill="#7a0a16"/>`;
+s+=`<path d="M${cx+R+30} ${G} V${G-H}" stroke="#3a2a1a" stroke-width="2"/><text x="${cx+R+38}" y="${G-H/2}" font-size="14" font-weight="900" fill="#3a2a1a">h = ${br(v.h,1)} m</text>`;if(v.hc>0)s+=`<text x="${cx+R+38}" y="${G-H-Hc/2+5}" font-size="13" font-weight="800" fill="#7a0a16">cone ${br(v.hc,1)} m</text>`;
+s+=`<path d="M${cx} ${G+16} H${cx+R}" stroke="#3a2a1a" stroke-width="2"/><text x="${cx+R/2}" y="${G+36}" font-size="13" font-weight="900" text-anchor="middle" fill="#3a2a1a">r = ${br(v.r,1)} m</text>`;
+const n=Math.min(30,Math.round(r.sac/100));for(let i=0;i<n;i++){const row=Math.floor(i/6),col=i%6;s+=`<g transform="translate(${520+col*34+(row%2)*17} ${G-row*26})">${VZSACK(0,0,.42)}</g>`}
+s+=`<text x="620" y="${G-Math.ceil(n/6)*26-70}" font-size="13" font-weight="800" text-anchor="middle" fill="#3a2a1a">cada saco = 100 sacos</text>`;return s});
+
+/* EXTENSÃO DO CURRAL */
+WRD('extensao-do-curral',(v,r,t)=>{const G=320;let s=VZSERTAO(G,t);const hot=cl(r.pc/12,0,1);
+s+=KHOUSE(110,G,1.2,'#f2e6d0','#c0502a')+`<rect x="150" y="${G-40}" width="14" height="20" fill="#fff" stroke="#666"/>`;
+s+=`<g transform="translate(640 ${G})"><path d="M-80 0 V-70 M80 0 V-70 M-80 -60 H80 M-80 -34 H80" stroke="#7a5a2a" stroke-width="7"/><rect x="-30" y="-56" width="70" height="56" rx="4" fill="#3a6fb5" stroke="#1a3a6a" stroke-width="2"/><circle cx="58" cy="-28" r="20" fill="#888" stroke="#444" stroke-width="3"/><path d="M58 -28 l${(18*Math.cos(t*(10-hot*8))).toFixed(1)} ${(18*Math.sin(t*(10-hot*8))).toFixed(1)}" stroke="#222" stroke-width="4"/></g>`;
+let d=`M164 ${G-30}`;for(let i=1;i<=12;i++)d+=` Q${164+(i-.5)*36} ${G+(i%2?14:2)} ${164+i*36} ${G-4}`;
+s+=`<path d="${d}" stroke="${hot>.4?'#ff6a2a':'#f0a020'}" stroke-width="${(6+hot*6).toFixed(1)}" fill="none" opacity="${(hot*.6).toFixed(2)}"/><path d="${d}" stroke="#2a2a2a" stroke-width="4" fill="none"/>`;
+if(hot>.3)for(let i=0;i<8;i++){const p=(t*.8+i/8)%1;s+=`<path d="M${200+i*55} ${(G-10-p*40).toFixed(1)} q6 -8 0 -16" stroke="#ff8a4a" stroke-width="2" fill="none" opacity="${((1-p)*hot).toFixed(2)}"/>`}
+s+=`<g transform="translate(560 ${G-150})"><rect x="-70" y="-40" width="140" height="84" rx="10" fill="#222" stroke="#555" stroke-width="3"/><text y="-14" font-size="12" font-weight="800" text-anchor="middle" fill="#aaa">tensão no curral</text><text y="22" font-size="30" font-weight="900" text-anchor="middle" fill="${r.pc>10?'#ff6a5a':r.pc>4?'#ffd27a':'#7aff9a'}">${br(220-r.pc*2.2,0)} V</text></g>`;
+s+=`<text x="380" y="${G+48}" font-size="16" font-weight="900" text-anchor="middle" fill="#3a2a1a">${Math.round(v.L)} m de fio de ${br(v.A,1)} mm² · fio dissipando ${br(r.Pl,0)} W</text>`;return s});
+
+/* MINI-USINA (RODA D'ÁGUA) */
+WRD('roda-dagua',(v,r,t)=>{const G=350;let s=KSKY('#9fd3f2','#eef6f0','vzrd')+`<rect width="800" height="420" fill="url(#vzrd)"/>`+KCLOUD(500,60,.8);
+const hp=cl(v.h,1,15)*14,top=G-60-hp;s+=`<path d="M0 ${top} H260 V${G} H0Z" fill="#9a7a52"/><rect x="0" y="${top-30}" width="250" height="30" fill="#3a8ac0"/>`;for(let i=0;i<5;i++)s+=`<path d="M${i*50+Math.sin(t+i)*5} ${top-20} q12 -5 24 0" stroke="#fff" stroke-width="2" fill="none" opacity=".6"/>`;
+const wq=4+v.Q/200*26;s+=`<path d="M250 ${top-30} Q290 ${top-26} 300 ${top+10} L${300} ${G-70} L${300+wq} ${G-70} L${300+wq} ${top+10} Q${292+wq} ${top-20-wq*.5} 250 ${top-30+wq*.6}Z" fill="#5aa8de" opacity=".9"/>`;
+for(let i=0;i<6;i++){const p=(t*2+i/6)%1;s+=`<path d="M${302+(i%3)*wq/3} ${(top+10+p*(G-80-top)).toFixed(1)} v14" stroke="#fff" stroke-width="2" opacity=".7"/>`}
+s+=KGROUND(G-60,'#7a9a4a',2)+`<rect y="${G-60}" width="800" height="${420-G+60}" fill="#7a9a4a"/>`;
+const wx=330,wy=G-70,rot=(t*v.Q/200*360*(.6+v.h/15))%360;s+=`<g transform="translate(${wx} ${wy}) rotate(${rot.toFixed(1)})"><circle r="44" fill="none" stroke="#6a4a2a" stroke-width="8"/>`+[...Array(10)].map((_,i)=>`<path d="M0 0 L0 -44" stroke="#6a4a2a" stroke-width="5" transform="rotate(${i*36})"/><rect x="-8" y="-54" width="16" height="14" fill="#8a6a3a" transform="rotate(${i*36})"/>`).join('')+`<circle r="8" fill="#3a2a1a"/></g>`;
+s+=`<path d="M${wx} ${wy} H470" stroke="#555" stroke-width="6"/><rect x="460" y="${wy-30}" width="70" height="60" rx="8" fill="#c8102e" stroke="#7a0a16" stroke-width="2"/><text x="495" y="${wy+5}" font-size="12" font-weight="900" text-anchor="middle" fill="#fff">gerador</text>`;
+const nh=Math.min(8,Math.max(0,Math.round(r.ca)));for(let i=0;i<6;i++){const x=570+(i%3)*80,y=G-110+Math.floor(i/3)*70,on=i<nh;s+=`<g transform="translate(${x} ${y}) scale(.55)">${KHOUSE(0,0,1,'#f2e6d0','#c0502a')}<rect x="-14" y="-38" width="28" height="22" fill="${on?'#ffe27a':'#4a4a4a'}"/></g>`;if(on)s+=`<circle cx="${x}" cy="${y-16}" r="22" fill="#ffe27a" opacity="${(.25+.1*Math.sin(t*4+i)).toFixed(2)}"/>`}
+s+=`<path d="M530 ${wy} H560 V${G-150} H800" stroke="#333" stroke-width="2" fill="none"/>`+`<path d="M280 ${top} V${G-70}" stroke="#3a2a1a" stroke-width="2"/><text x="272" y="${(top+G-70)/2}" font-size="14" font-weight="900" text-anchor="end" fill="#fff">h = ${br(v.h,1)} m</text>`;
+s+=VZCHIP(640,40,(r.P>=1000?br(r.P/1000,2)+' kW':br(r.P,0)+' W')+' · '+Math.floor(r.ca)+' casas','#2d8a5a');return s});
+
+/* CATA-VENTO */
+WRD('catavento',(v,r,t)=>{const G=340;let s=VZSERTAO(G,t);const wsp=v.v/12;
+for(let i=0;i<5;i++){const x=((i*170+t*v.v*12)%900)-60;s+=`<path d="M${x} ${80+i*30} h${30+v.v*4}" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/>`}
+const tx=300,top=G-230,Rb=cl(v.d,1,5)*18;s+=`<path d="M${tx-50} ${G} L${tx-6} ${top} M${tx+50} ${G} L${tx+6} ${top}" stroke="#6a6a6a" stroke-width="6"/>`;for(let i=1;i<6;i++){const y=G-i*38,w=50-i*7.5;s+=`<path d="M${tx-w} ${y} L${tx+w-7} ${y-38} M${tx+w} ${y} L${tx-w+7} ${y-38}" stroke="#8a8a8a" stroke-width="2"/>`}
+const rot=(t*wsp*720)%360;s+=`<g transform="translate(${tx} ${top})"><path d="M0 0 h${Rb+40}" stroke="#555" stroke-width="6"/><path d="M${Rb+40} -18 L${Rb+80} -30 V30 L${Rb+40} 18Z" fill="#c8102e"/><g transform="rotate(${rot.toFixed(1)})">`+[...Array(18)].map((_,i)=>`<path d="M0 0 L${(Rb*Math.cos(i/18*6.283)).toFixed(1)} ${(Rb*Math.sin(i/18*6.283)).toFixed(1)}" stroke="#e8e8e8" stroke-width="${(Rb/8).toFixed(1)}"/>`).join('')+`<circle r="${Rb}" fill="none" stroke="#999" stroke-width="2"/></g><circle r="9" fill="#333"/></g>`;
+const pump=Math.sin(t*wsp*12)*8;s+=`<path d="M${tx} ${top+10} V${G-10+pump}" stroke="#444" stroke-width="3"/><rect x="${tx-10}" y="${G-14}" width="20" height="26" fill="#555"/>`;
+const fl=cl(r.P/800,0,1),cx=600,cy=G-150;s+=`<path d="M${tx+10} ${G} H${cx-20} V${cy}" stroke="#3a6fb5" stroke-width="6" fill="none"/><path d="M${cx-60} ${G} L${cx-40} ${cy} M${cx+60} ${G} L${cx+40} ${cy}" stroke="#7a5a3a" stroke-width="7"/><rect x="${cx-55}" y="${cy-80}" width="110" height="80" fill="#e8eef2" stroke="#6a7480" stroke-width="3"/><rect x="${cx-52}" y="${cy-77+74*(1-((t*.05*fl)%1*.6+.3))}" width="104" height="${(74*((t*.05*fl)%1*.6+.3)).toFixed(1)}" fill="#5aa8de"/>`;
+if(r.P>20)s+=`<path d="M${cx-20} ${cy-80} q4 -14 14 -8" stroke="#5aa8de" stroke-width="${(2+fl*5).toFixed(1)}" fill="none"/>`;
+s+=VZCHIP(600,60,br(r.P,0)+' W · '+br(r.L,0)+' L em 8 h','#3a6fb5');return s});
+
 SIMS.sort((a,b)=>ORD[a.d]-ORD[b.d]);
 // ---DOM---
 const DC={'Física':'fis','Química':'qui','Biologia':'bio','Matemática':'mat','História':'his','Geografia':'geo','Filosofia':'fil','Sociologia':'soc','Português':'por','Inglês':'ing','Espanhol':'esp','Artes':'art','Educação Física':'edf'};
