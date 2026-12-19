@@ -6905,6 +6905,102 @@ s+=`<text x="${cx}" y="${cy+180}" font-size="15" font-weight="900" text-anchor="
 if(!ok)s+=VZCHIP(560,30,r.conf.length?'anticorpo anti-'+r.conf.join(', anti-')+' ataca':'Rh+ em quem é Rh−','#c8102e');else s+=VZCHIP(560,30,'transfusão compatível','#2d8a5a');return s});
 
 SIMS.sort((a,b)=>ORD[a.d]-ORD[b.d]);
+/*B:nq*/
+/* ===== Q: nova direção de arte (protótipo) ===== */
+const QG=(id,stops,x2=0,y2=1)=>`<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}">${stops.map(([o,c,a])=>`<stop offset="${o}" stop-color="${c}"${a!=null?` stop-opacity="${a}"`:''}/>`).join('')}</linearGradient>`;
+const QR=(id,stops,cx=.5,cy=.5,r=.5)=>`<radialGradient id="${id}" cx="${cx}" cy="${cy}" r="${r}">${stops.map(([o,c,a])=>`<stop offset="${o}" stop-color="${c}"${a!=null?` stop-opacity="${a}"`:''}/>`).join('')}</radialGradient>`;
+const QSHADOW=(x,y,rx,ry,o=.28)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="url(#qsh)" opacity="${o}"/>`;
+const QDEFS=()=>`<defs>${QR('qsh',[[0,'#1a0f08',1],[.6,'#1a0f08',.5],[1,'#1a0f08',0]])}${QR('qglow',[[0,'#fff6c8',1],[.35,'#ffe08a',.55],[1,'#ffb040',0]])}${QG('qwood',[[0,'#9a6a3c'],[.5,'#7a4e28'],[1,'#5a3618']],1,0)}${QG('qmetal',[[0,'#8a96a2'],[.45,'#e8eef2'],[.6,'#b8c2cc'],[1,'#5a6672']],1,0)}</defs>`;
+/* céu do sertão em hora dourada */
+const QSKY=(t,o={})=>{const sx=o.sx??640,sy=o.sy??86;let g=`<defs>${QG('qsky',[[0,o.top||'#f7a35c'],[.45,o.mid||'#fbc98a'],[1,o.bot||'#fde9cc']])}${QR('qsun',[[0,'#fffbe6',1],[.18,'#fff3c4',1],[.4,'#ffd98a',.45],[1,'#ffb060',0]])}</defs><rect width="800" height="420" fill="url(#qsky)"/><circle cx="${sx}" cy="${sy}" r="150" fill="url(#qsun)"/><circle cx="${sx}" cy="${sy}" r="30" fill="#fff8dc"/>`;
+const cl=(x,y,s,op)=>`<g transform="translate(${x} ${y}) scale(${s})" opacity="${op}"><path d="M-70 10 Q-74 -8 -52 -10 Q-48 -32 -22 -30 Q-8 -50 18 -38 Q40 -46 50 -24 Q76 -24 74 4 Q74 14 60 14 H-60 Q-70 14 -70 10Z" fill="#fff4e4"/><path d="M-70 10 Q-30 2 0 8 Q40 2 74 6 Q74 14 60 14 H-60 Q-70 14 -70 10Z" fill="#f3c79a" opacity=".7"/></g>`;
+const dx=(t*4)%900;g+=cl((140+dx)%900-60,70,1,.9)+cl((480+dx*.6)%900-60,44,.7,.75)+cl((760+dx*.8)%900-60,120,.55,.6);return g};
+/* serras em camadas com névoa */
+const QHILLS=(G,o={})=>{const L=[[G-120,'#c99a8c',.55,60,7],[G-80,'#b98a6c',.75,44,3],[G-44,'#c8955c',1,30,11]];let g='';L.forEach(([y,c,op,a,sd],i)=>{const R=KR(sd);let d=`M0 420 L0 ${y}`;for(let x=0;x<=800;x+=40){d+=` Q${x+20} ${(y-a*R()).toFixed(1)} ${x+40} ${(y-a*.4*R()).toFixed(1)}`}d+=' L800 420Z';g+=`<path d="${d}" fill="${c}" opacity="${op}"/>`});return g};
+const QGROUND=(G,c1='#d8a868',c2='#b07a44',seed=4)=>{const R=KR(seed);let g=`<defs>${QG('qgr',[[0,c1],[1,c2]])}</defs><rect y="${G}" width="800" height="${420-G}" fill="url(#qgr)"/><path d="M0 ${G} H800" stroke="#f2cf96" stroke-width="2" opacity=".7"/>`;for(let k=0;k<70;k++){const x=R()*800,y=G+6+R()*(420-G-8),w=4+R()*14*(y-G)/(420-G);g+=`<path d="M${x.toFixed(0)} ${y.toFixed(0)} h${w.toFixed(1)}" stroke="${R()>.5?'#9a6a3a':'#f0c890'}" stroke-width="${(1+R()*1.5).toFixed(1)}" stroke-linecap="round" opacity=".55"/>`}for(let k=0;k<16;k++){const x=R()*800,y=G+10+R()*(420-G-14),s=.6+R()*(y-G)/90;g+=`<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) scale(${s.toFixed(2)})"><ellipse cx="2" cy="2" rx="9" ry="3" fill="#6a4320" opacity=".35"/><path d="M-8 2 Q-8 -7 0 -8 Q9 -8 9 2Z" fill="#a8906e"/><path d="M-5 -4 Q0 -8 5 -5" stroke="#d6c4a4" stroke-width="2" fill="none"/></g>`}return g};
+const QTUFT=(x,y,s=1,c='#7a9a3a')=>`<g transform="translate(${x} ${y}) scale(${s})">${[-10,-5,0,5,10].map((a,i)=>`<path d="M0 0 Q${a*.6} -10 ${a*1.4} ${-18-(i%2)*8}" stroke="${i%2?KD(c,-.2):c}" stroke-width="2.4" fill="none" stroke-linecap="round"/>`).join('')}</g>`;
+/* juazeiro/caatinga desenhada com volume */
+const QTREE=(x,y,s=1,t=0,c='#5f8a3a')=>{const w=Math.sin(t*1.3+x)*2;let g=`<g transform="translate(${x} ${y}) scale(${s})">${QSHADOW(10,2,70,10,.3)}<path d="M-8 0 Q-4 -40 -14 -70 Q-30 -90 -46 -96 M-4 -50 Q10 -80 30 -96 M-10 -64 Q-6 -90 2 -110" stroke="#5a3a1e" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M-8 0 Q-4 -40 -14 -70" stroke="#7a5230" stroke-width="4" fill="none"/>`;
+[[-48,-104,34,0],[30,-104,36,.08],[0,-124,40,.14],[-20,-96,28,-.06],[52,-90,24,-.1]].forEach(([cx,cy,r,l])=>{g+=`<circle cx="${(cx+w).toFixed(1)}" cy="${cy}" r="${r}" fill="${KD(c,-.18+l)}"/><circle cx="${(cx-r*.25+w).toFixed(1)}" cy="${cy-r*.25}" r="${r*.7}" fill="${KD(c,l+.05)}"/>`});g+=`<circle cx="${(-6+w).toFixed(1)}" cy="-136" r="16" fill="${KD(c,.22)}" opacity=".7"/></g>`;return g};
+const QCACTUS=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})">${QSHADOW(6,2,30,6,.3)}<path d="M-9 0 V-110 Q-9 -122 0 -122 Q9 -122 9 -110 V0Z" fill="#4f8a44"/><path d="M-3 -116 V0" stroke="#3a6a32" stroke-width="2"/><path d="M4 -116 V0" stroke="#7ab86a" stroke-width="2.5"/><path d="M-9 -50 H-24 Q-32 -50 -32 -60 V-84 Q-32 -92 -26 -92 Q-20 -92 -20 -84 V-64 H-9" fill="#4f8a44"/><path d="M9 -70 H22 Q30 -70 30 -80 V-98 Q30 -106 24 -106 Q18 -106 18 -98 V-82 H9" fill="#5a9a4c"/>${[...Array(10)].map((_,i)=>`<path d="M${i%2?9:-9} ${-14-i*10} l${i%2?5:-5} -2" stroke="#e8e0b0" stroke-width="1"/>`).join('')}</g>`;
+const QCHIP=(x,y,txt,c='#16100c',fs=15)=>{const w=txt.length*fs*.56+30;return `<g transform="translate(${x} ${y})"><rect x="${-w/2+2}" y="-15" width="${w}" height="34" rx="17" fill="#000" opacity=".18"/><rect x="${-w/2}" y="-18" width="${w}" height="34" rx="17" fill="#fffaf0"/><rect x="${-w/2}" y="-18" width="8" height="34" rx="4" fill="${c}"/><text x="4" y="5" font-size="${fs}" font-weight="900" text-anchor="middle" fill="${c}">${txt}</text></g>`};
+const QCARD=(x,y,w,lines)=>{const h=lines.length*26+24;let g=`<g transform="translate(${x} ${y})"><rect x="3" y="5" width="${w}" height="${h}" rx="16" fill="#000" opacity=".16"/><rect width="${w}" height="${h}" rx="16" fill="#fffaf0"/>`;lines.forEach(([txt,fs,c,wt],i)=>g+=`<text x="${w/2}" y="${30+i*26+(fs>20?4:0)}" font-size="${fs}" font-weight="${wt||800}" text-anchor="middle" fill="${c}">${txt}</text>`);return g+'</g>'};
+
+/* ===== PERSONAGEM NOVO ===== */
+const QPER=(x,y,o={})=>{const s=o.s||1,sk=o.sk||'#b97b4e',sh=o.sh||'#3a6fb5',pt=o.pt||'#3a4250',hr=o.hr||'#2a1a10',t=o.t||0,wk=o.wk||0,ph=Math.sin(t*7)*wk,lean=o.lean||0,skD=KD(sk,-.2),shD=KD(sh,-.22),ptD=KD(pt,-.25);
+const A=o.a||{r:[20,30],l:[-20,-30]};
+let g=`<g transform="translate(${(+x).toFixed(1)} ${(+y).toFixed(1)}) scale(${o.f?-s:s} ${s})">${QSHADOW(0,0,34,7,.35)}<g transform="rotate(${lean} 0 -20)">`;
+/* pernas */
+const leg=(sx,a,c,cs)=>{const r=a*Math.PI/180,kx=sx+Math.sin(r)*40,ky=-46+Math.cos(r)*0,fx=sx+Math.sin(r)*78;return `<path d="M${sx} -92 Q${(kx+(sx<0?-4:4)).toFixed(1)} ${ky} ${fx.toFixed(1)} -8" stroke="${c}" stroke-width="17" stroke-linecap="round" fill="none"/><path d="M${(fx-10).toFixed(1)} -1 Q${(fx-10).toFixed(1)} -14 ${(fx+2).toFixed(1)} -14 L${(fx+10).toFixed(1)} -12 Q${(fx+18).toFixed(1)} -6 ${(fx+16).toFixed(1)} 0Z" fill="#3a2414"/><path d="M${(fx-8).toFixed(1)} -11 h14" stroke="#6a4a2a" stroke-width="2"/>`};
+g+=leg(-7,(o.lg?o.lg[0]:0)+ph*14,ptD)+leg(7,(o.lg?o.lg[1]:0)-ph*14,pt);
+/* braço de trás */
+const arm=(sd,[a1,a2],c,back)=>{const r1=a1*Math.PI/180,r2=(a1+a2)*Math.PI/180,sx=sd*19,sy=-142,ex=sx+Math.sin(r1)*32,ey=sy+Math.cos(r1)*32,hx=ex+Math.sin(r2)*30,hy=ey+Math.cos(r2)*30;return `<path d="M${sx} ${sy} L${ex.toFixed(1)} ${ey.toFixed(1)}" stroke="${back?shD:sh}" stroke-width="15" stroke-linecap="round"/><path d="M${ex.toFixed(1)} ${ey.toFixed(1)} L${hx.toFixed(1)} ${hy.toFixed(1)}" stroke="${back?skD:sk}" stroke-width="11" stroke-linecap="round"/><circle cx="${hx.toFixed(1)}" cy="${hy.toFixed(1)}" r="7.5" fill="${back?skD:sk}"/>`};
+g+=arm(-1,A.l,sh,1);
+/* tronco */
+g+=`<path d="M-23 -150 Q-26 -120 -20 -88 H20 Q26 -120 23 -150 Q12 -160 0 -160 Q-12 -160 -23 -150Z" fill="${sh}"/><path d="M6 -158 Q22 -152 23 -150 Q26 -120 20 -88 H8 Q14 -120 6 -158Z" fill="${shD}" opacity=".7"/><path d="M-9 -159 L0 -144 L9 -159" fill="${sk}"/><path d="M-9 -159 L0 -144 L9 -159" stroke="${shD}" stroke-width="2" fill="none"/><path d="M-21 -94 H21" stroke="#4a2e18" stroke-width="6"/><rect x="-5" y="-97" width="10" height="7" rx="1" fill="#c8a040"/>`;
+if(o.pk)g+=`<rect x="-16" y="-138" width="10" height="11" rx="2" fill="${shD}"/>`;
+/* cabeça */
+g+=`<rect x="-6" y="-170" width="12" height="14" fill="${skD}"/><ellipse cx="0" cy="-186" rx="17" ry="20" fill="${sk}"/><ellipse cx="16" cy="-184" rx="4" ry="6" fill="${skD}"/><path d="M-17 -192 Q-16 -210 0 -208 Q16 -210 17 -192 Q10 -200 0 -199 Q-10 -200 -17 -192Z" fill="${hr}"/>`;
+const ex=o.ex||0;g+=`<ellipse cx="-6" cy="-188" rx="2.6" ry="${ex===4?1.2:3}" fill="#1a1008"/><ellipse cx="7" cy="-188" rx="2.6" ry="${ex===4?1.2:3}" fill="#1a1008"/><circle cx="-5.3" cy="-189" r=".9" fill="#fff"/><circle cx="7.7" cy="-189" r=".9" fill="#fff"/><path d="M-10 ${ex===4?-193:-195} l7 ${ex===4?1:-1} M4 ${ex===4?-194:-196} l7 ${ex===4?-1:1}" stroke="${hr}" stroke-width="2" stroke-linecap="round"/><path d="M1 -186 q3 5 -1 6" stroke="${skD}" stroke-width="1.6" fill="none"/>`;
+g+=ex===4?`<path d="M-5 -173 h10" stroke="#6a2a1a" stroke-width="2.4" stroke-linecap="round"/>`:ex===3?`<path d="M-6 -175 q6 7 12 0Z" fill="#7a2a1a"/>`:`<path d="M-5 -175 q5 4 10 0" stroke="#6a2a1a" stroke-width="2" fill="none" stroke-linecap="round"/>`;
+g+=`<ellipse cx="-11" cy="-180" rx="4" ry="2.4" fill="#e87a6a" opacity=".35"/>`;
+if(o.ht==='palha')g+=`<ellipse cx="0" cy="-202" rx="34" ry="8" fill="#e2bf6a"/><ellipse cx="0" cy="-204" rx="34" ry="6" fill="#f0d488"/><path d="M-17 -204 Q-17 -226 0 -226 Q17 -226 17 -204Z" fill="#e8c878"/><path d="M-17 -208 H17" stroke="#a02a1a" stroke-width="4"/><path d="M-30 -203 Q0 -196 30 -203" stroke="#c89a4a" stroke-width="1.2" fill="none"/>`;
+else if(o.ht==='couro')g+=`<path d="M-36 -200 Q0 -190 36 -200 Q30 -208 0 -206 Q-30 -208 -36 -200Z" fill="#7a4a22"/><path d="M-18 -204 Q-20 -228 0 -224 Q20 -228 18 -204Z" fill="#8a5a2a"/><path d="M-10 -218 l10 6 l10 -6" stroke="#c8a060" stroke-width="2" fill="none"/>`;
+/* braço da frente */
+g+=arm(1,A.r,sh,0);
+if(o.sweat)for(let i=0;i<2;i++){const p=(t*.9+i/2)%1;g+=`<path d="M${-22-i*6} ${(-196+p*24).toFixed(1)} q-3 5 0 8 q3 -3 0 -8" fill="#8ac8f0" opacity="${(1-p).toFixed(2)}"/>`}
+return g+'</g></g>'};
+
+/* ===== SACA DE MILHO COM VOLUME ===== */
+const QSACK=(x,y,s=1,a=0)=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})"><defs>${QG('qsk',[[0,'#e8cc90'],[.55,'#d6b070'],[1,'#a8824a']],1,0)}</defs><path d="M-40 0 Q-50 -44 -34 -70 Q-38 -86 -22 -88 L22 -88 Q38 -86 34 -70 Q50 -44 40 0 Q0 8 -40 0Z" fill="url(#qsk)"/><path d="M-26 -76 Q0 -68 26 -76" stroke="#8a6a3a" stroke-width="3" fill="none"/><path d="M-22 -88 Q-30 -100 -14 -102 Q0 -96 14 -102 Q30 -100 22 -88" fill="#d6b070"/><path d="M-14 -96 Q0 -90 14 -96" stroke="#7a5a2a" stroke-width="3" fill="none"/>${[-26,-14,-2,10,22].map(x=>`<path d="M${x} -64 Q${x+2} -32 ${x} -4" stroke="#b8945a" stroke-width="1.3" fill="none" opacity=".7"/>`).join('')}<rect x="-24" y="-52" width="48" height="26" rx="3" fill="#f6ead0" opacity=".9"/><text x="0" y="-34" font-size="12" font-weight="900" text-anchor="middle" fill="#a02a1a">MILHO</text><path d="M30 -60 Q40 -30 36 -2" stroke="#8a6a3a" stroke-width="5" fill="none" opacity=".35"/></g>`;
+const QARROW=(x1,y1,x2,y2,c,lab,lx=0,ly=-14)=>{const a=Math.atan2(y2-y1,x2-x1),L=Math.hypot(x2-x1,y2-y1);if(L<3)return '';const hx=x2-Math.cos(a)*16,hy=y2-Math.sin(a)*16,n=Math.sin(a),m=Math.cos(a);return `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)} L${hx.toFixed(1)} ${hy.toFixed(1)}" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".8"/><path d="M${x2.toFixed(1)} ${y2.toFixed(1)} L${(hx+n*11).toFixed(1)} ${(hy-m*11).toFixed(1)} L${(hx-n*11).toFixed(1)} ${(hy+m*11).toFixed(1)}Z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round" opacity=".8"/><path d="M${x1.toFixed(1)} ${y1.toFixed(1)} L${hx.toFixed(1)} ${hy.toFixed(1)}" stroke="${c}" stroke-width="6" stroke-linecap="round"/><path d="M${x2.toFixed(1)} ${y2.toFixed(1)} L${(hx+n*9).toFixed(1)} ${(hy-m*9).toFixed(1)} L${(hx-n*9).toFixed(1)} ${(hy+m*9).toFixed(1)}Z" fill="${c}"/>`+(lab?`<text x="${((x1+x2)/2+lx).toFixed(1)}" y="${((y1+y2)/2+ly).toFixed(1)}" font-size="15" font-weight="900" text-anchor="middle" fill="${c}" stroke="#fffaf0" stroke-width="4" paint-order="stroke">${lab}</text>`:'')};
+
+/* ===== PROTÓTIPO 1: ARRASTAR A SACA ===== */
+WRD('arrastar-saca',(v,r,t,k)=>{const G=318;let s=QDEFS()+QSKY(t,{sx:150,sy:80})+QHILLS(G)+QGROUND(G);
+if(v.ch===1)s+=`<path d="M60 ${G+8} L790 ${G+8} L800 ${G+70} L40 ${G+70}Z" fill="#c4c2ba"/><path d="M60 ${G+8} H790" stroke="#e4e2da" stroke-width="3"/>`;else if(v.ch===2)s+=`<path d="M60 ${G+10} L790 ${G+6} L800 ${G+66} L40 ${G+70}Z" fill="#3a7ac0" opacity=".85"/><path d="M80 ${G+20} L780 ${G+16}" stroke="#8ac0f0" stroke-width="3" opacity=".7"/>`;
+s+=QTREE(690,G+4,1.05,t)+QCACTUS(60,G+12,.9)+QTUFT(520,G+30,1.2)+QTUFT(120,G+60,1.4)+QTUFT(740,G+70,1.3);
+const off=r.mov?((k||0)*Math.min(r.a,3)*18)%160:0,sx=300+off,ms=.85+v.m/100*.45,cy=G+46;
+if(r.mov)for(let i=0;i<8;i++){const p=(t*1.6+i/8)%1;s+=`<circle cx="${(sx-40-p*70).toFixed(1)}" cy="${(cy-8-p*26).toFixed(1)}" r="${(5+p*14).toFixed(1)}" fill="#e8cfa0" opacity="${(.55*(1-p)).toFixed(2)}"/>`}
+if(r.mov)s+=`<path d="M${sx-30} ${cy+2} H${sx-130}" stroke="#a87a48" stroke-width="5" opacity=".35" stroke-linecap="round"/>`;
+s+=QSHADOW(sx,cy+2,48*ms,9)+QSACK(sx,cy,ms,r.mov?-3:0);
+const hx=sx+200,lean=r.mov?10:16,hdx=-36,hdy=-128;s+=`<path d="M${sx+34*ms} ${cy-56*ms} Q${(sx+hx)/2} ${cy-50*ms+14} ${hx+hdx} ${cy+hdy}" stroke="#a07a3a" stroke-width="5" fill="none"/><path d="M${sx+34*ms} ${cy-56*ms} Q${(sx+hx)/2} ${cy-50*ms+14} ${hx+hdx} ${cy+hdy}" stroke="#d8b878" stroke-width="2" fill="none" stroke-dasharray="4 4"/>`;
+s+=QPER(hx,cy,{s:.92,sh:'#2d8a5a',pt:'#40485a',ht:'palha',ex:r.mov?3:4,lean,lg:[-14,18],a:{r:[-78,-12],l:[-70,-18]},t,wk:r.mov?.6:0,sweat:!r.mov||v.m>60});
+const fs=.26,ay=cy-60*ms;s+=QARROW(sx+50*ms,ay,sx+50*ms+v.F*fs,ay,'#c8102e','F = '+Math.round(v.F)+' N')+QARROW(sx-48*ms,cy-12,sx-48*ms-r.at*fs,cy-12,'#d4880f','atrito '+Math.round(r.at)+' N',-10,-12);
+s+=QARROW(sx+22*ms,cy-30*ms,sx+22*ms,cy-30*ms+Math.min(90,r.N*.1),'#6a4a9a','')+`<text x="${sx+22*ms+12}" y="${(cy-30*ms+Math.min(90,r.N*.1)-4).toFixed(1)}" font-size="15" font-weight="900" fill="#6a4a9a" stroke="#fffaf0" stroke-width="4" paint-order="stroke">P</text>`;
+s+=QCHIP(655,40,r.mov?'deslizando · atrito cinético':'parada · o atrito estático segura',r.mov?'#2d8a5a':'#b8650a');return s});
+
+/* ===== PROTÓTIPO 2: MINI-USINA NA SANGRIA ===== */
+WRD('roda-dagua',(v,r,t)=>{const G=330;let s=QDEFS()+QSKY(t,{sx:610,sy:78,top:'#e98a4a',mid:'#f8b878',bot:'#fde2bc'})+QHILLS(G);
+const hp=cl(v.h,1,15),top=G-70-hp*9,wq=6+v.Q/200*30;
+/* paredão do açude */
+s+=`<defs>${QG('qcon',[[0,'#c8c0b2'],[1,'#948a7c']],1,0)}${QG('qwat',[[0,'#3a8ac8'],[1,'#1d5a94']])}${QG('qfall',[[0,'#7ac4f0'],[.5,'#a8dcf8'],[1,'#5aa8de']],1,0)}</defs>`;
+s+=`<path d="M0 ${top-44} H190 Q206 ${top-44} 210 ${top-30} L236 ${G} H0Z" fill="url(#qcon)"/><path d="M0 ${top-60} H200 V${top-38} H0Z" fill="url(#qwat)"/>`;for(let i=0;i<5;i++)s+=`<path d="M${(i*44+((t*16)%44)).toFixed(1)} ${top-52} q12 -4 24 0" stroke="#bfe6ff" stroke-width="2" fill="none" opacity=".7"/>`;
+for(let i=0;i<6;i++)s+=`<path d="M0 ${top-10+i*22} H${200+i*5}" stroke="#7a7064" stroke-width="1.2" opacity=".5"/>`;
+s+=`<path d="M196 ${top-50} Q236 ${top-50} 254 ${top-22} L${254+wq} ${top-14} Q${236+wq} ${top-50-wq*.3} 196 ${top-38}Z" fill="url(#qfall)"/>`;
+const wx=300,wy=G-96,R=92,rot=(t*(v.Q/200*90+v.h*6))%360;
+s+=`<path d="M254 ${top-22} Q${262+wq/2} ${top+10} ${wx-30} ${wy-R+6}" stroke="url(#qfall)" stroke-width="${wq.toFixed(1)}" fill="none" stroke-linecap="round" opacity=".95"/>`;
+for(let i=0;i<10;i++){const p=(t*2+i/10)%1;s+=`<path d="M${(256+wq*.3+p*(wx-286-256)).toFixed(1)} ${(top-16+p*(wy-R-top+20)).toFixed(1)} l6 8" stroke="#fff" stroke-width="2" opacity="${(.8*(1-p)).toFixed(2)}"/>`}
+/* canal de saída */
+s+=`<path d="M0 ${G+20} Q300 ${G+6} 800 ${G+30} V${G+62} Q300 ${G+40} 0 ${G+56}Z" fill="url(#qwat)"/>`;for(let i=0;i<7;i++){const x=((i*130+t*50)%900)-50;s+=`<path d="M${x} ${G+34} q14 -4 28 0" stroke="#bfe6ff" stroke-width="2" fill="none" opacity=".7"/>`}
+s+=QGROUND(G+62,'#c89a5e','#9a6a38',9)+`<rect y="${G}" width="800" height="22" fill="#c89a5e"/>`;
+/* roda */
+s+=`<path d="M${wx-70} ${G+20} L${wx-6} ${wy} M${wx+70} ${G+20} L${wx+6} ${wy}" stroke="url(#qwood)" stroke-width="12" stroke-linecap="round"/>`;
+s+=`<g transform="translate(${wx} ${wy}) rotate(${rot.toFixed(1)})"><circle r="${R}" fill="none" stroke="#4a2e14" stroke-width="16"/><circle r="${R}" fill="none" stroke="#8a5a30" stroke-width="10"/><circle r="${R-28}" fill="none" stroke="#6a4220" stroke-width="7"/>`;
+for(let i=0;i<12;i++){const a=i*30;s+=`<g transform="rotate(${a})"><path d="M0 0 V${-R}" stroke="#6a4220" stroke-width="6"/><path d="M-14 ${-R-2} h28 v-18 q-14 4 -28 0z" fill="#9a6a3a" stroke="#4a2e14" stroke-width="2"/></g>`}
+s+=`<circle r="18" fill="#3a2a1a"/><circle r="8" fill="url(#qmetal)"/></g>`;
+for(let i=0;i<14;i++){const p=(t*1.8+i/14)%1,a=-2.2+(i%5)*.25;s+=`<circle cx="${(wx-R*.6+Math.cos(a)*p*60).toFixed(1)}" cy="${(wy-R*.7-Math.sin(a)*p*40+p*p*80).toFixed(1)}" r="${(2+((i*3)%4)).toFixed(1)}" fill="#e6f6ff" opacity="${(.85*(1-p)).toFixed(2)}"/>`}
+/* casa de máquinas */
+const hx=470;s+=`<path d="M${wx} ${wy} H${hx}" stroke="url(#qmetal)" stroke-width="10"/>`+QSHADOW(hx+50,G+4,80,10)+`<path d="M${hx-10} ${G} V${G-110} H${hx+110} V${G}Z" fill="#e8d6b8"/><path d="M${hx+80} ${G} V${G-110} H${hx+110} V${G}Z" fill="#c8b090"/><path d="M${hx-20} ${G-108} L${hx+50} ${G-150} L${hx+120} ${G-108}Z" fill="#b8502a"/><path d="M${hx+50} ${G-150} L${hx+120} ${G-108} H${hx+90}Z" fill="#8a3a1a"/>`;
+const glow=cl(r.ca/10,0,1);s+=`<rect x="${hx+10}" y="${G-80}" width="50" height="80" rx="4" fill="#3a2a1a"/><rect x="${hx+16}" y="${G-74}" width="38" height="74" fill="#ffe08a" opacity="${(.4+.5*glow).toFixed(2)}"/><g transform="translate(${hx+35} ${G-28})"><rect x="-16" y="-18" width="32" height="26" rx="5" fill="#c8102e"/><circle r="9" fill="url(#qmetal)"/><path d="M0 0 l${(8*Math.cos(t*8)).toFixed(1)} ${(8*Math.sin(t*8)).toFixed(1)}" stroke="#333" stroke-width="2"/></g>`;
+/* postes e vila */
+const pole=(x,y,h)=>`<path d="M${x} ${y} V${y-h}" stroke="#6a4a2a" stroke-width="5"/><path d="M${x-12} ${y-h+6} H${x+12}" stroke="#6a4a2a" stroke-width="4"/>`;s+=pole(610,G+2,120)+pole(740,G-30,100);s+=`<path d="M${hx+100} ${G-100} Q560 ${G-86} 610 ${G-112} Q680 ${G-110} 740 ${G-124}" stroke="#2a1a10" stroke-width="2" fill="none"/>`;
+const vil=[[640,G-34,.5],[700,G-46,.45],[760,G-40,.5],[660,G-74,.38],[720,G-84,.36],[780,G-78,.38],[610,G-60,.4],[690,G-110,.3],[750,G-118,.3],[630,G-100,.32]];s+=`<path d="M560 ${G} Q640 ${G-150} 800 ${G-140} V${G}Z" fill="#b8854e"/>`;
+const n=Math.min(10,Math.floor(r.ca));vil.forEach(([x,y,sc],i)=>{const on=i<n;s+=`<g transform="translate(${x} ${y}) scale(${sc})">${on?`<circle cx="0" cy="-26" r="46" fill="url(#qglow)" opacity="${(.55+.15*Math.sin(t*3+i)).toFixed(2)}"/>`:''}<path d="M-34 0 V-40 H34 V0Z" fill="#f2e2c4"/><path d="M14 0 V-40 H34 V0Z" fill="#d8c4a0"/><path d="M-42 -38 L0 -66 L42 -38Z" fill="#c0502a"/><rect x="-24" y="-30" width="16" height="16" fill="${on?'#ffd860':'#5a5048'}"/><rect x="6" y="-30" width="16" height="16" fill="${on?'#ffd860':'#5a5048'}"/></g>`});
+s+=QCACTUS(560,G+14,.7)+QTUFT(120,G+80,1.3)+QTUFT(420,G+86,1.2);
+s+=`<path d="M${150} ${top-44} V${G}" stroke="#fffaf0" stroke-width="2" stroke-dasharray="5 5"/><text x="140" y="${((top+G)/2).toFixed(1)}" font-size="16" font-weight="900" text-anchor="end" fill="#fffaf0" stroke="#5a4a3a" stroke-width="4" paint-order="stroke">h = ${br(v.h,1)} m</text>`;
+s+=QCHIP(640,40,(r.P>=1000?br(r.P/1000,2)+' kW':br(r.P,0)+' W')+' · '+Math.floor(r.ca)+' casas acesas','#2d6a3a');return s});
+
+SIMS.sort((a,b)=>ORD[a.d]-ORD[b.d]);
 // ---DOM---
 const DC={'Física':'fis','Química':'qui','Biologia':'bio','Matemática':'mat','História':'his','Geografia':'geo','Filosofia':'fil','Sociologia':'soc','Português':'por','Inglês':'ing','Espanhol':'esp','Artes':'art','Educação Física':'edf'};
 const AREAS={'Natureza':['Física','Química','Biologia'],'Matemática':['Matemática'],'Humanas':['História','Geografia','Filosofia','Sociologia'],'Linguagens':['Português','Inglês','Espanhol','Artes','Educação Física']},AREA_LBL={'Natureza':'Ciências da Natureza','Matemática':'Matemática','Humanas':'Ciências Humanas','Linguagens':'Linguagens'};
@@ -8761,6 +8857,7 @@ Object.assign(EXT,{
 'principios-do-treinamento':['Sobrecarga: aumentar o estímulo aos poucos.','Reversibilidade: sem treino, os ganhos se perdem.','O descanso faz parte do treino.'],
 'lutas-e-capoeira':['A roda de capoeira é patrimônio imaterial da humanidade desde 2014.','A capoeira foi criminalizada no Código Penal de 1890.','O huka-huka é praticado pelos povos do Xingu no Kuarup.'],
 'praticas-de-aventura':['O skate tornou-se esporte olímpico em Tóquio 2020.','Aventura exige risco controlado: equipamento, instrutor e progressão.','Princípio do mínimo impacto: não deixar rastros na natureza.']});
+
 
 
 
