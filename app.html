@@ -8416,6 +8416,118 @@ WRD('fogao-solar',(v,r,t,k)=>{k=k||0;const G=330;let s=HQBG(t,{G:262,sx:120,sy:6
  return s});
 
 SIMS.sort((a,b)=>ORD[a.d]-ORD[b.d]);
+/*B:nhf6*/
+/* ===== FÍSICA HQ — lote 6: refração, lentes, ondas ===== */
+const HQFISH=(x,y,k,f=0,op=1,c='#7a8a9a')=>`<g transform="translate(${HQf(x)} ${HQf(y)}) scale(${f?-k:k} ${k})" opacity="${op}"><path d="M-30 0 Q-10 -16 18 -8 Q30 -4 34 0 Q30 4 18 8 Q-10 16 -30 0Z" fill="${c}" stroke="${KD(c,-.35)}" stroke-width="1.5"/><path d="M-30 0 L-44 -12 L-40 0 L-44 12Z" fill="${KD(c,-.15)}"/><circle cx="24" cy="-2" r="2.4" fill="#1a1a1a"/><path d="M-4 -10 q6 6 0 20" stroke="${KD(c,-.25)}" stroke-width="1.2" fill="none"/></g>`;
+const HQARROWOBJ=(x,yb,h,c,dash)=>{const up=h>0,yt=yb-h;return `<path d="M${HQf(x)} ${HQf(yb)} V${HQf(yt+(up?10:-10))}" stroke="${c}" stroke-width="4" ${dash?'stroke-dasharray="6 4"':''}/><path d="M${HQf(x)} ${HQf(yt)} l-8 ${up?12:-12} h16z" fill="${c}"/>`};
+
+/* 1 · pesca de zagaia (refração) */
+WRD('pesca-de-zagaia',(v,r,t,k)=>{k=k||0;const WY=200;let s=HQDEFS()+HQSKY(t,{sx:700,sy:60,H:WY})+HQFAR(WY)+HQTREES(WY,8,5,300,800);
+ const oil=v.n>1.4;s+=`<rect y="${WY}" width="800" height="${420-WY}" fill="${oil?'#c8a030':'#2f7fb8'}"/><rect y="${WY}" width="800" height="${420-WY}" fill="url(#hqWater)" opacity="${oil?.15:.55}"/><path d="M0 ${WY} H800" stroke="#e8f6ff" stroke-width="2"/>`;for(let i=0;i<8;i++)s+=`<path d="M${HQf(((i*110+t*8)%880)-40)} ${WY+3} q10 -3 20 0" stroke="#fff" stroke-width="1.5" fill="none" opacity=".6"/>`;
+ /* barranco e pescador */
+ s+=`<path d="M0 ${WY-6} H200 Q230 ${WY} 236 ${WY+40} L240 420 H0Z" fill="#8a6a3a"/><path d="M0 ${WY-6} H200" stroke="#6a9a3a" stroke-width="6"/>`;
+ const sc=120,ex=150,ey=WY-128;s+=HQP(130,WY-6,.8,{sk:KSK[3],sh:'#2a6ab8',pt:'#6a5a3a',ht:'palha',ex:1,lk:1,p:[8,6,-20,-20]});
+ /* geometria: olho → ponto na superfície */
+ const a=Math.max(r.ar,.05),Px=ex+Math.tan(a)*(WY-ey),fx=Px+Math.tan(r.aw)*v.h*sc,fy=WY+v.h*sc,afx=Px+Math.tan(a)*r.ha*sc,afy=WY+r.ha*sc;
+ s+=HQFISH(fx,Math.min(fy,405),1)+HQFISH(afx,Math.min(afy,405),1,0,.35,'#c7d2dc');
+ s+=`<path d="M${ex} ${ey} L${HQf(Px)} ${WY}" stroke="#f2b705" stroke-width="3"/><path d="M${HQf(Px)} ${WY} L${HQf(fx)} ${HQf(Math.min(fy,405))}" stroke="#f2b705" stroke-width="3"/><path d="M${HQf(Px)} ${WY} L${HQf(afx)} ${HQf(Math.min(afy,405))}" stroke="#fff" stroke-width="2" stroke-dasharray="6 5"/><path d="M${HQf(Px)} ${WY-70} V${WY+120}" stroke="#fff" stroke-width="1.2" stroke-dasharray="3 4"/>`;
+ s+=`<text x="${HQf(Px-30)}" y="${WY-40}" font-size="11.5" font-weight="900" fill="#f2b705" stroke="#3a2a1a" stroke-width="3" paint-order="stroke">${v.a}°</text><text x="${HQf(Px+8)}" y="${WY+40}" font-size="11.5" font-weight="900" fill="#f2b705" stroke="#1a3a5a" stroke-width="3" paint-order="stroke">${br(r.aw*180/Math.PI,1)}°</text>`;
+ s+=HQTAG(afx+80,Math.min(afy,395)-6,'onde parece estar','#5a6470',10.5)+HQTAG(fx+80,Math.min(fy,400)+16,'onde está de verdade','#1f5ea8',10.5);
+ s+=HQDIM(760,WY,760,Math.min(fy,405),`real ${br(v.h*100,0)} cm`,'#fffaf0'.replace('#fffaf0','#1a3a5a'))+HQDIM(720,WY,720,Math.min(afy,405),`aparente ${br(r.ha*100,0)} cm`,'#5a6470');
+ /* zagaia mirando abaixo */
+ const zp=(Math.sin(t*1.5)+1)/2;s+=`<path d="M${ex+20} ${ey+30} L${HQf(ex+20+(fx-ex-20)*(.35+zp*.1))} ${HQf(ey+30+(fy-ey-30)*(.35+zp*.1))}" stroke="#6a4426" stroke-width="4"/>`;
+ s+=HQTAG(400,WY-24,'a luz quebra ao sair da água: o peixe parece mais raso','#3a2a1a',11);
+ s+=HQCARD(560,18,222,'profundidade aparente',r.big,HQCOL(r.st),'mire abaixo do que você vê');
+ return s});
+
+/* 2 · arco-íris */
+WRD('arco-iris',(v,r,t,k)=>{k=k||0;const HY=300;let s=HQDEFS()+`<rect width="800" height="${HY}" fill="#7a8aa0"/><rect width="800" height="${HY}" fill="url(#hqSky)" opacity=".55"/>`;
+ /* nuvens de chuva e cortina */
+ for(let i=0;i<5;i++)s+=`<ellipse cx="${380+i*90}" cy="${40+HQR(i)*20}" rx="90" ry="36" fill="#5a6474" opacity=".85"/>`;for(let i=0;i<70;i++){const x=300+HQR(i)*500,y=((HQR(i+3)*300+t*300)%300);s+=`<path d="M${HQf(x)} ${HQf(y)} l-3 14" stroke="#dfe8f2" stroke-width="1.2" opacity=".5"/>`}
+ /* sol baixo à esquerda (atrás do observador) */
+ const sy=HY-v.h*4.2;s+=`<circle cx="40" cy="${HQf(sy)}" r="110" fill="url(#hqSun)"/><circle cx="40" cy="${HQf(sy)}" r="22" fill="#fff7d6"/>`+HQTAG(70,sy-34,`sol a ${v.h}° de altura`,'#b8650a',10.5);
+ /* arco-íris centrado no ponto antissolar */
+ const pd=6.6,cx=520,cy=HY+v.h*pd,cols=['#8a3ac8','#3a4ad8','#3a9ad8','#3aa83a','#f2d03a','#f28a1a','#d8202a'],op=v.ch>.8?.75:.4;
+ s+=`<defs><clipPath id="hqSkyC"><rect width="800" height="${HY}"/></clipPath></defs><g clip-path="url(#hqSkyC)">`;for(let i=0;i<7;i++){const ang=r.aV+(r.aR-r.aV)*i/6,R=ang*pd;s+=`<circle cx="${cx}" cy="${HQf(cy)}" r="${HQf(R)}" fill="none" stroke="${cols[i]}" stroke-width="${HQf((r.aR-r.aV)*pd/6+1.5)}" opacity="${op}"/>`}s+=`<circle cx="${cx}" cy="${HQf(cy)}" r="${HQf(r.aV*pd-3)}" fill="#fff" opacity=".08"/></g>`;
+ /* chão */
+ s+=HQFAR(HY+10).replace(/hqS1/g,'hqS2')+HQTREES(HY+4,10,8)+HQFIELD(HY+6,8);
+ s+=HQP(200,380,.8,{sk:KSK[2],sh:'#c8102e',pt:'#3a4a6a',ex:4,lk:1,t});
+ s+=`<path d="M200 330 L${cx} ${HQf(cy-r.aR*pd)}" stroke="#d8202a" stroke-width="1.5" stroke-dasharray="5 5"/>`+HQTAG(cx,Math.max(cy-r.aR*pd-18,26),`topo a ${br(r.top,0)}° acima do horizonte`,'#3a2a1a',11);
+ /* gota com dispersão */
+ const gx=110,gy=110;s+=`<g transform="translate(${gx} ${gy})"><rect x="-90" y="-70" width="180" height="140" rx="14" fill="#fffaf0" opacity=".95"/><circle r="40" fill="#bfe3f7" stroke="#4fa3d9" stroke-width="2"/><path d="M-90 -20 L-34 -20" stroke="#fff" stroke-width="4"/><path d="M-90 -20 L-34 -20" stroke="#bbb" stroke-width="1"/><path d="M-34 -20 L28 28 L-14 38 L-80 60" stroke="#d8202a" stroke-width="2" fill="none"/><path d="M-34 -20 L32 24 L-8 39 L-66 68" stroke="#8a3ac8" stroke-width="2" fill="none"/><text y="-50" font-size="10.5" font-weight="900" text-anchor="middle" fill="#3a2a1a">cada gota separa as cores</text></g>`;
+ s+=HQCARD(24,300,222,'altura do topo do arco',r.big,HQCOL(r.st),'vermelho a 42°, violeta a 40°');
+ return s});
+
+/* 3 · lupa */
+WRD('lupa-na-folha',(v,r,t,k)=>{k=k||0;let s=HQDEFS()+`<rect width="800" height="420" fill="#f4ecd8"/><rect width="800" height="420" fill="url(#hqGlow)" opacity=".3"/>`;
+ const ax=230,AY=230,lx=460,sc=Math.min(9,300/Math.max(v.p,Math.abs(r.pp)||1,v.f*1.4)),oh=40,ih=oh*Math.min(Math.abs(r.A),5)*(r.real?-1:1);
+ s+=`<path d="M20 ${AY} H780" stroke="#5a6470" stroke-width="1.5"/>`;
+ /* focos */
+ [lx-v.f*sc,lx+v.f*sc].forEach((x,i)=>s+=`<circle cx="${HQf(x)}" cy="${AY}" r="5" fill="#c8102e"/><text x="${HQf(x)}" y="${AY+22}" font-size="11.5" font-weight="900" text-anchor="middle" fill="#c8102e">F</text>`);
+ /* lente */
+ s+=`<ellipse cx="${lx}" cy="${AY}" rx="14" ry="120" fill="#bfe3f7" opacity=".7" stroke="#4fa3d9" stroke-width="2.5"/><path d="M${lx} ${AY+120} V${AY+190}" stroke="#6a4426" stroke-width="10" stroke-linecap="round"/>`;
+ const ox=lx-v.p*sc;s+=HQARROWOBJ(ox,AY,oh,'#2d8a3a');s+=HQTAG(ox,AY+44,'objeto (letra da bula)','#2d8a3a',10.5);
+ const ix=lx-r.pp*sc*(r.real?1:1),ixx=r.real?lx+Math.abs(r.pp)*sc:lx-Math.abs(r.pp)*sc,inn=Math.abs(ixx)<2000;
+ if(inn&&Math.abs(r.pp)<500){const H=Math.max(-170,Math.min(170,ih));s+=HQARROWOBJ(ixx,AY,H,'#c8102e',!r.real)+HQTAG(Math.max(60,Math.min(ixx,740)),AY+(H>0?-H-18:-H+20),r.real?'imagem real, invertida':'imagem virtual, direita, maior','#c8102e',10.5);
+  /* raios principais */
+  const ty=AY-oh,F2=lx+v.f*sc,dx1=F2-lx,dy1=AY-ty,ext=(x)=>ty+(x-lx)*dy1/dx1;s+=`<path d="M${HQf(ox)} ${ty} H${lx} L780 ${HQf(ext(780))}" stroke="#f2b705" stroke-width="2.2" fill="none"/>`;
+  const sl=(AY-ty)/(lx-ox);s+=`<path d="M${HQf(ox)} ${ty} L780 ${HQf(ty+sl*(780-ox))}" stroke="#4fa3d9" stroke-width="2.2"/>`;
+  if(!r.real)s+=`<path d="M${lx} ${ty} L${HQf(ixx)} ${HQf(AY-H)} M${HQf(ox)} ${ty} L${HQf(ixx)} ${HQf(AY-H)}" stroke="#c8102e" stroke-width="1.4" stroke-dasharray="5 4"/>`}
+ else s+=HQTAG(lx+160,AY-140,'objeto no foco: a imagem vai para o infinito','#c8102e',11);
+ s+=HQDIM(ox,AY+80,lx,AY+80,`p = ${v.p} cm`)+HQDIM(lx,AY+110,lx+v.f*sc,AY+110,`f = ${v.f} cm`,'#c8102e');
+ /* sol queimando (dica) */
+ s+=`<g transform="translate(680 80)"><circle r="16" fill="#f2b705"/>${Array.from({length:8},(_,i)=>`<path d="M${HQf(Math.cos(i*.785)*20)} ${HQf(Math.sin(i*.785)*20)} l${HQf(Math.cos(i*.785)*7)} ${HQf(Math.sin(i*.785)*7)}" stroke="#f2b705" stroke-width="3"/>`).join('')}</g>`+HQTAG(680,118,`para queimar: folha a ${v.f} cm, no foco`,'#b8650a',10.5);
+ s+=HQCARD(24,18,222,'aumento da imagem',r.big,HQCOL(r.st),r.real?'imagem real (do outro lado)':'imagem virtual (mesmo lado)');
+ return s});
+
+/* 4 · óculos da vovó e do neto */
+WRD('oculos-da-vovo',(v,r,t,k)=>{k=k||0;let s=HQDEFS()+`<rect width="800" height="420" fill="#f4ecd8"/>`;const hip=v.tp==0,on=Math.floor((k||t)/3)%2===1;
+ const ex=560,ey=220,ER=110;s+=`<ellipse cx="${ex}" cy="${ey}" rx="${ER}" ry="${ER*.92}" fill="#fff" stroke="#c88a8a" stroke-width="4"/><path d="M${ex-ER+8} ${ey-50} Q${ex-ER-22} ${ey} ${ex-ER+8} ${ey+50}" fill="#bfe3f7" stroke="#4fa3d9" stroke-width="2"/><ellipse cx="${ex-ER+34}" cy="${ey}" rx="14" ry="38" fill="#d8eef8" stroke="#4fa3d9" stroke-width="2"/><path d="M${ex+ER-6} ${ey-60} Q${ex+ER+8} ${ey} ${ex+ER-6} ${ey+60}" stroke="#c8102e" stroke-width="5" fill="none"/>`+HQTAG(ex+ER+10,ey-80,'retina','#c8102e',10.5)+HQTAG(ex-ER+34,ey+70,'cristalino','#1f5ea8',10.5);
+ const rx=ex+ER-8,fx=on?rx:(hip?rx+50:rx-55),lx0=ex-ER+34;
+ /* raios */
+ for(const dy of[-32,-14,14,32]){const x0=on?200:60;s+=`<path d="M${hip?150:40} ${HQf(ey+(hip?dy*.4:dy))} L${on?320:lx0} ${HQf(ey+dy)}${on?` L${lx0} ${HQf(ey+dy*(hip?.75:1.25))}`:''} L${HQf(fx)} ${ey}${!on&&hip?'':''}" stroke="#f2b705" stroke-width="2" fill="none"/>`;if(!on&&!hip)s+=`<path d="M${HQf(fx)} ${ey} L${rx} ${HQf(ey-dy*.55)}" stroke="#f2b705" stroke-width="2" stroke-dasharray="4 4"/>`}
+ s+=`<circle cx="${HQf(Math.min(fx,ex+ER+60))}" cy="${ey}" r="6" fill="${on?'#2d8a3a':'#c8102e'}"/>`;
+ if(on)s+=`<g transform="translate(320 ${ey})">${hip?`<path d="M0 -70 Q22 0 0 70 Q-22 0 0 -70Z" fill="#bfe3f7" stroke="#2a6ab8" stroke-width="3"/>`:`<path d="M-14 -70 H14 Q2 0 14 70 H-14 Q-2 0 -14 -70Z" fill="#bfe3f7" stroke="#2a6ab8" stroke-width="3"/>`}</g>`+HQTAG(320,ey-90,hip?'lente convergente (+)':'lente divergente (−)','#2a6ab8',11);
+ s+=HQTAG(560,384,on?'com óculos: a imagem cai na retina — enxerga nítido':(hip?'sem óculos: a imagem se forma atrás da retina':'sem óculos: a imagem se forma antes da retina'),on?'#2d6a3a':'#c8102e',12);
+ s+=HQTAG(140,ey+(hip?52:-52),hip?'bula perto (25 cm)':'placa longe',"#3a2a1a",11);
+ s+=hip?`<rect x="110" y="${ey-26}" width="40" height="52" rx="3" fill="#fff" stroke="#888"/>${[0,1,2,3,4].map(i=>`<path d="M116 ${ey-18+i*9} h28" stroke="#888" stroke-width="2"/>`).join('')}`:`<rect x="20" y="${ey-30}" width="60" height="40" rx="4" fill="#2d6a3a"/><text x="50" y="${ey-5}" font-size="12" font-weight="900" text-anchor="middle" fill="#fff">FEIRA</text>`;
+ s+=HQP(130,400,.55,{sk:KSK[hip?1:2],hr:hip?'#ddd':'#2a1a10',sh:hip?'#7a3ab8':'#2d8a3a',pt:'#3a4a6a',ex:1,lk:1});
+ s+=HQCARD(24,18,222,'grau da lente',r.big,HQCOL(r.st),hip?`vovó lê bem só a partir de ${v.d} cm`:`neto vê bem só até ${v.d} cm`);
+ return s});
+
+/* 5 · ondas no açude */
+WRD('ondas-no-acude',(v,r,t,k)=>{k=k||0;const WY=200;let s=HQDEFS()+HQSKY(t,{sx:680,sy:60,H:WY})+HQFAR(WY)+HQTREES(WY,8,2);
+ const ppm=110,depth=WY+30+v.h*110,amp=10,lam=r.L*ppm,om=2*Math.PI*v.f,kk=2*Math.PI/lam,X0=120;const yw=x=>WY+30-(x<X0?amp*Math.sin(-om*t):amp*Math.sin(kk*(x-X0)-om*t)*Math.exp(-(x-X0)/1600));
+ let d=`M0 420 L0 ${HQf(yw(0))}`;for(let x=0;x<=800;x+=6)d+=` L${x} ${HQf(yw(x))}`;d+=' L800 420Z';s+=`<path d="${d}" fill="url(#hqWater)"/>`;
+ s+=`<path d="M0 ${HQf(depth)} Q400 ${HQf(depth+8)} 800 ${HQf(depth)} V420 H0Z" fill="#8a6a3a"/>`;for(let i=0;i<20;i++)s+=`<ellipse cx="${HQf(HQR(i)*800)}" cy="${HQf(depth+6+HQR(i+1)*20)}" rx="6" ry="3" fill="#6a4a2a"/>`;
+ s+=HQDIM(770,WY+30,770,depth,`fundura ${br(v.h,2)} m`,'#1a3a5a');
+ /* menino batendo a vara */
+ const tap=Math.sin(om*t);s+=`<path d="M0 ${WY-4} H90 Q110 ${WY} 112 ${WY+30}" fill="#8a6a3a" stroke="#6a9a3a" stroke-width="5"/>`+HQP(60,WY-4,.6,{sk:KSK[3],sh:'#f2b705',pt:'#3a4a6a',ex:4,lk:1,p:[8,6,-40,-20]})+`<path d="M80 ${WY-50} L${X0} ${HQf(WY+24-tap*6)}" stroke="#6a4426" stroke-width="4"/>`;
+ /* folha boiando (sobe e desce, não anda) */
+ const lfx=480;s+=`<g transform="translate(${lfx} ${HQf(yw(lfx)-4)})"><path d="M-16 0 Q0 -10 16 0 Q0 8 -16 0Z" fill="#4a9a3a"/><path d="M-16 0 H16" stroke="#2a6a2a"/></g>`+HQTAG(lfx,WY-30,'a folha só sobe e desce: a onda leva energia, não água','#2d6a3a',10.5);
+ /* λ entre duas cristas */
+ const ph=(om*t)%(2*Math.PI),c1=X0+(ph+Math.PI/2)/kk+lam;if(c1+lam<760)s+=HQDIM(c1,WY-8,c1+lam,WY-8,`λ = ${br(r.L,2)} m`,'#c8102e');
+ s+=HQTAG(300,395,`${br(v.f,1)} batidas/s · v = √(g·h) = ${br(r.s,2)} m/s · λ = v / f`,'#1a3a5a',11);
+ s+=HQCARD(560,18,222,'comprimento de onda',r.big,HQCOL(r.st),'água mais funda → onda mais rápida');
+ return s});
+
+/* 6 · trovão */
+WRD('trovao',(v,r,t,k)=>{k=k||0;const G=330;let s=HQDEFS()+HQSKY(t,{night:1,sx:-200})+`<rect width="800" height="${G}" fill="#2a3048" opacity=".6"/>`;
+ for(let i=0;i<7;i++)s+=`<ellipse cx="${60+i*120}" cy="${50+HQR(i)*30}" rx="110" ry="44" fill="#3a4058"/>`;
+ const L=v.dt+2.5,te=k%L,flash=te<.25;if(flash)s+=`<rect width="800" height="${G}" fill="#fff" opacity="${HQf(.5*(1-te/.25),2)}"/>`;
+ const bx=620;if(te<1.2)s+=`<g opacity="${HQf(1-te/1.2,2)}"><path d="M${bx} 70 L${bx-20} 150 L${bx+6} 150 L${bx-26} 240 L${bx-4} 240 L${bx-40} ${G}" stroke="#fffbe0" stroke-width="5" fill="none" stroke-linejoin="round"/><path d="M${bx} 70 L${bx-20} 150 L${bx+6} 150 L${bx-26} 240 L${bx-4} 240 L${bx-40} ${G}" stroke="#bfe0ff" stroke-width="12" fill="none" opacity=".35"/></g>`;
+ s+=HQFAR(G-10).replace(/url\(#hqS1\)/,'#2a3048').replace(/url\(#hqS2\)/,'#3a3a40')+`<rect y="${G-6}" width="800" height="${426-G}" fill="#3a3020"/>`;
+ /* casa e observador */
+ s+=HQHOUSE(40,G,1.4,'#b8a888')+`<rect x="70" y="${G-40}" width="18" height="16" fill="#ffd27a"/>`+HQP(150,G,.75,{sk:KSK[2],sh:'#2a6ab8',pt:'#3a4a6a',ex:flash?3:1,lk:1});
+ /* onda sonora viajando */
+ const ox=180,frac=Math.min(te/v.dt,1),sx=bx-40-frac*(bx-40-ox);if(te<v.dt){for(let i=0;i<3;i++){const R=(bx-40-sx)+i*-14;if(R>0)s+=`<path d="M${HQf(bx-40-R)} ${G-120} A${HQf(R)} ${HQf(R)} 0 0 0 ${HQf(bx-40-R)} ${G+0}" stroke="#ffd27a" stroke-width="${3-i}" fill="none" opacity="${HQf(.8-i*.25,2)}"/>`}}else s+=`<text x="210" y="${G-110}" font-size="30" font-weight="900" fill="#ffd27a" stroke="#3a2a1a" stroke-width="4" paint-order="stroke">BRUUUM!</text>`;
+ s+=HQDIM(ox,G+30,bx-40,G+30,`${br(r.d,0)} m`,'#ffd27a');
+ s+=`<g transform="translate(330 ${G+48})"><rect x="-80" y="-14" width="160" height="30" rx="15" fill="#fffaf0"/><text y="6" font-size="14" font-weight="900" text-anchor="middle" fill="#c8102e">contando: ${Math.min(Math.floor(te),v.dt)} s</text></g>`;
+ s+=HQTAG(200,30+80,'a luz chega na hora; o som anda ~340 m por segundo','#1a3a5a',11);
+ s+=HQCARD(560,130,222,'distância do raio',r.big,HQCOL(r.st),`d = v·t = ${r.s} m/s × ${v.dt} s`);
+ return s});
+
+SIMS.sort((a,b)=>ORD[a.d]-ORD[b.d]);
 /*B:nord*/
 // Ordem dos experimentos segundo a sequência dos conteúdos (BNCC / organização usual do Ensino Médio): série, tema e progressão dentro do tema
 (()=>{const BORD=["onibus-escolar", "canoa-no-rio", "moto-arrancando", "frenagem", "manga-caindo", "baladeira", "polias-forrageira", "carroca-jumento", "arrastar-saca", "rampa", "curva-estrada", "roldanas", "alavanca", "bate-estaca", "ladeira", "roda-dagua", "catavento", "bomba-solar", "ovo-no-capim", "carrinho-de-mao", "saca-em-outro-planeta", "parabolica-satelite", "irrigacao", "prensa-hidraulica", "canoa-no-acude", "escalas-termometricas", "arame-da-cerca", "cafe-no-fogao", "banho-de-cuia", "engenho-rapadura", "pote-de-barro", "telhado-quente", "panela-de-pressao", "motor-do-trator", "camara-escura", "espelho-do-quarto", "fogao-solar", "pesca-de-zagaia", "arco-iris", "lupa-na-folha", "oculos-da-vovo", "balanco", "ondas-no-acude", "trovao", "eco-na-serra", "barulho-do-trator", "viola", "pifano", "batimento", "doppler", "duas-pedras", "difracao", "radio-do-sitio", "espectro-sol", "oculos-polarizados", "cano-e-la", "choque-na-bomba", "extensao-do-curral", "lampadas-do-terreiro", "pilha-e-bateria", "chuveiro-eletrico", "conta-de-luz", "bussola-e-fio", "motor-eletrico", "dinamo-da-bicicleta", "transformador-do-poste", "gemeos-viajantes", "luz-arrancando-eletrons", "fogos-de-sao-joao", "usina-nuclear", "monte-o-atomo", "tabela-periodica", "ligacoes-quimicas", "forcas-intermoleculares", "repolho-roxo", "calagem", "chuva-acida", "hidrolise-de-sais", "botijao-e-co2", "ureia-no-milho", "ovo-que-boia", "agua-barrenta-moringa", "dessalinizador", "salinizacao", "soro-caseiro", "diluicao-de-solucoes", "agrotoxico-na-agua", "charque-na-salmoura", "lenha-ou-gas", "biodigestor", "cal-virgem-caiacao", "comprimido-efervescente", "leite-azedo", "refrigerante-e-gas", "ferrugem", "pilha-de-limao", "galvanizacao", "meia-vida", "moleculas-do-campo", "isomeria", "reacoes-organicas", "fermentacao-da-garapa", "sabao-e-detergente", "plastico-no-rocado", "refinaria-de-petroleo", "microscopio-da-escola", "celula-no-sal", "coalho-do-queijo", "respiracao-no-rocado", "fotossintese", "mitose-cicatrizacao", "meiose-variabilidade", "bicho-do-sertao", "calango-e-cabra", "abelhas-e-polinizacao", "folha-transpirando", "hormonios-vegetais", "caminho-do-alimento", "coracao-na-capina", "glicemia-do-cuscuz", "ciclo-menstrual", "vacina-do-rebanho", "dengue", "esquistossomose-no-acude", "resistencia-antibioticos", "genetica", "galinha-andaluza", "feijao-diibrido", "tipo-sanguineo", "heranca-ligada-ao-sexo", "codigo-genetico", "biotecnologia-dna", "camuflagem-selecao", "resistencia", "piramide-energia", "relacoes-ecologicas", "controle-biologico", "cabras-capacidade-suporte", "sucessao-ecologica", "leguminosa-nitrogenio", "compostagem", "magnificacao-trofica", "eutrofizacao-do-acude", "caatinga-e-erosao", "diagrama-de-venn", "regra-de-tres-colheita", "agua-do-rebanho", "escala-do-mapa", "ordem-de-grandeza", "feira-ou-atravessador", "juros-simples-compostos", "financiamento", "aluguel-trator", "doce-de-leite-lucro", "preco-do-queijo", "galinhas-exponencial", "tempo-para-dobrar", "covas-em-pa", "palma-em-pg", "angulos-e-poligonos", "esquadro-do-pedreiro", "sombra-do-cajueiro", "cerca-do-rocado", "area-do-terreno", "vistas-e-planificacoes", "solidos-geometricos", "volume-cisterna", "silo-de-milho", "tesoura-do-telhado", "roda-dagua-seno", "galinhas-e-porcos", "matriz-da-feira", "consorcio-combinatoria", "leitura-de-graficos", "chuvas", "producao-media-mediana", "media-ponderada", "dados-da-quermesse", "germinacao", "mapa-do-sitio", "fontes-historicas", "linha-do-tempo-do-brasil", "democracia-ateniense", "feudalismo-e-servidao", "reinos-africanos", "populacao-indigena", "trafico-atlantico", "imprensa-de-gutenberg", "grandes-navegacoes", "absolutismo-e-mercantilismo", "ciclo-do-acucar", "mineracao-e-inconfidencia", "revolucao-industrial", "revolucao-francesa", "independencias-america", "partilha-da-africa", "independencia-e-imperio", "guerra-do-paraguai", "quilombo-dos-palmares", "abolicao-e-o-ceara", "guerra-de-canudos", "movimentos-do-campo", "secas-e-retirantes", "cangaco-e-lampiao", "primeira-guerra-mundial", "revolucao-russa", "crise-de-1929-e-cafe", "segunda-guerra-e-totalitarismos", "guerra-fria-ogivas", "voto-no-brasil", "era-vargas-direitos", "brasil-1945-1964", "ditadura-militar", "coordenadas-geograficas", "fuso-horario", "projecao-de-mercator", "curvas-de-nivel", "regionalizacoes-do-brasil", "placas-tectonicas", "relevo-e-intemperismo", "climas-do-brasil", "chuva-orografica", "zcit-e-chuva", "el-nino-e-seca", "climograma-do-sertao", "biomas-brasileiros", "desmatamento-amazonia", "desertificacao", "aquecimento-global", "bacias-hidrograficas", "acude-que-seca", "transposicao-sao-francisco", "transicao-demografica", "piramide-etaria", "migracoes-e-refugiados", "urbanizacao-brasil", "segregacao-urbana", "ilha-de-calor", "estrutura-fundiaria", "agricultura-familiar", "industrializacao-brasileira", "matriz-energetica", "transportes-e-logistica", "idh-do-municipio", "globalizacao-e-blocos", "conflitos-e-recursos", "mito-e-logos", "aquiles-e-a-tartaruga", "socrates-e-sofistas", "alegoria-da-caverna", "justa-medida", "silogismo-e-venn", "falacias", "fe-e-razao", "bacon-metodo", "duvida-metodica", "empirismo-racionalismo", "inducao-e-falseabilidade", "imperativo-categorico", "justica-da-agua", "nietzsche", "sartre-existencialismo", "etica-ambiental", "maquiavel-o-principe", "contrato-social", "separacao-dos-poderes", "hannah-arendt", "foucault-panoptico", "estetica", "paulo-freire-educacao", "fato-social", "solidariedade-durkheim", "mais-valia", "acao-social-weber", "dominacao-weber", "interpretes-do-brasil", "socializacao", "etnocentrismo", "identidade-cultural", "industria-cultural", "modernidade-liquida", "estratificacao-social", "desigualdade-gini", "racismo-estrutural", "trabalho-domestico-genero", "meritocracia-largada", "uberizacao", "cooperativismo", "consumo-obsolescencia", "cidadania-marshall", "movimentos-sociais", "violencia-e-direitos", "bolsa-familia", "funcoes-da-linguagem", "variacao-linguistica", "denotacao-conotacao", "figuras-de-linguagem", "generos-textuais", "tipos-de-discurso", "inferencia-e-pressupostos", "intertextualidade", "ironia-e-humor", "textos-multimodais", "generos-digitais", "checagem-de-noticias", "metrica-do-cordel", "rimas-do-cordel", "classes-de-palavras", "concordancia-verbal", "acentuacao-grafica", "uso-da-crase", "virgula-muda-sentido", "escolas-literarias", "literatura-do-sertao", "poesia-modernista", "literatura-contemporanea", "tipos-de-argumento", "conectivos-e-coesao", "legibilidade-do-texto", "proposta-de-intervencao", "nota-da-redacao", "skimming-scanning", "false-friends", "prefixes-suffixes", "english-genres", "cartoons-and-campaigns", "pesticide-label", "water-infographic", "simple-tenses", "reference-pronouns", "modal-verbs", "phrasal-verbs", "anglicisms", "global-issues", "heterosemanticos", "heterogenericos", "heterotonicos", "paises-hispanos", "america-latina-temas", "articulos-contracciones", "numeros-en-espanol", "que-hora-es", "conjugacion-presente", "muy-mucho", "marcadores-del-discurso", "generos-en-espanol", "circulo-cromatico", "cor-luz-rgb", "perspectiva-ponto-de-fuga", "simetria-e-padroes", "proporcao-aurea", "xilogravura-espelhada", "fotografia-exposicao", "pop-art", "ritmo-e-andamento", "notas-e-frequencias", "trio-pe-de-serra", "tropicalia-e-mpb", "linha-do-tempo-da-arte", "arte-afro-indigena", "vanguardas-europeias", "patrimonio-cultural", "manifestacoes-populares", "teatro-do-oprimido", "cinema-linguagem", "arte-urbana", "jogos-populares", "jogos-indigenas", "dancas-populares", "capoeira", "lutas-e-capoeira", "atividade-fisica-oms", "capacidades-fisicas", "frequencia-cardiaca", "sistemas-energeticos", "principios-do-treinamento", "hidratacao-no-calor", "ergonomia-da-carga", "postura-no-celular", "corpo-e-midia", "esportes-coletivos", "esportes-paralimpicos", "praticas-de-aventura", "esporte-espetaculo-doping"];const P={};BORD.forEach((id,i)=>P[id]=i);SIMS.sort((a,b)=>(ORD[a.d]-ORD[b.d])||((P[a.id]??1e4)-(P[b.id]??1e4)))})();
@@ -10277,6 +10389,7 @@ Object.assign(EXT,{
 'principios-do-treinamento':['Sobrecarga: aumentar o estímulo aos poucos.','Reversibilidade: sem treino, os ganhos se perdem.','O descanso faz parte do treino.'],
 'lutas-e-capoeira':['A roda de capoeira é patrimônio imaterial da humanidade desde 2014.','A capoeira foi criminalizada no Código Penal de 1890.','O huka-huka é praticado pelos povos do Xingu no Kuarup.'],
 'praticas-de-aventura':['O skate tornou-se esporte olímpico em Tóquio 2020.','Aventura exige risco controlado: equipamento, instrutor e progressão.','Princípio do mínimo impacto: não deixar rastros na natureza.']});
+
 
 
 
