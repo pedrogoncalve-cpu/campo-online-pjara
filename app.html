@@ -7799,10 +7799,10 @@ const gauge=(x,y,P,lab)=>{const a=-210+cl(P/150,0,1)*240,rr=17;let g=`<g transfo
 s+=gauge(x0+14,GL-150,P0,'início da linha')+gauge(x1-34,GL-150,Pl,'fim da linha');
 /* linha de energia (piezométrica): do nível da água até a pressão no fim */
 const yS=GL-r.H*px,yE=GL-r.Pl*px;
-s+=`<path d="M${tx+tw/2+4} ${f2(yS)} L${x1} ${f2(yE)}" stroke="#2a7fd0" stroke-width="2.5" stroke-dasharray="8 6" fill="none" opacity=".9"/><circle cx="${x1}" cy="${f2(yE)}" r="4" fill="#2a7fd0"/>`;
-const fr=.3,mx=tx+tw/2+4+(x1-tx-tw/2-4)*fr+60,my=yS+(yE-yS)*fr+18;s+=`<g transform="translate(${f2(mx)} ${f2(my)}) rotate(${f2(Math.atan2(yE-yS,x1-tx-tw/2)*180/Math.PI)})"><text y="0" font-size="11.5" font-weight="900" text-anchor="middle" fill="#1f5ea8" stroke="#fff" stroke-width="3" paint-order="stroke">altura de pressão (o atrito vai “gastando”)</text></g>`;
+if(r.H>0)s+=`<path d="M${tx+tw/2+4} ${f2(yS)} L${x1} ${f2(yE)}" stroke="#2a7fd0" stroke-width="2.5" stroke-dasharray="8 6" fill="none" opacity=".9"/><circle cx="${x1}" cy="${f2(yE)}" r="4" fill="#2a7fd0"/>`;
+if(r.H>0){const fr=.3,mx=tx+tw/2+4+(x1-tx-tw/2-4)*fr+60,my=yS+(yE-yS)*fr+18;s+=`<g transform="translate(${f2(mx)} ${f2(my)}) rotate(${f2(Math.atan2(yE-yS,x1-tx-tw/2)*180/Math.PI)})"><text y="0" font-size="11.5" font-weight="900" text-anchor="middle" fill="#1f5ea8" stroke="#fff" stroke-width="3" paint-order="stroke">altura de pressão (o atrito vai “gastando”)</text></g>`}
 /* cota h: do gotejador até a superfície da água */
-const cx=tx-tw/2-20;s+=`<g stroke="#3a2a1a" stroke-width="1.6"><path d="M${cx} ${GL} V${f2(wy)}"/><path d="M${cx-6} ${GL} H${cx+6} M${cx-6} ${f2(wy)} H${tx-tw/2-2}" /></g><path d="M${cx} ${f2(wy)} l-4 9 h8z M${cx} ${GL} l-4 -9 h8z" fill="#3a2a1a"/><g transform="translate(${cx-9} ${f2((GL+wy)/2)}) rotate(-90)"><rect x="-38" y="-12" width="76" height="20" rx="10" fill="#fffaf0" stroke="#3a2a1a" stroke-width="1.2"/><text y="3" font-size="12" font-weight="900" text-anchor="middle" fill="#3a2a1a">h = ${br(r.H,1)} m</text></g>`;
+const cx=tx-tw/2-20;s+=`<g stroke="#3a2a1a" stroke-width="1.6"><path d="M${cx} ${GL} V${f2(wy)}"/><path d="M${cx-6} ${GL} H${cx+6} M${cx-6} ${f2(wy)} H${tx-tw/2-2}" /></g><path d="M${cx} ${f2(wy)} l-4 9 h8z M${cx} ${GL} l-4 -9 h8z" fill="#3a2a1a"/><g transform="translate(${cx-9} ${f2((GL+wy)/2)}) rotate(-90)"><rect x="-38" y="-12" width="76" height="20" rx="10" fill="#fffaf0" stroke="#3a2a1a" stroke-width="1.2"/><text y="3" font-size="12" font-weight="900" text-anchor="middle" fill="#3a2a1a">${r.H>0?'h = '+br(r.H,1)+' m':'caixa vazia'}</text></g>`;
 /* corte do solo com bulbo molhado */
 s+=`<path d="M${x0} ${GL+24} H${x1+10}" stroke="#4a2e14" stroke-width="1.2" stroke-dasharray="4 4" opacity=".6"/><text x="${x0+4}" y="${GL+92}" font-size="11" font-weight="900" fill="#fffaf0" stroke="#4a2e14" stroke-width="3" paint-order="stroke">corte do solo: bulbo molhado embaixo de cada gotejador</text>`;
 for(let i=0;i<n;i++){const x=x0+30+(x1-x0-40)*(n>1?i/(n-1):0),qi=Math.max(qf(i),0);if(qi<.05)continue;const k=cl(qi/2,0,1.2),bw=10+k*16,bh=14+k*30,pul=1+Math.sin(t*1.5+i)*.03;s+=`<path d="M${f2(x-bw*pul)} ${GL+14} C${f2(x-bw*1.2*pul)} ${f2(GL+14+bh*.8)} ${f2(x-bw*.4)} ${f2(GL+14+bh)} ${f2(x)} ${f2(GL+14+bh)} C${f2(x+bw*.4)} ${f2(GL+14+bh)} ${f2(x+bw*1.2*pul)} ${f2(GL+14+bh*.8)} ${f2(x+bw*pul)} ${GL+14}Z" fill="#4a2c12" opacity=".55"/><path d="M${f2(x-bw*.55)} ${GL+16} C${f2(x-bw*.7)} ${f2(GL+14+bh*.6)} ${f2(x)} ${f2(GL+14+bh*.75)} ${f2(x+bw*.55)} ${GL+16}" fill="#3a2008" opacity=".45"/>`;
@@ -7828,6 +7828,153 @@ if(typeof KP==='function')s+=KP(x1-96,GL+4,{s:.5,sk:KSK[3],hr:'#1a0f08',sh:'#c81
 const u=q0?ql/q0:0,col=ql<1?'#c8102e':u<.9?'#b8650a':'#2d6a3a';
 s+=`<g transform="translate(560 22)"><rect x="3" y="5" width="220" height="104" rx="16" fill="#000" opacity=".16"/><rect width="220" height="104" rx="16" fill="#fffaf0"/><text x="110" y="24" font-size="12.5" font-weight="800" text-anchor="middle" fill="#5a4630">vazão no último gotejador</text><text x="110" y="56" font-size="28" font-weight="900" text-anchor="middle" fill="${col}">${br(ql,2)} L/h</text><rect x="22" y="70" width="176" height="10" rx="5" fill="#e6dccb"/><rect x="22" y="70" width="${f2(176*cl(u,0,1))}" height="10" rx="5" fill="${col}"/><text x="110" y="96" font-size="11" font-weight="800" text-anchor="middle" fill="#3a2a1a">uniformidade ${Math.round(u*100)}% · ${v.N} gotejadores · ${v.L} m</text></g>`;
 return s});
+
+SIMS.sort((a,b)=>ORD[a.d]-ORD[b.d]);
+/*B:nhf1*/
+/* ===== FÍSICA HQ — lote 1: cinemática ===== */
+const HQCOW=(x,y,k=1,f=0,t=0)=>{const tl=Math.sin(t*3)*8;return `<g transform="translate(${HQf(x)} ${HQf(y)}) scale(${f?-k:k} ${k})">${HQSH(0,0,58,.3)}
+<path d="M-40 -58 Q-58 -50 ${HQf(-60+tl*.3)} -22" stroke="#3a2a1a" stroke-width="3" fill="none"/><ellipse cx="${HQf(-60+tl*.3)}" cy="-20" rx="4" ry="6" fill="#2a1a10"/>
+<path d="M-34 -30 V0 M-22 -30 V-2 M22 -30 V0 M32 -30 V-2" stroke="#e9e2d2" stroke-width="9" stroke-linecap="round"/><path d="M-34 -4 V0 M-22 -6 V-2 M22 -4 V0 M32 -6 V-2" stroke="#3a2a1a" stroke-width="9"/>
+<path d="M-44 -50 Q-46 -74 -20 -76 L30 -76 Q46 -74 46 -52 Q46 -28 28 -26 L-30 -26 Q-46 -28 -44 -50Z" fill="#f4efe4" stroke="#6a5a4a" stroke-width="1.5"/>
+<path d="M-30 -74 Q-18 -60 -30 -46 Q-40 -56 -38 -70Z M4 -76 Q20 -66 10 -48 Q-6 -54 -4 -72Z M30 -60 Q40 -50 36 -36 Q24 -42 26 -56Z" fill="#2a2420"/>
+<ellipse cx="0" cy="-26" rx="12" ry="5" fill="#f0b8b0"/>
+<path d="M40 -64 Q62 -70 70 -56 Q76 -40 64 -34 Q50 -32 44 -44Z" fill="#f4efe4" stroke="#6a5a4a" stroke-width="1.5"/><path d="M52 -68 Q48 -80 40 -82 M62 -68 Q68 -80 76 -80" stroke="#d8cfb8" stroke-width="4" stroke-linecap="round" fill="none"/>
+<ellipse cx="68" cy="-38" rx="9" ry="7" fill="#e8a0a0"/><circle cx="66" cy="-39" r="1.4" fill="#6a3a3a"/><circle cx="71" cy="-39" r="1.4" fill="#6a3a3a"/><circle cx="58" cy="-54" r="3" fill="#1a1a1a"/><circle cx="59" cy="-55" r="1" fill="#fff"/>
+<path d="M46 -62 l-10 -4 l4 8Z" fill="#e9e2d2"/></g>`};
+const HQBUS=(x,y,k,ang,t)=>{let g=`<g transform="translate(${HQf(x)} ${HQf(y)}) scale(${k})">`+HQSH(0,2,80,.35);
+ g+=`<path d="M-78 -16 V-70 Q-78 -78 -70 -78 H58 Q70 -78 76 -64 L84 -40 V-16Z" fill="#f2b705" stroke="#7a5a00" stroke-width="2"/><path d="M-78 -36 H84" stroke="#1a1a1a" stroke-width="6"/><text x="0" y="-30" font-size="8" font-weight="900" text-anchor="middle" fill="#f2b705">ESCOLAR</text>
+ <path d="M-78 -22 H84" stroke="#c48a00" stroke-width="3"/><path d="M62 -72 L78 -46 H62Z" fill="#9ccbe8" stroke="#1a1a1a" stroke-width="2"/>`;
+ for(let i=0;i<5;i++){const wx=-70+i*25;g+=`<rect x="${wx}" y="-70" width="20" height="20" rx="3" fill="#9ccbe8" stroke="#1a1a1a" stroke-width="2"/><circle cx="${wx+10}" cy="${HQf(-57+Math.sin(t*6+i)*1)}" r="5" fill="${KSK[(i*2)%5]}"/><path d="M${wx+5} -60 q5 -6 10 0" fill="${i%2?'#1a0f08':'#3a2010'}"/><path d="M${wx+2} -68 l6 0" stroke="#fff" stroke-width="2" opacity=".6"/>`}
+ g+=`<rect x="80" y="-30" width="6" height="8" fill="#ffe9a8" stroke="#7a5a00"/><rect x="-80" y="-32" width="4" height="8" fill="#c8102e"/>`+HQWHEEL(-50,-14,14,ang,{n:5})+HQWHEEL(52,-14,14,ang,{n:5});return g+`</g>`};
+const HQSCHOOL=(x,y,k=1)=>`<g transform="translate(${x} ${y}) scale(${k})">${HQSH(0,0,70,.25)}<rect x="-62" y="-58" width="124" height="58" fill="#f3ead8" stroke="#8a6a4a" stroke-width="1.5"/><rect x="-62" y="-14" width="124" height="14" fill="#2d6a3a"/><path d="M-70 -56 L0 -84 L70 -56Z" fill="#c8102e" stroke="#7a0a1a" stroke-width="2"/><rect x="-34" y="-76" width="68" height="16" rx="3" fill="#fffaf0" stroke="#7a0a1a"/><text y="-64" font-size="10" font-weight="900" text-anchor="middle" fill="#7a0a1a">ESCOLA</text><rect x="-10" y="-34" width="20" height="34" fill="#6a4426"/>${[-46,-28,18,36].map(a=>`<rect x="${a}" y="-46" width="12" height="14" fill="#9ccbe8" stroke="#5a4a3a"/>`).join('')}<path d="M64 0 V-100" stroke="#999" stroke-width="2.5"/><path d="M64 -100 h24 v16 h-24z" fill="#1a8a3a"/><path d="M76 -98 l9 6 -9 6 -9 -6z" fill="#f2c94c"/><circle cx="76" cy="-92" r="3.2" fill="#2a4a9a"/></g>`;
+const HQCLOCK=(x,y,R,mins)=>{const h=(mins/60)%12,m=mins%60,ah=(h/12*360-90)*Math.PI/180,am=(m/60*360-90)*Math.PI/180;let g=`<g transform="translate(${x} ${y})"><circle r="${R+4}" fill="#3a2a1a"/><circle r="${R}" fill="#fffaf0"/>`;for(let i=0;i<12;i++){const a=i*Math.PI/6;g+=`<path d="M${HQf(Math.cos(a)*(R-3))} ${HQf(Math.sin(a)*(R-3))} L${HQf(Math.cos(a)*(R-(i%3?7:11)))} ${HQf(Math.sin(a)*(R-(i%3?7:11)))}" stroke="#3a2a1a" stroke-width="${i%3?1.5:2.5}"/>`}return g+`<path d="M0 0 L${HQf(Math.cos(ah)*R*.5)} ${HQf(Math.sin(ah)*R*.5)}" stroke="#3a2a1a" stroke-width="4" stroke-linecap="round"/><path d="M0 0 L${HQf(Math.cos(am)*R*.78)} ${HQf(Math.sin(am)*R*.78)}" stroke="#c8102e" stroke-width="2.5" stroke-linecap="round"/><circle r="3" fill="#3a2a1a"/></g>`};
+const HQHM=m=>{m=Math.round(m);return Math.floor(m/60)+'h'+String(m%60).padStart(2,'0')};
+
+/* 1 · ônibus escolar (MU) */
+WRD('onibus-escolar',(v,r,t,k)=>{k=k||0;const G=262;let s=HQBG(t,{G,cx:600,nt:12});
+ s+=HQROAD(292,348,{dirt:1});
+ const xa=120,xb=680,L=xb-xa,T=6,p=Math.min(((k)%(T+2))/T,1),bx=xa+p*L,ang=p*L/14;
+ s+=HQHOUSE(18,300,1.25)+HQSCHOOL(720,300,1.05);
+ /* marcos de km */
+ const step=v.d<=10?1:v.d<=25?5:5;for(let q=0;q<=v.d;q+=step){const x=xa+q/v.d*L;s+=`<g transform="translate(${HQf(x)} 360)"><rect x="-7" y="-2" width="14" height="22" rx="3" fill="#fffaf0" stroke="#5a4630"/><rect x="-7" y="-2" width="14" height="7" rx="2" fill="#c8102e"/><text y="15" font-size="8" font-weight="900" text-anchor="middle" fill="#3a2a1a">${q}</text></g>`}
+ s+=HQDIM(xa,398,xb,398,`Δs = ${v.d} km`);
+ /* poeira */
+ if(p<1)for(let i=0;i<6;i++){const a=((t*2+i/6)%1);s+=`<circle cx="${HQf(bx-80-a*50)}" cy="${HQf(322-a*16)}" r="${HQf(6+a*14)}" fill="#e3c99a" opacity="${HQf(.5*(1-a),2)}"/>`}
+ s+=HQBUS(bx,330,.85,ang,t);
+ /* relógio da viagem */
+ const now=380+p*r.mi;s+=`<g><rect x="18" y="18" width="200" height="98" rx="16" fill="#fffaf0" opacity=".96"/>`+HQCLOCK(68,67,36,now)+`<text x="160" y="48" font-size="11" font-weight="800" text-anchor="middle" fill="#5a4630">relógio agora</text><text x="160" y="76" font-size="24" font-weight="900" text-anchor="middle" fill="#2a4a7a">${HQHM(now)}</text><text x="160" y="98" font-size="10.5" font-weight="800" text-anchor="middle" fill="#5a4630">saiu às 6h20</text></g>`;
+ s+=HQDIAL(300,72,46,v.v/100,v.v+' km/h','velocidade constante',{red:.8,ticks:[0,20,40,60,80,100]});
+ s+=HQCARD(560,18,222,'tempo de viagem',br(r.mi,0)+' min',HQCOL(r.st),`chega às ${HQHM(380+r.mi)} · aula às 7h00`);
+ return s});
+
+/* 2 · canoa e correnteza (vista de cima) */
+WRD('canoa-no-rio',(v,r,t,k)=>{k=k||0;const y1=96,y2=324,W=y2-y1,ppm=W/v.L;let s=HQDEFS();
+ const bank=(ya,yb,sd)=>{let g=`<rect y="${ya}" width="800" height="${yb-ya}" fill="#7aa448"/>`;for(let i=0;i<70;i++)g+=`<circle cx="${HQf(HQR(i+sd)*800)}" cy="${HQf(ya+HQR(i+sd+40)*(yb-ya))}" r="${HQf(3+HQR(i+sd+80)*6)}" fill="${i%3?'#6a9a3c':'#8ab858'}"/>`;for(let i=0;i<9;i++){const x=HQR(i+sd+120)*800,y=ya+HQR(i+sd+130)*(yb-ya);g+=`<circle cx="${HQf(x+4)}" cy="${HQf(y+5)}" r="20" fill="#000" opacity=".15"/><circle cx="${HQf(x)}" cy="${HQf(y)}" r="20" fill="#4f7a2e"/><circle cx="${HQf(x-6)}" cy="${HQf(y-6)}" r="11" fill="#6a9a3c"/>`}return g};
+ s+=bank(0,y1,0)+bank(y2,420,300);
+ s+=`<rect y="${y1-8}" width="800" height="14" fill="#d9c08a"/><rect y="${y2-6}" width="800" height="14" fill="#d9c08a"/>`+HQWATER(0,y1+4,800,W-8,t,{flow:30*v.vc+4,n:40});
+ /* corrente: setas de fluxo */
+ for(let i=0;i<5;i++){const x=((i*170+t*v.vc*22)%900)-60;s+=`<path d="M${HQf(x)} ${y1+20+i%2*150} l40 0" stroke="#e8f6ff" stroke-width="3" opacity=".45" stroke-linecap="round"/><path d="M${HQf(x+40)} ${y1+20+i%2*150} l-8 -5 v10z" fill="#e8f6ff" opacity=".45"/>`}
+ const x0=150,mode=v.mo;let ex=x0+(r.dr||0)*ppm,sc=1;const ok=r.ok||mode===0;
+ let hx=0,hy=-1;/* direção apontada */if(mode===1&&r.ok){const a=r.ang*Math.PI/180;hx=-Math.sin(a);hy=-Math.cos(a)}
+ if(!ok){hx=-.6;hy=-.8}
+ const T=5,p=ok?Math.min((k%(T+1.6))/T,1):((k%6)/6);
+ let cx,cy;if(ok){if(ex>760){sc=(760-x0)/(ex-x0)}cx=x0+(ex-x0)*sc*p;cy=y2-p*W}else{cx=x0+p*600;cy=y2-p*W*.25}
+ const exD=x0+(ex-x0)*sc;
+ /* margem de partida e destino */
+ s+=`<path d="M${x0} ${y2+10} V${y1-10}" stroke="#fff" stroke-width="2" stroke-dasharray="6 6" opacity=".8"/>`+HQTAG(x0,y1-24,'ponto bem em frente','#2d6a3a',11);
+ if(ok&&mode===0&&r.dr>0)s+=HQDIM(x0,y1-48,exD,y1-48,`deriva ${br(r.dr,0)} m${sc<1?' (escala reduzida)':''}`,'#7a2a10');
+ s+=`<path d="M${x0} ${y2} L${HQf(cx)} ${HQf(cy)}" stroke="#fffaf0" stroke-width="2.5" stroke-dasharray="7 6"/>`;
+ s+=HQDIM(40,y2,40,y1,`L = ${v.L} m`,'#1a3a5a');
+ /* canoa vista de cima */
+ const rot=Math.atan2(hy,hx)*180/Math.PI+90;s+=`<g transform="translate(${HQf(cx)} ${HQf(cy)}) rotate(${HQf(rot)})"><ellipse cx="3" cy="4" rx="13" ry="44" fill="#000" opacity=".2"/><path d="M0 -46 Q15 -20 13 18 Q10 40 0 46 Q-10 40 -13 18 Q-15 -20 0 -46Z" fill="#8a5a2e" stroke="#4a2e14" stroke-width="2"/><path d="M0 -38 Q9 -16 8 16 Q6 32 0 38 Q-6 32 -8 16 Q-9 -16 0 -38Z" fill="#5a3a1c"/><path d="M-8 -6 H8 M-8 20 H8" stroke="#8a5a2e" stroke-width="3"/><circle cx="0" cy="6" r="8" fill="#e8c86a" stroke="#8a6a20"/><circle cx="0" cy="6" r="4" fill="#c9a24a"/><path d="M${HQf(-24*Math.cos(t*3))} ${HQf(-6+12*Math.sin(t*3))} L${HQf(24*Math.cos(t*3))} ${HQf(18-12*Math.sin(t*3))}" stroke="#6a4426" stroke-width="3"/></g>`;
+ /* vetores */
+ const VS=20,bxv=cx+hx*v.vb*VS,byv=cy+hy*v.vb*VS;s+=HQVEC(cx,cy,bxv,byv,'#f2b705','v canoa');if(v.vc>0)s+=HQVEC(cx,cy,cx+v.vc*VS,cy,'#1f6fd0','v rio');const rx=cx+(hx*v.vb+v.vc)*VS,ry=cy+hy*v.vb*VS;if(Math.hypot(rx-cx,ry-cy)>4)s+=`<path d="M${HQf(bxv)} ${HQf(byv)} L${HQf(rx)} ${HQf(ry)} L${HQf(cx+v.vc*VS)} ${HQf(cy)}" stroke="#fff" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>`+HQVEC(cx,cy,rx,ry,'#c8102e','resultante');
+ s+=HQCARD(560,340,222,'tempo de travessia',r.big,HQCOL(r.st),ok?`v resultante ${br(r.vr||0,1)} m/s`:'correnteza vence a canoa');
+ return s});
+
+/* 3 · moto arrancando (MUV) */
+WRD('moto-arrancando',(v,r,t,k)=>{k=k||0;const G=262;let s=HQBG(t,{G,cx:740,house:[20,262,.8]});
+ const T=v.tt,te=Math.min(k%(T+2),T),d=r.d,sc=600/Math.max(d,1),x0=90,xm=x0+v.a*te*te/2*sc,vel=v.a*te;
+ s+=HQROAD(292,352,{off:0});
+ /* estroboscópio: posição a cada segundo */
+ for(let q=0;q<=T;q++){const x=x0+v.a*q*q/2*sc;s+=`<path d="M${HQf(x)} 352 v18" stroke="#fffaf0" stroke-width="2"/><text x="${HQf(x)}" y="384" font-size="${q>0&&v.a*(q*q-(q-1)*(q-1))/2*sc<22?0:10.5}" font-weight="900" text-anchor="middle" fill="#fffaf0" stroke="#3a2a1a" stroke-width="3" paint-order="stroke">${q} s</text>`;if(q<=te&&q>0)s+=`<g opacity=".22">${HQMOTO(x,330,.55,0)}</g>`}
+ s+=`<text x="${x0}" y="404" font-size="11" font-weight="800" fill="#fffaf0" stroke="#3a2a1a" stroke-width="3" paint-order="stroke">a cada segundo a moto anda mais que no segundo anterior: os espaços crescem (1, 3, 5, 7…)</text>`;
+ if(te>0&&te<T)for(let i=0;i<4;i++){const a=(t*3+i/4)%1;s+=`<circle cx="${HQf(xm-44-a*40)}" cy="${HQf(318-a*8)}" r="${HQf(3+a*8)}" fill="#bbb" opacity="${HQf(.4*(1-a),2)}"/>`}
+ s+=HQMOTO(xm,330,.62,-xm/12,{});
+ s+=HQDIAL(110,80,50,vel*3.6/150,br(vel*3.6,0)+' km/h','velocímetro',{dark:1,red:.6,ticks:[0,30,60,90,120,150]});
+ s+=`<g transform="translate(200 40)"><rect width="150" height="72" rx="14" fill="#fffaf0" opacity=".95"/><text x="75" y="22" font-size="11" font-weight="800" text-anchor="middle" fill="#5a4630">tempo</text><text x="75" y="52" font-size="26" font-weight="900" text-anchor="middle" fill="#2a4a7a">${br(te,1)} s</text></g>`;
+ s+=HQCARD(560,18,222,'velocidade final',r.big,HQCOL(r.st),`em ${T} s · andou ${br(d,0)} m`);
+ return s});
+
+/* 4 · frenagem */
+WRD('frenagem',(v,r,t,k)=>{k=k||0;const G=262,mud=v.mu<.3,dirt=v.mu<.6;let s=HQBG(t,{G,cx:760});
+ s+=HQROAD(292,352,{dirt});if(mud)for(let i=0;i<9;i++)s+=`<ellipse cx="${HQf(60+i*88+HQR(i)*30)}" cy="${HQf(306+HQR(i+5)*36)}" rx="${HQf(20+HQR(i+2)*20)}" ry="6" fill="#6a4a2a" opacity=".75"/><ellipse cx="${HQf(56+i*88+HQR(i)*30)}" cy="${HQf(304+HQR(i+5)*36)}" rx="10" ry="2" fill="#a88a6a" opacity=".6"/>`;
+ const sc=Math.min(9,640/Math.max(r.tot,v.D)*.95),x0=70,cowx=x0+v.D*sc,stopx=x0+r.tot*sc,hit=r.tot>v.D;
+ /* faixas de reação e frenagem */
+ s+=`<rect x="${x0}" y="356" width="${HQf(r.dr*sc)}" height="14" rx="4" fill="#e8a33a"/><rect x="${HQf(x0+r.dr*sc)}" y="356" width="${HQf(r.df*sc)}" height="14" rx="4" fill="#c8102e"/>`;
+ s+=`<text x="${HQf(x0+r.dr*sc/2)}" y="388" font-size="11" font-weight="900" text-anchor="middle" fill="#fffaf0" stroke="#3a2a1a" stroke-width="3" paint-order="stroke">reação ${br(r.dr,0)} m</text><text x="${HQf(x0+r.dr*sc+r.df*sc/2)}" y="388" font-size="11" font-weight="900" text-anchor="middle" fill="#fffaf0" stroke="#3a2a1a" stroke-width="3" paint-order="stroke">freada ${br(r.df,0)} m</text>`;
+ s+=`<path d="M${HQf(cowx)} 290 V400" stroke="#fffaf0" stroke-width="2" stroke-dasharray="5 5"/>`+HQDIM(x0,408,cowx,408,`até a vaca: ${v.D} m`);
+ /* animação */
+ const a=v.mu*9.8,L=v.tr+r.tb+2,te=k%L;let dx,ve;if(te<v.tr){dx=r.s*te;ve=r.s}else{const u=Math.min(te-v.tr,r.tb);dx=r.dr+r.s*u-a*u*u/2;ve=Math.max(r.s-a*u,0)}
+ const lim=hit?v.D-7/sc:1e9;if(dx>lim){dx=lim;ve=0}const mx=x0+dx*sc;
+ if(te>v.tr)s+=`<path d="M${HQf(x0+r.dr*sc)} 334 H${HQf(mx-30)}" stroke="#1a1a1a" stroke-width="4" opacity="${mud?.25:.55}"/>`;
+ s+=HQCOW(cowx+40,330,.7,1,t);
+ s+=HQMOTO(mx-30,334,.6,-dx*sc/12,{});
+ if(te<v.tr&&te>0)s+=`<g transform="translate(${HQf(mx-24)} 248)"><path d="M-14 -14 h28 v22 h-10 l-4 6 l-4 -6 h-10z" fill="#fffaf0" stroke="#3a2a1a"/><text y="4" font-size="16" font-weight="900" text-anchor="middle" fill="#c8102e">!</text></g>`;
+ if(hit&&dx>=lim)s+=`<path d="M${HQf(cowx)} 270 l8 -18 l4 14 l14 -10 l-6 16 l16 2 l-16 8 l8 12 l-16 -6 l-4 14 l-6 -14 l-14 6 l8 -12 l-14 -6 l16 -4z" fill="#f2c94c" stroke="#c8102e" stroke-width="2"/>`;
+ s+=HQDIAL(100,80,48,ve*3.6/100,br(ve*3.6,0)+' km/h','velocidade',{dark:1,ticks:[0,20,40,60,80,100]});
+ s+=HQTAG(250,60,['','chão: lama','chão: terra','chão: asfalto seco'][mud?1:dirt?2:3]+` (μ = ${br(v.mu,2)})`,'#3a2a1a',12);
+ s+=HQCARD(560,18,222,'distância para parar',r.big,HQCOL(r.st),hit?`passa ${br(r.tot-v.D,1)} m da vaca`:`para a ${br(v.D-r.tot,1)} m da vaca`);
+ return s});
+
+/* 5 · baladeira (lançamento oblíquo) */
+WRD('baladeira',(v,r,t,k)=>{k=k||0;const G=330;let s=HQDEFS()+HQSKY(t,{sx:700,sy:70})+HQFAR(G-40)+HQTREES(G-40,10,3)+HQFIELD(G-40,3);
+ const x0=110,y0=G-34,sc=Math.min(20,600/Math.max(r.A,26),220/Math.max(r.H,1)),tx=x0+25*sc;
+ /* régua de metros */
+ for(let m=0;m<=Math.max(30,Math.ceil(r.A/5)*5);m+=5){const x=x0+m*sc;if(x>790)break;s+=`<path d="M${HQf(x)} ${G-2} v10" stroke="#fffaf0" stroke-width="2"/><text x="${HQf(x)}" y="${G+22}" font-size="10.5" font-weight="900" text-anchor="middle" fill="#fffaf0" stroke="#3a2a1a" stroke-width="3" paint-order="stroke">${m} m</text>`}
+ /* pé de cajá no alvo */
+ s+=HQSH(tx,G,40)+`<g transform="translate(${HQf(tx)} ${G})"><path d="M-5 0 Q-2 -40 -8 -70 M-4 -40 Q10 -60 24 -70 M-6 -50 Q-20 -64 -30 -72" stroke="#5a3a1c" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="-24" cy="-82" r="24" fill="#4f7a2e"/><circle cx="16" cy="-86" r="26" fill="#5a8a34"/><circle cx="-4" cy="-104" r="24" fill="#6a9a3c"/>${[[-20,-78],[10,-92],[22,-76],[-8,-100],[-30,-90]].map(([a,b],i)=>`<circle cx="${a}" cy="${b}" r="4.5" fill="#f2b705" stroke="#a87a00"/>`).join('')}</g>`+HQTAG(tx,G+44,'cajá a 25 m','#2d6a3a',11);
+ /* menino com baladeira */
+ s+=HQP(x0-28,G,.72,{sk:KSK[3],sh:'#2a6ab8',pt:'#6a5a3a',ht:'palha',ex:1,lk:1,p:[8,6,-40-v.ang*.4,-20]});
+ /* trajetória */
+ const a=r.a,vx=v.v0*Math.cos(a),vy0=v.v0*Math.sin(a),N=50;let d=`M${x0} ${y0}`;for(let i=1;i<=N;i++){const tt=r.tv*i/N;d+=` L${HQf(x0+vx*tt*sc)} ${HQf(y0-(vy0*tt-4.9*tt*tt)*sc)}`}s+=`<path d="${d}" stroke="#fffaf0" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>`;
+ /* ângulo */
+ s+=`<path d="M${x0+40} ${y0} A40 40 0 0 0 ${HQf(x0+40*Math.cos(a))} ${HQf(y0-40*Math.sin(a))}" stroke="#f2b705" stroke-width="3" fill="none"/><text x="${x0+46}" y="${y0-8}" font-size="12" font-weight="900" fill="#f2b705" stroke="#3a2a1a" stroke-width="3" paint-order="stroke">${v.ang}°</text>`;
+ /* altura máxima e alcance */
+ const xh=x0+vx*r.tv/2*sc,yh=y0-r.H*sc;s+=`<path d="M${HQf(xh)} ${y0} V${HQf(yh)}" stroke="#fffaf0" stroke-width="1.2" stroke-dasharray="3 4"/>`+HQTAG(xh,yh-18,'altura máx. '+br(r.H,1)+' m','#1f5ea8',11);
+ const xA=x0+r.A*sc;s+=HQDIM(x0,G+44+(Math.abs(xA-tx)<90?26:0),Math.min(xA,790),G+44+(Math.abs(xA-tx)<90?26:0),'alcance '+br(r.A,1)+' m','#7a2a10');
+ /* pedra animada com componentes da velocidade */
+ const T=r.tv,te=Math.min(k%(T+1.6),T),px=x0+vx*te*sc,py=y0-(vy0*te-4.9*te*te)*sc,vy=vy0-9.8*te,VS=4.2;
+ s+=`<circle cx="${HQf(px)}" cy="${HQf(py)}" r="6" fill="#7a7a7a" stroke="#3a3a3a" stroke-width="1.5"/><circle cx="${HQf(px-2)}" cy="${HQf(py-2)}" r="2" fill="#bbb"/>`;
+ if(te<T){s+=HQVEC(px,py,px+vx*VS,py,'#2d8a3a','vx',4)+HQVEC(px,py,px,py-vy*VS,'#c8102e','vy',4)}
+ else if(r.hit)s+=`<circle cx="${HQf(tx+10)}" cy="${HQf(G-10)}" r="5" fill="#f2b705" stroke="#a87a00"/>`;
+ s+=`<g transform="translate(24 24)"><rect width="250" height="54" rx="14" fill="#fffaf0" opacity=".95"/><text x="125" y="22" font-size="11.5" font-weight="900" text-anchor="middle" fill="#2d8a3a">vx não muda (nada empurra para o lado)</text><text x="125" y="42" font-size="11.5" font-weight="900" text-anchor="middle" fill="#c8102e">vy diminui, zera no topo e cresce para baixo</text></g>`;
+ s+=HQCARD(560,18,222,'alcance da pedra',r.big,HQCOL(r.st),r.st[1]);
+ return s});
+
+/* 6 · polias da forrageira */
+WRD('polias-forrageira',(v,r,t,k)=>{k=k||0;const G=330;let s=HQBG(t,{G:250,cx:760,seed:5});
+ /* alpendre */
+ s+=`<path d="M30 330 V120 M770 330 V120" stroke="#5a3a1c" stroke-width="12"/><path d="M10 124 L400 86 L790 124 L790 140 L400 102 L10 140Z" fill="#a8452e"/><path d="M10 140 L400 102 L790 140" stroke="#6a2a1a" stroke-width="3" fill="none"/>${Array.from({length:20},(_,i)=>`<path d="M${30+i*38} ${HQf(138-Math.abs(i-9.5)*3.8)} v8" stroke="#7a2e1e" stroke-width="2" opacity=".6"/>`).join('')}<rect y="${G}" width="800" height="${420-G}" fill="#9a8a6a"/><rect y="${G}" width="800" height="5" fill="#b8a888"/>`;
+ const sc=4.2,R1=v.R1*sc,R2=v.R2*sc,x1=230,x2=540,yc=210,w1=v.f1*2*Math.PI/60/40,w2=r.f2*2*Math.PI/60/40,a1=t*w1,a2=t*w2;
+ /* motor elétrico */
+ s+=HQSH(x1-70,G,70)+`<g transform="translate(${x1-75} ${yc})"><rect x="-50" y="-34" width="90" height="68" rx="12" fill="#2a5a9a" stroke="#123156" stroke-width="2"/>${Array.from({length:7},(_,i)=>`<path d="M${-42+i*12} -30 v60" stroke="#1a3a6a" stroke-width="4"/>`).join('')}<rect x="-26" y="-48" width="40" height="16" rx="3" fill="#3a6aaa"/><path d="M-30 34 L-40 ${G-yc} M30 34 L40 ${G-yc}" stroke="#333" stroke-width="6"/><rect x="40" y="-5" width="${HQf(75-R1*0+10)}" height="10" fill="url(#hqMetal)"/></g>`;
+ /* máquina forrageira */
+ s+=HQSH(x2+80,G,100)+`<g transform="translate(${x2} ${yc})"><path d="M30 -60 H170 V40 H30Z" fill="#c8102e" stroke="#7a0a1a" stroke-width="2"/><path d="M60 -60 L40 -120 H130 L150 -60" fill="#d42a3a" stroke="#7a0a1a" stroke-width="2"/><path d="M170 -30 L250 -10 L250 10 L170 0Z" fill="#b00e28" stroke="#7a0a1a" stroke-width="2"/><path d="M60 40 L50 ${G-yc} M150 40 L160 ${G-yc}" stroke="#333" stroke-width="7"/><text x="100" y="-14" font-size="13" font-weight="900" text-anchor="middle" fill="#fff">FORRAGEIRA</text><rect x="0" y="-5" width="40" height="10" fill="url(#hqMetal)"/></g>`;
+ /* capim entrando e picado saindo */
+ for(let i=0;i<7;i++){s+=`<path d="M${x2+60+i*10} ${yc-118} q${HQf(Math.sin(t*2+i)*6)} -30 ${HQf(-6+i*2)} -70" stroke="${i%2?'#5a9a3a':'#7ab84a'}" stroke-width="4" fill="none"/>`}
+ const fast=r.f2>=300;if(fast)for(let i=0;i<14;i++){const p=((t*(r.f2/400)+i/14)%1);s+=`<rect x="${HQf(x2+250+p*170)}" y="${HQf(yc-6+HQR(i)*20-14*p+60*p*p)}" width="5" height="2.5" fill="#6aa83e" transform="rotate(${HQf(p*400+i*30)} ${HQf(x2+250+p*170)} ${HQf(yc+p*30)})"/>`}
+ s+=`<ellipse cx="${x2+300}" cy="${G+6}" rx="60" ry="10" fill="#6aa83e" opacity=".85"/>`;
+ /* correia */
+ const pc=(cx,R,a,c)=>{let g=`<g transform="translate(${HQf(cx)} ${yc})"><circle r="${HQf(R+5)}" fill="#2a2a2a"/><circle r="${HQf(R)}" fill="url(#hqMetal)" stroke="#4a5562" stroke-width="2"/>`;for(let i=0;i<4;i++){const b=a+i*Math.PI/2;g+=`<path d="M${HQf(Math.cos(b)*R*.25)} ${HQf(Math.sin(b)*R*.25)} L${HQf(Math.cos(b)*R*.85)} ${HQf(Math.sin(b)*R*.85)}" stroke="#5a6470" stroke-width="${HQf(Math.max(2,R*.12))}"/>`}g+=`<circle r="${HQf(Math.max(4,R*.2))}" fill="#3a3f46"/><circle cx="${HQf(Math.cos(a)*R*.7)}" cy="${HQf(Math.sin(a)*R*.7)}" r="${HQf(Math.max(2.5,R*.09))}" fill="${c}"/></g>`;return g};
+ const top=`M${x1} ${HQf(yc-R1-5)} L${x2} ${HQf(yc-R2-5)}`,bot=`M${x2} ${HQf(yc+R2+5)} L${x1} ${HQf(yc+R1+5)}`,bo=-(t*r.vb*6)%20;
+ s+=`<path d="${top}" stroke="#1a1a1a" stroke-width="7"/><path d="${bot}" stroke="#1a1a1a" stroke-width="7"/><path d="${top}" stroke="#666" stroke-width="2" stroke-dasharray="6 14" stroke-dashoffset="${HQf(bo)}"/><path d="${bot}" stroke="#666" stroke-width="2" stroke-dasharray="6 14" stroke-dashoffset="${HQf(bo)}"/>`;
+ s+=pc(x1,R1,a1,'#f2b705')+pc(x2,R2,a2,'#f2b705');
+ s+=HQDIM(x1,yc,x1,yc+R1,'',"#c8102e")+HQTAG(x1,yc+R1+28,'R₁ = '+br(v.R1,1)+' cm','#c8102e',11)+HQTAG(x2,yc+R2+28,'R₂ = '+br(v.R2,1)+' cm','#c8102e',11);
+ s+=HQTAG((x1+x2)/2,Math.min(yc-R1,yc-R2)-26,'correia: '+br(r.vb,1)+' m/s (igual nas duas polias)','#3a2a1a',11);
+ s+=`<g transform="translate(24 20)"><rect width="200" height="84" rx="14" fill="#fffaf0" opacity=".96"/><text x="100" y="22" font-size="11.5" font-weight="800" text-anchor="middle" fill="#5a4630">polia do motor</text><text x="100" y="52" font-size="24" font-weight="900" text-anchor="middle" fill="#2a4a7a">${v.f1} rpm</text><text x="100" y="72" font-size="10.5" font-weight="800" text-anchor="middle" fill="#5a4630">polia pequena gira mais rápido</text></g>`;
+ s+=HQCARD(560,18,222,'rotação das facas',r.big,HQCOL(r.st),`f₂ = f₁·R₁/R₂ · redução ${br(v.R2/v.R1,1)}×`);
+ return s});
 
 SIMS.sort((a,b)=>ORD[a.d]-ORD[b.d]);
 /*B:nord*/
@@ -9691,6 +9838,7 @@ Object.assign(EXT,{
 'principios-do-treinamento':['Sobrecarga: aumentar o estímulo aos poucos.','Reversibilidade: sem treino, os ganhos se perdem.','O descanso faz parte do treino.'],
 'lutas-e-capoeira':['A roda de capoeira é patrimônio imaterial da humanidade desde 2014.','A capoeira foi criminalizada no Código Penal de 1890.','O huka-huka é praticado pelos povos do Xingu no Kuarup.'],
 'praticas-de-aventura':['O skate tornou-se esporte olímpico em Tóquio 2020.','Aventura exige risco controlado: equipamento, instrutor e progressão.','Princípio do mínimo impacto: não deixar rastros na natureza.']});
+
 
 
 
