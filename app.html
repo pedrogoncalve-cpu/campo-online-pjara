@@ -8313,6 +8313,109 @@ WRD('pote-de-barro',(v,r,t,k)=>{k=k||0;let s=HQKITCHEN(t,{wx:80});const barro=v.
  return s});
 
 SIMS.sort((a,b)=>ORD[a.d]-ORD[b.d]);
+/*B:nhf5*/
+/* ===== FÍSICA HQ — lote 5: calor, máquinas térmicas e óptica geométrica ===== */
+const HQTREEBIG=(x,y,k)=>`<g transform="translate(${HQf(x)} ${HQf(y)}) scale(${HQf(k,3)})"><path d="M-6 0 Q-3 -50 -10 -90 M-4 -50 Q14 -70 26 -84 M-6 -64 Q-22 -78 -32 -88" stroke="#5a3a1c" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="-28" cy="-100" r="30" fill="#4f7a2e"/><circle cx="20" cy="-104" r="32" fill="#5a8a34"/><circle cx="-4" cy="-128" r="30" fill="#6a9a3c"/><circle cx="-12" cy="-134" r="12" fill="#7aaa4a"/></g>`;
+
+/* 1 · telhado quente (condução) */
+WRD('telhado-quente',(v,r,t,k)=>{k=k||0;let s=HQBG(t,{G:330,sx:400,sy:56,cact:false,seed:41});const mat=v.k>10?0:v.k>.5?1:2;
+ const x0=180,x1=620,wy=330,ry=170,ap=110;
+ /* paredes em corte e interior */
+ s+=`<rect x="${x0}" y="${ry+10}" width="${x1-x0}" height="${wy-ry-10}" fill="#f0dcb8"/><rect x="${x0}" y="${ry+10}" width="16" height="${wy-ry-10}" fill="#c89a6a"/><rect x="${x1-16}" y="${ry+10}" width="16" height="${wy-ry-10}" fill="#c89a6a"/>`;
+ const hotIn=Math.min(Math.log10(r.kW+1)/2.2,1);s+=`<rect x="${x0+16}" y="${ry+10}" width="${x1-x0-32}" height="${wy-ry-10}" fill="#ff6a2a" opacity="${HQf(hotIn*.35,2)}"/>`;
+ /* telhado */
+ const th=8+v.e*3,rc=['#9aa6b2','#b4573a','#c8a85a'][mat];s+=`<path d="M${x0-30} ${ry+14} L400 ${ry-ap} L${x1+30} ${ry+14} L${x1+30} ${ry+14+th} L400 ${ry-ap+th} L${x0-30} ${ry+14+th}Z" fill="${rc}" stroke="${KD(rc,-.35)}" stroke-width="2"/>`;
+ if(mat===0)for(let i=0;i<24;i++){const u=i/24;s+=`<path d="M${HQf(x0-30+u*(430))} ${HQf(ry+14-u*(ap+14))} v${HQf(th)}" stroke="#7a8088" stroke-width="2"/>`}else if(mat===1)for(let i=0;i<16;i++){const u=i/16;s+=`<path d="M${HQf(x0-30+u*430)} ${HQf(ry+14-u*(ap+14))} q8 ${HQf(th)} 16 0" stroke="#7a3a24" stroke-width="1.5" fill="none"/>`}else for(let i=0;i<50;i++){const u=i/50;s+=`<path d="M${HQf(x0-30+u*430)} ${HQf(ry+14-u*(ap+14))} l-6 ${HQf(th+6)}" stroke="#8a6a2a" stroke-width="1.4"/>`}
+ /* setas de calor atravessando o telhado */
+ const n=Math.max(1,Math.min(9,Math.round(1.6*Math.log10(r.kW*1000+1))));for(let i=0;i<n;i++){const u=.15+i/(n)*.7,ax=x0-30+u*(x1+60-x0),ay=u<.5?ry+14-u*2*(ap+14)+10:ry-ap+14+(u-.5)*2*(ap+14),p=(t*.8+i/n)%1;s+=HQVEC(ax,ay-30+p*20,ax,ay+20+p*40,'#e8562a','',4)}
+ /* raios de sol */
+ for(let i=0;i<5;i++)s+=`<path d="M${330+i*30} 90 l${-8+i*4} 30" stroke="#ffd27a" stroke-width="3" opacity=".8"/>`;
+ /* família dentro */
+ s+=HQP(330,wy,.62,{sk:KSK[2],sh:'#2a6ab8',pt:'#3a4a6a',ex:hotIn>.5?3:1,lk:1,p:[8,6,-60,-120],t})+HQP(470,wy,.5,{sk:KSK[3],sh:'#c8102e',pt:'#3a4a6a',ex:hotIn>.5?3:1,lk:-1,f:1,t})+HQTHERMO(560,wy-20,90,.35+hotIn*.55,'dentro');
+ s+=HQTAG(400,ry-ap-26,`${['zinco (metal)','telha de barro','palha de carnaúba'][mat]} · ${br(v.e,1)} cm · ΔT = ${v.dT} °C`,'#3a2a1a',11);
+ s+=HQTAG(400,392,'condução: φ = k·A·ΔT / e — metal conduz muito, palha quase nada','#3a2a1a',11);
+ s+=HQCARD(560,18,222,'calor entrando pelo telhado',r.big,HQCOL(r.st),`k = ${br(v.k,2)} W/(m·°C)`);
+ return s});
+
+/* 2 · panela de pressão */
+WRD('panela-de-pressao',(v,r,t,k)=>{k=k||0;let s=HQKITCHEN(t,{wx:600});const cl=v.val==1,TK=v.Tc+273;
+ s+=HQSH(240,330,120)+`<rect x="130" y="290" width="220" height="40" rx="6" fill="#e8edf2" stroke="#7a8a9a" stroke-width="2"/><rect x="130" y="284" width="220" height="8" fill="#3a3a3a"/>`+HQFLAME(240,286,.6,t);
+ /* panela em corte */
+ const px=240,py=282,W=150,H=130;s+=`<g transform="translate(${px} ${py})"><path d="M${-W/2} 0 V${-H} H${W/2} V0Z" fill="#c7ced6" stroke="#4a5562" stroke-width="3"/><rect x="${-W/2+6}" y="${-H+6}" width="${W-12}" height="${H-12}" fill="#2a3a4a"/><rect x="${-W/2+6}" y="-46" width="${W-12}" height="40" fill="url(#hqWater)"/>${Array.from({length:7},(_,i)=>`<ellipse cx="${-50+i*16}" cy="-22" rx="6" ry="4" fill="#5a2a1a"/>`).join('')}<path d="M${-W/2-8} ${-H} H${W/2+8}" stroke="#4a5562" stroke-width="8" stroke-linecap="round"/><path d="M${W/2} ${-H+10} h50" stroke="#1a1a1a" stroke-width="8" stroke-linecap="round"/><rect x="-7" y="${-H-22}" width="14" height="18" rx="3" fill="#3a3a3a" transform="rotate(${cl&&v.Tc>=100?HQf(Math.sin(t*20)*15):0} 0 ${-H-12})"/></g>`;
+ /* moléculas do gás */
+ const sp=Math.sqrt(TK/373);for(let i=0;i<16;i++){const ph=t*sp*(.8+HQR(i)*.6)*2+HQR(i+20)*10,bx=Math.abs(((ph*37)%(2*(W-28)))-(W-28)),by=Math.abs(((ph*23+i*13)%(2*(H-70)))-(H-70));s+=`<circle cx="${HQf(px-W/2+14+bx)}" cy="${HQf(py-H+14+by)}" r="3.5" fill="#bfe8ff"/>`}
+ if(cl&&v.Tc>=100)s+=HQSTEAM(px,py-H-30,t*2,6,1);if(!cl&&v.Tc>=90)s+=HQSTEAM(px,py-H-10,t,5,.7);
+ s+=HQDIAL(px+160,120,44,(r.P-.8)/1.2,br(r.P,2)+' atm','pressão',{red:.75,ticks:['0,8','1,0','1,3','1,5','1,8','2,0']});
+ /* curva de ebulição */
+ const gx=460,gy=210,gw=290,gh=110,bp=P=>100+29*Math.log(P)/Math.log(2);const pts=[];for(let i=0;i<=20;i++){const P=.8+1.2*i/20;pts.push([gw*i/20,gh*(1-(bp(P)-90)/45)])}s+=HQGRAPH(gx,gy,gw,gh,pts,{title:'a água ferve a quantos °C?',xl:'pressão na panela (0,8 a 2,0 atm)',yl:'°C',c:'#1f5ea8',dot:[gw*(Math.min(Math.max(r.P,.8),2)-.8)/1.2,gh*(1-(r.teb-90)/45)],lines:[[gh*(1-10/45),'100 °C (pressão normal)','#c8102e']]});
+ s+=HQTAG(240,370,cl?'válvula fechada: gás preso, pressão sobe, ferve acima de 100 °C':'válvula aberta: pressão normal, ferve a 100 °C','#3a2a1a',11);
+ s+=HQCARD(24,18,222,'pressão dentro da panela',r.big,HQCOL(r.st),`ferve a ${br(r.teb,0)} °C · feijão em ${r.tcoz} min`);
+ return s});
+
+/* 3 · motor do trator (rendimento) */
+WRD('motor-do-trator',(v,r,t,k)=>{k=k||0;let s=HQBG(t,{G:300,cx:740,seed:51});
+ /* trator */
+ const tx=150,ty=300,ang=t*2;s+=HQSH(tx+30,ty,120)+`<g transform="translate(${tx} ${ty})"><path d="M-60 -60 H80 V-110 H140 L150 -60 V-30 H-60Z" fill="#c8102e" stroke="#7a0a1a" stroke-width="2"/><rect x="80" y="-150" width="60" height="44" fill="#9ccbe8" opacity=".6" stroke="#5a3a1c" stroke-width="3"/><path d="M80 -152 H146" stroke="#3a3a3a" stroke-width="6"/><rect x="-50" y="-96" width="18" height="40" fill="#555"/><rect x="-10" y="-56" width="80" height="16" fill="#8a0a1a"/>${[0,1,2].map(i=>`<circle cx="${HQf(-40+Math.sin(ang+i)*4)}" cy="${HQf(-110-((t*20+i*14)%40))}" r="${HQf(5+((t*20+i*14)%40)/5)}" fill="#555" opacity="${HQf(.5-((t*20+i*14)%40)/90,2)}"/>`).join('')}</g>`+HQWHEEL(tx-30,ty-26,26,ang,{n:6})+HQWHEEL(tx+110,ty-44,44,ang*.6,{n:8});
+ /* diagrama de fluxo de energia (Sankey) */
+ const ok=r.ok,x0=330,y0=110,Hh=120,wW=Hh*Math.min(v.eta,100)/100,wQ=Hh-wW;s+=`<rect x="${x0-20}" y="${y0-50}" width="460" height="230" rx="16" fill="#fffaf0" opacity=".95"/><text x="${x0+210}" y="${y0-28}" font-size="12.5" font-weight="900" text-anchor="middle" fill="#3a2a1a">para onde vai o calor do diesel (100 J)</text>`;
+ s+=`<rect x="${x0}" y="${y0}" width="90" height="${Hh}" fill="#e8562a"/><text x="${x0+45}" y="${y0+Hh/2+4}" font-size="12" font-weight="900" text-anchor="middle" fill="#fff">100 J</text><text x="${x0+45}" y="${y0+Hh+18}" font-size="10.5" font-weight="800" text-anchor="middle" fill="#c8102e">queima a ${v.Tq} °C</text>`;
+ s+=`<path d="M${x0+90} ${y0} C${x0+180} ${y0} ${x0+200} ${y0-6} ${x0+280} ${y0-6} V${HQf(y0-6+wW)} C${x0+200} ${HQf(y0-6+wW)} ${x0+180} ${HQf(y0+wW)} ${x0+90} ${HQf(y0+wW)}Z" fill="#2d8a3a" opacity=".9"/><text x="${x0+290}" y="${HQf(y0+wW/2)}" font-size="12" font-weight="900" fill="#2d8a3a">${r.W} J viram movimento</text>`;
+ s+=`<path d="M${x0+90} ${HQf(y0+wW)} C${x0+180} ${HQf(y0+wW)} ${x0+200} ${HQf(y0+wW+30)} ${x0+280} ${HQf(y0+wW+30)} V${HQf(y0+Hh+30)} C${x0+200} ${HQf(y0+Hh+30)} ${x0+180} ${y0+Hh} ${x0+90} ${y0+Hh}Z" fill="#7a8a9a" opacity=".85"/><text x="${x0+290}" y="${HQf(y0+wW+30+wQ/2)}" font-size="12" font-weight="900" fill="#5a6470">${r.Qf} J vão para o ar (${v.Tf} °C)</text>`;
+ s+=`<path d="M${x0+90} ${HQf(y0+Hh*r.ec/100)} h200" stroke="#c8102e" stroke-width="2" stroke-dasharray="5 4"/><text x="${x0+96}" y="${HQf(y0+Hh*r.ec/100+14)}" font-size="10" font-weight="900" fill="#c8102e">limite de Carnot: ${br(r.ec,0)}%</text>`;
+ if(!ok)s+=HQTAG(x0+210,y0+170,'rendimento acima do limite de Carnot: motor impossível','#c8102e',11);
+ s+=HQCARD(24,18,222,'rendimento máximo (Carnot)',r.big,HQCOL(r.st),'η máx = 1 − T fria / T quente (em K)');
+ return s});
+
+/* 4 · câmara escura */
+WRD('camara-escura',(v,r,t,k)=>{k=k||0;const G=330;let s=HQBG(t,{G:262,cx:-200,seed:61});s+=`<rect y="${G}" width="800" height="${420-G}" fill="#a27a4c" opacity=".6"/>`;
+ const ox=150,oh=Math.min(30+v.o*15,220),hx=520,hy=230,lw=20+v.d*5,ih=Math.min(oh*v.d/(v.D*3.2)*8,150),ihv=Math.max(ih,8);
+ s+=HQTREEBIG(ox,G,oh/140);
+ s+=HQDIM(ox-80,G,ox-80,G-oh,`${v.o} m`);
+ /* lata */
+ s+=HQSH(hx+lw/2,G,lw*.7)+`<rect x="${hx}" y="${hy-60}" width="${lw}" height="120" fill="#1a1a1a" stroke="#7a8088" stroke-width="5"/><rect x="${hx+lw-5}" y="${hy-60}" width="5" height="120" fill="#f4f1e4" opacity=".9"/><path d="M${hx} ${hy-60} V${hy-3} M${hx} ${hy+3} V${hy+60}" stroke="#c7ced6" stroke-width="6"/>`+HQTAG(hx-6,hy-76,'furinho','#3a2a1a',10)+HQTAG(hx+lw+50,hy,'papel vegetal','#3a2a1a',10);
+ /* raios */
+ const top=[ox-4,G-oh],bot=[ox,G],ex=hx+lw-3,cy=hy,yb=cy+ihv/2,yt=cy-ihv/2;s+=`<path d="M${top[0]} ${top[1]} L${hx} ${cy} L${ex} ${HQf(yb)}" stroke="#f2b705" stroke-width="2.5" fill="none"/><path d="M${bot[0]} ${bot[1]} L${hx} ${cy} L${ex} ${HQf(yt)}" stroke="#4fa3d9" stroke-width="2.5" fill="none"/>`;
+ /* imagem invertida no papel */
+ s+=`<path d="M${ex-1} ${HQf(yt)} V${HQf(yb)}" stroke="#3a7a2a" stroke-width="4"/>`;
+ s+=`<clipPath id="hqLupa"><circle cx="690" cy="120" r="62"/></clipPath><circle cx="690" cy="120" r="68" fill="#2a2a2a"/><circle cx="690" cy="120" r="62" fill="#f4f1e4"/><g clip-path="url(#hqLupa)"><g transform="translate(690 60) scale(.55 -.55)">${HQTREEBIG(0,0,1)}</g></g><circle cx="690" cy="120" r="62" fill="none" stroke="#7a8088" stroke-width="4"/><path d="M${HQf(ex)} ${HQf(cy)} L640 160" stroke="#7a8088" stroke-width="1.5" stroke-dasharray="4 4"/>`+HQTAG(690,204,'no papel: árvore de cabeça para baixo','#3a2a1a',10);
+ s+=HQDIM(ox,G+40,hx,G+40,`D = ${v.D} m (fora de escala)`)+HQDIM(hx,G+40,hx+lw,G+40,'')+HQTAG(hx+lw/2,G+64,`d = ${v.d} cm`,'#3a2a1a',10);
+ s+=HQCARD(24,18,240,'altura da imagem (invertida)',r.big,HQCOL(r.st),'i / o = d / D (semelhança de triângulos)');
+ return s});
+
+/* 5 · espelho do quarto */
+WRD('espelho-do-quarto',(v,r,t,k)=>{k=k||0;let s=HQDEFS()+`<rect width="800" height="420" fill="#e9d8c0"/><rect y="340" width="800" height="80" fill="#a87a4a"/>${Array.from({length:12},(_,i)=>`<path d="M${i*70} 340 V420" stroke="#8a5a2e"/>`).join('')}<path d="M0 340 H800" stroke="#7a4a2a" stroke-width="4"/>`;
+ const mx=400,sc=110,F=340,hp=v.H*sc,dd=v.d*sc,gx=mx-dd,ix=mx+dd,eye=F-hp*.93;
+ /* espelho */
+ const m1=(eye+(F-hp))/2,m2=(eye+F)/2;s+=`<rect x="${mx-7}" y="${HQf(m1)}" width="14" height="${HQf(m2-m1)}" rx="3" fill="#bfe3f7" stroke="#6a4426" stroke-width="4"/><path d="M${mx-2} ${HQf(m1+6)} v${HQf((m2-m1)*.5)}" stroke="#fff" stroke-width="2.5" opacity=".8"/>`;
+ s+=`<rect x="${mx}" y="0" width="400" height="${F}" fill="#c8d8e8" opacity=".35"/><path d="M${mx} 0 V${F}" stroke="#7a8a9a" stroke-width="2" stroke-dasharray="6 5"/>`+HQTAG(mx+110,30,'mundo do espelho (imagem virtual)','#1f5ea8',11);
+ const girl=(x,f,op)=>`<g opacity="${op}">${HQP(x,F,hp/190,{sk:KSK[2],hr:'#2a1a10',sh:'#c8102e',dr:'#c8102e',ex:1,lk:f?-1:1,f})}</g>`;s+=girl(gx,0,1)+girl(ix,1,.5);
+ /* raios: pés e cabeça */
+ const fy=F-2,hy=F-hp;s+=`<path d="M${gx+8} ${HQf(eye)} L${mx} ${HQf((eye+fy)/2)} L${gx+4} ${fy}" stroke="#2d8a3a" stroke-width="2" fill="none"/><path d="M${mx} ${HQf((eye+fy)/2)} L${ix} ${fy}" stroke="#2d8a3a" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/><path d="M${gx+8} ${HQf(eye)} L${mx} ${HQf((eye+hy)/2)} L${gx+4} ${HQf(hy)}" stroke="#f2b705" stroke-width="2" fill="none"/>`;
+ s+=HQDIM(gx,F+24,mx,F+24,`${br(v.d,1)} m`)+HQDIM(mx,F+24,ix,F+24,`${br(v.d,1)} m`,'#1f5ea8')+HQDIM(mx+30,m1,mx+30,m2,`espelho mínimo ${br(v.H/2,2)} m`,'#2d8a3a');
+ s+=HQTAG(400,402,`se ela anda ${br(v.vel,1)} m/s para o espelho, a imagem se aproxima dela a ${br(v.vel*2,1)} m/s`,'#3a2a1a',11);
+ s+=HQCARD(24,18,240,'distância até a imagem',r.big,HQCOL(r.st),'a imagem fica tão atrás quanto ela está na frente');
+ return s});
+
+/* 6 · fogão solar */
+WRD('fogao-solar',(v,r,t,k)=>{k=k||0;const G=330;let s=HQBG(t,{G:262,sx:120,sy:60,seed:71});s+=`<rect y="${G}" width="800" height="${420-G}" fill="#a27a4c" opacity=".5"/>`;
+ const cx=420,cy=300,R=50+v.d*55,fy=cy-R*.55,col=v.e>.6?'#e8edf2':v.e>.5?'#d8dde2':'#a8a090';
+ /* refletor parabólico (corte) */
+ let d='';for(let i=0;i<=30;i++){const x=-R+2*R*i/30,y=x*x/(4*R*.55);d+=(i?' L':'M')+HQf(cx+x)+' '+HQf(cy-R*.45+y-R*.45*0)}
+ const pa=x=>cy+(x*x/(4*R*.55))-R*.55-R*.0;let pd='';for(let i=0;i<=30;i++){const x=-R+2*R*i/30;pd+=(i?' L':'M')+HQf(cx+x)+' '+HQf(pa(x))}
+ s+=`<path d="${pd}" stroke="#4a5562" stroke-width="8" fill="none"/><path d="${pd}" stroke="${col}" stroke-width="5" fill="none"/>`;if(v.e<.4)for(let i=0;i<8;i++){const x=-R+HQR(i)*2*R;s+=`<circle cx="${HQf(cx+x)}" cy="${HQf(pa(x))}" r="3" fill="#7a6a5a"/>`}
+ s+=`<path d="M${cx} ${HQf(pa(0))} L${cx-30} ${G} M${cx} ${HQf(pa(0))} L${cx+30} ${G}" stroke="#5a6470" stroke-width="4"/>`;
+ /* raios do sol, verticais, refletindo para o foco */
+ const nr=Math.round(4+v.I/1000*6),fx=cx,fyy=pa(0)-R*.55*1;for(let i=0;i<nr;i++){const x=-R*.9+1.8*R*i/(nr-1),yy=pa(x),p=(t*.7+i/nr)%1;s+=`<path d="M${HQf(cx+x)} 20 L${HQf(cx+x)} ${HQf(yy)} L${HQf(fx)} ${HQf(fyy)}" stroke="#ffd27a" stroke-width="2" fill="none" opacity=".7"/><circle cx="${HQf(cx+x)}" cy="${HQf(20+p*(yy-20))}" r="3" fill="#fff3b0"/>`}
+ /* panela no foco */
+ const T=Math.min(25+75*Math.min((k%8)/5,1),100);s+=`<circle cx="${fx}" cy="${HQf(fyy)}" r="40" fill="url(#hqGlow)"/><g transform="translate(${fx} ${HQf(fyy+16)})"><path d="M-26 -30 V0 Q-26 6 -20 6 H20 Q26 6 26 0 V-30Z" fill="#1a1a1a"/><path d="M-30 -30 H30" stroke="#3a3a3a" stroke-width="5"/><path d="M-26 -22 h-8 M26 -22 h8" stroke="#3a3a3a" stroke-width="4"/></g>`;if(T>80)s+=HQSTEAM(fx,fyy-20,t,5,(T-80)/20);
+ s+=HQTHERMO(fx+90,fyy+30,80,(T-20)/80,br(T,0)+' °C');
+ s+=HQDIM(cx-R,G+30,cx+R,G+30,`Ø ${br(v.d,1)} m`);
+ s+=HQBARS(24,110,280,[['sol que chega',v.I*Math.PI*v.d*v.d/4,'#f2b705'],['vai para a panela',r.P,'#c8102e']],1000*Math.PI*4/4);
+ s+=HQTAG(560,392,`${['','lata amassada','papel alumínio','espelhinhos'][v.e<.4?1:v.e<.6?2:3]} · ${br(v.m,1)} L de água`,'#3a2a1a',11);
+ s+=HQCARD(24,18,222,'para ferver a água',r.big,HQCOL(r.st),`potência na panela ${br(r.P,0)} W`);
+ return s});
+
+SIMS.sort((a,b)=>ORD[a.d]-ORD[b.d]);
 /*B:nord*/
 // Ordem dos experimentos segundo a sequência dos conteúdos (BNCC / organização usual do Ensino Médio): série, tema e progressão dentro do tema
 (()=>{const BORD=["onibus-escolar", "canoa-no-rio", "moto-arrancando", "frenagem", "manga-caindo", "baladeira", "polias-forrageira", "carroca-jumento", "arrastar-saca", "rampa", "curva-estrada", "roldanas", "alavanca", "bate-estaca", "ladeira", "roda-dagua", "catavento", "bomba-solar", "ovo-no-capim", "carrinho-de-mao", "saca-em-outro-planeta", "parabolica-satelite", "irrigacao", "prensa-hidraulica", "canoa-no-acude", "escalas-termometricas", "arame-da-cerca", "cafe-no-fogao", "banho-de-cuia", "engenho-rapadura", "pote-de-barro", "telhado-quente", "panela-de-pressao", "motor-do-trator", "camara-escura", "espelho-do-quarto", "fogao-solar", "pesca-de-zagaia", "arco-iris", "lupa-na-folha", "oculos-da-vovo", "balanco", "ondas-no-acude", "trovao", "eco-na-serra", "barulho-do-trator", "viola", "pifano", "batimento", "doppler", "duas-pedras", "difracao", "radio-do-sitio", "espectro-sol", "oculos-polarizados", "cano-e-la", "choque-na-bomba", "extensao-do-curral", "lampadas-do-terreiro", "pilha-e-bateria", "chuveiro-eletrico", "conta-de-luz", "bussola-e-fio", "motor-eletrico", "dinamo-da-bicicleta", "transformador-do-poste", "gemeos-viajantes", "luz-arrancando-eletrons", "fogos-de-sao-joao", "usina-nuclear", "monte-o-atomo", "tabela-periodica", "ligacoes-quimicas", "forcas-intermoleculares", "repolho-roxo", "calagem", "chuva-acida", "hidrolise-de-sais", "botijao-e-co2", "ureia-no-milho", "ovo-que-boia", "agua-barrenta-moringa", "dessalinizador", "salinizacao", "soro-caseiro", "diluicao-de-solucoes", "agrotoxico-na-agua", "charque-na-salmoura", "lenha-ou-gas", "biodigestor", "cal-virgem-caiacao", "comprimido-efervescente", "leite-azedo", "refrigerante-e-gas", "ferrugem", "pilha-de-limao", "galvanizacao", "meia-vida", "moleculas-do-campo", "isomeria", "reacoes-organicas", "fermentacao-da-garapa", "sabao-e-detergente", "plastico-no-rocado", "refinaria-de-petroleo", "microscopio-da-escola", "celula-no-sal", "coalho-do-queijo", "respiracao-no-rocado", "fotossintese", "mitose-cicatrizacao", "meiose-variabilidade", "bicho-do-sertao", "calango-e-cabra", "abelhas-e-polinizacao", "folha-transpirando", "hormonios-vegetais", "caminho-do-alimento", "coracao-na-capina", "glicemia-do-cuscuz", "ciclo-menstrual", "vacina-do-rebanho", "dengue", "esquistossomose-no-acude", "resistencia-antibioticos", "genetica", "galinha-andaluza", "feijao-diibrido", "tipo-sanguineo", "heranca-ligada-ao-sexo", "codigo-genetico", "biotecnologia-dna", "camuflagem-selecao", "resistencia", "piramide-energia", "relacoes-ecologicas", "controle-biologico", "cabras-capacidade-suporte", "sucessao-ecologica", "leguminosa-nitrogenio", "compostagem", "magnificacao-trofica", "eutrofizacao-do-acude", "caatinga-e-erosao", "diagrama-de-venn", "regra-de-tres-colheita", "agua-do-rebanho", "escala-do-mapa", "ordem-de-grandeza", "feira-ou-atravessador", "juros-simples-compostos", "financiamento", "aluguel-trator", "doce-de-leite-lucro", "preco-do-queijo", "galinhas-exponencial", "tempo-para-dobrar", "covas-em-pa", "palma-em-pg", "angulos-e-poligonos", "esquadro-do-pedreiro", "sombra-do-cajueiro", "cerca-do-rocado", "area-do-terreno", "vistas-e-planificacoes", "solidos-geometricos", "volume-cisterna", "silo-de-milho", "tesoura-do-telhado", "roda-dagua-seno", "galinhas-e-porcos", "matriz-da-feira", "consorcio-combinatoria", "leitura-de-graficos", "chuvas", "producao-media-mediana", "media-ponderada", "dados-da-quermesse", "germinacao", "mapa-do-sitio", "fontes-historicas", "linha-do-tempo-do-brasil", "democracia-ateniense", "feudalismo-e-servidao", "reinos-africanos", "populacao-indigena", "trafico-atlantico", "imprensa-de-gutenberg", "grandes-navegacoes", "absolutismo-e-mercantilismo", "ciclo-do-acucar", "mineracao-e-inconfidencia", "revolucao-industrial", "revolucao-francesa", "independencias-america", "partilha-da-africa", "independencia-e-imperio", "guerra-do-paraguai", "quilombo-dos-palmares", "abolicao-e-o-ceara", "guerra-de-canudos", "movimentos-do-campo", "secas-e-retirantes", "cangaco-e-lampiao", "primeira-guerra-mundial", "revolucao-russa", "crise-de-1929-e-cafe", "segunda-guerra-e-totalitarismos", "guerra-fria-ogivas", "voto-no-brasil", "era-vargas-direitos", "brasil-1945-1964", "ditadura-militar", "coordenadas-geograficas", "fuso-horario", "projecao-de-mercator", "curvas-de-nivel", "regionalizacoes-do-brasil", "placas-tectonicas", "relevo-e-intemperismo", "climas-do-brasil", "chuva-orografica", "zcit-e-chuva", "el-nino-e-seca", "climograma-do-sertao", "biomas-brasileiros", "desmatamento-amazonia", "desertificacao", "aquecimento-global", "bacias-hidrograficas", "acude-que-seca", "transposicao-sao-francisco", "transicao-demografica", "piramide-etaria", "migracoes-e-refugiados", "urbanizacao-brasil", "segregacao-urbana", "ilha-de-calor", "estrutura-fundiaria", "agricultura-familiar", "industrializacao-brasileira", "matriz-energetica", "transportes-e-logistica", "idh-do-municipio", "globalizacao-e-blocos", "conflitos-e-recursos", "mito-e-logos", "aquiles-e-a-tartaruga", "socrates-e-sofistas", "alegoria-da-caverna", "justa-medida", "silogismo-e-venn", "falacias", "fe-e-razao", "bacon-metodo", "duvida-metodica", "empirismo-racionalismo", "inducao-e-falseabilidade", "imperativo-categorico", "justica-da-agua", "nietzsche", "sartre-existencialismo", "etica-ambiental", "maquiavel-o-principe", "contrato-social", "separacao-dos-poderes", "hannah-arendt", "foucault-panoptico", "estetica", "paulo-freire-educacao", "fato-social", "solidariedade-durkheim", "mais-valia", "acao-social-weber", "dominacao-weber", "interpretes-do-brasil", "socializacao", "etnocentrismo", "identidade-cultural", "industria-cultural", "modernidade-liquida", "estratificacao-social", "desigualdade-gini", "racismo-estrutural", "trabalho-domestico-genero", "meritocracia-largada", "uberizacao", "cooperativismo", "consumo-obsolescencia", "cidadania-marshall", "movimentos-sociais", "violencia-e-direitos", "bolsa-familia", "funcoes-da-linguagem", "variacao-linguistica", "denotacao-conotacao", "figuras-de-linguagem", "generos-textuais", "tipos-de-discurso", "inferencia-e-pressupostos", "intertextualidade", "ironia-e-humor", "textos-multimodais", "generos-digitais", "checagem-de-noticias", "metrica-do-cordel", "rimas-do-cordel", "classes-de-palavras", "concordancia-verbal", "acentuacao-grafica", "uso-da-crase", "virgula-muda-sentido", "escolas-literarias", "literatura-do-sertao", "poesia-modernista", "literatura-contemporanea", "tipos-de-argumento", "conectivos-e-coesao", "legibilidade-do-texto", "proposta-de-intervencao", "nota-da-redacao", "skimming-scanning", "false-friends", "prefixes-suffixes", "english-genres", "cartoons-and-campaigns", "pesticide-label", "water-infographic", "simple-tenses", "reference-pronouns", "modal-verbs", "phrasal-verbs", "anglicisms", "global-issues", "heterosemanticos", "heterogenericos", "heterotonicos", "paises-hispanos", "america-latina-temas", "articulos-contracciones", "numeros-en-espanol", "que-hora-es", "conjugacion-presente", "muy-mucho", "marcadores-del-discurso", "generos-en-espanol", "circulo-cromatico", "cor-luz-rgb", "perspectiva-ponto-de-fuga", "simetria-e-padroes", "proporcao-aurea", "xilogravura-espelhada", "fotografia-exposicao", "pop-art", "ritmo-e-andamento", "notas-e-frequencias", "trio-pe-de-serra", "tropicalia-e-mpb", "linha-do-tempo-da-arte", "arte-afro-indigena", "vanguardas-europeias", "patrimonio-cultural", "manifestacoes-populares", "teatro-do-oprimido", "cinema-linguagem", "arte-urbana", "jogos-populares", "jogos-indigenas", "dancas-populares", "capoeira", "lutas-e-capoeira", "atividade-fisica-oms", "capacidades-fisicas", "frequencia-cardiaca", "sistemas-energeticos", "principios-do-treinamento", "hidratacao-no-calor", "ergonomia-da-carga", "postura-no-celular", "corpo-e-midia", "esportes-coletivos", "esportes-paralimpicos", "praticas-de-aventura", "esporte-espetaculo-doping"];const P={};BORD.forEach((id,i)=>P[id]=i);SIMS.sort((a,b)=>(ORD[a.d]-ORD[b.d])||((P[a.id]??1e4)-(P[b.id]??1e4)))})();
@@ -10174,6 +10277,7 @@ Object.assign(EXT,{
 'principios-do-treinamento':['Sobrecarga: aumentar o estímulo aos poucos.','Reversibilidade: sem treino, os ganhos se perdem.','O descanso faz parte do treino.'],
 'lutas-e-capoeira':['A roda de capoeira é patrimônio imaterial da humanidade desde 2014.','A capoeira foi criminalizada no Código Penal de 1890.','O huka-huka é praticado pelos povos do Xingu no Kuarup.'],
 'praticas-de-aventura':['O skate tornou-se esporte olímpico em Tóquio 2020.','Aventura exige risco controlado: equipamento, instrutor e progressão.','Princípio do mínimo impacto: não deixar rastros na natureza.']});
+
 
 
 
