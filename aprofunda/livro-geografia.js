@@ -633,3 +633,115 @@ LV('migracoes-e-refugiados',`<h3>Quem vai e quem chega</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Migração: combinação de fatores de expulsão e de atração.</li><li>Interna, internacional, de retorno e refúgio.</li><li>Refugiados têm direito a proteção internacional.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra êxodo rural, migrações nordestinas, refugiados, xenofobia e fluxos internacionais. Os vestibulares pedem as causas e consequências das migrações e a legislação sobre refúgio.</p>`);
+
+LV('conflitos-e-recursos',`<h3>Água, petróleo e fronteiras</h3>
+<p>Muitos dos conflitos que aparecem no noticiário envolvem recursos naturais, como água e petróleo, ou territórios disputados, muitas vezes com fronteiras traçadas por potências coloniais sem respeitar os povos que ali viviam. A <b>geopolítica</b> estuda as relações de poder entre Estados e grupos sobre o território e seus recursos.</p>
+[[fig:|Bacia do Nilo: Egito, Sudão e Etiópia disputam o uso do rio, com a construção de uma grande barragem etíope.]]
+<h3>Recursos estratégicos</h3>
+<ul><li><b>Água</b>: rios que atravessam vários países geram disputas entre os que estão a montante (onde o rio nasce) e os que estão a jusante. Exemplos: Nilo, Tigre e Eufrates.</li><li><b>Petróleo e gás</b>: fontes de energia essenciais; regiões com grandes reservas, como o Golfo Pérsico, foram palco de guerras.</li><li><b>Minérios</b>: lítio, cobalto, terras raras, ouro e diamantes, cada vez mais disputados pela indústria tecnológica.</li></ul>
+<h3>Território e identidade</h3>
+<p>Outros conflitos envolvem disputas territoriais, nacionais, étnicas e religiosas, frequentemente ligadas à história colonial: Israel e Palestina, Caxemira (Índia e Paquistão), a guerra na Ucrânia. Em quase todos, quem mais sofre é a <b>população civil</b>: mortes, refugiados, fome e destruição.</p>
+[[fig:c=2|Golfo Pérsico: grandes reservas de petróleo, palco da guerra Irã-Iraque, da Guerra do Golfo e da invasão do Iraque em 2003.]]
+<p>[[exp:c=1|Tigre e Eufrates]] [[exp:c=3|Israel e Palestina]] [[exp:c=4|Caxemira]] [[exp:c=5|Ucrânia]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Conflitos raramente têm uma única causa: recursos, história colonial, interesses de potências estrangeiras, identidades nacionais e religiosas costumam se misturar. Explicações simples ("é só religião", "é só petróleo") empobrecem a análise.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que a construção de grandes barragens em rios que atravessam vários países pode gerar conflitos?</p>
+<p><b>Resolução:</b></p>
+<ul><li>O país a montante controla a vazão ao represar a água.</li><li>Os países a jusante, que dependem do rio para beber, irrigar e gerar energia, podem receber menos água.</li><li>Sem acordos de gestão compartilhada, a disputa pela água pode virar um conflito diplomático ou armado.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Conflitos pela água também existem no Ceará: na seca, há disputas entre irrigantes, cidades e indústrias pelo uso dos açudes. Os comitês de bacia negociam a alocação da água para evitar esses conflitos. No campo brasileiro, há ainda conflitos por terra entre fazendeiros, comunidades tradicionais, indígenas e quilombolas.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Num ano seco, como dividir a água de um açude entre a cidade, a irrigação de frutas para exportação e as comunidades rurais? Quem deveria ter prioridade?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Geopolítica: poder sobre território e recursos.</li><li>Água, petróleo e minérios são recursos estratégicos e motivo de disputas.</li><li>Conflitos têm causas múltiplas e atingem sobretudo a população civil.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra conflitos pela água, petróleo, fronteiras coloniais, refugiados e geopolítica atual. Os vestibulares pedem a análise dos principais conflitos do mundo e suas origens.</p>`);
+
+LV('relevo-e-intemperismo',`<h3>A serra que parece eterna</h3>
+<p>A serra perto de casa parece sempre igual. Mas, ao longo de milhares e milhões de anos, ela está se desgastando: as rochas racham, se decompõem, e a chuva e o vento levam os fragmentos embora. O relevo é resultado de forças que constroem (internas) e forças que desgastam (externas). Entre as forças externas, o <b>intemperismo</b> e a <b>erosão</b> são as principais.</p>
+[[fig:|Clima semiárido, 30% de vegetação, 40 mil anos: a serra se desgastou cerca de 18%, com intemperismo físico predominante e solo raso.]]
+<h3>Agentes internos e externos</h3>
+<p>Os <b>agentes internos</b> (tectonismo, vulcanismo) levantam montanhas e formam bacias. Os <b>agentes externos</b> (água, vento, temperatura, seres vivos) desgastam e modelam esse relevo. Nas áreas antigas e estáveis, como a maior parte do Brasil, predominam os agentes externos.</p>
+<h3>Intemperismo físico e químico</h3>
+<ul><li><b>Intemperismo físico</b>: a rocha se fragmenta sem mudar sua composição. Nos climas secos com grande variação de temperatura entre o dia e a noite, a rocha se dilata e se contrai e racha.</li><li><b>Intemperismo químico</b>: a água e os ácidos reagem com os minerais e decompõem a rocha. É mais intenso em climas quentes e úmidos, onde forma solos profundos.</li></ul>
+<h3>Erosão</h3>
+<p>Depois de alterada pelo intemperismo, a rocha é transportada pela água, pelo vento e pela gravidade: é a <b>erosão</b>. O material se deposita em áreas mais baixas, formando planícies e preenchendo vales e açudes (sedimentação). A vegetação protege o solo e reduz a erosão:</p>
+[[fig:c=1|O mesmo período em clima tropical úmido: desgaste de cerca de 32% e solo bem mais profundo, com intemperismo químico.]]
+<p>[[exp:c=0,a=100,v=0|Semiárido sem vegetação]] [[exp:c=0,a=40,v=90|Semiárido com mata]] [[exp:c=1,a=100,v=60|Tropical úmido, 100 mil anos]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Intemperismo e erosão são etapas diferentes: o intemperismo <b>altera</b> a rocha no lugar; a erosão <b>remove e transporta</b> o material. E o clima define qual tipo de intemperismo predomina.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que os solos do sertão costumam ser rasos e pedregosos, enquanto os da Amazônia e da Zona da Mata são mais profundos?</p>
+<p><b>Resolução:</b></p>
+<ul><li>No sertão, o clima é seco, com grande variação diária de temperatura: predomina o <b>intemperismo físico</b>, que fragmenta a rocha.</li><li>Com pouca água, as reações químicas são lentas e o solo se forma devagar; as chuvas fortes levam a camada formada.</li><li>Nas regiões quentes e úmidas, a água abundante acelera o <b>intemperismo químico</b>, que decompõe profundamente as rochas e forma solos espessos.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Os monólitos de Quixadá, como a Pedra da Galinha Choca, são <b>inselbergs</b>: restos de rochas mais resistentes que ficaram de pé enquanto o terreno ao redor era desgastado ao longo de milhões de anos. Os lajedos do sertão e os solos pedregosos também contam essa história.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que proteger a vegetação das encostas ajuda a conservar tanto o solo da roça quanto a água do açude lá embaixo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Agentes internos constroem o relevo; externos o desgastam.</li><li>Intemperismo físico (clima seco) e químico (clima úmido).</li><li>Erosão transporta o material; a vegetação protege o solo.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra intemperismo, erosão, formação dos solos e relevo do Nordeste, como os inselbergs e as depressões sertanejas. Os vestibulares pedem a classificação do relevo brasileiro.</p>`);
+
+LV('bacias-hidrograficas',`<h3>Para onde vai a chuva que cai na serra?</h3>
+<p>A chuva que cai nas serras escorre para os riachos, que se juntam e formam o rio, que enche o açude. Toda a área que manda água para um mesmo rio forma uma <b>bacia hidrográfica</b>. O que acontece em qualquer ponto da bacia, como um desmatamento ou um lixão, afeta a água que chega lá embaixo.</p>
+[[fig:|Bacia do Jaguaribe, 700 mm de chuva e 40% de mata ciliar: cerca de 147 mm escoam para o rio, com assoreamento moderado.]]
+<h3>Elementos da bacia</h3>
+<ul><li><b>Nascente</b>: onde o rio começa.</li><li><b>Foz</b>: onde ele termina, no mar, em outro rio ou num lago.</li><li><b>Afluentes</b>: rios menores que deságuam no principal.</li><li><b>Divisores de água</b>: as partes mais altas do relevo, que separam uma bacia da outra.</li><li><b>Montante</b> (para o lado da nascente) e <b>jusante</b> (para o lado da foz).</li></ul>
+<h3>Rios perenes e intermitentes</h3>
+<p>Rios <b>perenes</b> correm o ano todo, como o Amazonas e o São Francisco. Rios <b>intermitentes</b> secam no período sem chuva, como a maioria dos rios do sertão. O Jaguaribe é intermitente, mas trechos foram <b>perenizados</b> por açudes como o Orós e o Castanhão, que liberam água ao longo do ano.</p>
+<h3>Infiltração, escoamento e mata ciliar</h3>
+<p>A chuva que cai se divide: parte evapora, parte <b>infiltra</b> no solo e abastece o lençol freático, e parte <b>escoa</b> pela superfície. A <b>mata ciliar</b>, a vegetação das margens, aumenta a infiltração e segura a terra. Sem ela, a enxurrada leva sedimentos para o rio, causando <b>assoreamento</b>:</p>
+[[fig:m=0|Sem mata ciliar: mais enxurrada, mais terra arrastada e assoreamento forte.]]
+<p>[[exp:b=1,ch=700,m=40|Bacia do São Francisco]] [[exp:b=0,ch=2000,m=100|Amazônica com mata]] [[exp:b=3,ch=1200,m=0|Ano chuvoso sem mata ciliar]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Mais escoamento superficial não significa mais água guardada: a enxurrada passa rápido, arrasta terra e não recarrega o lençol. A água que infiltra é a que alimenta poços, cacimbas e os rios no período seco.</div>
+<h3>Exemplo resolvido</h3>
+<p>Explique por que o desmatamento das margens de um rio pode reduzir a capacidade de um açude a jusante.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Sem a mata ciliar, a chuva escorre com mais força e arrasta terra das margens e das encostas (erosão).</li><li>Esse sedimento é levado pelo rio e se deposita onde a água fica mais parada, no fundo do açude.</li><li>Com o <b>assoreamento</b>, o açude fica mais raso e armazena menos água, justamente o recurso mais precioso na seca.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Muitos açudes do sertão perderam capacidade por causa do assoreamento. Plantar e proteger a mata nas margens dos riachos, como determina o Código Florestal nas Áreas de Preservação Permanente, é uma das formas mais baratas de garantir água para os próximos anos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Em qual bacia hidrográfica fica a sua comunidade? Para onde vai a água da chuva que cai no seu quintal?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Bacia: área drenada por um rio e seus afluentes, limitada pelos divisores de água.</li><li>Rios perenes e intermitentes; açudes podem perenizar trechos.</li><li>Mata ciliar aumenta a infiltração e evita o assoreamento.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra bacias hidrográficas brasileiras, mata ciliar, assoreamento, gestão da água e comitês de bacia. Os vestibulares pedem as características das principais bacias e seu aproveitamento.</p>`);
+
+LV('regionalizacoes-do-brasil',`<h3>Uma mesma terra, muitas divisões</h3>
+<p>O norte de Minas Gerais tem caatinga, clima semiárido e pecuária, e parece muito mais com o sertão do Ceará do que com Belo Horizonte. Mesmo assim, nos livros, ele aparece no Sudeste. Isso acontece porque toda <b>regionalização</b> é uma escolha de critérios, e cada critério desenha regiões diferentes.</p>
+[[fig:|IBGE: 5 grandes regiões, que respeitam os limites dos estados e são usadas nas estatísticas oficiais.]]
+<h3>O que é regionalizar</h3>
+<p><b>Regionalizar</b> é dividir um espaço em partes, as regiões, agrupando áreas com características comuns. O critério pode ser natural (clima, relevo), econômico (atividades, renda), histórico ou administrativo. Nenhuma regionalização é "a verdadeira": cada uma serve a um objetivo.</p>
+<h3>Três propostas para o Brasil</h3>
+<ul><li><b>IBGE – 5 grandes regiões</b>: Norte, Nordeste, Centro-Oeste, Sudeste e Sul. Respeita os limites estaduais, o que facilita estatísticas e políticas públicas.</li><li><b>Complexos geoeconômicos</b> (Pedro Geiger, 1967): Amazônia, Nordeste e Centro-Sul. Baseia-se na economia e na ocupação, sem seguir os limites estaduais: o norte de Minas fica no Nordeste.</li><li><b>Quatro Brasis</b> (Milton Santos): Região Concentrada, Nordeste, Centro-Oeste e Amazônia. Baseia-se na presença do meio técnico-científico-informacional: indústrias, redes de transporte, comunicação e pesquisa.</li></ul>
+[[fig:r=1|Complexos geoeconômicos: três regiões, que atravessam os limites dos estados.]]
+<p>[[exp:r=2|Os quatro Brasis de Milton Santos]] [[exp:r=0|Divisão do IBGE]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Os complexos geoeconômicos não seguem as fronteiras dos estados: um mesmo estado pode estar em duas regiões. E as regiões mudam com o tempo, à medida que a economia e a ocupação do território se transformam.</div>
+<h3>Exemplo resolvido</h3>
+<p>Em qual região o norte de Minas Gerais aparece em cada proposta? Por quê?</p>
+<p><b>Resolução:</b></p>
+<ul><li><b>IBGE</b>: todo o estado de Minas está no Sudeste, porque a divisão respeita os limites estaduais.</li><li><b>Complexos geoeconômicos</b>: o norte de Minas está no Nordeste, pelo clima semiárido, pela ocupação com pecuária e pelos indicadores sociais parecidos com os do sertão nordestino.</li><li><b>Quatro Brasis</b>: Minas integra a Região Concentrada, pela presença de indústrias e redes técnicas, embora o norte do estado seja menos integrado.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>O próprio Ceará pode ser regionalizado de muitas maneiras: litoral, sertão, serras úmidas e Cariri; ou por bacias hidrográficas; ou pelas regiões de planejamento do governo estadual. Cada divisão serve a um objetivo, como planejar a saúde, a educação ou a gestão da água.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se você fosse regionalizar o seu município, que critérios usaria? Que regiões apareceriam?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Regionalizar é dividir o espaço segundo critérios escolhidos.</li><li>IBGE (5 regiões), complexos geoeconômicos (3) e quatro Brasis (Milton Santos).</li><li>Cada regionalização serve a um objetivo; nenhuma é a única correta.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra as diferentes regionalizações do Brasil e os critérios usados, com mapas para comparação. Os vestibulares pedem o meio técnico-científico-informacional de Milton Santos.</p>`);
+
+LV('segregacao-urbana',`<h3>Três horas por dia no ônibus</h3>
+<p>Quem mora na periferia de Fortaleza ou de outra capital e trabalha no centro pode passar mais de três horas por dia no transporte. Os empregos, as escolas e os hospitais ficam concentrados numa parte da cidade, enquanto a moradia barata fica longe. Essa separação de grupos sociais no espaço urbano é a <b>segregação socioespacial</b>.</p>
+[[fig:|22 km de casa ao trabalho de ônibus comum: mais de 3 horas por dia de deslocamento, ida e volta.]]
+<h3>A cidade desigual</h3>
+<p>No Brasil, a urbanização rápida e sem planejamento fez as cidades crescerem de forma desigual. Os bairros centrais e nobres concentram infraestrutura e serviços; nas periferias, faltam saneamento, transporte, áreas de lazer e equipamentos públicos. A <b>especulação imobiliária</b> mantém terrenos vazios em áreas bem servidas à espera de valorização, empurrando os mais pobres para cada vez mais longe.</p>
+<h3>Mobilidade urbana</h3>
+<p>O tempo e o custo do deslocamento dependem da distância e do meio de transporte:</p>
+<div class="lveq">tempo = distância ÷ velocidade média &nbsp;(× 2 para ida e volta)</div>
+<p>Transporte coletivo de qualidade, como BRT e metrô, com faixas exclusivas, reduz muito o tempo de viagem:</p>
+[[fig:m=1|O mesmo trajeto de BRT ou metrô: cerca de 1 hora e meia por dia, menos da metade.]]
+<p>[[exp:d=22,m=2|De carro]] [[exp:d=22,m=3|De bicicleta]] [[exp:d=5,m=0|Morando perto do trabalho]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A segregação não é só a distância física: é desigualdade de <b>tempo</b>, de <b>oportunidades</b> e de <b>direitos</b>. Quem gasta horas no transporte tem menos tempo para estudar, descansar e conviver com a família.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que um trabalhador da periferia pode gastar mais de 3 horas por dia no transporte?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Os empregos e serviços se concentram no centro, mas a moradia acessível fica na periferia distante.</li><li>O transporte coletivo é insuficiente: ônibus lotados, poucas linhas, trânsito congestionado e falta de faixas exclusivas ou metrô.</li><li>Resultado: menos tempo para descanso, estudo e família. A segregação espacial também é desigualdade de tempo e de oportunidades.</li></ul>
+<p>[[exp:d=22,m=0|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>Nas cidades pequenas do interior, as distâncias são menores, mas faltam transporte público e calçadas, e muita gente depende da moto. O <b>direito à cidade</b>, defendido por movimentos sociais e previsto no Estatuto da Cidade (2001), inclui moradia digna, transporte, saneamento e acesso aos serviços para todos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que ocupações de prédios vazios no centro das grandes cidades provocam tanto debate? Que direitos estão em jogo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Segregação socioespacial: separação dos grupos sociais na cidade.</li><li>Periferias com menos serviços e longe dos empregos.</li><li>Transporte coletivo de qualidade reduz a desigualdade de tempo.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra segregação urbana, mobilidade, favelização, especulação imobiliária e direito à cidade. Os vestibulares pedem o Estatuto da Cidade e os problemas urbanos brasileiros.</p>`);
