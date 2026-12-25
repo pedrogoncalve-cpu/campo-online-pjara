@@ -430,3 +430,102 @@ LV('bomba-solar',`<h3>Quantos litros o sol consegue bombear por dia?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Energia do dia = potência das placas × horas de sol × perdas.</li><li>A bomba transforma parte dessa energia em energia potencial da água.</li><li>Litros por dia = η·E/(g·H): quanto mais alto, menos água.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra energia solar fotovoltaica e térmica, rendimento e conversões entre kWh e joules. Os vestibulares combinam potência elétrica, rendimento e energia potencial gravitacional.</p>`);
+
+LV('ovo-no-capim',`<h3>Por que o ovo que cai no capim não quebra?</h3>
+<p>Um ovo escorrega do ninho e cai. Se bater no cimento, quebra; se cair num monte de capim ou palha, muitas vezes sai inteiro. A altura é a mesma, a velocidade de chegada é a mesma. O que muda é o <b>tempo</b> que o ovo leva para parar, e esse tempo decide o tamanho da força sobre a casca.</p>
+[[fig:h=1,dt=.002|Ovo caindo de 1 m sobre o cimento: ele para em 2 milésimos de segundo e a força passa de 100 N. Quebra.]]
+<h3>Quantidade de movimento</h3>
+<p>Todo corpo em movimento tem uma <b>quantidade de movimento</b> (ou momento linear), que combina massa e velocidade:</p>
+<div class="lveq">Q = m · v<small>m = massa (kg) · v = velocidade (m/s) · unidade: kg·m/s</small></div>
+<p>Para fazer o ovo parar, é preciso retirar toda a sua quantidade de movimento. Quem faz isso é a força do chão sobre o ovo.</p>
+<h3>Impulso: força e tempo</h3>
+<p>A variação da quantidade de movimento é igual ao <b>impulso</b> da força, que é a força média multiplicada pelo tempo de atuação:</p>
+<div class="lveq">F<sub>média</sub> · Δt = ΔQ &nbsp;&nbsp;⇒&nbsp;&nbsp; F<sub>média</sub> = ΔQ / Δt</div>
+<p>A variação ΔQ é a mesma no cimento e no capim, porque o ovo chega com a mesma velocidade e para nos dois casos. O que muda é Δt: o capim cede, e o ovo leva muito mais tempo para parar. Com um tempo 25 vezes maior, a força fica 25 vezes menor:</p>
+[[fig:h=1,dt=.05|A mesma queda sobre capim e palha: o tempo de parada é 25 vezes maior e a força cai para cerca de 5 N. O ovo aguenta.]]
+<p>[[exp:h=1.2,dt=.002|Cimento]] [[exp:h=1.2,dt=.012|Terra fofa]] [[exp:h=1.2,dt=.05|Capim e palha]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O capim não diminui a quantidade de movimento que o ovo perde: diminui a <b>força</b>, porque aumenta o tempo da colisão. É o princípio do airbag, do capacete e do colchão de ar dos bombeiros.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um ovo de 60 g cai de 1,2 m. Qual é sua quantidade de movimento ao chegar ao chão? Qual é a força média se ele parar em 0,002 s (cimento) ou em 0,05 s (capim)? Use g = 9,8 m/s².</p>
+<p><b>Resolução:</b></p>
+<ul><li>Velocidade no impacto: v = √(2 · 9,8 · 1,2) ≈ 4,85 m/s.</li><li>Quantidade de movimento: Q = 0,06 · 4,85 ≈ 0,29 kg·m/s.</li><li>Cimento: F = 0,29 ÷ 0,002 ≈ <b>145 N</b>, como apoiar 15 kg sobre a casca.</li><li>Capim: F = 0,29 ÷ 0,05 ≈ <b>5,8 N</b>, 25 vezes menos.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Quem trabalha com ovos usa palha e caixas de papelão; quem pula do muro dobra os joelhos ao tocar o chão; o goleiro puxa a bola para junto do corpo. Em todos os casos, aumentar o tempo de parada reduz a força. Na moto, a espuma do capacete faz o mesmo pela cabeça do piloto.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que os carros modernos são feitos para amassar na frente numa batida, em vez de serem totalmente rígidos?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Quantidade de movimento: Q = m·v.</li><li>Impulso: F·Δt = ΔQ.</li><li>Para a mesma variação de Q, aumentar o tempo de parada diminui a força.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra impulso e quantidade de movimento em airbags, capacetes, cintos de segurança, barreiras de pneus e esportes. Os vestibulares pedem o cálculo da força média em colisões e a interpretação de gráficos de força × tempo.</p>`);
+
+LV('carrinho-de-mao',`<h3>O que acontece quando dois carrinhos de mão se chocam?</h3>
+<p>Na roça, um carrinho de mão cheio de esterco desce o caminho e bate num outro que estava parado. Às vezes os dois ficam engatados e seguem juntos; às vezes batem e se separam. Em qualquer caso, há uma grandeza que se mantém igual antes e depois da batida: a <b>quantidade de movimento total</b>.</p>
+[[fig:|Carrinho de 80 kg a 2 m/s engata num carrinho parado de 40 kg: os dois seguem juntos a cerca de 1,3 m/s.]]
+<h3>A conservação da quantidade de movimento</h3>
+<p>Durante a batida, os carrinhos trocam forças muito intensas, mas essas forças são internas ao sistema: pela terceira lei de Newton, o que um carrinho empurra, o outro devolve. Se as forças externas forem desprezíveis, a quantidade de movimento total se conserva:</p>
+<div class="lveq">m₁·v₁ + m₂·v₂ = m₁·v₁' + m₂·v₂'<small>valores antes (sem apóstrofo) e depois (com apóstrofo) da colisão</small></div>
+<h3>Colisões elásticas e inelásticas</h3>
+<p>A quantidade de movimento sempre se conserva numa colisão, mas a <b>energia cinética</b> nem sempre. Quando os corpos ficam grudados, a colisão é <b>perfeitamente inelástica</b>: a perda de energia cinética é máxima, e ela vira calor, som e deformação. Quando os corpos se separam sem perder energia cinética, a colisão é <b>elástica</b>.</p>
+[[fig:el=1|Os mesmos carrinhos numa batida elástica: o carrinho parado sai disparado e o que vinha continua mais devagar.]]
+<p>[[exp:m1=40,v1=2,m2=40,el=1|Massas iguais, batida elástica]] [[exp:m1=120,v1=2,m2=20,el=0|Carrinho pesado contra um leve]]</p>
+<p>Na batida elástica entre massas iguais, os carrinhos trocam de velocidade: o que vinha para, e o parado sai com a velocidade do primeiro.</p>
+<div class="lva"><b>⚠ Atenção.</b> Em toda colisão a quantidade de movimento total se conserva, mas a energia cinética só se conserva nas colisões elásticas. E lembre-se de que velocidade e quantidade de movimento são vetores: o sentido importa.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um carrinho de mão de 60 kg a 2 m/s bate e engata num outro de 40 kg parado. Com que velocidade seguem? Quanta energia cinética se perde?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Antes: Q = 60 · 2 + 40 · 0 = 120 kg·m/s.</li><li>Depois, juntos: (60 + 40)·v' = 120 ⇒ v' = <b>1,2 m/s</b>.</li><li>Energia antes: 60 · 2² / 2 = 120 J. Depois: 100 · 1,2² / 2 = 72 J.</li><li>Perda: 120 − 72 = <b>48 J</b> (40%), transformados em calor, som e deformação.</li></ul>
+<p>[[exp:m1=60,v1=2,m2=40,el=0|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Carrinhos, carroças e animais esbarram uns nos outros na roça; no futebol de várzea, o choque entre jogadores segue as mesmas regras. Quem pula de uma canoa para a margem empurra a canoa para trás: se ela for leve, recua bastante, e a pessoa pode cair na água.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Uma espingarda dá um "coice" no ombro de quem atira. Como a conservação da quantidade de movimento explica isso?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Sem forças externas, a quantidade de movimento total se conserva em qualquer colisão.</li><li>Colisão perfeitamente inelástica: os corpos seguem juntos e a perda de energia cinética é máxima.</li><li>Colisão elástica: a energia cinética também se conserva.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra conservação da quantidade de movimento em colisões de veículos, perícia de acidentes, foguetes e recuo de armas. Os vestibulares pedem colisões unidimensionais, coeficiente de restituição e explosões.</p>`);
+
+LV('saca-em-outro-planeta',`<h3>Quanto pesaria a saca de milho em outro planeta?</h3>
+<p>Uma saca de milho tem 60 kg. Na Terra, carregá-la nas costas já cansa. Mas num planeta diferente ela pesaria mais ou menos? Para responder, precisamos distinguir duas grandezas que no dia a dia confundimos: <b>massa</b> e <b>peso</b>, e entender a <b>lei da gravitação universal</b>.</p>
+[[fig:|Saca de 60 kg na Terra: peso de cerca de 590 N.]]
+<h3>Massa e peso não são a mesma coisa</h3>
+<p>A <b>massa</b> mede a quantidade de matéria e a inércia de um corpo; é medida em quilogramas e é a mesma em qualquer lugar. O <b>peso</b> é a força com que um planeta atrai o corpo; é medido em newtons e depende do lugar:</p>
+<div class="lveq">P = m · g<small>m = massa (kg) · g = aceleração da gravidade do local (m/s²)</small></div>
+<h3>De onde vem o valor de g</h3>
+<p>Pela lei da gravitação universal de Newton, dois corpos se atraem com uma força proporcional às massas e inversamente proporcional ao quadrado da distância. Na superfície de um planeta de massa M e raio R, isso resulta em:</p>
+<div class="lveq">g = G · M / R²<small>G = constante da gravitação universal ≈ 6,67·10⁻¹¹ N·m²/kg²</small></div>
+<p>Assim, um planeta com mais massa tem gravidade maior, mas um planeta maior, com raio maior, tem gravidade menor na superfície, porque estamos mais longe do seu centro. O efeito do raio pesa mais, porque aparece ao quadrado:</p>
+[[fig:M=2,R=2|Num planeta com o dobro da massa e o dobro do raio da Terra, a gravidade é a metade, e a saca pesa a metade.]]
+<p>[[exp:M=1,R=.5,m=60|Mesma massa da Terra, metade do raio]] [[exp:M=10,R=3,m=60|Dez vezes a massa, triplo do raio]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A massa da saca é <b>60 kg em qualquer planeta</b>; o que muda é o peso. Dizer "pesa 60 kg" é um hábito do cotidiano; na Física, o correto é "tem massa de 60 kg" e "pesa cerca de 590 N" na Terra.</div>
+<h3>Exemplo resolvido</h3>
+<p>Num planeta com o dobro da massa e o dobro do raio da Terra, quanto vale g? Qual é a massa e o peso de uma saca de 50 kg lá? Use g<sub>Terra</sub> = 9,8 m/s².</p>
+<p><b>Resolução:</b></p>
+<ul><li>g = G·M/R²: com M × 2 e R × 2, g fica 2 ÷ 2² = 1/2 do valor da Terra, ou seja, <b>4,9 m/s²</b>.</li><li>Massa: continua <b>50 kg</b>.</li><li>Peso: P = 50 · 4,9 = <b>245 N</b>, metade dos 490 N que teria na Terra.</li></ul>
+<p>[[exp:M=2,R=2,m=50|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>A balança de mola da feira mede o peso, mas é calibrada para mostrar quilogramas na Terra; em outro planeta, mostraria um número errado. Já a balança de pratos, que compara com pesos padrão, continuaria certa, porque os dois lados seriam atraídos da mesma forma.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Na Lua, um astronauta salta muito mais alto do que na Terra. A massa dele mudou? O que mudou?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Massa (kg) é a mesma em qualquer lugar; peso (N) depende da gravidade local.</li><li>P = m·g e g = G·M/R².</li><li>Dobrar o raio do planeta divide g por quatro; dobrar a massa dobra g.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a diferença entre massa e peso, a gravidade em outros astros e a lei da gravitação em satélites e marés. Os vestibulares pedem proporções com G·M/R² e a variação de g com a altitude.</p>`);
+
+LV('parabolica-satelite',`<h3>Por que a antena parabólica nunca precisa se mexer?</h3>
+<p>A antena parabólica do sítio fica apontada sempre para o mesmo ponto do céu, dia e noite. Isso só funciona porque o satélite com o qual ela se comunica parece parado no céu. Na verdade, ele se move a mais de 11 000 km/h; a explicação está nas leis da <b>gravitação</b> e no movimento dos satélites.</p>
+[[fig:|Satélite a 20 000 km de altitude: ele dá uma volta na Terra em cerca de 12 horas e, visto do chão, se desloca no céu.]]
+<h3>Por que o satélite não cai?</h3>
+<p>O satélite está, de fato, caindo o tempo todo em direção à Terra, puxado pela gravidade. Mas ele também se move muito rápido para o lado. Enquanto cai, a superfície da Terra, que é curva, "foge" por baixo dele. O resultado é uma <b>órbita</b>: a gravidade faz o papel de força centrípeta. Igualando as duas, obtemos a velocidade orbital:</p>
+<div class="lveq">G·M·m / r² = m·v² / r &nbsp;&nbsp;⇒&nbsp;&nbsp; v = √(G·M / r)<small>r = distância ao centro da Terra (raio da Terra + altitude)</small></div>
+<p>Quanto mais alto o satélite, menor sua velocidade e maior o caminho a percorrer, então mais tempo ele leva para dar uma volta. Essa relação é a <b>terceira lei de Kepler</b>:</p>
+<div class="lveq">T² / r³ = constante</div>
+<h3>A órbita geoestacionária</h3>
+<p>Existe uma altitude especial, cerca de <b>35 800 km</b> acima do equador, em que o satélite leva exatamente um dia para dar uma volta, o mesmo tempo que a Terra leva para girar em torno do seu eixo. Girando junto com a Terra, ele parece parado para quem está no chão: é o satélite <b>geoestacionário</b>.</p>
+[[fig:h=35800|A cerca de 35 800 km de altitude, o período é de 24 horas: o satélite acompanha a rotação da Terra e parece parado no céu.]]
+<p>[[exp:h=400|Órbita baixa (400 km, como a Estação Espacial)]] [[exp:h=35800|Órbita geoestacionária]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Um satélite em órbita <b>não está livre da gravidade</b>: é justamente ela que o mantém em órbita. E a velocidade orbital não depende da massa do satélite, apenas da distância ao centro da Terra.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um satélite A orbita a uma distância r do centro da Terra com período de 3 h. Um satélite B orbita a 4r. Qual é o período de B? Qual é a razão entre as velocidades?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Kepler: T<sub>B</sub>² / T<sub>A</sub>² = (r<sub>B</sub>/r<sub>A</sub>)³ = 4³ = 64.</li><li>T<sub>B</sub> / T<sub>A</sub> = √64 = 8 ⇒ T<sub>B</sub> = <b>24 h</b>: se estiver sobre o equador, é geoestacionário.</li><li>Velocidades: v ∝ 1/√r ⇒ v<sub>B</sub>/v<sub>A</sub> = 1/√4 = <b>1/2</b>.</li></ul>
+<p><b>Interpretação:</b> o satélite mais alto anda com metade da velocidade numa órbita quatro vezes maior; por isso leva oito vezes mais tempo.</p>
+<h3>No dia a dia do campo</h3>
+<p>As antenas parabólicas espalhadas pelos sítios apontam fixas para satélites geoestacionários sobre o equador. Como o Ceará fica perto do equador, as antenas ficam bem inclinadas para cima. Já a internet por satélites de órbita baixa usa antenas que acompanham satélites que cruzam o céu em poucos minutos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que os satélites geoestacionários precisam ficar sobre a linha do equador, e não sobre o Brasil inteiro?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Em órbita, a gravidade faz o papel de força centrípeta: v = √(GM/r).</li><li>Terceira lei de Kepler: T² é proporcional a r³.</li><li>O satélite geoestacionário fica a cerca de 35 800 km sobre o equador e tem período de 24 h.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra satélites geoestacionários, GPS, a Estação Espacial e a "ausência de peso" dos astronautas. Os vestibulares pedem velocidade orbital, período e a terceira lei de Kepler.</p>`);
