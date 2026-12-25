@@ -354,3 +354,92 @@ LV('etica-ambiental',`<h3>Lenha para hoje, mata para os netos</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Hans Jonas: responsabilidade com as gerações futuras.</li><li>Antropocentrismo × ecocentrismo.</li><li>Uso sustentável: não retirar mais do que a natureza repõe.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a ética ambiental, o desenvolvimento sustentável e Hans Jonas, muitas vezes em questões interdisciplinares com Geografia e Biologia. Os vestibulares pedem a crítica ao antropocentrismo.</p>`);
+
+LV('socrates-e-sofistas',`<h3>Só sei que nada sei</h3>
+<p>Na Atenas do século V a.C., um homem andava pela praça (a <b>ágora</b>) fazendo perguntas incômodas a generais, políticos e artesãos: "O que é a coragem?", "O que é a justiça?". Era <b>Sócrates</b> (c. 470–399 a.C.). Ele não deixou nada escrito, mas, pelos diálogos de seu discípulo Platão, tornou-se um dos fundadores da filosofia ocidental.</p>
+[[fig:|Etapa 2, refutação: Sócrates lembra que às vezes recuar é a estratégia corajosa, e a definição de Laques falha.]]
+<h3>O método socrático</h3>
+<ul><li><b>Ironia</b>: Sócrates finge não saber e, com perguntas, mostra as contradições nas opiniões do interlocutor, destruindo falsas certezas.</li><li><b>Aporia</b>: o impasse em que ninguém chega a uma definição satisfatória. Reconhecer a própria ignorância é o começo da sabedoria.</li><li><b>Maiêutica</b>: como uma parteira (profissão de sua mãe), Sócrates ajuda o interlocutor a "dar à luz" as próprias ideias, buscando a verdade por si mesmo.</li></ul>
+<div class="lveq">ironia (desmontar certezas) → aporia (impasse) → maiêutica (construir o conhecimento)</div>
+<h3>Sócrates e os sofistas</h3>
+<p>Os <b>sofistas</b>, como Protágoras e Górgias, eram professores que cobravam para ensinar <b>retórica</b>, a arte de convencer e vencer debates, muito útil na democracia ateniense. Para Protágoras, "o homem é a medida de todas as coisas": a verdade seria relativa. Sócrates, ao contrário, não cobrava e buscava uma verdade e um bem que valessem para todos. Para ele, "conhece-te a ti mesmo" era o ponto de partida.</p>
+[[fig:e=3,p=1|Etapa 4, aporia: ninguém chega a uma definição. Ao lado, os sofistas e a verdade relativa.]]
+<p>[[exp:e=0|A pergunta]] [[exp:e=4|Maiêutica]] [[exp:p=1|Comparar com os sofistas]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Sócrates foi acusado de corromper a juventude e de não respeitar os deuses da cidade e, em 399 a.C., condenado a beber cicuta. Recusou-se a fugir, por respeito às leis de Atenas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Diferencie a ironia e a maiêutica socráticas.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Na <b>ironia</b>, Sócrates finge não saber e faz perguntas que revelam contradições nas opiniões do interlocutor.</li><li>Na <b>maiêutica</b>, ele ajuda o interlocutor a buscar, por si mesmo, definições mais consistentes.</li><li>A primeira limpa o terreno; a segunda ajuda a construir o conhecimento.</li></ul>
+<h3>No dia a dia</h3>
+<p>Debates em assembleias de associações e conselhos da comunidade lembram a ágora: é preciso argumentar bem. A lição socrática é perguntar com honestidade e reconhecer quando não sabemos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Os influenciadores que ensinam a "vencer qualquer discussão" se parecem mais com Sócrates ou com os sofistas?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Método socrático: ironia, aporia e maiêutica.</li><li>"Só sei que nada sei" e "conhece-te a ti mesmo".</li><li>Sofistas: retórica e verdade relativa.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o método socrático e a oposição entre Sócrates e os sofistas, com trechos dos diálogos de Platão. Os vestibulares pedem o julgamento de Sócrates e o relativismo de Protágoras.</p>`);
+
+LV('foucault-panoptico',`<h3>Vigiados sem saber</h3>
+<p>Imagine uma prisão circular: no centro, uma torre; em volta, celas iluminadas. Da cela, o preso não consegue ver se há alguém na torre. Sem saber se está sendo observado, ele passa a se comportar como se estivesse sempre. Esse projeto, o <b>panóptico</b>, foi imaginado pelo inglês Jeremy Bentham no fim do século XVIII. O filósofo francês <b>Michel Foucault</b> (1926–1984), em <i>Vigiar e punir</i> (1975), usou-o como símbolo da sociedade moderna.</p>
+[[fig:|Na prisão, com 50% de chance de estar sendo observado, o comportamento "disciplinado" chega a 70%.]]
+<h3>O poder disciplinar</h3>
+<p>Para Foucault, o poder não é apenas algo que o rei ou o Estado possuem. Ele se exerce em toda parte, nas relações e nas instituições. Nas sociedades modernas, surgiu o <b>poder disciplinar</b>, que molda os corpos e os comportamentos por meio de:</p>
+<ul><li><b>Vigilância hierárquica</b>: observar continuamente.</li><li><b>Sanção normalizadora</b>: punir pequenos desvios e premiar quem segue a norma.</li><li><b>Exame</b>: classificar, medir e comparar os indivíduos (provas, notas, prontuários).</li></ul>
+<div class="lveq">visibilidade permanente + incerteza → interiorização da norma (autovigilância)</div>
+[[fig:i=4,o=100|Redes sociais e câmeras: com vigilância quase certa, o controle se espalha e a autovigilância é máxima.]]
+<p>[[exp:i=1,o=50|Escola]] [[exp:i=2,o=70|Fábrica]] [[exp:i=0,o=0|Ninguém na torre]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Mesmo com 0% de chance de vigilância, o experimento mostra comportamento disciplinado de 40%: a norma já foi interiorizada. Essa é a ideia central de Foucault: o poder funciona mesmo sem vigia.</div>
+<h3>Exemplo resolvido</h3>
+<p>Como uma escola pode ser analisada a partir do conceito de poder disciplinar?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Horários rígidos, filas e carteiras enfileiradas voltadas para o professor organizam os corpos no espaço e no tempo.</li><li>Provas, notas e boletins são <b>exames</b> que classificam e comparam; advertências e premiações corrigem condutas.</li><li>Com o tempo, os alunos interiorizam essas normas e passam a se controlar mesmo sem vigilância direta.</li></ul>
+<h3>No dia a dia</h3>
+<p>Câmeras em lojas e ruas, controle de ponto nas empresas e o rastreamento de dados nos celulares mostram como a vigilância se espalhou também pelas cidades pequenas e pelo campo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Nas redes sociais, somos vigiados ou também vigiamos os outros? Você muda o que posta pensando em quem pode ver?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Panóptico: ver sem ser visto; a incerteza produz obediência.</li><li>Poder disciplinar: vigilância, sanção normalizadora e exame.</li><li>Prisões, escolas, fábricas, hospitais e redes digitais disciplinam.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra Foucault, o panóptico e o poder disciplinar, frequentemente associados à vigilância digital. Os vestibulares pedem a microfísica do poder e a análise das instituições.</p>`);
+
+LV('hannah-arendt',`<h3>Um burocrata comum</h3>
+<p>Em 1961, Adolf Eichmann, um dos organizadores do transporte de milhões de judeus para os campos de extermínio nazistas, foi julgado em Jerusalém. A filósofa <b>Hannah Arendt</b> (1906–1975), judia alemã que fugira do nazismo, acompanhou o julgamento. Esperava encontrar um monstro e viu um funcionário comum, que repetia que apenas "cumpria ordens". Daí nasceu o conceito de <b>banalidade do mal</b>.</p>
+[[fig:|Refletindo só 20% sobre as próprias ordens: obediência cega. Sem pensar, qualquer um pode colaborar com o mal.]]
+<h3>A banalidade do mal</h3>
+<p>Em <i>Eichmann em Jerusalém</i> (1963), Arendt afirma que grandes crimes podem ser cometidos por pessoas comuns, sem ódio extraordinário, que simplesmente <b>deixam de pensar</b> e de julgar o que fazem. O mal se torna "banal" quando é executado como rotina burocrática.</p>
+<h3>Totalitarismo e ação política</h3>
+<ul><li>Em <i>As origens do totalitarismo</i> (1951), Arendt analisa o nazismo e o stalinismo: regimes que destroem o espaço público, isolam as pessoas e governam pelo terror e pela ideologia.</li><li>Em <i>A condição humana</i> (1958), distingue <b>labor</b> (manter a vida), <b>trabalho</b> (fabricar objetos) e <b>ação</b> (agir e falar em público com os outros). Para ela, é na ação política que somos livres.</li></ul>
+<div class="lveq">deixar de pensar → banalidade do mal &nbsp;·&nbsp; pensar e julgar → responsabilidade</div>
+[[fig:p=80|Refletindo 80%: juízo próprio. Pensar e julgar permitem recusar a injustiça.]]
+<p>[[exp:k=1|Totalitarismo]] [[exp:k=2,p=60|Ação política]]</p>
+<div class="lva"><b>⚠ Atenção.</b> "Banalidade do mal" não significa que o mal seja pequeno ou desculpável. Os crimes de Eichmann foram enormes, e Arendt defendeu sua condenação. "Banal" se refere à origem do mal: a ausência de pensamento.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que a "banalidade do mal" não significa que o mal seja pequeno ou desculpável?</p>
+<p><b>Resolução:</b></p>
+<ul><li>"Banal" refere-se à <b>origem</b> do mal: pessoas comuns, sem motivações monstruosas, que deixam de refletir.</li><li>Os crimes de Eichmann foram gigantescos, e Arendt defendeu que ele fosse condenado.</li><li>O conceito alerta que qualquer sociedade pode produzir grandes crimes se as pessoas abdicarem de pensar e julgar.</li></ul>
+<h3>No dia a dia</h3>
+<p>Quando alguém repassa uma notícia falsa ou humilha um colega "porque todo mundo faz", age sem pensar no que faz. Arendt nos convida a parar e julgar antes de seguir a multidão.</p>
+<div class="lvq"><b>💭 Para refletir.</b> "Eu só cumpri ordens" pode ser desculpa para uma ação injusta? Quando é dever desobedecer?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Banalidade do mal: o mal praticado por quem deixa de pensar.</li><li>Totalitarismo: terror, ideologia e destruição do espaço público.</li><li>Ação política: agir e falar com os outros é o que nos torna livres.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a banalidade do mal, o totalitarismo e a esfera pública de Arendt. Os vestibulares pedem a distinção entre labor, trabalho e ação.</p>`);
+
+LV('fe-e-razao',`<h3>Mil anos de debate</h3>
+<p>Durante a Idade Média, a Igreja era a principal instituição cultural da Europa, e os filósofos eram, em sua maioria, religiosos. A grande pergunta era: como conciliar a <b>fé</b> cristã, baseada na revelação, com a <b>razão</b> herdada dos filósofos gregos? A resposta mudou ao longo dos séculos.</p>
+[[fig:|São Tomás de Aquino (séc. XIII), escolástica: fé e razão não se contradizem; Aristóteles cristianizado.]]
+<h3>Patrística: Santo Agostinho</h3>
+<p><b>Santo Agostinho</b> (354–430), bispo de Hipona, no norte da África, uniu o cristianismo à filosofia de <b>Platão</b>. Para ele, "creio para compreender": a fé vem primeiro e ilumina a razão. As verdades eternas estão em Deus, e a alma as conhece por uma <b>iluminação divina</b>.</p>
+<h3>Escolástica: Tomás de Aquino</h3>
+<p><b>São Tomás de Aquino</b> (1225–1274) uniu o cristianismo à filosofia de <b>Aristóteles</b>, redescoberta no Ocidente. Para ele, fé e razão não se contradizem, pois vêm da mesma fonte. A razão pode até demonstrar a existência de Deus pelas <b>cinco vias</b>: o movimento (motor imóvel), a causa primeira, o ser necessário, os graus de perfeição e a finalidade.</p>
+<h3>A crise: Guilherme de Ockham</h3>
+<p><b>Guilherme de Ockham</b> (c. 1287–1347) separou fé e razão: as verdades da fé não podem ser demonstradas racionalmente. É conhecido pela <b>navalha de Ockham</b>: não se deve multiplicar explicações sem necessidade.</p>
+<div class="lveq">Agostinho: "creio para compreender" · Tomás: fé e razão em harmonia · Ockham: fé e razão separadas</div>
+[[fig:f=0|Santo Agostinho, patrística: a fé ilumina a razão; Platão cristianizado.]]
+<p>[[exp:f=2|Guilherme de Ockham]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A Idade Média não foi uma "idade das trevas" sem pensamento: nela surgiram as primeiras universidades (Bolonha, Paris, Oxford), e filósofos árabes e judeus, como Averróis e Maimônides, preservaram e comentaram as obras gregas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Explique uma das cinco vias de Tomás de Aquino.</p>
+<p><b>Resolução:</b></p>
+<ul><li><b>Primeira via (do movimento)</b>: tudo o que se move é movido por outro.</li><li>Não é possível uma cadeia infinita de motores, porque então não haveria primeiro movimento.</li><li>Logo, deve existir um primeiro motor que move sem ser movido, o <b>motor imóvel</b>, que Tomás identifica com Deus. A ideia vem de Aristóteles.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>As festas religiosas, as romarias a Juazeiro e a fé popular do sertão convivem com o conhecimento científico na escola. Discutir fé e razão com respeito é uma tradição filosófica antiga.</p>
+<div class="lvq"><b>💭 Para refletir.</b> É possível ter fé e, ao mesmo tempo, aceitar as explicações da ciência? Em que situações elas parecem entrar em conflito?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Patrística (Agostinho): fé primeiro, influência de Platão.</li><li>Escolástica (Tomás de Aquino): harmonia entre fé e razão, influência de Aristóteles.</li><li>Ockham: separação entre fé e razão; navalha de Ockham.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a relação entre fé e razão na filosofia medieval, com trechos de Agostinho e Tomás de Aquino. Os vestibulares pedem a diferença entre patrística e escolástica.</p>`);
