@@ -782,3 +782,101 @@ LV('vistas-e-planificacoes',`<h3>A casa no papel</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Vistas: projeções frontal, superior e lateral.</li><li>Combine as vistas para identificar o sólido.</li><li>Planificação: o sólido aberto no plano; área total = soma das faces.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra vistas e planificações com frequência, em embalagens, construções e objetos do cotidiano. Os vestibulares pedem também a relação de Euler e áreas de superfície.</p>`);
+
+LV('solidos-geometricos',`<h3>Cada forma, uma fórmula</h3>
+<p>Caixa-d'água, silo, funil e bola: cada objeto tem uma forma, e cada forma tem um jeito de calcular quanto cabe dentro. Por trás das fórmulas há uma ideia simples: o volume de prismas e cilindros é "área da base vezes altura", e pirâmides e cones, que afinam até um ponto, guardam só um terço disso.</p>
+[[fig:|Cilindro de 1 m de raio e 2 m de altura: cerca de 6,3 m³, ou 6 300 litros.]]
+<h3>Prismas e cilindros</h3>
+<p>Num prisma ou num cilindro, a seção é igual em toda a altura. O volume é a área da base multiplicada pela altura:</p>
+<div class="lveq">prisma de base quadrada: V = a² · h &nbsp;&nbsp;·&nbsp;&nbsp; cilindro: V = π · r² · h</div>
+<h3>Pirâmides e cones</h3>
+<p>Pirâmides e cones afinam até um vértice. Com a mesma base e a mesma altura do prisma ou cilindro correspondente, têm exatamente um terço do volume:</p>
+<div class="lveq">pirâmide: V = a² · h / 3 &nbsp;&nbsp;·&nbsp;&nbsp; cone: V = π · r² · h / 3</div>
+[[fig:s=3|Cone com a mesma base e altura do cilindro: um terço do volume, cerca de 2 100 litros.]]
+<h3>A esfera</h3>
+<p>A esfera, como uma bola ou uma caixa-d'água esférica, tem volume que depende só do raio:</p>
+<div class="lveq">V = (4/3) · π · r³</div>
+<p>[[exp:s=4,r=1,h=2|Esfera de 1 m de raio]] [[exp:s=0,r=2,h=2|Prisma de 2 m de lado]] [[exp:s=1,r=2,h=3|Pirâmide]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Na esfera, o raio está ao <b>cubo</b>: dobrar o raio multiplica o volume por 8. E não esqueça a conversão: 1 m³ = 1 000 L.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma cisterna cilíndrica tem 3,4 m de diâmetro e 1,8 m de altura útil. Quantos litros cabem? (π ≈ 3,14)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Raio: 1,7 m; área da base: 3,14 · 1,7² ≈ 9,07 m².</li><li>Volume: 9,07 · 1,8 ≈ <b>16,3 m³ = 16 300 L</b>, a capacidade típica das cisternas de placas.</li></ul>
+<p>[[exp:s=2,r=1.7,h=1.8|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Cisternas, caixas-d'água, silos de milho e o tanque do pulverizador são sólidos geométricos. Saber o volume ajuda a planejar quanta água se guarda para a seca ou quanto grão cabe no armazém.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Com a mesma quantidade de material, qual forma guarda mais água: um cubo ou uma esfera? Por que as gotas de água tendem a ser esféricas?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Prisma e cilindro: V = área da base × altura.</li><li>Pirâmide e cone: um terço do prisma ou cilindro correspondente.</li><li>Esfera: V = 4πr³/3.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra volumes de sólidos em embalagens, reservatórios, silos e objetos, com conversão para litros. Os vestibulares pedem também troncos, sólidos inscritos e áreas de superfície.</p>`);
+
+LV('ordem-de-grandeza',`<h3>Do vírus ao Sol sem escrever tantos zeros</h3>
+<p>Um vírus da gripe mede cerca de 0,00000015 m. A distância da Terra ao Sol é de uns 150 000 000 000 m. Escrever e comparar números assim é trabalhoso e sujeito a erro. A <b>notação científica</b> resolve isso usando <b>potências de 10</b>.</p>
+[[fig:|1,5 × 10⁻⁷ m: o tamanho de um vírus da gripe, 150 nanômetros.]]
+<h3>Notação científica</h3>
+<p>Um número em notação científica tem a forma:</p>
+<div class="lveq">N = a × 10ⁿ &nbsp;&nbsp; com 1 ≤ a &lt; 10 e n inteiro</div>
+<p>Expoente positivo indica números grandes (o número de casas que a vírgula andou para a esquerda); expoente negativo indica números pequenos. Exemplos: 150 000 000 000 = 1,5 × 10¹¹; 0,00000015 = 1,5 × 10⁻⁷.</p>
+<h3>Operações</h3>
+<p>Para multiplicar, multiplicam-se as mantissas e somam-se os expoentes; para dividir, dividem-se as mantissas e subtraem-se os expoentes:</p>
+<div class="lveq">(a × 10ᵐ) · (b × 10ⁿ) = (a·b) × 10ᵐ⁺ⁿ &nbsp;&nbsp;·&nbsp;&nbsp; (a × 10ᵐ) ÷ (b × 10ⁿ) = (a/b) × 10ᵐ⁻ⁿ</div>
+<h3>Ordem de grandeza</h3>
+<p>A <b>ordem de grandeza</b> é a potência de 10 mais próxima do número. Se a mantissa for menor que √10 ≈ 3,16, a ordem é 10ⁿ; se for maior, é 10ⁿ⁺¹. Serve para estimativas rápidas:</p>
+[[fig:e=11,a=1.5|1,5 × 10¹¹ m: a distância da Terra ao Sol.]]
+<p>[[exp:e=-6,a=2|Uma bactéria]] [[exp:e=-3,a=5|Grão de areia]] [[exp:e=3,a=4|Comprimento de um açude]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A mantissa deve ficar entre 1 e 10: 15 × 10⁶ não está em notação científica; o correto é 1,5 × 10⁷. E 10⁻³ não é negativo: é 0,001, um número pequeno e positivo.</div>
+<h3>Exemplo resolvido</h3>
+<p>A luz percorre cerca de 3 × 10⁵ km por segundo. Quanto tempo leva para vir do Sol (1,5 × 10⁸ km)?</p>
+<p><b>Resolução:</b></p>
+<ul><li>t = (1,5 × 10⁸) ÷ (3 × 10⁵).</li><li>Mantissas: 1,5 ÷ 3 = 0,5; expoentes: 10⁸⁻⁵ = 10³. t = 0,5 × 10³ = <b>5 × 10² s</b>.</li><li>500 s ≈ 8 minutos e 20 segundos: vemos o Sol como ele era há cerca de 8 minutos.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Terrenos rurais são medidos em hectares e, no Nordeste, também em tarefas e braças; o volume dos açudes, em milhões de metros cúbicos. Saber trabalhar com potências de 10 e converter unidades ajuda a calcular corretamente sementes, adubo, água e o tamanho de um financiamento.</p>
+<div class="lvq"><b>💭 Para refletir.</b> O açude Castanhão tem capacidade de cerca de 6,7 bilhões de metros cúbicos. Como se escreve esse número em notação científica? Qual é sua ordem de grandeza?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Notação científica: a × 10ⁿ, com 1 ≤ a &lt; 10.</li><li>Multiplicação soma expoentes; divisão subtrai.</li><li>Ordem de grandeza: potência de 10 mais próxima (corte em √10).</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra notação científica, ordens de grandeza e conversões em astronomia, biologia, química e economia. Os vestibulares pedem estimativas e operações com potências.</p>`);
+
+LV('media-ponderada',`<h3>A nota que vale mais</h3>
+<p>No SiSU, cada curso escolhe pesos diferentes para as provas do Enem: Engenharia valoriza Matemática; Direito, Redação e Humanas. Um estudante com as mesmas notas pode ter médias diferentes em cada curso. Quando os valores têm importâncias diferentes, a média certa é a <b>média ponderada</b>.</p>
+[[fig:|Linguagens 620 (peso 1), Matemática 540 (peso 3) e Redação 760 (peso 2): média ponderada de cerca de 627, menor que a média simples de 640.]]
+<h3>Média aritmética simples e ponderada</h3>
+<p>Na média <b>simples</b>, todos os valores contam igual. Na <b>ponderada</b>, cada valor é multiplicado pelo seu <b>peso</b>, e a soma é dividida pela soma dos pesos:</p>
+<div class="lveq">M = (x₁·p₁ + x₂·p₂ + ... + xₙ·pₙ) / (p₁ + p₂ + ... + pₙ)</div>
+<p>A média ponderada fica mais perto dos valores de maior peso. Se a nota mais baixa tiver o maior peso, ela puxa a média para baixo:</p>
+[[fig:p3=5|Com peso 5 na Redação, onde o estudante foi melhor, a média sobe para cerca de 671.]]
+<p>[[exp:n1=620,n2=800,n3=760,p2=3,p3=2|Matemática alta]] [[exp:n1=620,n2=540,n3=760,p2=1,p3=1|Todos os pesos iguais]] [[exp:n1=620,n2=540,n3=1000,p2=3,p3=5|Redação nota mil]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Divida pela <b>soma dos pesos</b>, e não pela quantidade de notas. E com todos os pesos iguais, a ponderada vira a média simples.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um comerciante comprou 30 kg de feijão a R$ 8,00 e 10 kg a R$ 12,00. Qual o preço médio do quilo?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Custo total: 30 · 8 + 10 · 12 = 240 + 120 = R$ 360.</li><li>Quantidade total (soma dos pesos): 40 kg.</li><li>Preço médio: 360 ÷ 40 = <b>R$ 9,00</b>.</li><li>A média simples, (8 + 12) ÷ 2 = R$ 10,00, estaria errada, porque ele comprou mais feijão a R$ 8,00.</li></ul>
+<h3>No dia a dia</h3>
+<p>Nas feiras, o preço médio de um produto comprado em várias quantidades é uma média ponderada. No boletim e no SiSU, notas com pesos diferentes também. A média de produtividade de várias roças de tamanhos diferentes deve ser ponderada pela área de cada uma.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Um estudante quer cursar Agronomia, que dá peso maior a Ciências da Natureza e Matemática. Em que provas vale a pena ele concentrar o estudo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Média ponderada: soma de valor × peso ÷ soma dos pesos.</li><li>A média se aproxima dos valores de maior peso.</li><li>Pesos iguais: média simples.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra média ponderada em notas, preços médios, índices e pesquisas. Os vestibulares pedem também médias em tabelas de frequência.</p>`);
+
+LV('angulos-e-poligonos',`<h3>O piso que encaixa sem buracos</h3>
+<p>Na reforma da escola, o pedreiro quer cobrir o piso com ladrilhos iguais, sem deixar buracos nem sobrepor peças. Com quadrados funciona, com hexágonos também, mas com pentágonos não. O que decide é a medida dos <b>ângulos internos</b> dos <b>polígonos</b>.</p>
+[[fig:|Pentágono regular: ângulo interno de 108°. Como 360 ÷ 108 não é inteiro, sobram buracos no piso.]]
+<h3>Polígonos e seus ângulos</h3>
+<p>Um <b>polígono</b> é uma figura plana fechada formada por segmentos de reta. Ele é <b>regular</b> quando todos os lados e ângulos são iguais. Traçando diagonais a partir de um vértice, um polígono de n lados se divide em (n − 2) triângulos; como cada triângulo tem 180°:</p>
+<div class="lveq">soma dos ângulos internos: S = (n − 2) · 180° &nbsp;·&nbsp; ângulo interno (regular): aᵢ = S / n &nbsp;·&nbsp; ângulo externo: aₑ = 360° / n</div>
+<p>O número de diagonais é d = n·(n − 3)/2.</p>
+<h3>A condição do ladrilhamento</h3>
+<p>Em cada vértice do piso, os ângulos dos ladrilhos que se encontram precisam somar exatamente <b>360°</b>. Com um só tipo de polígono regular, isso só acontece se 360 dividido pelo ângulo interno for inteiro: triângulos (6 por vértice), quadrados (4) e hexágonos (3):</p>
+[[fig:n=6|Hexágono regular: ângulo interno de 120°. Três hexágonos fecham 360° em cada vértice, como nos favos das abelhas.]]
+<p>[[exp:n=3|Triângulo]] [[exp:n=4|Quadrado]] [[exp:n=8|Octógono]] [[exp:n=12|Dodecágono]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A soma dos ângulos <b>externos</b> de qualquer polígono convexo é sempre 360°. E a fórmula aᵢ = S/n só vale para polígonos <b>regulares</b>.</div>
+<h3>Exemplo resolvido</h3>
+<p>É possível ladrilhar um piso só com octógonos regulares? E com octógonos e quadrados?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Ângulo interno do octógono: (8 − 2) · 180° ÷ 8 = <b>135°</b>.</li><li>Só octógonos: 360 ÷ 135 ≈ 2,67, não é inteiro: <b>sobram buracos</b>.</li><li>Octógonos e quadrados: 135° + 135° + 90° = <b>360°</b>: em cada vértice, dois octógonos e um quadrado. É o piso comum de muitas cozinhas.</li></ul>
+<p>[[exp:n=8|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>Pisos de cerâmica, calçadas de paralelepípedo, telhados, cercas e o trançado de cestos e redes usam padrões de polígonos. Os favos das abelhas são hexagonais: a forma que cobre o espaço sem buracos e gasta menos cera para guardar mais mel.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que as abelhas "escolheram" hexágonos, e não triângulos ou quadrados, que também encaixam sem buracos?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Soma dos ângulos internos: (n − 2)·180°.</li><li>Polígono regular: aᵢ = S/n; aₑ = 360°/n.</li><li>Ladrilha o plano se os ângulos em cada vértice somam 360°.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra ângulos de polígonos em pisos, mosaicos, logotipos e estruturas. Os vestibulares pedem também diagonais, polígonos inscritos e circunscritos.</p>`);
