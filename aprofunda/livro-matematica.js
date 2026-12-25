@@ -99,3 +99,100 @@ LV('financiamento',`<h3>Quanto custa, de verdade, a bomba financiada?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Juros simples: M = C(1 + in), crescimento linear.</li><li>Juros compostos: M = C(1 + i)ⁿ, crescimento exponencial.</li><li>Taxa e tempo sempre na mesma unidade.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra juros compostos, financiamentos, comparação entre planos de pagamento e uso de logaritmos para achar o tempo. Os vestibulares pedem montante, taxa equivalente e progressões.</p>`);
+
+LV('chuvas',`<h3>A média conta toda a história do inverno?</h3>
+<p>No sertão, todo mundo acompanha a chuva mês a mês. Dois anos podem ter quase o mesmo total, mas um deles traz uma chuvarada de uma vez e meses inteiros secos, e o outro distribui a água ao longo da quadra chuvosa. Para resumir um conjunto de números, a <b>Estatística</b> usa as <b>medidas de tendência central</b>: média, mediana e moda. Cada uma conta uma parte da história.</p>
+[[fig:|Ano normal: 729 mm no total, média de cerca de 61 mm por mês, mas a mediana é só 27,5 mm.]]
+<h3>Média, mediana e moda</h3>
+<ul><li><b>Média aritmética</b>: soma de todos os valores dividida pela quantidade de valores.</li><li><b>Mediana</b>: o valor do meio, depois de colocar os dados em ordem. Com quantidade par, é a média dos dois valores centrais.</li><li><b>Moda</b>: o valor que mais se repete.</li></ul>
+<div class="lveq">média = (x₁ + x₂ + ... + xₙ) ÷ n</div>
+<h3>A média é sensível a valores extremos</h3>
+<p>Um único mês muito chuvoso puxa a média para cima, mas quase não mexe na mediana. Num ano em que a chuva se concentra num só mês, a média pode parecer razoável enquanto a maioria dos meses foi seca. Por isso a mediana descreve melhor o "mês típico" quando há valores extremos:</p>
+[[fig:ano=3|Ano irregular: 280 mm em março e quase nada no resto. A média é cerca de 31 mm, mas a mediana é só 7,5 mm.]]
+<p>[[exp:ano=0,x=0|Ano seco]] [[exp:ano=2,x=0|Ano chuvoso]] [[exp:ano=1,x=300|Chuvarada extra em março]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Para achar a mediana, os dados <b>precisam estar em ordem</b>. E a média nem sempre é um dos valores do conjunto: pode não haver nenhum mês com exatamente a chuva média.</div>
+<h3>Exemplo resolvido</h3>
+<p>As chuvas de um ano, em mm, de janeiro a dezembro, foram: 150, 180, 200, 155, 80, 40, 20, 10, 5, 0, 0, 0. Calcule a média, a mediana e a moda.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Soma: 840 mm. Média: 840 ÷ 12 = <b>70 mm</b>.</li><li>Em ordem: 0, 0, 0, 5, 10, 20, 40, 80, 150, 155, 180, 200. Mediana: (20 + 40) ÷ 2 = <b>30 mm</b>.</li><li>Moda: <b>0 mm</b> (aparece três vezes).</li><li>Se março tivesse 300 mm a mais, a média subiria 25 mm, mas a mediana continuaria 30 mm.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>No sertão, a chuva se concentra de fevereiro a maio, a quadra chuvosa. A Funceme divulga a média histórica de cada município e classifica os anos como secos, normais ou chuvosos. Para o agricultor, importa tanto o total quanto a distribuição: veranicos, semanas sem chuva no meio da quadra, podem perder a safra mesmo num ano de média boa.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que, para falar do salário "típico" de uma cidade, os estatísticos preferem a mediana à média?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Média: soma ÷ quantidade; sensível a valores extremos.</li><li>Mediana: valor do meio dos dados ordenados.</li><li>Moda: valor mais frequente.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra média, mediana e moda em tabelas e gráficos quase todo ano, com chuvas, notas, salários e produção. Os vestibulares pedem também desvio padrão e variância.</p>`);
+
+LV('volume-cisterna',`<h3>Quantos litros cabem na cisterna de placas?</h3>
+<p>A cisterna de placas é um cilindro de concreto que guarda a água da chuva que escorre do telhado. Para construí-la com a capacidade certa, é preciso calcular seu <b>volume</b>. E, para saber se ela vai encher, é preciso relacionar o volume com a área do telhado e a quantidade de chuva.</p>
+[[fig:|Cisterna de 3,4 m de diâmetro e 1,8 m de altura: cerca de 16 340 litros.]]
+<h3>O volume do cilindro</h3>
+<p>O volume de um cilindro é a área da base, um círculo, vezes a altura:</p>
+<div class="lveq">V = π · r² · h<small>r = raio = diâmetro ÷ 2 · π ≈ 3,14</small></div>
+<p>Como o raio está ao quadrado, aumentar o diâmetro tem efeito muito maior que aumentar a altura:</p>
+[[fig:d=4|Com 4 m de diâmetro e a mesma altura, a cisterna passa de 22 600 L.]]
+<h3>Unidades de volume</h3>
+<p>1 m³ corresponde a 1 000 litros. Já 1 mm de chuva sobre 1 m² de telhado corresponde a 1 litro de água: por isso a chuva necessária para encher a cisterna é o volume em litros dividido pela área do telhado.</p>
+<div class="lveq">1 m³ = 1 000 L &nbsp;&nbsp;·&nbsp;&nbsp; chuva necessária (mm) = volume (L) ÷ área do telhado (m²)</div>
+<p>[[exp:d=3.4,h=1,A=60|Cisterna baixa]] [[exp:d=3.4,h=1.8,A=120|Telhado grande]] [[exp:d=6,h=3,A=200|Cisterna de produção]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Use o <b>raio</b>, metade do diâmetro, na fórmula. Usar o diâmetro multiplica o volume por 4. E 1 m³ é igual a 1 000 L, e não a 100 L.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma cisterna tem 3,4 m de diâmetro e 1,8 m de altura. Quantos litros cabem? Com um telhado de 50 m², quantos mm de chuva enchem a cisterna? (π ≈ 3,14)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Raio: 3,4 ÷ 2 = 1,7 m.</li><li>V = 3,14 · 1,7² · 1,8 = 3,14 · 2,89 · 1,8 ≈ 16,3 m³ ≈ <b>16 300 L</b>.</li><li>Chuva necessária: 16 300 ÷ 50 = <b>326 mm</b> (sem perdas).</li><li>Com 85% de aproveitamento: 326 ÷ 0,85 ≈ <b>384 mm</b>, valor alcançado em boa parte dos anos no sertão.</li></ul>
+<p>[[exp:d=3.4,h=1.8,A=50|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>A cisterna de placas de 16 mil litros, construída com a própria comunidade, transformou a vida no semiárido. Para enchê-la, além da chuva, importam a área do telhado e as calhas em bom estado. O descarte das primeiras águas, que lavam o telhado, evita sujeira na água guardada.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se o diâmetro da cisterna dobrar e a altura ficar igual, o volume dobra? Quantas vezes ele aumenta?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Volume do cilindro: V = π·r²·h.</li><li>1 m³ = 1 000 L; 1 mm de chuva em 1 m² = 1 L.</li><li>Chuva necessária = volume (L) ÷ área do telhado.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra volume de cilindros e prismas em caixas-d'água, cisternas, silos e embalagens, com conversão de unidades. Os vestibulares pedem também cones, esferas e semelhança de sólidos.</p>`);
+
+LV('aluguel-trator',`<h3>Qual trator compensa?</h3>
+<p>Na hora de preparar a terra, dois donos de trator fazem propostas diferentes. O trator A cobra um valor fixo pelo deslocamento até o sítio, mais um valor por hora. O trator B não cobra deslocamento, mas a hora é mais cara. Qual é mais barato? Depende de quantas horas de serviço serão necessárias. Cada proposta é uma <b>função afim</b>.</p>
+[[fig:|6 horas de serviço: o trator A sai por R$ 680 e o B por R$ 720. A partir de 5 horas, o A compensa.]]
+<h3>Função afim</h3>
+<p>Uma <b>função afim</b> tem a forma f(x) = a·x + b. O <b>coeficiente b</b> é a parte fixa, cobrada mesmo com x = 0; o <b>coeficiente a</b> é a taxa de variação, quanto o valor aumenta a cada unidade de x. O gráfico é uma <b>reta</b>.</p>
+<div class="lveq">A(x) = 80x + 200 &nbsp;&nbsp;·&nbsp;&nbsp; B(x) = 120x<small>x = horas de serviço · B é uma função linear (b = 0)</small></div>
+<h3>O ponto de empate</h3>
+<p>As duas retas se cruzam num ponto: o número de horas em que os dois tratores custam o mesmo. Para achá-lo, iguala-se as duas funções:</p>
+<div class="lveq">80x + 200 = 120x &nbsp;⇒&nbsp; 40x = 200 &nbsp;⇒&nbsp; x = 5 horas</div>
+<p>Antes do empate, vale a proposta sem taxa fixa; depois, a de hora mais barata:</p>
+[[fig:x=3|Com só 3 horas, o trator B sai por R$ 360 e o A por R$ 440: o B compensa.]]
+<p>[[exp:x=5,f=200,pa=80,pb=120|Exatamente no empate]] [[exp:x=6,f=400,pa=80,pb=120|Deslocamento mais caro]] [[exp:x=12,f=200,pa=80,pb=90|Horas quase iguais]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Escolher pelo valor da hora, sem considerar a taxa fixa, leva a erro em serviços curtos. E o empate só existe se a proposta com taxa fixa tiver a hora mais barata; caso contrário, ela nunca compensa.</div>
+<h3>Exemplo resolvido</h3>
+<p>O trator A cobra R$ 200 de deslocamento mais R$ 100 por hora. O trator B não cobra deslocamento, mas cobra R$ 140 por hora. A partir de quantas horas o A compensa?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Funções: A(x) = 100x + 200; B(x) = 140x.</li><li>Empate: 100x + 200 = 140x ⇒ 40x = 200 ⇒ <b>x = 5 horas</b> (R$ 700 nos dois).</li><li>Para 3 horas: A = R$ 500; B = R$ 420. Para 8 horas: A = R$ 1 000; B = R$ 1 120. O A compensa <b>acima de 5 horas</b>.</li></ul>
+<p>[[exp:x=3,f=200,pa=100,pb=140|Conferir: 3 horas]] [[exp:x=8,f=200,pa=100,pb=140|Conferir: 8 horas]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Aluguel de trator, frete de caminhão, corrida de mototáxi, conta de água com taxa mínima e plano de celular são funções afins: uma parte fixa e uma parte que depende do uso. Fazer a conta evita escolher a proposta que parece barata, mas sai cara para o serviço de que se precisa.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se o dono do trator A baixar o deslocamento para R$ 100, o ponto de empate aumenta ou diminui?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Função afim: f(x) = ax + b; b é a parte fixa, a é a taxa.</li><li>O gráfico é uma reta.</li><li>Empate: igualar as funções e resolver a equação.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra função afim em tarifas, planos, fretes e comparação de propostas com muita frequência, inclusive com gráficos. Os vestibulares pedem a lei da função a partir de dois pontos e sistemas de equações.</p>`);
+
+LV('preco-do-queijo',`<h3>O preço que dá mais lucro</h3>
+<p>Se o queijo coalho fica caro, os fregueses compram pouco. Se fica barato, vende muito, mas sobra pouco por quilo. Entre esses extremos existe um preço que dá o <b>maior lucro</b>. Encontrá-lo é um problema clássico de <b>função quadrática</b> e do seu <b>vértice</b>.</p>
+[[fig:|Custo de R$ 18/kg, vendendo a R$ 32: lucro de R$ 784 por semana. O máximo seria a R$ 39.]]
+<h3>Montando a função lucro</h3>
+<p>Na feira, observou-se que a quantidade vendida por semana diminui com o preço: q = 120 − 2p (em kg). O lucro é o que sobra por quilo vezes a quantidade vendida:</p>
+<div class="lveq">L(p) = (p − c) · (120 − 2p)<small>p = preço por kg · c = custo por kg</small></div>
+<p>Multiplicando, aparece um termo com p², com coeficiente negativo: o gráfico é uma <b>parábola com a concavidade para baixo</b>, que tem um ponto mais alto.</p>
+<h3>O vértice</h3>
+<p>As raízes, onde o lucro é zero, são p = c (preço igual ao custo) e p = 60 (ninguém compra). Pela simetria da parábola, o vértice fica bem no meio das raízes:</p>
+<div class="lveq">p<sub>ótimo</sub> = (c + 60) ÷ 2<small>de modo geral: x<sub>v</sub> = −b/(2a)</small></div>
+[[fig:p=39|A R$ 39 o quilo: o lucro chega ao máximo, R$ 882 por semana.]]
+<p>[[exp:p=25,c=18|Barato demais]] [[exp:p=55,c=18|Caro demais]] [[exp:p=45,c=30|Custo de R$ 30]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O maior lucro <b>não</b> acontece no maior preço nem na maior venda. E o vértice dá o preço ótimo (x<sub>v</sub>); para saber o lucro máximo, substitui-se esse preço na função.</div>
+<h3>Exemplo resolvido</h3>
+<p>Com custo de R$ 20 por quilo e vendas de 120 − 2p quilos por semana, qual preço dá o maior lucro? Quanto é esse lucro?</p>
+<p><b>Resolução:</b></p>
+<ul><li>L(p) = (p − 20)·(120 − 2p); raízes p = 20 e p = 60.</li><li>Vértice: p = (20 + 60) ÷ 2 = <b>R$ 40</b> por quilo.</li><li>Vendas: 120 − 80 = 40 kg; lucro: (40 − 20) · 40 = <b>R$ 800</b> por semana.</li><li>A R$ 30 ou a R$ 50, o lucro seria de R$ 600: a parábola é simétrica.</li></ul>
+<p>[[exp:p=40,c=20|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Quem vende queijo, doce ou mel na feira percebe que preço alto espanta o freguês e preço baixo não paga o trabalho. O modelo quadrático ajuda a pensar no preço que equilibra margem e volume de vendas. Na prática, a relação entre preço e vendas se estima observando a clientela.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se o custo do leite subir, o preço ótimo do queijo sobe junto? Sobe na mesma quantidade?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Lucro = (preço − custo) × quantidade vendida.</li><li>Função quadrática com a &lt; 0: parábola com ponto máximo.</li><li>Vértice no meio das raízes: x<sub>v</sub> = −b/(2a).</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra máximos e mínimos de funções quadráticas em lucro, área, trajetórias e arrecadação. Os vestibulares pedem o vértice, as raízes e o estudo do sinal.</p>`);
