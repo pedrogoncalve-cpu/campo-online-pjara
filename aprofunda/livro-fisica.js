@@ -228,3 +228,108 @@ LV('arrastar-saca',`<h3>Por que arrancar a saca é mais difícil que arrastá-la
 <div class="lvr"><b>Em resumo</b><ul><li>Parada: o atrito estático iguala a força aplicada, até o máximo μ<sub>e</sub>·N.</li><li>Deslizando: atrito cinético μ<sub>c</sub>·N, constante e menor.</li><li>Quanto maior a força normal, maior o atrito.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra atrito em freios ABS, pneus, calçados e corpos arrastados, muitas vezes com gráficos da força de atrito em função da força aplicada. Os vestibulares exigem a distinção entre atrito estático e cinético e problemas com planos inclinados.</p>`);
+
+LV('rampa',`<h3>Por que é mais fácil subir a saca pela rampa?</h3>
+<p>Para colocar as sacas de feijão na carroceria do caminhão, é muito mais fácil empurrá-las por uma tábua inclinada do que erguê-las no braço. A rampa, ou <b>plano inclinado</b>, é uma das máquinas simples mais antigas: ela diminui a força necessária. Mas, como veremos, há um preço a pagar por essa vantagem.</p>
+[[fig:|Saca de 60 kg empurrada por uma rampa de 20° com tábua lisa: a força necessária é cerca de metade do peso.]]
+<h3>Decompondo o peso</h3>
+<p>Sobre uma rampa de inclinação θ, o peso P = m·g da saca pode ser decomposto em duas partes. Uma é paralela à rampa e tende a fazer a saca escorregar para baixo; a outra é perpendicular à rampa e a pressiona contra a tábua:</p>
+<div class="lveq">P<sub>x</sub> = P · sen θ &nbsp;&nbsp;·&nbsp;&nbsp; P<sub>y</sub> = P · cos θ = N<small>P<sub>x</sub> = componente ao longo da rampa · N = força normal</small></div>
+<p>Para empurrar a saca rampa acima com velocidade constante, é preciso vencer P<sub>x</sub> e o atrito, que vale μ·N:</p>
+<div class="lveq">F = P · sen θ + μ · P · cos θ</div>
+<p>Quanto menor a inclinação, menor o seno, e menor a força. Compare:</p>
+[[fig:th=10|Com a rampa a 10°, a força cai para pouco mais de um terço do peso.]]
+<h3>O preço da vantagem</h3>
+<p>Se a força diminui, algo precisa aumentar: o <b>caminho</b>. Para subir à mesma altura com uma rampa menos inclinada, a saca percorre uma distância maior. Sem atrito, o trabalho realizado, força vezes distância, é exatamente igual ao trabalho de erguer a saca na vertical, m·g·h. As máquinas simples não criam energia: trocam força por distância.</p>
+<p>[[exp:th=20,m=60,mu=0|Rampa ideal, sem atrito]] [[exp:th=20,m=60,mu=.4|Tábua áspera]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A força normal num plano inclinado <b>não é igual ao peso</b>: vale P·cos θ. E a rampa não economiza energia; ela diminui a força à custa de um caminho maior. Com atrito, gasta-se até um pouco mais de energia do que erguendo na vertical.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma saca de 60 kg é empurrada, com velocidade constante, por uma rampa de 30° até a carroceria, a 1,2 m de altura. Qual é a força com atrito μ = 0,2? Qual é o comprimento da rampa? Use g = 9,8 m/s², sen 30° = 0,5 e cos 30° ≈ 0,87.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Peso: P = 60 · 9,8 = 588 N.</li><li>Componente ao longo da rampa: 588 · 0,5 = 294 N.</li><li>Normal: 588 · 0,87 ≈ 509 N; atrito: 0,2 · 509 ≈ 102 N.</li><li>Força: 294 + 102 ≈ <b>396 N</b>, contra 588 N para erguer na vertical.</li><li>Comprimento: L = 1,2 ÷ sen 30° = <b>2,4 m</b>.</li></ul>
+<p>[[exp:th=30,m=60,mu=.2|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Uma tábua apoiada na carroceria vira rampa na hora de carregar o caminhão. As rampas de acessibilidade têm inclinação máxima de cerca de 8% pela norma brasileira, justamente para que a força necessária seja pequena. Ladeiras íngremes cansam o jumento e quem pedala.</p>
+<div class="lvq"><b>💭 Para refletir.</b> As estradas que sobem a serra fazem muitas curvas em zigue-zague. Que relação isso tem com o plano inclinado?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>No plano inclinado, a parte do peso que puxa para baixo é P·sen θ e a normal é P·cos θ.</li><li>Força para subir com velocidade constante: P·sen θ + μ·P·cos θ.</li><li>A rampa diminui a força, mas aumenta a distância; sem atrito, o trabalho é o mesmo.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem traz rampas de acessibilidade, escorregadores, estradas de serra e esteiras, cobrando a decomposição do peso e a ideia de trabalho. Os vestibulares pedem planos inclinados com atrito e blocos ligados por fios.</p>`);
+
+LV('roldanas',`<h3>Como tirar um balde pesado do fundo do poço?</h3>
+<p>Puxar um balde cheio do fundo da cacimba cansa. Uma roldana presa no alto já ajuda, porque permite puxar a corda para baixo, usando o próprio peso do corpo. Mas a grande economia de força vem das <b>roldanas móveis</b>, que se deslocam junto com a carga.</p>
+[[fig:|Balde de 40 kg puxado com uma roldana móvel: a força necessária é metade do peso.]]
+<h3>Roldana fixa e roldana móvel</h3>
+<p>A <b>roldana fixa</b> não diminui a força: apenas muda a sua direção. A <b>roldana móvel</b> fica pendurada na própria corda e sustenta a carga com dois trechos de corda, cada um suportando metade do peso. Associando várias roldanas móveis, a força se divide por dois a cada roldana:</p>
+<div class="lveq">F = P / 2ⁿ<small>P = peso da carga · n = número de roldanas móveis</small></div>
+<p>Com uma roldana móvel, a força cai à metade; com duas, a um quarto; com três, a um oitavo.</p>
+[[fig:n=3|Com três roldanas móveis, a força necessária cai para um oitavo do peso, mas a corda puxada fica oito vezes mais longa.]]
+<h3>Nada é de graça: a corda mais longa</h3>
+<p>Para subir a carga 1 metro com uma roldana móvel, é preciso puxar 2 metros de corda; com duas, 4 metros. O comprimento de corda puxado é L = h·2ⁿ. O <b>trabalho</b>, força vezes distância, continua igual ao trabalho de erguer a carga diretamente: a roldana troca força por distância, sem economizar energia.</p>
+<p>[[exp:m=40,n=0,h=8|Sem roldana móvel]] [[exp:m=40,n=2,h=8|Com duas roldanas móveis]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A roldana <b>fixa</b> não reduz a força. E nenhuma combinação de roldanas reduz o trabalho: se a força diminui, a corda puxada aumenta na mesma proporção.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um balde com água tem 40 kg e está a 12 m de profundidade. Com duas roldanas móveis, qual é a força para subi-lo com velocidade constante? Quanta corda é puxada? Use g = 9,8 m/s².</p>
+<p><b>Resolução:</b></p>
+<ul><li>Peso: P = 40 · 9,8 = 392 N.</li><li>Força: F = 392 ÷ 2² = <b>98 N</b>, o esforço de segurar cerca de 10 kg.</li><li>Corda puxada: 12 · 4 = <b>48 m</b>.</li><li>Trabalho: 98 · 48 ≈ 4 700 J, igual a 392 · 12 ≈ 4 700 J.</li></ul>
+<p>[[exp:m=40,n=2,h=12|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Na cacimba e no poço amazonas, a carretilha com corda é usada há séculos. Em obras, talhas com várias roldanas sobem material para a laje, e guinchos e guindastes usam o mesmo princípio com cabos de aço.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que, mesmo sem reduzir a força, a roldana fixa torna o trabalho mais confortável para quem puxa?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Roldana fixa: muda a direção da força, sem reduzi-la.</li><li>Cada roldana móvel divide a força por 2: F = P/2ⁿ.</li><li>A corda puxada aumenta na mesma proporção: L = h·2ⁿ.</li><li>O trabalho não muda.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra associações de roldanas, talhas e guinchos, pedindo a força necessária ou o comprimento de corda. Os vestibulares combinam roldanas com equilíbrio de forças e trabalho.</p>`);
+
+LV('alavanca',`<h3>Como uma pessoa move uma pedra que não conseguiria levantar?</h3>
+<p>Limpar o roçado exige tirar pedras pesadas. Com uma barra comprida apoiada num toco, uma pessoa consegue mover uma pedra que sozinha nunca ergueria. "Deem-me uma alavanca e um ponto de apoio, e moverei o mundo", teria dito Arquimedes. O segredo está no <b>momento</b> das forças.</p>
+[[fig:|Pedra de 150 kg a 0,3 m do apoio, com a mão a 1,5 m: a força necessária equivale a segurar uns 30 kg.]]
+<h3>Momento de uma força</h3>
+<p>A capacidade de uma força de fazer algo girar depende da força e da distância até o ponto de apoio. Essa grandeza é o <b>momento</b> (ou torque):</p>
+<div class="lveq">M = F · d<small>F = força (N) · d = distância até o apoio, o "braço" (m)</small></div>
+<h3>A condição de equilíbrio</h3>
+<p>A alavanca fica em equilíbrio quando o momento da força aplicada iguala o momento do peso da pedra:</p>
+<div class="lveq">F · d<sub>mão</sub> = P · d<sub>pedra</sub></div>
+<p>Quanto maior o braço da mão em relação ao braço da pedra, menor a força. Dobrando o comprimento do lado da mão, a força cai à metade:</p>
+[[fig:dp=3|Com a mão a 3 m do apoio, a força cai à metade da Figura 1.]]
+<p>Aproximar o apoio da pedra tem o mesmo efeito:</p>
+<p>[[exp:m=150,dr=.5,dp=1.5|Apoio longe da pedra]] [[exp:m=150,dr=.15,dp=1.5|Apoio perto da pedra]]</p>
+<h3>O preço: um deslocamento maior</h3>
+<p>Como em toda máquina simples, a alavanca troca força por distância. Se o braço da mão é cinco vezes maior, a mão precisa descer cinco vezes mais do que a pedra sobe. O trabalho realizado pela mão é igual ao trabalho sobre a pedra.</p>
+<div class="lva"><b>⚠ Atenção.</b> O momento usa a distância <b>até o ponto de apoio</b>, e não o comprimento total da barra. E a alavanca não cria energia: reduz a força à custa de um deslocamento maior.</div>
+<h3>Exemplo resolvido</h3>
+<p>Para levantar uma pedra de 120 kg, um agricultor apoia uma barra num toco. A pedra fica a 0,4 m do apoio e ele empurra a 2,0 m. Qual é a força mínima? Se a mão descer 50 cm, quanto a pedra sobe? Use g = 9,8 m/s².</p>
+<p><b>Resolução:</b></p>
+<ul><li>Peso: P = 120 · 9,8 = 1 176 N.</li><li>Equilíbrio: F · 2,0 = 1 176 · 0,4 ⇒ F ≈ <b>235 N</b>, como segurar uns 24 kg.</li><li>Deslocamento: a pedra sobe 50 · (0,4 ÷ 2,0) = <b>10 cm</b>.</li><li>Trabalhos: 235 · 0,5 ≈ 118 J (mão) e 1 176 · 0,1 ≈ 118 J (pedra).</li></ul>
+<p>[[exp:m=120,dr=.4,dp=2|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Pé de cabra, cavadeira usada para arrancar toco, carrinho de mão, tesoura de poda, alicate e a balança romana das feiras são alavancas. Quem carrega dois baldes num pau sobre o ombro também faz equilíbrio de momentos: o ombro deve ficar mais perto do balde mais pesado.</p>
+<div class="lvq"><b>💭 Para refletir.</b> No carrinho de mão, é mais fácil levantar a carga quando ela está perto da roda ou perto dos braços? Por quê?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Momento: M = F·d, com d medido até o apoio.</li><li>Equilíbrio: F·d<sub>mão</sub> = P·d<sub>pedra</sub>.</li><li>Braço maior, força menor, mas deslocamento maior.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra alavancas no corpo humano (antebraço, pé), em ferramentas e em balanças, muitas vezes pedindo a classificação em interfixa, inter-resistente e interpotente. Os vestibulares pedem equilíbrio de corpos extensos, como gangorras e vigas apoiadas.</p>`);
+
+LV('bate-estaca',`<h3>Quanta força tem a pancada do bate-estaca?</h3>
+<p>Para fincar os mourões da cerca, um peso é erguido e solto sobre a estaca. A cada pancada, ela afunda alguns centímetros no chão. O bate-estaca é um ótimo exemplo de como a <b>energia</b> se transforma e de como uma força enorme pode surgir quando a energia é entregue numa distância muito curta.</p>
+[[fig:|Peso de 60 kg solto de 1,5 m de altura, com a estaca afundando 5 cm: a força média da pancada passa de 17 000 N.]]
+<h3>De energia potencial a energia cinética</h3>
+<p>Ao erguer o peso a uma altura h, armazenamos nele <b>energia potencial gravitacional</b>. Durante a queda, essa energia se transforma em <b>energia cinética</b>, a energia do movimento:</p>
+<div class="lveq">E<sub>p</sub> = m · g · h &nbsp;&nbsp;→&nbsp;&nbsp; E<sub>c</sub> = m · v² / 2 &nbsp;&nbsp;⇒&nbsp;&nbsp; v = √(2 · g · h)</div>
+<p>Pelo princípio da <b>conservação da energia mecânica</b>, desprezando o atrito com o ar, toda a energia potencial vira cinética no momento do impacto.</p>
+<h3>A força média do golpe</h3>
+<p>No impacto, o peso para em poucos centímetros, e sua energia é gasta para empurrar a estaca contra o solo. O trabalho da força média ao longo do afundamento d é igual à energia entregue:</p>
+<div class="lveq">F<sub>média</sub> · d = m · g · h &nbsp;&nbsp;⇒&nbsp;&nbsp; F<sub>média</sub> = m·g·h / d</div>
+<p>Como d é pequeno, a força é enorme. E quanto mais duro o solo, menor o afundamento e maior a força:</p>
+[[fig:d=1|Num solo duro, a estaca afunda só 1 cm: a força média fica cinco vezes maior.]]
+<p>Erguer o peso ao dobro da altura dobra a energia de cada golpe:</p>
+<p>[[exp:m=60,h=1.5,d=5|Altura de 1,5 m]] [[exp:m=60,h=3,d=5|Altura de 3 m]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A força do golpe <b>não é o peso</b> do bloco: é muito maior, porque a energia é entregue numa distância curta. A mesma ideia, ao contrário, explica o airbag e o colchão de ar: aumentando a distância de parada, a força diminui.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um bate-estaca solta um peso de 80 kg de 2,0 m de altura e a estaca afunda 4 cm. Qual é a velocidade no impacto e a força média sobre a estaca? Use g = 9,8 m/s².</p>
+<p><b>Resolução:</b></p>
+<ul><li>Energia potencial: E = 80 · 9,8 · 2,0 = 1 568 J.</li><li>Velocidade no impacto: v = √(2 · 9,8 · 2,0) ≈ <b>6,3 m/s</b>.</li><li>Força média: F = 1 568 ÷ 0,04 ≈ <b>39 000 N</b>, cerca de 50 vezes o peso do bloco (784 N).</li></ul>
+<p>[[exp:m=80,h=2,d=4|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Fazer cerca com estacas de sabiá ou aroeira exige firmá-las bem no chão. O bate-estaca manual, um peso que sobe e desce dentro de um tubo, ou a marreta fazem esse serviço. Na construção de casas e galpões, bate-estacas mecânicos fincam estacas de concreto para as fundações.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que é mais seguro cair numa caixa de areia do que no cimento, se a altura e a energia são as mesmas?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Energia potencial: m·g·h; na queda, vira energia cinética: m·v²/2.</li><li>Velocidade no impacto: v = √(2gh).</li><li>Força média = energia ÷ distância de parada: distância curta, força grande.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem explora a conservação da energia em quedas, usinas hidrelétricas, montanhas-russas e dispositivos de segurança como airbag e capacete. Os vestibulares relacionam trabalho, energia e força média em colisões.</p>`);
