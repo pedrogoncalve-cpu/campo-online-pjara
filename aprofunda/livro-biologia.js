@@ -294,3 +294,100 @@ LV('meiose-variabilidade',`<h3>Irmãos, mas diferentes</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Meiose: duas divisões, quatro células haploides diferentes.</li><li>Variabilidade: segregação independente (2ⁿ) e crossing-over.</li><li>Fecundação restabelece o número diploide.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a importância da reprodução sexuada para a variabilidade genética e a comparação entre mitose e meiose. Os vestibulares pedem as fases da meiose e o cálculo de tipos de gametas.</p>`);
+
+LV('respiracao-no-rocado',`<h3>De onde vem a energia para capinar?</h3>
+<p>Na capina pesada, os músculos dos braços e das costas trabalham sem parar. A energia vem dos alimentos, principalmente da glicose. Mas o quanto de energia o músculo consegue tirar de cada glicose depende de uma coisa: se há <b>oxigênio</b> suficiente chegando a ele. Sem oxigênio, a energia rende pouco e a cãibra aparece.</p>
+[[fig:|Músculo recebendo 70% do oxigênio de que precisa, quebrando 10 mmol de glicose por minuto: cerca de 230 mmol de ATP por minuto.]]
+<h3>O ATP, a "moeda" de energia</h3>
+<p>As células não usam a glicose diretamente para trabalhar. Elas transferem a energia da glicose para uma molécula chamada <b>ATP</b> (trifosfato de adenosina), que é gasta nas contrações musculares, no transporte de substâncias e em todas as atividades da célula.</p>
+<h3>Respiração celular aeróbia</h3>
+<p>Com oxigênio, a glicose é quebrada completamente, em três etapas (glicólise, ciclo de Krebs e cadeia respiratória), que ocorrem no citoplasma e nas <b>mitocôndrias</b>:</p>
+<div class="lveq">C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + cerca de 30 a 32 ATP</div>
+<h3>Fermentação lática</h3>
+<p>No esforço intenso, o oxigênio não chega rápido o bastante. O músculo então faz só a glicólise e transforma o produto em <b>ácido lático</b>: é a fermentação lática. Ela é rápida, mas rende só <b>2 ATP</b> por glicose, e o acúmulo de lactato está ligado à fadiga muscular:</p>
+<div class="lveq">C₆H₁₂O₆ → 2 ácido lático + 2 ATP</div>
+[[fig:O2=20|Com só 20% do oxigênio necessário: o ATP cai para cerca de 80 mmol por minuto e o ácido lático se acumula.]]
+<p>[[exp:O2=100,gl=10|Oxigênio suficiente]] [[exp:O2=0,gl=10|Sem oxigênio]] [[exp:O2=50,gl=20|Esforço máximo]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Respiração celular não é o mesmo que respirar pelo nariz: é o processo químico dentro das células. E as plantas também fazem respiração celular, dia e noite.</div>
+<h3>Exemplo resolvido</h3>
+<p>Durante a capina, um músculo quebra 10 glicoses. Quantos ATP obtém com oxigênio suficiente (32 ATP por glicose) e em fermentação lática (2 ATP)? Quantas glicoses a fermentação precisaria para dar a mesma energia?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Aeróbia: 10 · 32 = <b>320 ATP</b>.</li><li>Fermentação: 10 · 2 = <b>20 ATP</b>; a respiração rende 16 vezes mais.</li><li>Para 320 ATP por fermentação: 320 ÷ 2 = <b>160 glicoses</b>.</li></ul>
+<p><b>Interpretação:</b> por isso o esforço intenso sem oxigênio cansa tão rápido.</p>
+<p>[[exp:O2=100,gl=10|Conferir: aeróbia]] [[exp:O2=0,gl=10|Conferir: fermentação]]</p>
+<h3>No dia a dia do campo</h3>
+<p>No trabalho pesado da roça, ritmo constante e pausas mantêm o músculo trabalhando com oxigênio, rendendo mais e cansando menos. Arrancadas fortes e prolongadas levam à fermentação lática. Na cozinha, as fermentações feitas por microrganismos estão no pão, no iogurte, na coalhada e no aluá.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a respiração fica ofegante por alguns minutos mesmo depois que a pessoa para de capinar?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>A energia da glicose é transferida para o ATP.</li><li>Respiração aeróbia: com O₂, nas mitocôndrias, cerca de 30 a 32 ATP por glicose.</li><li>Fermentação lática: sem O₂, só 2 ATP e acúmulo de lactato.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra respiração celular, fermentação, metabolismo energético e exercício físico. Os vestibulares pedem as etapas da respiração e a comparação com a fermentação.</p>`);
+
+LV('coalho-do-queijo',`<h3>O leite que talha na temperatura certa</h3>
+<p>Para fazer queijo coalho, a queijeira aquece o leite "até a temperatura do corpo" e põe o coalho. Em cerca de 40 minutos, o leite vira uma massa firme. Se o leite estiver gelado, demora horas; se estiver quente demais, não coalha nunca. Quem faz o trabalho é uma <b>enzima</b>, e as enzimas são muito sensíveis às condições do meio.</p>
+[[fig:|Leite a 35 °C e pH 6,4: a enzima trabalha a quase 90% da capacidade, e o leite coalha em cerca de 45 minutos.]]
+<h3>O que são enzimas</h3>
+<p><b>Enzimas</b> são proteínas que funcionam como <b>catalisadores biológicos</b>: aceleram reações químicas sem serem consumidas. Cada enzima tem um formato específico, com uma região chamada <b>sítio ativo</b>, onde se encaixa a substância que ela transforma, o <b>substrato</b>, como uma chave na fechadura. O coalho contém a quimosina, que corta uma proteína do leite (a caseína) e faz o leite talhar.</p>
+<h3>Temperatura e pH</h3>
+<p>Cada enzima tem uma <b>temperatura ótima</b> e um <b>pH ótimo</b>. No frio, as moléculas se movem devagar e a reação é lenta, mas a enzima não se estraga. No calor excessivo, a proteína perde o formato: é a <b>desnaturação</b>, e o sítio ativo deixa de funcionar, de forma irreversível:</p>
+<div class="lveq">frio: enzima lenta, mas inteira &nbsp;&nbsp;·&nbsp;&nbsp; calor demais: enzima desnaturada</div>
+[[fig:T=60|Leite a 60 °C: a quimosina desnatura e o leite não coalha.]]
+<p>[[exp:T=5,pH=6.4|Leite gelado]] [[exp:T=40,pH=6.2|Perto do ideal]] [[exp:T=35,pH=4.8|Leite muito ácido]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Esfriar a enzima só a deixa lenta; reaquecendo, ela volta a funcionar. A desnaturação pelo calor excessivo, ao contrário, é permanente: a enzima não volta a trabalhar quando esfria.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma queijeira coloca o coalho em três panelas de leite: a 5 °C, a 35 °C e a 75 °C. O que acontece em cada uma? Se a panela fria for aquecida a 35 °C, coalha?</p>
+<p><b>Resolução:</b></p>
+<ul><li>A 5 °C: a enzima funciona muito devagar; a coalhada demora horas.</li><li>A 35 °C: temperatura perto da ótima; coalha em cerca de 45 minutos.</li><li>A 75 °C: a quimosina se desnatura; o leite não coalha.</li><li>A panela fria, aquecida a 35 °C, <b>coalha</b> normalmente; a de 75 °C, mesmo esfriada, não.</li></ul>
+<p>[[exp:T=5,pH=6.4|Conferir: 5 °C]] [[exp:T=35,pH=6.4|Conferir: 35 °C]] [[exp:T=75,pH=6.4|Conferir: 75 °C]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Aquecer o leite "até a temperatura do corpo" antes de pôr o coalho é um saber tradicional que coincide com a temperatura ótima da enzima. A febre muito alta é perigosa justamente porque pode prejudicar enzimas do nosso corpo. As enzimas digestivas, como as da saliva e do estômago, também têm pH ótimo diferente.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o abacaxi fresco impede a gelatina de endurecer, mas o abacaxi em calda, que foi cozido, não?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Enzimas são proteínas catalisadoras, específicas para seu substrato.</li><li>Cada enzima tem temperatura e pH ótimos.</li><li>Frio deixa lenta; calor excessivo desnatura de forma permanente.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra enzimas em alimentos, digestão, febre e biotecnologia, com gráficos de atividade enzimática. Os vestibulares pedem o modelo chave-fechadura e os fatores que afetam as enzimas.</p>`);
+
+LV('coracao-na-capina',`<h3>O coração que acelera na capina</h3>
+<p>Deitado na rede, o coração bate devagar. Na capina, ele dispara e bate mais forte. O corpo precisa levar mais oxigênio e nutrientes aos músculos que estão trabalhando, e o <b>sistema cardiovascular</b> se ajusta a isso mudando quantas vezes o coração bate e quanto sangue ele empurra a cada batida.</p>
+[[fig:|Em repouso: 75 batimentos por minuto e 70 mL por batida, um débito de cerca de 5,3 L de sangue por minuto.]]
+<h3>O coração e a circulação</h3>
+<p>O coração humano tem quatro cavidades: dois <b>átrios</b> e dois <b>ventrículos</b>. O lado direito recebe o sangue pobre em oxigênio e o envia aos pulmões; o lado esquerdo recebe o sangue oxigenado dos pulmões e o bombeia para o corpo todo. São duas circulações: a <b>pulmonar</b> (pequena) e a <b>sistêmica</b> (grande). As artérias levam o sangue para fora do coração; as veias o trazem de volta.</p>
+<h3>Débito cardíaco</h3>
+<p>O volume de sangue bombeado por minuto é o <b>débito cardíaco</b>. Ele depende da <b>frequência cardíaca</b> (batimentos por minuto) e do <b>volume sistólico</b> (sangue ejetado em cada batida):</p>
+<div class="lveq">DC = FC × VS<small>DC em mL/min · FC em batimentos/min · VS em mL</small></div>
+<p>No esforço, os dois aumentam, e o débito pode triplicar:</p>
+[[fig:FC=150,VS=110|Capinando: 150 batimentos por minuto e 110 mL por batida, mais de 16 L de sangue por minuto.]]
+<p>[[exp:FC=50,VS=100|Atleta em repouso]] [[exp:FC=110,VS=90|Esforço moderado]] [[exp:FC=190,VS=120|Esforço máximo]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Frequência cardíaca baixa nem sempre é doença: pessoas bem condicionadas têm coração forte, com grande volume por batida, e por isso batem menos vezes em repouso.</div>
+<h3>Exemplo resolvido</h3>
+<p>Em repouso, um agricultor tem 70 bpm e volume sistólico de 70 mL. Capinando, chega a 150 bpm e 110 mL. Qual é o débito cardíaco em cada caso?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Repouso: 70 · 70 = 4 900 mL/min ≈ <b>4,9 L/min</b>.</li><li>Capina: 150 · 110 = 16 500 mL/min = <b>16,5 L/min</b>, mais de 3 vezes maior.</li></ul>
+<p>[[exp:FC=70,VS=70|Conferir: repouso]] [[exp:FC=150,VS=110|Conferir: capina]]</p>
+<h3>No dia a dia do campo</h3>
+<p>A hipertensão é comum no interior e muitas vezes não dá sintomas. Excesso de sal (carne de sol, charque, embutidos), sedentarismo e estresse sobrecarregam o coração e os vasos. Medir a pressão no posto de saúde e manter atividade física regular ajudam a prevenir infarto e AVC.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o coração de quem pratica atividade física regularmente bate mais devagar em repouso do que o de uma pessoa sedentária?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Coração: 2 átrios e 2 ventrículos; circulações pulmonar e sistêmica.</li><li>Débito cardíaco: DC = FC × VS.</li><li>No esforço, aumentam a frequência e o volume por batida.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o funcionamento do coração, a circulação, a hipertensão e os efeitos do exercício. Os vestibulares pedem o trajeto do sangue e a comparação da circulação entre os vertebrados.</p>`);
+
+LV('vacina-do-rebanho',`<h3>Quanto do rebanho precisa ser vacinado?</h3>
+<p>Uma doença contagiosa chega à região. Se ninguém estiver protegido, ela passa de animal para animal e atinge quase todo o rebanho. Mas não é preciso vacinar 100% dos animais para impedir o surto: a partir de certa porcentagem, a doença não encontra suscetíveis suficientes e se apaga. É a <b>imunidade de rebanho</b>, ou imunidade coletiva.</p>
+[[fig:|Doença com R₀ = 4 e 60% de vacinados: cada doente ainda contamina 1,6 animais em média, e a doença se espalha.]]
+<h3>Como a vacina funciona</h3>
+<p>A vacina contém o agente causador enfraquecido, inativado ou partes dele (os <b>antígenos</b>). Ao recebê-la, o sistema imunológico produz <b>anticorpos</b> e células de memória, sem que o animal adoeça. Se o agente verdadeiro aparecer depois, a resposta é rápida e forte. Isso é <b>imunização ativa</b>. Já o soro, que traz anticorpos prontos, dá <b>imunização passiva</b>, rápida mas passageira.</p>
+<h3>O número de reprodução</h3>
+<p>O <b>R₀</b> é o número médio de novos casos que um doente gera numa população totalmente suscetível. Com uma parte vacinada, o contágio efetivo cai:</p>
+<div class="lveq">R<sub>ef</sub> = R₀ · (1 − v) &nbsp;&nbsp;·&nbsp;&nbsp; limiar de vacinação: v &gt; 1 − 1/R₀<small>v = fração vacinada · a doença se extingue quando R<sub>ef</sub> &lt; 1</small></div>
+[[fig:vac=80|Com 80% de vacinados, o contágio efetivo cai para 0,8: cada doente contamina menos de um animal e o surto se apaga.]]
+<p>[[exp:R0=4,vac=0|Sem vacina]] [[exp:R0=15,vac=80|Doença muito contagiosa]] [[exp:R0=2,vac=50|Doença pouco contagiosa]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Quanto mais contagiosa a doença (R₀ maior), maior a porcentagem de vacinação necessária. E a imunidade de rebanho protege também quem não pode ser vacinado, como recém-nascidos.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma doença do rebanho tem R₀ = 6. Que porcentagem precisa estar vacinada? Se só 50% forem vacinados, a doença se espalha?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Limiar: 1 − 1/6 ≈ 0,83: mais de <b>83%</b> do rebanho.</li><li>Com 50%: R<sub>ef</sub> = 6 · 0,5 = <b>3 &gt; 1</b>; a doença continua se espalhando.</li><li>Com 90%: R<sub>ef</sub> = 6 · 0,1 = <b>0,6 &lt; 1</b>; os surtos tendem a se extinguir.</li></ul>
+<p>[[exp:R0=6,vac=50|Conferir: 50%]] [[exp:R0=6,vac=90|Conferir: 90%]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Campanhas de vacinação do gado, contra brucelose, raiva e clostridioses, protegem os animais, a renda do produtor e a saúde das pessoas, já que algumas doenças passam dos animais para os humanos. Na saúde humana, o calendário vacinal do SUS e a vacinação nas escolas e nos postos rurais mantêm doenças como sarampo e poliomielite sob controle.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que, quando a cobertura vacinal cai, doenças que estavam controladas voltam a aparecer?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Vacina: antígenos estimulam anticorpos e memória (imunização ativa).</li><li>R<sub>ef</sub> = R₀·(1 − v); a doença some quando R<sub>ef</sub> &lt; 1.</li><li>Limiar de imunidade de rebanho: 1 − 1/R₀.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra vacinas, soros, imunidade coletiva e campanhas de saúde pública com frequência. Os vestibulares pedem a diferença entre imunização ativa e passiva e a resposta imune.</p>`);
