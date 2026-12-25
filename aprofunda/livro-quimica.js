@@ -194,3 +194,103 @@ LV('repolho-roxo',`<h3>Um detetive de ácidos na cozinha</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Indicadores mudam de cor conforme o pH.</li><li>Ácidos liberam H⁺; bases liberam OH⁻ (Arrhenius).</li><li>Diluir 10 vezes muda o pH em 1 unidade, sempre em direção a 7.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra indicadores naturais, a escala de pH de produtos do cotidiano e a neutralização. Os vestibulares pedem cálculos de pH, diluição e a teoria ácido-base.</p>`);
+
+LV('monte-o-atomo',`<h3>Do que são feitos os nutrientes da planta?</h3>
+<p>Nitrogênio, fósforo, potássio, cálcio: os nutrientes que a planta tira do solo são <b>elementos químicos</b>, e cada elemento é formado por um tipo de <b>átomo</b>. Montando um átomo com prótons, nêutrons e elétrons, descobre-se qual elemento ele é, se está neutro ou carregado e como os elétrons se arrumam em volta do núcleo.</p>
+[[fig:|7 prótons, 7 nêutrons e 7 elétrons: átomo neutro de nitrogênio, com massa 14 e elétrons distribuídos em 2 e 5.]]
+<h3>As partículas do átomo</h3>
+<p>O átomo tem um <b>núcleo</b> pequeno e denso, com <b>prótons</b> (carga positiva) e <b>nêutrons</b> (sem carga), e uma <b>eletrosfera</b> com <b>elétrons</b> (carga negativa) em volta. Duas grandezas identificam o átomo:</p>
+<div class="lveq">Z = número de prótons &nbsp;&nbsp;·&nbsp;&nbsp; A = Z + N<small>Z = número atômico (define o elemento) · A = número de massa · N = nêutrons</small></div>
+<p>Átomos do mesmo elemento com números de nêutrons diferentes são <b>isótopos</b>, como o carbono-12 e o carbono-14.</p>
+<h3>Íons: cátions e ânions</h3>
+<p>Num átomo neutro, o número de elétrons é igual ao de prótons. Se ele <b>perde</b> elétrons, fica positivo: é um <b>cátion</b>. Se <b>ganha</b>, fica negativo: é um <b>ânion</b>. A carga do íon é a diferença entre prótons e elétrons.</p>
+<h3>A distribuição eletrônica</h3>
+<p>Os elétrons se organizam em camadas (K, L, M, N...), que comportam no máximo 2, 8, 8... elétrons para os primeiros 20 elementos. A última camada, a <b>camada de valência</b>, define o comportamento químico. Átomos tendem a ganhar ou perder elétrons até ficar com a configuração de um gás nobre:</p>
+[[fig:Z=19,N=20,e=18|19 prótons e 18 elétrons: íon K⁺, o potássio na forma em que a planta o absorve, com distribuição 2-8-8.]]
+<p>[[exp:Z=20,N=20,e=18|Íon cálcio]] [[exp:Z=17,N=18,e=18|Íon cloreto]] [[exp:Z=6,N=8,e=6|Carbono-14]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Íons se formam por ganho ou perda de <b>elétrons</b>, nunca de prótons: mudar o número de prótons muda o elemento. E o número de massa conta prótons e nêutrons, não elétrons.</div>
+<h3>Exemplo resolvido</h3>
+<p>O potássio do adubo tem Z = 19 e A = 39. Quantos nêutrons ele tem? Qual é sua distribuição eletrônica? Quantos elétrons tem o íon K⁺?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Nêutrons: N = 39 − 19 = <b>20</b>.</li><li>Átomo neutro, 19 elétrons: <b>2-8-8-1</b>; com 1 elétron de valência, tende a perdê-lo.</li><li>Íon K⁺: 19 − 1 = <b>18 elétrons</b> (2-8-8), a mesma configuração do argônio.</li></ul>
+<p>[[exp:Z=19,N=20,e=19|Conferir: átomo]] [[exp:Z=19,N=20,e=18|Conferir: íon K⁺]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Os nutrientes das plantas são absorvidos como íons: potássio como K⁺, cálcio como Ca²⁺, magnésio como Mg²⁺, nitrogênio como NO₃⁻ ou NH₄⁺, fósforo como H₂PO₄⁻. Entender cátions e ânions ajuda a entender os adubos, a análise de solo e por que alguns nutrientes, como o nitrato, são lavados pela chuva.</p>
+<div class="lvq"><b>💭 Para refletir.</b> O carbono-14, usado para datar fósseis, tem o mesmo comportamento químico que o carbono-12. Por quê?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Z (prótons) define o elemento; A = Z + N.</li><li>Cátion: perdeu elétrons; ânion: ganhou elétrons.</li><li>Distribuição em camadas; a de valência define o comportamento químico.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a estrutura do átomo, isótopos, íons e modelos atômicos em contextos como datação, medicina nuclear e nutrição. Os vestibulares pedem cálculos de prótons, nêutrons e elétrons e distribuição eletrônica.</p>`);
+
+LV('tabela-periodica',`<h3>Um mapa organizado dos elementos</h3>
+<p>A tabela periódica não é uma lista qualquer. Os elementos estão em ordem de número atômico, e as linhas e colunas foram arranjadas de modo que <b>propriedades parecidas se repetem</b> em intervalos regulares. Sabendo onde um elemento está, dá para prever se ele é metal, que íon forma e como se liga a outros.</p>
+[[fig:|Fósforo (Z = 15): 3º período, grupo 15, um ametal; distribuição 2-8-5.]]
+<h3>Períodos e grupos</h3>
+<p>As linhas horizontais são os <b>períodos</b>: o número do período é o número de camadas eletrônicas ocupadas. As colunas são os <b>grupos</b> ou famílias: elementos do mesmo grupo têm o mesmo número de elétrons de valência e, por isso, comportamento químico parecido. Alguns grupos têm nome: metais alcalinos (1), alcalinoterrosos (2), halogênios (17) e gases nobres (18).</p>
+<h3>Propriedades periódicas</h3>
+<p>Ao longo da tabela, algumas propriedades variam de forma regular:</p>
+<ul><li><b>Raio atômico</b>: aumenta de cima para baixo (mais camadas) e da direita para a esquerda.</li><li><b>Energia de ionização</b> (energia para arrancar um elétron): aumenta para cima e para a direita.</li><li><b>Eletronegatividade</b> (tendência a atrair elétrons numa ligação): aumenta para cima e para a direita; o flúor é o mais eletronegativo.</li></ul>
+<p>Metais, à esquerda, perdem elétrons com facilidade e formam cátions; ametais, à direita, tendem a ganhar elétrons e formam ânions:</p>
+[[fig:Z=11|Sódio (Z = 11): metal alcalino, átomo grande, perde facilmente seu único elétron de valência.]]
+<p>[[exp:Z=3|Lítio]] [[exp:Z=9|Flúor]] [[exp:Z=19|Potássio]] [[exp:Z=18|Argônio]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O hidrogênio fica no grupo 1, mas <b>não é metal</b>. E o raio atômico <b>diminui</b> da esquerda para a direita num período: mais prótons puxam os elétrons para mais perto do núcleo.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um elemento tem distribuição 2-8-5. Onde ele fica na tabela? É metal ou ametal? Que íon tende a formar?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Três camadas ocupadas: <b>3º período</b>.</li><li>Cinco elétrons de valência: <b>grupo 15</b>, a família do nitrogênio.</li><li>Z = 15: é o <b>fósforo</b>, um ametal. Tende a ganhar 3 elétrons (P³⁻) ou, mais comumente, a compartilhar elétrons, como nos fosfatos (PO₄³⁻) dos adubos.</li></ul>
+<p>[[exp:Z=15|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>O adubo NPK traz nitrogênio e fósforo (grupo 15, ametais) e potássio (grupo 1, metal alcalino). Cálcio e magnésio, também essenciais, são alcalinoterrosos. A tabela ajuda a prever como cada nutriente aparece no solo e nas plantas.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o sódio e o potássio, do mesmo grupo, reagem de forma tão parecida com a água?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Período = número de camadas; grupo = elétrons de valência.</li><li>Raio cresce para baixo e para a esquerda.</li><li>Energia de ionização e eletronegatividade crescem para cima e para a direita.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a localização dos elementos e as propriedades periódicas em contextos como baterias de lítio, sais minerais e metais pesados. Os vestibulares pedem a comparação de raios, energias de ionização e eletronegatividades.</p>`);
+
+LV('ligacoes-quimicas',`<h3>Por que a água com sal acende a lâmpada?</h3>
+<p>Mergulhe dois fios ligados a uma pilha e a uma lâmpada num copo de água com sal: a lâmpada acende. Com água e açúcar, ela fica apagada. O fio de cobre conduz até sólido. A diferença está no tipo de <b>ligação química</b> que une as partículas de cada substância.</p>
+[[fig:|Sal de cozinha dissolvido em água: os íons Na⁺ e Cl⁻ ficam livres e a solução conduz corrente.]]
+<h3>Ligação iônica</h3>
+<p>Entre um metal e um ametal, o metal <b>transfere</b> elétrons ao ametal, formando cátions e ânions que se atraem: é a <b>ligação iônica</b>. O sal de cozinha (NaCl) é um retículo de íons Na⁺ e Cl⁻. No sólido, os íons estão presos e não conduzem; dissolvidos em água ou fundidos, ficam livres para se mover e conduzem corrente.</p>
+<h3>Ligação covalente</h3>
+<p>Entre ametais, os átomos <b>compartilham</b> pares de elétrons, formando <b>moléculas</b>: é a <b>ligação covalente</b>, como no açúcar (C₁₂H₂₂O₁₁) e na água. Ao dissolver o açúcar, as moléculas se separam, mas continuam neutras: não há cargas livres, e a solução não conduz.</p>
+<h3>Ligação metálica</h3>
+<p>Nos metais, os átomos ficam mergulhados num "mar" de <b>elétrons livres</b>, que se movem por todo o material: é a <b>ligação metálica</b>. Por isso os metais conduzem corrente e calor mesmo sólidos:</p>
+<div class="lveq">conduz corrente quando há cargas livres para se mover<small>íons livres (solução ou fundido iônico) ou elétrons livres (metal)</small></div>
+[[fig:s=1|Açúcar dissolvido em água: as moléculas são neutras, e a lâmpada não acende.]]
+<p>[[exp:s=0,e=0|Sal sólido]] [[exp:s=0,e=2|Sal fundido]] [[exp:s=2,e=0|Cobre sólido]] [[exp:s=3,e=1|Água destilada]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Dissolver não é o mesmo que formar íons: o açúcar se dissolve, mas não se ioniza. E a água pura quase não conduz; quem conduz na água da torneira são os sais dissolvidos nela.</div>
+<h3>Exemplo resolvido</h3>
+<p>Classifique as substâncias e diga se conduzem corrente: sal de cozinha (sólido e em água), açúcar dissolvido, fio de cobre e água destilada.</p>
+<p><b>Resolução:</b></p>
+<ul><li>NaCl: <b>iônica</b>. Sólido não conduz; em água, dissocia-se em Na⁺ e Cl⁻ e <b>conduz</b>.</li><li>Açúcar: <b>covalente</b>. Dissolvido, as moléculas são neutras: <b>não conduz</b>.</li><li>Cobre: <b>metálica</b>. Conduz mesmo sólido, pelos elétrons livres.</li><li>Água destilada: covalente, quase sem íons: conduz muito pouco.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Não se deve mexer em aparelhos elétricos com as mãos molhadas porque a água comum tem sais dissolvidos e conduz bem. Fios de cobre ou alumínio conduzem; a capa plástica, covalente, isola. A bateria do carro e as pilhas precisam de soluções iônicas para funcionar.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o suor, salgado, deixa a pele mais condutora e aumenta o risco de choque?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Iônica: metal + ametal, transferência de elétrons; conduz dissolvida ou fundida.</li><li>Covalente: ametais compartilham elétrons; em geral não conduz.</li><li>Metálica: elétrons livres; conduz mesmo sólida.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a condutividade elétrica de soluções, o tipo de ligação e as propriedades dos materiais. Os vestibulares pedem fórmulas iônicas, estruturas de Lewis e a relação entre ligação e propriedades.</p>`);
+
+LV('agua-barrenta-moringa',`<h3>Água clara a partir da água barrenta</h3>
+<p>Na quadra chuvosa, a água do barreiro chega barrenta. Com sementes de moringa moídas, a sujeira se junta em flocos e afunda, e a água clareia. É a mesma ideia usada nas estações de tratamento das cidades. Mas água clara ainda não é água segura: depois é preciso <b>filtrar</b> e <b>desinfetar</b>.</p>
+[[fig:|2 sementes de moringa por 20 L, depois de 2 horas de descanso: a turbidez cai de 200 para cerca de 18 NTU.]]
+<h3>Por que o barro não assenta sozinho?</h3>
+<p>A água barrenta é uma mistura com partículas de argila muito pequenas, os <b>coloides</b>. Elas têm cargas elétricas negativas na superfície e se repelem, ficando suspensas por muito tempo. A <b>turbidez</b>, medida em NTU, indica quanta partícula está suspensa.</p>
+<h3>Coagulação, floculação e decantação</h3>
+<p>Na semente de moringa há proteínas com carga positiva. Elas neutralizam as cargas das partículas de argila, que deixam de se repelir e se juntam em flocos maiores (<b>coagulação</b> e <b>floculação</b>). Os flocos, mais pesados, afundam: é a <b>decantação</b>. Nas estações de tratamento, o coagulante mais usado é o sulfato de alumínio.</p>
+<div class="lveq">coagulação → floculação → decantação → filtração → desinfecção</div>
+[[fig:dose=0|Sem moringa, depois de 2 horas: a água continua turva, com mais de 120 NTU.]]
+<p>[[exp:dose=3,h=4|Dose ideal e tempo longo]] [[exp:dose=6,h=2|Moringa demais]] [[exp:dose=2,h=.5|Pouco tempo]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A moringa retira a sujeira, mas <b>não</b> elimina todos os microrganismos. Depois de decantar, a água precisa ser filtrada (filtro de barro) e desinfetada com hipoclorito ou fervura antes de beber.</div>
+<h3>A desinfecção com cloro</h3>
+<p>O hipoclorito de sódio, distribuído pelos agentes de saúde, libera cloro ativo, que mata bactérias e vírus. A dose é calculada pela concentração desejada e pelo volume de água:</p>
+<div class="lveq">m = C · V</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma cisterna tem 16 000 L de água e deseja-se uma concentração de cloro de 2 mg/L. Quanto cloro ativo é necessário? Quanto de uma solução de hipoclorito com 25 g de cloro ativo por litro?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Massa de cloro: 2 mg/L · 16 000 L = 32 000 mg = <b>32 g</b>.</li><li>Volume de hipoclorito: 32 ÷ 25 ≈ <b>1,3 L</b>.</li></ul>
+<p><b>Interpretação:</b> na prática, seguem-se as orientações do agente de saúde, que considera o estado da água e o tempo de contato de 30 minutos antes de beber.</p>
+<h3>No dia a dia do campo</h3>
+<p>Nas comunidades do semiárido, a água de barreiro e de açude é clareada com moringa, pedra-ume (sulfato de alumínio e potássio) ou cacto, e depois filtrada no filtro de barro e tratada com hipoclorito. Doenças como diarreia e verminoses caem muito quando a água de beber é bem tratada.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a água deve descansar antes de ser filtrada? O que aconteceria com o filtro de barro se a água barrenta fosse colocada direto nele?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Argila em suspensão forma coloides que não assentam sozinhos.</li><li>Coagulantes (moringa, sulfato de alumínio) juntam as partículas em flocos que decantam.</li><li>Tratamento completo: coagulação, decantação, filtração e desinfecção.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra as etapas do tratamento de água, coagulantes naturais e o uso do cloro, muitas vezes com contexto do semiárido. Os vestibulares pedem a separação de misturas e cálculos de concentração.</p>`);
