@@ -681,3 +681,98 @@ LV('codigo-genetico',`<h3>A receita guardada no DNA</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Transcrição: DNA → RNAm (A–U, T–A, C–G, G–C).</li><li>Tradução: códons de 3 bases → aminoácidos → proteína.</li><li>Mutações podem ser silenciosas, trocar aminoácidos ou criar paradas.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a síntese de proteínas, mutações, transgênicos e o código genético universal. Os vestibulares pedem a transcrição e a tradução de sequências e o efeito de mutações.</p>`);
+
+LV('glicemia-do-cuscuz',`<h3>O que acontece depois do cuscuz com café?</h3>
+<p>Depois de um prato de cuscuz com café adoçado, a quantidade de açúcar no sangue sobe. Em duas ou três horas, numa pessoa saudável, ela volta ao normal, sem que a pessoa perceba nada. Por trás disso há um sistema de controle preciso, comandado por <b>hormônios</b> produzidos no pâncreas. Quando ele falha, surge o <b>diabetes</b>.</p>
+[[fig:|70 g de carboidrato com insulina normal: a glicemia sobe para cerca de 148 mg/dL e depois volta a cair.]]
+<h3>Glicemia</h3>
+<p>A <b>glicemia</b> é a concentração de glicose no sangue. Em jejum, numa pessoa saudável, fica entre cerca de 70 e 99 mg/dL. A glicose vem da digestão dos carboidratos, como o amido do milho do cuscuz, e é o principal combustível das células.</p>
+<h3>Insulina e glucagon</h3>
+<p>O pâncreas funciona também como glândula endócrina e libera dois hormônios de efeitos opostos:</p>
+<ul><li><b>Insulina</b>: liberada quando a glicemia sobe. Faz as células captarem glicose e o fígado guardá-la como <b>glicogênio</b>; a glicemia cai.</li><li><b>Glucagon</b>: liberado quando a glicemia cai, como no jejum. Faz o fígado quebrar o glicogênio e liberar glicose; a glicemia sobe.</li></ul>
+<div class="lveq">glicemia alta → insulina → glicemia cai &nbsp;·&nbsp; glicemia baixa → glucagon → glicemia sobe</div>
+<p>Esse mecanismo, em que o resultado corrige a causa, é a <b>retroalimentação negativa</b>, base da <b>homeostase</b>.</p>
+<h3>O diabetes</h3>
+<p>No <b>diabetes tipo 1</b>, o pâncreas quase não produz insulina. No <b>tipo 2</b>, o mais comum, as células respondem mal à insulina (resistência à insulina). Nos dois casos, a glicemia fica alta por muito tempo, danificando vasos, rins, olhos e nervos:</p>
+[[fig:ins=.15|A mesma refeição com quase nenhuma insulina: a glicemia passa de 190 mg/dL e não volta ao normal.]]
+<p>[[exp:c=150,ins=1|Refeição pesada]] [[exp:c=70,ins=.5|Resistência à insulina]] [[exp:c=0,ins=1|Sem carboidrato]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A insulina não "destrói" o açúcar: ela faz a glicose sair do sangue e entrar nas células. E o glucagon, apesar do nome parecido, tem o efeito <b>oposto</b> ao da insulina.</div>
+<h3>Exemplo resolvido</h3>
+<p>Descreva o que acontece com a glicemia de uma pessoa saudável após comer um prato de cuscuz e, depois, de madrugada, em jejum.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Após a refeição, o amido é digerido em glicose e absorvido: a glicemia sobe.</li><li>O pâncreas libera <b>insulina</b>; as células captam glicose e o fígado forma glicogênio. Em cerca de 2 horas, a glicemia volta para perto do normal.</li><li>De madrugada, a glicemia tende a cair; o pâncreas libera <b>glucagon</b>, e o fígado quebra glicogênio, mantendo a glicemia até o café da manhã.</li></ul>
+<p>[[exp:c=70,ins=1|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>O diabetes tipo 2 cresce também no interior, com a troca de alimentos tradicionais (feijão, milho, mandioca, frutas) por refrigerantes, biscoitos e ultraprocessados, e com menos atividade física. Os postos de saúde fazem o teste de glicemia e acompanham pessoas com diabetes pelo SUS.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que uma pessoa com diabetes descontrolado sente muita sede e urina com frequência?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Insulina baixa a glicemia; glucagon a eleva.</li><li>Retroalimentação negativa mantém a homeostase.</li><li>Diabetes: falta de insulina (tipo 1) ou resistência a ela (tipo 2).</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra controle hormonal da glicemia, diabetes, gráficos de glicemia e hábitos alimentares. Os vestibulares pedem o funcionamento das glândulas endócrinas e a retroalimentação.</p>`);
+
+LV('biotecnologia-dna',`<h3>Copiar, cortar e colar DNA</h3>
+<p>A insulina que muitas pessoas com diabetes usam é produzida por bactérias. O teste de covid copia o material genético do vírus milhões de vezes para poder detectá-lo. Uma ovelha já foi clonada a partir de uma célula adulta. Essas técnicas formam a <b>biotecnologia</b> moderna: a manipulação do DNA para produzir algo útil.</p>
+[[fig:|PCR com 20 ciclos: um único trecho de DNA vira mais de 1 milhão de cópias.]]
+<h3>PCR: a máquina de copiar DNA</h3>
+<p>A <b>reação em cadeia da polimerase</b> (PCR) copia um trecho específico de DNA em ciclos de aquecimento e resfriamento. A cada ciclo, o número de cópias dobra:</p>
+<div class="lveq">cópias = inicial · 2ⁿ<small>n = número de ciclos</small></div>
+<p>Com cerca de 30 ciclos, de uma única molécula se obtém mais de um bilhão de cópias, quantidade suficiente para ser detectada. É usada em diagnósticos, testes de paternidade e perícia criminal.</p>
+<h3>Transgênicos</h3>
+<p>Um <b>organismo transgênico</b> recebe um gene de outra espécie. Para produzir insulina, o gene humano é cortado por <b>enzimas de restrição</b> e colado num <b>plasmídeo</b> (um pequeno DNA circular de bactéria). A bactéria modificada se multiplica e produz insulina humana. Plantas transgênicas, como o milho Bt, recebem genes que as tornam resistentes a pragas ou a herbicidas.</p>
+[[fig:tq=1|Uma bactéria com o gene da insulina, depois de 20 gerações: mais de 1 milhão de bactérias produtoras.]]
+<h3>Clonagem</h3>
+<p>Na clonagem reprodutiva, o núcleo de uma célula adulta é transferido para um óvulo sem núcleo. O embrião formado é geneticamente igual ao doador do núcleo, como aconteceu com a ovelha Dolly, em 1996.</p>
+<p>[[exp:tq=0,n=30|PCR com 30 ciclos]] [[exp:tq=1,n=10|10 gerações de bactérias]] [[exp:tq=2,n=10|Clonagem]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Transgênico e clone são coisas diferentes: o transgênico recebeu um gene de outra espécie; o clone é uma cópia genética de outro indivíduo da mesma espécie. E a PCR copia só um trecho escolhido do DNA, não o genoma inteiro.</div>
+<h3>Exemplo resolvido</h3>
+<p>Num teste de covid por PCR, a amostra tem 10 cópias do trecho do vírus. Quantas cópias haverá após 25 ciclos?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Após n ciclos: cópias = inicial · 2ⁿ.</li><li>2²⁵ = 33 554 432, cerca de 3,4·10⁷.</li><li>10 · 3,4·10⁷ ≈ <b>3,4·10⁸ cópias</b>, o suficiente para ser detectado.</li></ul>
+<p>[[exp:tq=0,n=25|Ver 25 ciclos a partir de 1 cópia]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Muitos agricultores usam sementes melhoradas, e algumas são transgênicas. Os debates envolvem produtividade, dependência da compra de sementes, uso de herbicidas e contaminação de lavouras vizinhas. As sementes crioulas, guardadas e trocadas pelas famílias há gerações, preservam a diversidade genética e a autonomia do agricultor.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a insulina produzida por bactérias transgênicas é mais segura e mais barata do que a antiga insulina extraída do pâncreas de bois e porcos?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>PCR: cada ciclo dobra o DNA (2ⁿ cópias).</li><li>Transgênicos: gene de outra espécie, inserido com enzimas de restrição e plasmídeos.</li><li>Clonagem: cópia genética a partir do núcleo de uma célula.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra transgênicos, PCR, clonagem, terapia gênica e os debates éticos e ambientais. Os vestibulares pedem as etapas da tecnologia do DNA recombinante.</p>`);
+
+LV('magnificacao-trofica',`<h3>Pouco na água, muito no peixe</h3>
+<p>Nos rios da Amazônia, o garimpo ilegal lança mercúrio. Na água, a concentração é tão baixa que mal se detecta. Mas nos peixes grandes, e nas pessoas que comem esses peixes todos os dias, ela chega a níveis perigosos. A substância se acumula e aumenta a cada passo da cadeia alimentar: é a <b>magnificação trófica</b>.</p>
+[[fig:|1 μg/L de mercúrio na água, aumentando 8 vezes por nível: no peixe carnívoro chega a cerca de 4 mg/kg, acima do limite seguro.]]
+<h3>Bioacumulação</h3>
+<p>Algumas substâncias, como o mercúrio, o chumbo e certos agrotóxicos (como o antigo DDT), não são eliminadas pelo organismo nem decompostas: ficam guardadas nos tecidos, principalmente na gordura. Ao longo da vida, o ser vivo absorve mais do que elimina, e a concentração no corpo vai aumentando: é a <b>bioacumulação</b>.</p>
+<h3>Magnificação trófica</h3>
+<p>Cada consumidor come muitos indivíduos do nível abaixo. Como a substância não é eliminada, ela se concentra mais a cada nível. O topo da cadeia recebe a maior dose:</p>
+<div class="lveq">C<sub>nível n</sub> = C<sub>água</sub> · fⁿ<small>f = fator de aumento por nível trófico</small></div>
+[[fig:n=5|No ser humano ribeirinho, que come o peixe carnívoro, a concentração passa de 30 mg/kg.]]
+<p>[[exp:c=1,f=8,n=1|Fitoplâncton]] [[exp:c=1,f=3,n=5|Fator de aumento pequeno]] [[exp:c=.1,f=8,n=4|Pouco mercúrio na água]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A <b>energia</b> diminui ao subir na cadeia, mas a concentração das substâncias acumuláveis <b>aumenta</b>. Por isso os predadores de topo, incluindo o ser humano, são os mais afetados.</div>
+<h3>Exemplo resolvido</h3>
+<p>Num rio, o mercúrio na água é 0,002 mg/L. A concentração aumenta 10 vezes a cada nível: fitoplâncton, zooplâncton, peixe pequeno e peixe carnívoro. Qual é a concentração no peixe carnívoro?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Fitoplâncton: 0,002 · 10 = 0,02 mg/kg; zooplâncton: 0,2 mg/kg; peixe pequeno: 2 mg/kg.</li><li>Peixe carnívoro: <b>20 mg/kg</b>, 10 000 vezes a concentração da água e muito acima do limite seguro.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>O uso de agrotóxicos sem controle perto de açudes e rios pode contaminar os peixes e, depois, quem os come. Respeitar a faixa de proteção perto da água, a dose da bula e o descarte correto das embalagens reduz o problema. Nos garimpos, o mercúrio também intoxica os próprios trabalhadores.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que os povos ribeirinhos e indígenas da Amazônia são os mais atingidos pelo mercúrio do garimpo, mesmo morando longe das áreas de mineração?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Bioacumulação: substâncias não eliminadas se acumulam no organismo.</li><li>Magnificação trófica: a concentração aumenta a cada nível da cadeia.</li><li>Predadores de topo recebem as maiores doses.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a magnificação trófica com mercúrio, DDT, agrotóxicos e metais pesados com frequência. Os vestibulares pedem a interpretação de cadeias alimentares e de concentrações em cada nível.</p>`);
+
+LV('eutrofizacao-do-acude',`<h3>O açude que ficou verde</h3>
+<p>O esgoto da vila e o adubo das roças escorrem para o açude. Em poucas semanas, a água fica verde, com cheiro ruim, e os peixes aparecem mortos na beira. Parece contraditório: os nutrientes deveriam fazer bem à vida. Mas o excesso deles desequilibra o ambiente. Esse processo é a <b>eutrofização</b>.</p>
+[[fig:|50% de despejo, sem tratamento, na 6ª semana: o oxigênio dissolvido cai para cerca de 5,3 mg/L.]]
+<h3>As etapas da eutrofização</h3>
+<ul><li><b>Excesso de nutrientes</b>: esgoto e adubos trazem muito nitrogênio e fósforo para a água.</li><li><b>Explosão de algas</b>: com nutrientes abundantes, algas e cianobactérias se multiplicam e cobrem a superfície, deixando a água verde.</li><li><b>Sombra no fundo</b>: a camada de algas bloqueia a luz; as plantas aquáticas do fundo morrem.</li><li><b>Decomposição</b>: as algas e plantas mortas são decompostas por bactérias aeróbias, que consomem muito oxigênio.</li><li><b>Falta de oxigênio</b>: o oxigênio dissolvido cai, e os peixes morrem asfixiados. Bactérias anaeróbias produzem gases de mau cheiro.</li></ul>
+<div class="lveq">nutrientes ↑ → algas ↑ → decomposição ↑ → oxigênio ↓ → peixes morrem</div>
+[[fig:e=100,w=12|Despejo máximo na 12ª semana: o oxigênio chega a zero e os peixes morrem.]]
+<p>[[exp:e=50,tr=80,w=6|Esgoto 80% tratado]] [[exp:e=100,tr=50,w=12|Metade do esgoto tratado]] [[exp:e=0,tr=0,w=12|Sem despejo]]</p>
+<div class="lva"><b>⚠ Atenção.</b> As algas fazem fotossíntese, mas isso não salva o açude: grande parte do O₂ que produzem escapa para o ar, à noite elas só respiram, e sua decomposição consome muito mais oxigênio. Além disso, algumas cianobactérias produzem toxinas perigosas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Explique por que um açude com excesso de algas pode ter falta de oxigênio, se as algas fazem fotossíntese.</p>
+<p><b>Resolução:</b></p>
+<ul><li>De dia, as algas da superfície produzem O₂, mas boa parte escapa para o ar e a luz não chega ao fundo.</li><li>À noite, algas e bactérias só respiram e consomem O₂.</li><li>Quando as algas morrem em massa, a <b>decomposição aeróbia</b> consome grande quantidade de O₂, que falta para os peixes.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Muitos açudes do sertão recebem esgoto das casas e das criações próximas. Na seca, com menos água, os nutrientes ficam mais concentrados e a eutrofização piora. Fossas bem construídas, adubação na dose certa e a proteção da mata ciliar em volta do açude ajudam a manter a água saudável.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que as mortandades de peixes em açudes eutrofizados costumam acontecer de madrugada?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Excesso de nitrogênio e fósforo causa explosão de algas.</li><li>A decomposição das algas consome o oxigênio da água.</li><li>Prevenção: tratar esgoto, dosar adubos e proteger a mata ciliar.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra eutrofização quase todo ano, com esgoto, fertilizantes, oxigênio dissolvido e mortandade de peixes. Os vestibulares pedem a sequência de etapas e a relação com os ciclos biogeoquímicos.</p>`);
