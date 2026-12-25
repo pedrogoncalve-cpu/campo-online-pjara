@@ -275,3 +275,93 @@ LV('piramide-etaria',`<h3>Menos crianças, mais idosos</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Pirâmide etária: distribuição da população por idade e sexo.</li><li>Razão de dependência = (jovens + idosos) ÷ adultos × 100.</li><li>O Brasil envelhece: base mais estreita e topo mais largo.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a leitura de pirâmides etárias, o envelhecimento da população e seus impactos na previdência e na saúde. Os vestibulares pedem a transição demográfica e a comparação entre países.</p>`);
+
+LV('urbanizacao-brasil',`<h3>Do campo para a cidade em poucas gerações</h3>
+<p>Em 1940, de cada 10 brasileiros, cerca de 7 moravam no campo. Hoje, a grande maioria vive em cidades. Muitas famílias do sertão têm parentes que foram para São Paulo, para Fortaleza ou para outras cidades em busca de trabalho. Essa mudança rápida é a <b>urbanização</b> brasileira.</p>
+[[fig:|1970: pela primeira vez, mais da metade dos brasileiros (cerca de 56%) vivia nas cidades.]]
+<h3>O que é urbanização</h3>
+<p><b>Urbanização</b> é o aumento da proporção da população que vive em áreas urbanas em relação à população total. Não basta a cidade crescer: é preciso que ela cresça <b>mais rápido</b> que o campo.</p>
+<div class="lveq">taxa de urbanização = população urbana ÷ população total × 100</div>
+<h3>Por que o Brasil se urbanizou</h3>
+<ul><li><b>Fatores de repulsão</b> no campo: concentração da terra, mecanização da agricultura, secas, falta de serviços e de oportunidades.</li><li><b>Fatores de atração</b> nas cidades: industrialização (sobretudo a partir de 1950), empregos, escolas, hospitais.</li></ul>
+<p>O <b>êxodo rural</b>, a migração em massa do campo para as cidades, foi intenso entre 1950 e 1980, com milhões de nordestinos indo para o Sudeste:</p>
+[[fig:i=0|1940: só cerca de 31% da população era urbana, e o Brasil era um país rural.]]
+<p>[[exp:i=2|1960]] [[exp:i=5|1991]] [[exp:i=7|2010]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A urbanização brasileira foi muito <b>rápida</b> e <b>sem planejamento</b>: as cidades não tiveram tempo de oferecer moradia, saneamento e transporte para todos, o que ajuda a explicar favelas, periferias e desigualdades urbanas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Em 2010, o Brasil tinha cerca de 190,7 milhões de habitantes, dos quais 160,9 milhões viviam em áreas urbanas. Calcule a taxa de urbanização e compare com 1950 (36%).</p>
+<p><b>Resolução:</b></p>
+<ul><li>Taxa: 160,9 ÷ 190,7 ≈ <b>84,4%</b>.</li><li>Em 1950, só cerca de 36% era urbana.</li><li>Em 60 anos, a proporção urbana mais que dobrou (84,4 ÷ 36 ≈ 2,3).</li></ul>
+<p>[[exp:i=7|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Muitas famílias de Jaguaretama têm parentes que migraram em busca de trabalho. Escolas do campo, crédito rural, internet, cooperativas e políticas como o PNAE e o PAA ajudam a criar condições para quem quer ficar e produzir no campo, e a educação do campo valoriza esse modo de vida.</p>
+<div class="lvq"><b>💭 Para refletir.</b> O que a sua comunidade precisaria ter para que os jovens não precisassem sair em busca de trabalho e estudo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Urbanização: aumento da proporção de população urbana.</li><li>No Brasil, foi rápida e sem planejamento, impulsionada pelo êxodo rural e pela industrialização.</li><li>Desde 1970, a maioria dos brasileiros vive em cidades.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra urbanização, êxodo rural, metropolização e problemas urbanos, muitas vezes com gráficos de população urbana e rural. Os vestibulares pedem a rede urbana e a hierarquia das cidades.</p>`);
+
+LV('transicao-demografica',`<h3>12 filhos, depois 6, depois 3</h3>
+<p>A bisavó teve 12 filhos, e alguns morreram pequenos. A avó teve 6. A mãe, 3. Essa mudança, que aconteceu em muitas famílias do sertão, é o retrato de um processo vivido por quase todos os países: a <b>transição demográfica</b>, a passagem de taxas altas para taxas baixas de nascimento e de morte.</p>
+[[fig:|Fase 3: natalidade de 26 por mil e mortalidade de 10 por mil. A população ainda cresce cerca de 1,6% ao ano.]]
+<h3>Natalidade, mortalidade e crescimento vegetativo</h3>
+<p>A <b>taxa de natalidade</b> é o número de nascimentos por mil habitantes num ano; a <b>taxa de mortalidade</b>, o número de mortes por mil habitantes. A diferença é o <b>crescimento vegetativo</b> (ou natural):</p>
+<div class="lveq">crescimento vegetativo = natalidade − mortalidade &nbsp;(‰) &nbsp;&nbsp;·&nbsp;&nbsp; em %: dividir por 10</div>
+<h3>As fases da transição</h3>
+<ul><li><b>1. Pré-transição</b>: natalidade e mortalidade altas; a população cresce pouco.</li><li><b>2. Queda da mortalidade</b>: vacinas, saneamento e antibióticos reduzem as mortes, mas os nascimentos continuam altos: a população explode.</li><li><b>3. Queda da natalidade</b>: urbanização, estudo e trabalho das mulheres e acesso a métodos contraceptivos reduzem o número de filhos.</li><li><b>4. Pós-transição</b>: as duas taxas ficam baixas; crescimento lento e envelhecimento.</li><li><b>5. Declínio</b>: as mortes superam os nascimentos.</li></ul>
+[[fig:f=1|Fase 2: a mortalidade caiu para 20 por mil, a natalidade segue em 42. Explosão demográfica: 2,2% ao ano.]]
+<p>[[exp:f=0|Fase 1]] [[exp:f=3|Fase 4]] [[exp:f=4|Fase 5]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A "explosão demográfica" não aconteceu porque nasceram mais crianças, mas porque <b>morreram menos</b>, enquanto os nascimentos continuaram altos. E crescimento vegetativo não inclui migrações.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um país tem natalidade de 12‰ e mortalidade de 7‰. Calcule o crescimento vegetativo e estime quantas pessoas a mais ele terá em um ano, se tiver 200 milhões de habitantes.</p>
+<p><b>Resolução:</b></p>
+<ul><li>CV = 12 − 7 = <b>5‰</b>, ou 0,5% ao ano.</li><li>Acréscimo: 200 000 000 · 0,005 = <b>1 milhão de pessoas</b>.</li><li>São números próximos aos do Brasil atual, um país na fase final da transição demográfica.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Os avós de muitos estudantes do sertão tiveram 8, 10 ou mais filhos, e muitas crianças morriam pequenas. Hoje as famílias têm 1 ou 2 filhos e quase todos sobrevivem, graças a vacinas, pré-natal, água tratada e políticas sociais ligadas à saúde. É a transição demográfica vista na própria família.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Pergunte aos mais velhos da sua família quantos irmãos eles tiveram e quantos sobreviveram. Em que fase da transição eles viveram a infância?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Crescimento vegetativo = natalidade − mortalidade.</li><li>Primeiro cai a mortalidade, depois a natalidade.</li><li>O Brasil está na fase final: crescimento lento e envelhecimento.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a transição demográfica, as taxas de natalidade e mortalidade, a fecundidade e o envelhecimento. Os vestibulares pedem a comparação entre países e as teorias demográficas.</p>`);
+
+LV('estrutura-fundiaria',`<h3>Quem tem a terra?</h3>
+<p>No sertão, muitas famílias trabalham como meeiras, em terra alheia, ou têm poucos hectares, insuficientes para sustentar a família na seca. Ao mesmo tempo, há fazendas enormes. A forma como a terra está distribuída entre os proprietários é a <b>estrutura fundiária</b>, e a do Brasil é uma das mais concentradas do mundo.</p>
+[[fig:|Estabelecimentos com 1 000 ha ou mais: só 1% do total, mas cerca de 47,6% de toda a área rural.]]
+<h3>Concentração fundiária</h3>
+<p>Imagine o Brasil rural como 100 estabelecimentos. Pelos dados do Censo Agropecuário de 2017:</p>
+<ul><li>cerca de 50 têm menos de 10 ha e ficam com só 2,3% da área;</li><li>cerca de 49 têm de 10 a 1 000 ha e ficam com cerca de 50% da área;</li><li>cerca de 1 tem 1 000 ha ou mais e fica com quase metade da área.</li></ul>
+[[fig:g=0|Estabelecimentos com menos de 10 ha: metade do total, mas só 2,3% da área.]]
+<h3>Origens históricas</h3>
+<p>A concentração vem da colonização: as <b>sesmarias</b> e as <b>capitanias</b> distribuíram enormes extensões a poucas famílias. A <b>Lei de Terras</b>, de 1850, determinou que a terra só poderia ser obtida por compra, dificultando o acesso dos pobres, dos ex-escravizados e dos imigrantes. O <b>latifúndio</b> é a grande propriedade, muitas vezes pouco produtiva; o <b>minifúndio</b>, a propriedade pequena demais para sustentar uma família.</p>
+<p>[[exp:g=1|Propriedades médias]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Número de estabelecimentos e área ocupada são coisas diferentes: um grupo pode ser a maioria dos proprietários e ter uma parte pequena da terra. Leia sempre as duas informações juntas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Pelo Censo Agropecuário 2017, havia cerca de 5,07 milhões de estabelecimentos ocupando 351 milhões de hectares. Use os percentuais para estimar a área média dos estabelecimentos com 1 000 ha ou mais e dos com menos de 10 ha.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Grandes: 1% de 5,07 milhões ≈ 51 mil, com 47,6% de 351 milhões ≈ 167 milhões de ha. Média ≈ <b>3 300 ha</b>.</li><li>Pequenos: 50% de 5,07 milhões ≈ 2,5 milhões, com 2,3% de 351 milhões ≈ 8 milhões de ha. Média ≈ <b>3,2 ha</b>.</li><li>Um grande estabelecimento médio tem cerca de <b>mil vezes</b> a área de um pequeno.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>A luta pela terra é parte da história do sertão, das Ligas Camponesas aos movimentos sociais atuais. Assentamentos de reforma agrária no Ceará mostram que a terra dividida pode gerar comunidades, escolas do campo e produção de alimentos. A Constituição de 1988 determina que a terra cumpra sua <b>função social</b>.</p>
+<div class="lvq"><b>💭 Para refletir.</b> De que modo a concentração da terra ajuda a explicar o êxodo rural e as migrações de nordestinos para outras regiões?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Estrutura fundiária: como a terra se distribui entre os proprietários.</li><li>No Brasil, poucos estabelecimentos concentram grande parte da área.</li><li>Origem: sesmarias e Lei de Terras de 1850.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a concentração fundiária, a reforma agrária, os conflitos no campo e a Lei de Terras, muitas vezes com tabelas do Censo Agropecuário. Os vestibulares pedem a relação entre estrutura fundiária e desigualdade.</p>`);
+
+LV('agricultura-familiar',`<h3>Quem planta a comida da nossa mesa?</h3>
+<p>Feijão, mandioca, leite, ovos, hortaliças: boa parte dos alimentos que chegam à mesa do brasileiro vem de pequenas propriedades, trabalhadas pela própria família. Ao lado delas, grandes empresas produzem soja, milho e carne em larga escala, muitas vezes para exportação. Comparar a <b>agricultura familiar</b> e a <b>não familiar</b> ajuda a entender o campo brasileiro.</p>
+[[fig:|A agricultura familiar ocupa só cerca de 23% da área dos estabelecimentos rurais.]]
+<h3>O que é agricultura familiar</h3>
+<p>Pela lei brasileira, é agricultor familiar quem tem área pequena, usa principalmente o trabalho da própria família, dirige o estabelecimento com a família e tira dele boa parte da renda. Pelo Censo Agropecuário 2017, a agricultura familiar reúne:</p>
+<ul><li>cerca de <b>77%</b> dos estabelecimentos rurais;</li><li>cerca de <b>23%</b> da área;</li><li>cerca de <b>67%</b> das pessoas ocupadas no campo.</li></ul>
+<h3>Agronegócio</h3>
+<p>A agricultura <b>não familiar</b>, associada ao agronegócio, ocupa a maior parte da terra, usa mais máquinas e insumos, emprega menos pessoas por hectare e se concentra em produtos de exportação, as <b>commodities</b>, como soja, milho, algodão, café, açúcar e carnes.</p>
+[[fig:x=2|A agricultura familiar responde por cerca de 67% das pessoas ocupadas no campo.]]
+<p>[[exp:x=0|Número de estabelecimentos]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Os dois modelos convivem e se relacionam; não é correto dizer que um "produz tudo" e o outro "nada". O que os dados mostram é a diferença no uso da terra, no emprego e no destino da produção.</div>
+<h3>Exemplo resolvido</h3>
+<p>Com os dados do Censo 2017, compare o número de pessoas ocupadas por hectare: familiar, 10,1 milhões de pessoas em 81 milhões de ha; não familiar, 5 milhões de pessoas em 270 milhões de ha.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Familiar: 10,1 ÷ 81 ≈ 0,125 pessoa por ha, cerca de <b>12,5 a cada 100 ha</b>.</li><li>Não familiar: 5 ÷ 270 ≈ 0,019 pessoa por ha, cerca de <b>1,9 a cada 100 ha</b>.</li><li>A agricultura familiar ocupa quase <b>7 vezes</b> mais pessoas por hectare.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Em Jaguaretama, a maioria dos agricultores é familiar: planta milho, feijão e mandioca e cria galinhas, cabras e gado de leite. O PNAE permite vender para a merenda da própria escola, o Pronaf oferece crédito com juros baixos e o Garantia-Safra protege nas secas. Feiras e cooperativas ajudam a vender sem atravessador.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que uma propriedade familiar diversificada (roça, horta, criação) costuma resistir melhor a uma seca do que uma monocultura?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Agricultura familiar: maioria dos estabelecimentos e das pessoas ocupadas, menor parte da área.</li><li>Agronegócio: maior parte da terra, mecanizado, voltado a commodities.</li><li>Políticas públicas: Pronaf, PNAE, PAA e Garantia-Safra.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra agricultura familiar, agronegócio, segurança alimentar e modernização do campo, com dados do Censo Agropecuário. Os vestibulares pedem a revolução verde e os impactos sociais e ambientais da agricultura.</p>`);
