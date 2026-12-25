@@ -92,3 +92,94 @@ LV('chuva-orografica',`<h3>A serra verde no meio do sertão</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>O relevo força o ar a subir, esfriar e condensar.</li><li>Chove no barlavento; o sotavento fica seco (sombra de chuva).</li><li>Brejos de altitude são ilhas úmidas no semiárido.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra os tipos de chuva (orográfica, frontal e convectiva) e os brejos de altitude do Nordeste. Os vestibulares pedem a relação entre relevo, clima e vegetação.</p>`);
+
+LV('zcit-e-chuva',`<h3>A faixa de nuvens que traz o inverno</h3>
+<p>No começo do ano, os meteorologistas da Funceme falam todo dia da "ZCIT". Ela é a principal responsável pelas chuvas da quadra chuvosa no norte do Nordeste. Quando essa faixa de nuvens desce até o Ceará, chove; quando fica mais ao norte, o sertão seca.</p>
+[[fig:|ZCIT a 3° S, sobre o Ceará: chuvas de mais de 300 mm no mês, típico de março e abril.]]
+<h3>O que é a ZCIT</h3>
+<p>Perto do Equador, o Sol aquece muito a superfície. O ar quente e úmido sobe, esfria e forma grandes nuvens de chuva. Para ali convergem os <b>ventos alísios</b> dos dois hemisférios: os de nordeste, do hemisfério norte, e os de sudeste, do hemisfério sul. Essa faixa de nuvens e chuvas que contorna o planeta é a <b>Zona de Convergência Intertropical</b> (ZCIT).</p>
+<div class="lveq">alísios de NE + alísios de SE → convergência → ar sobe → nuvens e chuva</div>
+<h3>A ZCIT se desloca com o Sol</h3>
+<p>A ZCIT acompanha a região de maior aquecimento ao longo do ano. No verão do hemisfério sul, ela desce e atinge sua posição mais ao sul entre março e abril, justamente quando chega ao norte do Nordeste: é a quadra chuvosa. No segundo semestre, ela sobe para o hemisfério norte, e o sertão entra no período seco:</p>
+[[fig:la=8|ZCIT a 8° N, como no segundo semestre: sobre o Ceará, só cerca de 30 mm no mês.]]
+<p>[[exp:la=0|Sobre o Equador]] [[exp:la=-6|Bem ao sul]] [[exp:la=4|Um pouco ao norte]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A ZCIT não é uma frente fria nem uma nuvem única: é uma faixa larga de convergência de ventos. E sua posição depende muito da temperatura dos oceanos, sobretudo do Atlântico.</div>
+<h3>Exemplo resolvido</h3>
+<p>Em janeiro, a Funceme observa que o Atlântico Norte está bem mais quente que o normal e o Atlântico Sul mais frio. Qual a tendência para a quadra chuvosa?</p>
+<p><b>Resolução:</b></p>
+<ul><li>A ZCIT tende a ficar sobre as águas mais quentes, onde o ar sobe com mais facilidade.</li><li>Com o Atlântico Norte mais quente, ela tende a permanecer mais ao norte.</li><li>Assim, desce menos sobre o Ceará e por menos tempo: a tendência é de <b>chuvas abaixo da média</b>. A previsão é de probabilidade: o resultado pode variar.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>O prognóstico da Funceme é aguardado em todo o sertão: ajuda o agricultor a decidir quando e o que plantar e orienta o governo sobre distribuição de sementes, Garantia-Safra e carros-pipa. Os profetas da chuva também observam sinais da natureza para prever o inverno, um saber tradicional valorizado na cultura sertaneja.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a quadra chuvosa do litoral norte do Nordeste (fevereiro a maio) é diferente da do litoral leste, como Recife e Salvador (abril a julho)?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>ZCIT: faixa onde convergem os alísios e o ar sobe, formando chuvas.</li><li>Ela se desloca acompanhando o Sol: mais ao sul em março e abril.</li><li>Atlântico Norte mais quente tende a reduzir as chuvas no Ceará.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a dinâmica atmosférica, as massas de ar e a irregularidade das chuvas no Nordeste. Os vestibulares pedem a circulação geral da atmosfera e o papel dos oceanos no clima.</p>`);
+
+LV('el-nino-e-seca',`<h3>"Ano de El Niño é ano seco?"</h3>
+<p>Antes de cada quadra chuvosa, a pergunta se repete no sertão. Muitas das grandes secas do Nordeste coincidiram com o fenômeno El Niño, mas não todas. O clima do semiárido depende de dois oceanos ao mesmo tempo: o <b>Pacífico</b> e o <b>Atlântico</b>.</p>
+[[fig:|Pacífico neutro e Atlântico equilibrado: chuva prevista perto de 100% da média.]]
+<h3>El Niño e La Niña</h3>
+<p>O <b>El Niño</b> é o aquecimento anormal das águas do Pacífico equatorial, perto da costa da América do Sul. Ele muda a circulação dos ventos: sobre o Nordeste brasileiro, o ar tende a <b>descer</b>, o que dificulta a formação de nuvens. A <b>La Niña</b> é o contrário, o resfriamento dessas águas, que costuma favorecer chuvas no norte do Nordeste.</p>
+<h3>O papel do Atlântico</h3>
+<p>O <b>dipolo do Atlântico</b> compara a temperatura do Atlântico Norte com a do Atlântico Sul tropical. Se o Norte está mais quente, a ZCIT tende a ficar mais ao norte, e chove menos no Ceará; se o Sul está mais quente, ela desce mais, e chove mais. Quando o El Niño e o Atlântico Norte quente atuam juntos, o risco de seca é maior:</p>
+<div class="lveq">El Niño + Atlântico Norte mais quente → chuvas bem abaixo da média</div>
+[[fig:p=2,a=.5|El Niño forte e Atlântico Norte mais quente: chuva prevista de cerca de 60% da média.]]
+<p>[[exp:p=-1,a=-.5|La Niña e Atlântico Sul quente]] [[exp:p=2,a=-1|El Niño, mas Atlântico favorável]] [[exp:p=0,a=1|Só o Atlântico desfavorável]]</p>
+<div class="lva"><b>⚠ Atenção.</b> El Niño não garante seca, e La Niña não garante inverno bom: são <b>tendências</b>. A previsão climática é feita em probabilidades, combinando o Pacífico, o Atlântico e outros fatores.</div>
+<h3>Exemplo resolvido</h3>
+<p>Em 2015 houve El Niño forte e o Atlântico Norte estava mais quente que o Sul. O que se esperava para a quadra chuvosa do Ceará em 2016?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Fator 1: El Niño forte faz o ar descer sobre o Nordeste, inibindo nuvens.</li><li>Fator 2: Atlântico Norte mais quente mantém a ZCIT ao norte.</li><li>Os dois atuam no mesmo sentido: tendência de <b>chuvas bem abaixo da média</b>. De fato, 2016 foi mais um ano da longa seca de 2012 a 2017, com açudes como o Castanhão em níveis muito baixos.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Os agricultores mais velhos do sertão lembram os "anos de seca" e sabem a diferença entre um ano de El Niño e um "ano bom". Hoje, a previsão climática, a Garantia-Safra e a água guardada em cisternas reduzem os prejuízos, mas o rebanho e a lavoura ainda sofrem nos anos secos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> A seca é só um fenômeno natural? Que fatores sociais e políticos fazem uma mesma falta de chuva causar sofrimentos diferentes em épocas diferentes?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>El Niño: Pacífico quente, tende a reduzir as chuvas no Nordeste.</li><li>Dipolo do Atlântico: Norte mais quente, menos chuva no Ceará.</li><li>A previsão é probabilística e combina os dois oceanos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra El Niño e La Niña, a seca no Nordeste e a convivência com o semiárido, inclusive com gráficos de anomalias. Os vestibulares pedem a relação entre oceanos e clima.</p>`);
+
+LV('projecao-de-mercator',`<h3>A Groenlândia é do tamanho do Brasil?</h3>
+<p>No mapa-múndi da sala, a Groenlândia parece quase do tamanho da América do Sul. Na realidade, o Brasil sozinho tem quase quatro vezes a área da Groenlândia. O mapa não está "errado": é impossível representar uma esfera numa folha plana sem distorções. Cada <b>projeção cartográfica</b> escolhe o que distorcer.</p>
+[[fig:|A 70° de latitude, a projeção de Mercator amplia as áreas cerca de 8,5 vezes.]]
+<h3>Projeções cartográficas</h3>
+<p>Uma <b>projeção</b> é um método para passar a superfície curva da Terra para o plano. Nenhuma preserva tudo ao mesmo tempo:</p>
+<ul><li><b>Conformes</b> (como a de Mercator): preservam os <b>ângulos</b> e as formas locais, mas distorcem as áreas.</li><li><b>Equivalentes</b> (como a de Peters): preservam as <b>áreas</b> proporcionais, mas distorcem as formas.</li><li><b>Afiláticas</b> (como a de Robinson): não preservam nenhuma propriedade exatamente, mas equilibram as distorções.</li></ul>
+<h3>A projeção de Mercator</h3>
+<p>Criada no século XVI para a navegação, a projeção de Mercator traça meridianos paralelos e mantém os ângulos, o que permite traçar rotas com bússola em linha reta. O preço é ampliar tudo o que fica longe do Equador. O fator de ampliação da área cresce com a latitude:</p>
+<div class="lveq">ampliação da área = 1 / cos²(latitude)</div>
+[[fig:la=0|No Equador, a ampliação é 1: quase sem distorção.]]
+<p>[[exp:la=30|Latitude de 30°]] [[exp:la=50|Europa (50°)]] [[exp:la=80|Perto do polo]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Toda projeção distorce algo; a escolha depende do uso. A de Mercator é ótima para navegar, mas ruim para comparar tamanhos de países.</div>
+<h3>Exemplo resolvido</h3>
+<p>No mapa de Mercator, a Groenlândia (cerca de 72° N) e o Brasil (perto do Equador) parecem ter tamanhos semelhantes. Explique com o fator de ampliação.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Groenlândia, 72°: cos 72° ≈ 0,31; cos² ≈ 0,095; fator ≈ <b>10,5</b>.</li><li>Brasil, perto do Equador: fator ≈ 1.</li><li>Área aparente da Groenlândia: 2,2 · 10,5 ≈ 23 milhões de km², quase três vezes os 8,5 milhões do Brasil. Por isso a ilha parece enorme.</li></ul>
+<h3>Mapas e visão de mundo</h3>
+<p>A escolha da projeção também tem significado político. Durante muito tempo, os mapas mais usados colocaram a Europa no centro e ampliaram os países do hemisfério norte, enquanto Brasil e África pareciam menores. A projeção de Peters foi divulgada nos anos 1970 justamente para mostrar o tamanho real dos países do Sul.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Os aplicativos de mapa do celular usam uma variante da projeção de Mercator. Que cuidados é preciso ter ao comparar o tamanho de regiões nesses mapas?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Toda projeção distorce: ângulos, áreas ou distâncias.</li><li>Mercator: conforme, amplia as áreas longe do Equador (1/cos² da latitude).</li><li>Peters: equivalente, mostra as áreas reais com formas distorcidas.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra projeções cartográficas, suas distorções e o eurocentrismo dos mapas. Os vestibulares pedem a classificação das projeções e seus usos.</p>`);
+
+LV('curvas-de-nivel',`<h3>O relevo do sítio desenhado no papel</h3>
+<p>O técnico trouxe o mapa topográfico da propriedade: um desenho cheio de linhas curvas. Cada linha liga pontos de mesma altitude. Onde as linhas estão juntinhas, o terreno é íngreme; onde estão afastadas, é plano. Saber ler essas <b>curvas de nível</b> ajuda a decidir onde plantar, onde construir o açude e onde manter a mata.</p>
+[[fig:|Curvas a cada 10 m de altitude, afastadas 8 mm no mapa: declividade de cerca de 5%, terreno suave.]]
+<h3>Curvas de nível e equidistância</h3>
+<p>Imagine cortar o morro em fatias horizontais a cada 10 m de altura e desenhar o contorno de cada fatia vista de cima: essas são as curvas de nível. A diferença de altitude entre duas curvas vizinhas é a <b>equidistância</b>, que é a mesma em todo o mapa. Curvas nunca se cruzam e formam linhas fechadas.</p>
+<h3>Declividade</h3>
+<p>A <b>declividade</b> mede o quanto o terreno sobe por distância horizontal:</p>
+<div class="lveq">declividade (%) = desnível ÷ distância horizontal × 100</div>
+<p>A distância horizontal é obtida no mapa, usando a escala. No experimento, a escala é 1 : 25 000: 1 mm no mapa vale 25 m no terreno. Quanto mais próximas as curvas, mais íngreme o terreno:</p>
+[[fig:d=2|Curvas a só 2 mm no mapa: 20% de declividade, encosta íngreme com risco de erosão.]]
+<p>[[exp:e=10,d=20|Curvas bem afastadas]] [[exp:e=20,d=8|Equidistância de 20 m]] [[exp:e=5,d=4|Equidistância de 5 m]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Converta a distância do mapa para a realidade antes de calcular, e use a mesma unidade no desnível e na distância. Curvas próximas indicam terreno <b>íngreme</b>, não terreno alto.</div>
+<h3>Exemplo resolvido</h3>
+<p>Num mapa na escala 1 : 25 000, com equidistância de 10 m, duas curvas vizinhas estão a 4 mm uma da outra. Qual a declividade?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Distância no terreno: 4 mm · 25 000 = 100 000 mm = <b>100 m</b>.</li><li>Declividade: 10 ÷ 100 · 100 = <b>10%</b>.</li><li>Terreno ondulado: pede plantio em curvas de nível e cobertura do solo.</li></ul>
+<p>[[exp:e=10,d=4|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>O plantio "em nível", acompanhando as curvas do terreno, segura a água da chuva e o solo na roça. Fazer as leiras morro abaixo acelera a enxurrada e leva embora a terra fértil. Técnicos e agricultores usam um esquadro simples com nível, o "pé de galinha", para marcar as curvas no campo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Num mapa de curvas de nível, como você reconheceria um vale por onde corre um riacho?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Curvas de nível ligam pontos de mesma altitude.</li><li>Curvas próximas: terreno íngreme; afastadas: plano.</li><li>Declividade = desnível ÷ distância horizontal × 100.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a leitura de curvas de nível, perfis topográficos e a relação entre relevo e uso do solo. Os vestibulares pedem cálculos de declividade e escalas.</p>`);
