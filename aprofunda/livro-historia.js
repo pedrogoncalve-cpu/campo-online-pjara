@@ -447,3 +447,90 @@ LV('guerra-fria-ogivas',`<h3>O mundo à beira da destruição</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Guerra Fria (1947–1991): EUA capitalista contra URSS socialista.</li><li>Corrida nuclear: pico de cerca de 70 mil ogivas em 1986.</li><li>Fim com a queda do Muro de Berlim (1989) e da URSS (1991).</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a Guerra Fria, a corrida armamentista e espacial, a bipolaridade e os reflexos na América Latina. Os vestibulares pedem a Revolução Cubana, a Guerra do Vietnã e a queda do Muro de Berlim.</p>`);
+
+LV('ditadura-militar',`<h3>O bolo cresceu, mas não foi dividido</h3>
+<p>Em 1964, um golpe civil-militar derrubou o presidente João Goulart. Começou uma ditadura que durou 21 anos. Em alguns desses anos, a economia cresceu mais de 10% ao ano, e o governo falava em "milagre econômico". Ao mesmo tempo, os salários perderam valor, a desigualdade aumentou e as liberdades foram suprimidas, com censura, prisões, tortura e mortes.</p>
+[[fig:|1972: o PIB cresce quase 12%, em pleno período do AI-5, o mais duro da repressão.]]
+<h3>O golpe e a ditadura</h3>
+<ul><li><b>1964</b>: golpe civil-militar, com apoio de setores empresariais, da imprensa, da Igreja e dos Estados Unidos, no contexto da Guerra Fria.</li><li><b>1965 – AI-2</b>: extinção dos partidos; só ARENA (governo) e MDB (oposição consentida).</li><li><b>1968 – AI-5</b>: fechamento do Congresso, censura prévia, fim do habeas corpus para crimes políticos. Abre o período mais violento.</li><li><b>1974 em diante</b>: abertura "lenta, gradual e segura".</li><li><b>1979</b>: Lei da Anistia e volta dos exilados.</li><li><b>1984</b>: <b>Diretas Já</b>, com multidões pedindo eleição direta para presidente.</li><li><b>1985</b>: Tancredo Neves é eleito pelo Colégio Eleitoral; fim da ditadura.</li></ul>
+<h3>O "milagre econômico"</h3>
+<p>Entre 1968 e 1973, a economia cresceu muito, com investimentos do Estado, empréstimos externos e entrada de empresas estrangeiras. Mas o <b>arrocho salarial</b> e a repressão aos sindicatos fizeram a renda se concentrar. Depois da crise do petróleo (1973) e com a dívida externa crescente, vieram a inflação alta e a recessão do início dos anos 1980:</p>
+[[fig:a=1983|1983: o PIB encolhe quase 3%, com dívida externa e inflação alta.]]
+<p>[[exp:a=1964|1964]] [[exp:a=1968|1968]] [[exp:a=1979|1979]] [[exp:a=1984|1984]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Crescimento do PIB não é o mesmo que melhora de vida para todos: o PIB mede o total produzido, não como ele é dividido. E nenhum crescimento econômico justifica censura, tortura e assassinatos, documentados pela Comissão Nacional da Verdade (2014).</div>
+<h3>Exemplo resolvido</h3>
+<p>Entre 1968 e 1973, o PIB brasileiro cresceu mais de 10% ao ano, mas a desigualdade aumentou. Explique como isso é possível.</p>
+<p><b>Resolução:</b></p>
+<ul><li>O PIB mede o total produzido, não a sua divisão.</li><li>O salário mínimo perdeu valor real (arrocho salarial), e os sindicatos estavam reprimidos.</li><li>Os ganhos se concentraram nos mais ricos: a participação dos 10% mais ricos na renda aumentou.</li><li>Daí a expressão "o bolo cresceu, mas não foi dividido".</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>No campo, a ditadura reprimiu as Ligas Camponesas e os sindicatos rurais e promoveu a "modernização conservadora": mecanização e crédito para grandes propriedades, sem reforma agrária. Muitas famílias migraram para as cidades. Grandes obras, como estradas na Amazônia, afetaram povos indígenas e o ambiente.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que é importante para uma democracia lembrar e investigar as violações de direitos humanos cometidas no passado?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Ditadura (1964–1985): golpe, atos institucionais, AI-5, censura e repressão.</li><li>"Milagre econômico" com concentração de renda e arrocho salarial.</li><li>Abertura gradual, Anistia, Diretas Já e fim em 1985.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a ditadura militar, os atos institucionais, a censura, a resistência cultural (música, teatro, imprensa) e a redemocratização. Os vestibulares pedem o contexto da Guerra Fria e a Comissão Nacional da Verdade.</p>`);
+
+LV('voto-no-brasil',`<h3>Quem escolhia os governantes?</h3>
+<p>Hoje, quase oito em cada dez brasileiros são eleitores. Mas, na República Velha, só uma pequena parcela votava, e quem votava era muitas vezes vigiado pelo coronel. A ampliação do direito ao voto foi uma conquista lenta, resultado de muitas lutas.</p>
+[[fig:|1930: só cerca de 5,6% da população votava; mulheres e analfabetos estavam excluídos.]]
+<h3>A República Velha e o coronelismo</h3>
+<p>Na Primeira República (1889–1930), só votavam homens alfabetizados maiores de 21 anos. O voto era <b>aberto</b>, e os coronéis, grandes proprietários de terra, controlavam os votos de quem dependia deles: era o <b>voto de cabresto</b>. Fraudes eram comuns, e os resultados eram negociados entre as oligarquias estaduais na chamada política do café com leite.</p>
+<h3>A ampliação do voto</h3>
+<ul><li><b>1932</b>: voto <b>secreto</b> e voto <b>feminino</b>, com o Código Eleitoral.</li><li><b>1985</b>: direito de voto aos <b>analfabetos</b>.</li><li><b>1988</b>: a Constituição estende o voto facultativo aos <b>jovens de 16 e 17 anos</b>.</li><li>Desde 1996, a <b>urna eletrônica</b> agiliza a apuração e dificulta fraudes.</li></ul>
+<div class="lveq">participação = eleitores ÷ população × 100</div>
+[[fig:a=5|2022: cerca de 76% da população era eleitora.]]
+<p>[[exp:a=0|1894]] [[exp:a=2|1945]] [[exp:a=3|1960]] [[exp:a=4|1989]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Ter direito ao voto não basta para uma democracia plena: também são necessários eleições livres, liberdade de imprensa, de organização e de expressão, e o respeito ao resultado das urnas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Em 1894, cerca de 350 mil pessoas votaram para presidente, numa população de cerca de 15 milhões. Em 2022, havia cerca de 156 milhões de eleitores numa população de cerca de 203 milhões. Compare.</p>
+<p><b>Resolução:</b></p>
+<ul><li>1894: 350 000 ÷ 15 000 000 ≈ <b>2,3%</b> da população votou.</li><li>2022: 156 ÷ 203 ≈ <b>77%</b> da população era eleitora.</li><li>A participação cresceu cerca de <b>33 vezes</b> em proporção, com o fim das exclusões e o voto secreto.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>No interior, o voto de cabresto e a compra de votos marcaram por muito tempo a política local. O voto secreto, a urna eletrônica e a fiscalização da Justiça Eleitoral dificultam essas práticas. Para jovens do campo, tirar o título aos 16 anos é exercer uma conquista histórica.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Ainda existem formas de "cabresto" hoje, como a troca de votos por favores? Como a comunidade pode combatê-las?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>República Velha: voto aberto, restrito e controlado pelos coronéis.</li><li>Ampliação: mulheres e voto secreto (1932), analfabetos (1985), jovens de 16 anos (1988).</li><li>Hoje, cerca de 3/4 da população é eleitora.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o coronelismo, o voto de cabresto, a conquista do voto feminino e a ampliação da cidadania. Os vestibulares pedem a política do café com leite e a Constituição de 1988.</p>`);
+
+LV('independencia-e-imperio',`<h3>Da colônia à república em 81 anos</h3>
+<p>Em 1808, fugindo das tropas de Napoleão, a família real portuguesa atravessou o Atlântico e se instalou no Rio de Janeiro. Em pouco mais de oito décadas, o Brasil passou de colônia a reino, de reino a império independente e de império a república. Mas muita coisa mudou pouco: a escravidão, a grande propriedade e a exclusão da maioria permaneceram por quase todo o período.</p>
+[[fig:|1835: Período Regencial, com a Cabanagem no Pará, a Farroupilha no Sul e a Revolta dos Malês na Bahia.]]
+<h3>Do período joanino à Independência</h3>
+<ul><li><b>1808</b>: chegada da família real e <b>abertura dos portos</b> às nações amigas, fim do exclusivo colonial.</li><li><b>1815</b>: Brasil elevado a Reino Unido a Portugal e Algarves.</li><li><b>1817</b>: Revolução Pernambucana, de caráter republicano.</li><li><b>1822</b>: D. Pedro rompe com as Cortes de Lisboa: <b>Independência</b>.</li></ul>
+<h3>O Império</h3>
+<ul><li><b>Primeiro Reinado</b> (1822–1831): Constituição de 1824, outorgada, com o <b>Poder Moderador</b> do imperador e voto censitário; repressão à <b>Confederação do Equador</b> (1824), com participação do Ceará.</li><li><b>Período Regencial</b> (1831–1840): revoltas em várias províncias, como a Cabanagem, a Farroupilha, a Balaiada, a Sabinada e a Revolta dos Malês.</li><li><b>Segundo Reinado</b> (1840–1889): D. Pedro II; economia do café, Lei de Terras (1850), Guerra do Paraguai, leis abolicionistas e, por fim, a Proclamação da República.</li></ul>
+[[fig:a=1850|1850: Lei Eusébio de Queirós, que encerra o tráfico, e Lei de Terras, no Segundo Reinado.]]
+<p>[[exp:a=1808|1808]] [[exp:a=1822|1822]] [[exp:a=1824|1824]] [[exp:a=1889|1889]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A Independência não foi apenas o "grito do Ipiranga": houve guerras de independência, como na Bahia, onde a luta só terminou em 2 de julho de 1823, e em províncias do Norte e Nordeste, inclusive no Piauí e no Ceará.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que se diz que a Independência do Brasil foi "conservadora"?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Ela foi liderada por um membro da família real portuguesa, D. Pedro, com apoio das elites agrárias.</li><li>Manteve a monarquia, a escravidão e a grande propriedade, e a maioria da população continuou sem direitos políticos.</li><li>Mudou a relação com Portugal, mas pouco mudou a estrutura social interna: é um caso de <b>ruptura política com permanências sociais</b>.</li></ul>
+<h3>No dia a dia</h3>
+<p>O Ceará participou da Confederação do Equador (1824), movimento republicano contra o centralismo de D. Pedro I. Líderes como Tristão Gonçalves e o padre Mororó foram mortos na repressão. O município de Tristão Gonçalves homenageia um deles.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que tantas revoltas aconteceram no Período Regencial? O que elas revelam sobre o Brasil recém-independente?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>1808: corte no Rio e abertura dos portos; 1822: Independência.</li><li>Império: Primeiro Reinado, Regências e Segundo Reinado.</li><li>Independência com permanência da escravidão e da grande propriedade.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a Independência, as revoltas regenciais, a Constituição de 1824 e a crise do Império. Os vestibulares pedem o Poder Moderador, a Lei de Terras e a economia cafeeira.</p>`);
+
+LV('guerra-do-paraguai',`<h3>A maior guerra da América do Sul</h3>
+<p>Entre 1864 e 1870, Brasil, Argentina e Uruguai, unidos na <b>Tríplice Aliança</b>, enfrentaram o Paraguai, governado por Francisco Solano López. Foi o conflito mais longo e sangrento da história da América do Sul. O Paraguai saiu arrasado, e o Brasil, endividado e com um Exército que passou a ter peso político.</p>
+[[fig:|1866: batalha de Tuiuti, a maior da guerra, e derrota aliada em Curupaiti.]]
+<h3>As causas</h3>
+<p>A região do rio da Prata era disputada: os rios Paraná e Paraguai eram a saída para o mar do Paraguai e o caminho para o Mato Grosso brasileiro. Em 1864, o Brasil interveio no Uruguai, aliado de López. O Paraguai reagiu, capturando um navio brasileiro e invadindo Mato Grosso e, depois, território argentino. A disputa envolvia interesses territoriais, comerciais e de hegemonia regional.</p>
+<h3>As fases da guerra</h3>
+<ul><li><b>1865</b>: Tratado da Tríplice Aliança e batalha naval do <b>Riachuelo</b>.</li><li><b>1866</b>: batalha de <b>Tuiuti</b>, a maior da guerra, e derrota aliada em Curupaiti.</li><li><b>1868</b>: Caxias toma a fortaleza de Humaitá.</li><li><b>1869</b>: ocupação de Assunção.</li><li><b>1870</b>: morte de Solano López em Cerro Corá; fim da guerra.</li></ul>
+[[fig:a=1870|1870: Solano López morre em Cerro Corá e a guerra termina, com o Paraguai devastado.]]
+<p>[[exp:a=1864|1864]] [[exp:a=1865|1865]] [[exp:a=1868|1868]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Há interpretações diferentes sobre a guerra: a ideia, muito difundida nos anos 1970, de que ela teria sido provocada pelo imperialismo inglês é hoje vista com cautela pelos historiadores, que destacam as disputas regionais entre os próprios países do Prata.</div>
+<h3>As consequências</h3>
+<p>O Paraguai perdeu grande parte de sua população, sobretudo homens adultos, e parte do território. Para o Brasil, a guerra trouxe dívidas e mortos, mas fortaleceu o <b>Exército</b>, que passou a reivindicar participação política. Muitos soldados eram pobres e negros, e muitos escravizados foram enviados para lutar, o que também fortaleceu o debate abolicionista.</p>
+<h3>Exemplo resolvido</h3>
+<p>Explique como a Guerra do Paraguai contribuiu para a Proclamação da República.</p>
+<p><b>Resolução:</b></p>
+<ul><li>A guerra fortaleceu o Exército, que ganhou prestígio e passou a reivindicar participação política.</li><li>Oficiais tiveram contato com ideias positivistas e republicanas e se ressentiam do tratamento dado pela monarquia.</li><li>Em 1889, foi o Exército, com Deodoro da Fonseca, que proclamou a República.</li></ul>
+<h3>No dia a dia</h3>
+<p>O Ceará enviou batalhões de "voluntários da pátria" para a guerra. Muitos eram pobres ou escravizados recrutados à força. Monumentos e nomes de ruas lembram a guerra, mas raramente lembram esses soldados anônimos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que os livros de história do Brasil e do Paraguai contam essa guerra de formas tão diferentes?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Guerra do Paraguai (1864–1870): Tríplice Aliança contra o Paraguai.</li><li>Disputas pelo controle da bacia do Prata.</li><li>Paraguai devastado; Exército brasileiro fortalecido, o que contribuiu para a República.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a Guerra do Paraguai, suas interpretações e seus efeitos na crise do Império. Os vestibulares pedem a questão platina e a participação de negros e escravizados no conflito.</p>`);
