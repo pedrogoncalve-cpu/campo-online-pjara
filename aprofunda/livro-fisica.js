@@ -1506,3 +1506,98 @@ LV('conta-de-luz',`<h3>De onde vem o valor da conta de luz?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Energia: E = P·Δt, em kWh.</li><li>A conta depende da potência e do tempo de uso.</li><li>Custo = consumo (kWh) × tarifa.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a leitura da conta de luz, tabelas de aparelhos e o cálculo do consumo e do custo, quase todo ano. Os vestibulares pedem conversões entre kWh e joules.</p>`);
+
+LV('bussola-e-fio',`<h3>A bússola que enlouquece perto do fio</h3>
+<p>O tropeiro percebeu que a bússola deixa de apontar para o norte quando chega perto do fio grosso que leva energia à bomba. Não há nenhum ímã ali, só um fio de cobre com corrente. Em 1820, o dinamarquês Hans Christian Oersted fez essa mesma descoberta: <b>corrente elétrica cria campo magnético</b>. Foi o nascimento do eletromagnetismo.</p>
+[[fig:|Fio com 20 A a 5 cm da bússola: o campo do fio (80 μT) é mais de três vezes o da Terra, e a agulha desvia mais de 70°.]]
+<h3>O campo magnético</h3>
+<p>Em volta de um ímã existe um <b>campo magnético</b> B, que orienta a agulha da bússola. A própria Terra é um grande ímã, com um campo de cerca de 25 μT no Nordeste: é ele que faz a bússola apontar para o norte. A unidade de campo magnético é o <b>tesla</b> (T); 1 μT = 10⁻⁶ T.</p>
+<h3>O campo de um fio reto</h3>
+<p>Um fio longo com corrente cria um campo magnético em forma de <b>círculos</b> em volta dele. O sentido é dado pela <b>regra da mão direita</b>: o polegar no sentido da corrente, e os outros dedos curvados indicam o sentido do campo. A intensidade diminui com a distância:</p>
+<div class="lveq">B = μ₀ · i / (2π · d) = 2·10⁻⁷ · i / d<small>B em tesla · i em ampères · d em metros</small></div>
+<p>A bússola se orienta pela soma do campo da Terra com o do fio. Afastando-se, o campo do fio enfraquece e a agulha volta a apontar para o norte:</p>
+[[fig:d=20|A 20 cm do fio, o campo cai para 20 μT e o desvio é menor, cerca de 39°.]]
+<p>[[exp:i=0,d=5|Corrente desligada]] [[exp:i=40,d=2|Muita corrente, bem perto]] [[exp:i=5,d=30|Pouca corrente, longe]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O campo do fio é inversamente proporcional à distância, e não ao quadrado dela. E ele forma círculos em volta do fio: não aponta "para o fio" nem "para longe dele".</div>
+<h3>Exemplo resolvido</h3>
+<p>O fio de uma bomba conduz 20 A. Qual é o campo magnético a 4 cm do fio? Compare com o campo da Terra (25 μT).</p>
+<p><b>Resolução:</b></p>
+<ul><li>B = 2·10⁻⁷ · 20 ÷ 0,04 = 1·10⁻⁴ T = <b>100 μT</b>, quatro vezes o campo da Terra.</li><li>A 16 cm (quatro vezes mais longe), o campo cai para <b>25 μT</b>, igual ao da Terra, e a agulha desvia 45°.</li></ul>
+<p>[[exp:i=20,d=4|Conferir: 4 cm]] [[exp:i=20,d=16|Conferir: 16 cm]]</p>
+<h3>No dia a dia</h3>
+<p>Celulares, caixas de som e fios com corrente podem desviar a bússola; por isso, em trilhas, ela deve ser usada longe deles. Enrolando o fio em bobina em volta de um prego, o campo fica forte: é o <b>eletroímã</b>, que está em campainhas, relés de bombas d'água e guindastes de ferro-velho.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Na corrente alternada da casa, que inverte de sentido 120 vezes por segundo, a bússola perto do fio também se desviaria? O que você esperaria ver?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Corrente elétrica cria campo magnético (Oersted).</li><li>Fio reto: campo em círculos, B = 2·10⁻⁷·i/d.</li><li>Sentido pela regra da mão direita.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a experiência de Oersted, eletroímãs, a bússola e o campo magnético da Terra. Os vestibulares pedem o campo de fios, espiras e solenoides.</p>`);
+
+LV('motor-eletrico',`<h3>O que faz o motor girar?</h3>
+<p>Ao ligar a forrageira, o motor começa a girar sozinho, só com a energia que chega pelo fio. Dentro dele há <b>ímãs</b> e uma <b>bobina</b> de fio de cobre. Quando a corrente passa na bobina, o campo dos ímãs empurra os fios, e a bobina gira. É a <b>força magnética</b> sobre correntes, o princípio de todos os motores elétricos.</p>
+[[fig:|Ímã de 0,4 T, corrente de 5 A, bobina de 50 voltas com lados de 15 cm: força de 15 N em cada lado.]]
+<h3>Força magnética sobre um fio</h3>
+<p>Um fio com corrente dentro de um campo magnético sofre uma força. Quando o fio é perpendicular ao campo, a intensidade é:</p>
+<div class="lveq">F = B · i · L<small>B = campo (T) · i = corrente (A) · L = comprimento do fio dentro do campo (m)</small></div>
+<p>A direção da força é perpendicular ao fio e ao campo, dada pela <b>regra da mão esquerda</b> (ou do tapa, com a mão direita). Inverter a corrente inverte a força.</p>
+<h3>Da força ao giro</h3>
+<p>Numa espira retangular, os dois lados que atravessam o campo têm correntes em sentidos opostos e recebem forças opostas. Elas formam um <b>binário</b>, que faz a espira girar. Com N voltas de fio, a força em cada lado se multiplica por N. Um dispositivo chamado <b>comutador</b> inverte a corrente a cada meia volta, mantendo o giro sempre no mesmo sentido:</p>
+[[fig:B=.8|Com um ímã duas vezes mais forte (0,8 T), a força dobra para 30 N.]]
+<p>[[exp:B=.4,i=10,L=15,N=50|Dobro da corrente]] [[exp:B=.4,i=5,L=15,N=200|200 voltas]] [[exp:B=.1,i=1,L=5,N=10|Motor fraquinho]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A força só existe se o fio <b>cruza</b> o campo: um fio paralelo ao campo não sofre força. E a força depende do comprimento de fio <b>dentro</b> do campo.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma bobina de 100 voltas tem lados de 20 cm dentro de um campo de 0,5 T, com corrente de 4 A perpendicular ao campo. Qual é a força em cada lado da bobina?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Em um fio: F = 0,5 · 4 · 0,2 = 0,4 N.</li><li>Com 100 voltas: F = 100 · 0,4 = <b>40 N</b> em cada lado, em sentidos opostos, formando o binário que gira o rotor.</li></ul>
+<p>[[exp:B=.5,i=4,L=20,N=100|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Motores elétricos estão na forrageira, na bomba do poço, no ventilador, no liquidificador e na máquina de lavar. Quando um motor "queima", geralmente é o verniz que isola as espiras que se danifica por aquecimento, causando curto entre elas. Os motores rebobinados são reformados trocando esses fios.</p>
+<div class="lvq"><b>💭 Para refletir.</b> O motor transforma energia elétrica em energia mecânica. Qual aparelho faz exatamente o contrário, e onde ele aparece no campo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Fio com corrente num campo magnético sofre força: F = B·i·L.</li><li>Na bobina, forças opostas formam um binário que a faz girar.</li><li>Mais campo, mais corrente ou mais voltas: motor mais forte.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o funcionamento de motores, alto-falantes e medidores, e as transformações de energia. Os vestibulares pedem a força magnética sobre fios e cargas e a regra da mão.</p>`);
+
+LV('dinamo-da-bicicleta',`<h3>A luz que nasce do pedal</h3>
+<p>Na estrada escura do sítio, o farol da bicicleta acende com o dínamo encostado no pneu: quanto mais rápido se pedala, mais forte a luz; quando a bicicleta para, o farol apaga. O dínamo não tem pilha. Ele gera energia elétrica a partir do movimento, por meio da <b>indução eletromagnética</b>, descoberta por Michael Faraday em 1831.</p>
+[[fig:|Bicicleta a 15 km/h com bobina de 600 voltas: o dínamo fornece cerca de 7,4 V eficazes ao farol.]]
+<h3>Fluxo magnético</h3>
+<p>O <b>fluxo magnético</b> Φ mede quanto campo magnético atravessa uma espira: Φ = B · A · cos θ, em webers (Wb). Ele muda se o campo muda, se a área muda ou se a espira gira em relação ao campo.</p>
+<h3>A lei de Faraday</h3>
+<p>Faraday descobriu que, sempre que o fluxo magnético numa bobina <b>varia</b>, surge nela uma tensão induzida, e, com o circuito fechado, uma corrente. Quanto mais rápida a variação, maior a tensão:</p>
+<div class="lveq">ε = −N · ΔΦ / Δt<small>N = número de voltas · o sinal indica que a corrente induzida se opõe à variação (lei de Lenz)</small></div>
+<p>No dínamo, um ímã gira junto com a roldana encostada no pneu, e o fluxo na bobina muda o tempo todo. Pedalando mais rápido, a variação é mais rápida, e a tensão aumenta:</p>
+[[fig:v=30|A 30 km/h, a tensão dobra para cerca de 15 V: um farol de 6 V pode queimar.]]
+<p>[[exp:v=5,N=600|Pedalando devagar]] [[exp:v=15,N=1200|Bobina com o dobro de voltas]] [[exp:v=0,N=600|Bicicleta parada]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Um ímã parado perto da bobina, por mais forte que seja, <b>não</b> gera tensão: é preciso que o fluxo varie. E a tensão gerada por um ímã girando é alternada, mudando de sentido a cada meia volta.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma bobina de 500 voltas está num campo cujo fluxo por espira cai de 0,002 Wb para zero em 0,1 s. Qual é a tensão média induzida? E se a variação ocorrer em 0,05 s?</p>
+<p><b>Resolução:</b></p>
+<ul><li>ΔΦ = 0 − 0,002 = −0,002 Wb.</li><li>ε = −500 · (−0,002) ÷ 0,1 = <b>10 V</b>.</li><li>Em 0,05 s, com variação duas vezes mais rápida: ε = <b>20 V</b>.</li></ul>
+<h3>No dia a dia</h3>
+<p>Lanternas de manivela, usadas em emergências, carregam pela indução. As usinas hidrelétricas, eólicas e termelétricas usam geradores com o mesmo princípio: turbinas giram ímãs dentro de bobinas enormes. Fogões de indução e carregadores de celular sem fio também usam campos magnéticos variáveis.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que fica mais pesado pedalar quando o farol de dínamo está aceso? Para onde vai essa energia a mais?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Fluxo magnético: Φ = B·A·cos θ.</li><li>Faraday: fluxo variando induz tensão, ε = −N·ΔΦ/Δt.</li><li>Variação mais rápida ou mais voltas: mais tensão.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a indução em geradores, usinas, dínamos, lanternas e carregadores sem fio, e as transformações de energia. Os vestibulares pedem as leis de Faraday e de Lenz.</p>`);
+
+LV('transformador-do-poste',`<h3>Dos 13 800 V da linha aos 220 V da tomada</h3>
+<p>A energia chega à comunidade por fios de alta tensão, a 13 800 V. Mas em casa a tomada é de 220 V. Quem faz essa mudança é o <b>transformador</b>, aquela caixa cinza pendurada no poste. Ele não tem nenhuma parte móvel: funciona só com bobinas e indução eletromagnética.</p>
+[[fig:|Primário com 2 700 voltas e secundário com 43: a tensão nas casas fica em cerca de 220 V.]]
+<h3>Como funciona o transformador</h3>
+<p>O transformador tem duas bobinas enroladas no mesmo núcleo de ferro: o <b>primário</b>, ligado à linha, e o <b>secundário</b>, ligado às casas. A corrente alternada no primário cria um campo magnético que varia o tempo todo, e o núcleo leva esse fluxo variável até o secundário, onde ele induz uma tensão. A razão entre as tensões é a razão entre os números de voltas:</p>
+<div class="lveq">U<sub>s</sub> / U<sub>p</sub> = N<sub>s</sub> / N<sub>p</sub><small>só funciona com corrente alternada</small></div>
+<h3>Conservação da energia</h3>
+<p>Num transformador ideal, a potência que entra é igual à que sai: U<sub>p</sub> · i<sub>p</sub> = U<sub>s</sub> · i<sub>s</sub>. Se a tensão é abaixada, a corrente aumenta na mesma proporção. Por isso a linha de alta tensão leva pouca corrente e pode usar fios finos, com pouca perda:</p>
+[[fig:Ns=60|Com 60 voltas no secundário, a tensão sobe para cerca de 307 V, alta demais: queimaria os aparelhos.]]
+<p>[[exp:Np=2700,Ns=30,P=30|Poucas voltas no secundário]] [[exp:Np=2700,Ns=43,P=75|Comunidade consumindo 75 kW]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O transformador não funciona com corrente contínua (de pilhas e baterias), porque o fluxo precisa variar. E ele não "cria" energia: se a tensão sobe, a corrente desce.</div>
+<h3>Exemplo resolvido</h3>
+<p>O transformador do poste recebe 13 800 V no primário, com 3 450 voltas. Quantas voltas deve ter o secundário para fornecer 220 V? Se a comunidade consome 30 kW, quais são as correntes?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Voltas: N<sub>s</sub> = 3 450 · 220 ÷ 13 800 = <b>55 voltas</b>.</li><li>Corrente no secundário: i<sub>s</sub> = 30 000 ÷ 220 ≈ <b>136 A</b>.</li><li>Corrente no primário: i<sub>p</sub> = 30 000 ÷ 13 800 ≈ <b>2,2 A</b>.</li></ul>
+<p><b>Interpretação:</b> por isso o fio de alta tensão que chega ao poste é mais fino que os da rede que vai às casas.</p>
+<p>[[exp:Np=3450,Ns=55,P=30|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>No interior, quando muitas casas ligam chuveiros e bombas ao mesmo tempo, um transformador pequeno sobrecarrega, a tensão cai e ele pode queimar, deixando a comunidade sem luz. Carregadores de celular, fontes de rádio e de computador também usam transformadores para baixar a tensão da tomada.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que as usinas elevam a tensão para centenas de milhares de volts antes de enviar a energia por longas distâncias?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Transformador: duas bobinas num núcleo de ferro, funciona por indução.</li><li>U<sub>s</sub>/U<sub>p</sub> = N<sub>s</sub>/N<sub>p</sub>.</li><li>Potência se conserva: U<sub>p</sub>·i<sub>p</sub> = U<sub>s</sub>·i<sub>s</sub>.</li><li>Só funciona com corrente alternada.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a transmissão de energia em alta tensão, os transformadores e por que a rede usa corrente alternada. Os vestibulares pedem a relação de espiras, tensões e correntes.</p>`);
