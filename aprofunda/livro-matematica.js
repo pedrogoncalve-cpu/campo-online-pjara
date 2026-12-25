@@ -291,3 +291,102 @@ LV('galinhas-exponencial',`<h3>O galinheiro que cresce cada vez mais rápido</h3
 <div class="lvr"><b>Em resumo</b><ul><li>Exponencial: f(t) = a·bᵗ, com b = 1 + taxa.</li><li>b &gt; 1: crescimento; 0 &lt; b &lt; 1: decrescimento.</li><li>Afim soma o mesmo valor; exponencial multiplica pelo mesmo fator.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a função exponencial em populações, juros, medicamentos e decaimento radioativo, muitas vezes com logaritmos. Os vestibulares pedem equações exponenciais e gráficos.</p>`);
+
+LV('tempo-para-dobrar',`<h3>Em quanto tempo o dinheiro dobra?</h3>
+<p>A associação guardou o dinheiro da venda do mel numa aplicação que rende juros compostos todo mês. Quanto tempo leva para esse dinheiro dobrar? E para triplicar? A incógnita agora está no <b>expoente</b> da equação, e para tirá-la de lá usamos o <b>logaritmo</b>.</p>
+[[fig:|Rendendo 1% ao mês: o dinheiro dobra em cerca de 70 meses, quase 6 anos.]]
+<h3>A equação exponencial</h3>
+<p>Com juros compostos à taxa i por mês, depois de n meses o capital é multiplicado por (1 + i)ⁿ. Para dobrar, procura-se n tal que:</p>
+<div class="lveq">(1 + i)ⁿ = 2</div>
+<h3>O logaritmo</h3>
+<p>O <b>logaritmo</b> responde à pergunta "a que expoente devo elevar a base para obter este número?". Na base 10: log 100 = 2, porque 10² = 100. Uma propriedade essencial é que o logaritmo "desce" o expoente:</p>
+<div class="lveq">log (aⁿ) = n · log a &nbsp;⇒&nbsp; n = log k / log (1 + i)<small>k = quantas vezes o dinheiro deve se multiplicar</small></div>
+<h3>A regra do 70</h3>
+<p>Para taxas pequenas, há um atalho: o tempo para dobrar é aproximadamente 70 dividido pela taxa em porcentagem. A 1% ao mês, cerca de 70 meses; a 5% ao mês, cerca de 14 meses.</p>
+[[fig:k=3|Para triplicar, rendendo 1% ao mês: cerca de 110 meses, pouco mais de 9 anos.]]
+<p>[[exp:i=.5,k=2|Rendimento de 0,5% ao mês]] [[exp:i=5,k=2|5% ao mês]] [[exp:i=1,k=10|Multiplicar por 10]]</p>
+<div class="lva"><b>⚠ Atenção.</b> log (1 + i) não é o mesmo que log 1 + log i. E, com a taxa em porcentagem, use 1 + i em decimal: 1% vira 1,01.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um fundo rende 1% ao mês, com juros compostos. Em quantos meses o dinheiro dobra? (log 2 ≈ 0,301; log 1,01 ≈ 0,0043)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Equação: 1,01ⁿ = 2.</li><li>Aplicando log: n · log 1,01 = log 2.</li><li>n = 0,301 ÷ 0,0043 ≈ <b>70 meses</b>, cerca de 5 anos e 10 meses. A regra do 70 confirma.</li></ul>
+<p>[[exp:i=1,k=2|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>Saber em quanto tempo uma aplicação dobra ou uma dívida triplica ajuda a decidir entre poupar, investir no sítio ou evitar empréstimos caros. No cartão de crédito, com juros de 10% ao mês, uma dívida dobra em pouco mais de 7 meses.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se o dinheiro dobra em 70 meses, em quantos meses ele fica 4 vezes maior? E 8 vezes?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Equação exponencial: a incógnita está no expoente.</li><li>log (aⁿ) = n·log a; n = log k ÷ log (1 + i).</li><li>Regra do 70: tempo para dobrar ≈ 70 ÷ taxa (%).</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra logaritmos em juros, crescimento populacional, decaimento, escala Richter e pH, geralmente fornecendo os valores de log. Os vestibulares pedem propriedades dos logaritmos e mudança de base.</p>`);
+
+LV('covas-em-pa',`<h3>Quantas covas no roçado em trapézio?</h3>
+<p>O terreno vai se alargando, e o agricultor faz as fileiras de covas de milho de modo que cada uma tenha algumas covas a mais que a anterior. Para comprar a semente certa, precisa saber o total. Contar uma por uma seria trabalhoso; a Matemática tem um atalho para sequências que crescem sempre a mesma quantidade: a <b>progressão aritmética</b>.</p>
+[[fig:|1ª fileira com 12 covas, 3 a mais por fileira, 10 fileiras: a última tem 39 covas e o total é 255.]]
+<h3>Progressão aritmética (PA)</h3>
+<p>Uma <b>PA</b> é uma sequência em que cada termo é o anterior <b>mais</b> um valor fixo, a <b>razão</b> r. Exemplo: 12, 15, 18, 21... (r = 3). O termo de posição n é:</p>
+<div class="lveq">aₙ = a₁ + (n − 1) · r</div>
+<h3>A soma dos termos</h3>
+<p>Conta-se que o matemático Gauss, ainda criança, somou de 1 a 100 em segundos, percebendo que o primeiro mais o último (1 + 100), o segundo mais o penúltimo (2 + 99) e assim por diante dão sempre o mesmo resultado. A soma de uma PA é a média do primeiro e do último termo, vezes a quantidade de termos:</p>
+<div class="lveq">Sₙ = (a₁ + aₙ) · n / 2</div>
+[[fig:r=0|Com razão zero, todas as fileiras têm 12 covas: o roçado é um retângulo, com 120 covas.]]
+<p>[[exp:a1=12,r=8,n=10,s=2|Terreno que se alarga muito]] [[exp:a1=30,r=1,n=25,s=2|25 fileiras]] [[exp:a1=12,r=3,n=10,s=4|4 sementes por cova]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Na fórmula do termo geral, multiplica-se a razão por (n − 1), e não por n: da 1ª à 10ª fileira há 9 "saltos". Esquecer isso é o erro mais comum.</div>
+<h3>Exemplo resolvido</h3>
+<p>Num roçado em forma de trapézio, a 1ª fileira tem 10 covas e cada fileira seguinte tem 2 a mais. Com 15 fileiras e 3 sementes por cova, quantas sementes são necessárias?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Última fileira: a₁₅ = 10 + 14 · 2 = 38 covas.</li><li>Total: S₁₅ = (10 + 38) · 15 ÷ 2 = <b>360 covas</b>.</li><li>Sementes: 360 · 3 = <b>1 080</b>.</li></ul>
+<p>[[exp:a1=10,r=2,n=15,s=3|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Terrenos que se alargam ou estreitam, pilhas de tijolos e telhas em degraus, poupança com depósitos que aumentam um valor fixo por mês e o plano de treino que aumenta a distância a cada semana são exemplos de PA.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Uma pilha de tijolos tem 20 na base e um a menos em cada camada, até 1 no topo. Quantos tijolos há na pilha?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>PA: soma-se sempre a mesma razão r.</li><li>Termo geral: aₙ = a₁ + (n − 1)r.</li><li>Soma: Sₙ = (a₁ + aₙ)·n/2.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra PA em pilhas, assentos de teatro, padrões de figuras e planos de pagamento. Os vestibulares pedem termo geral, soma e interpolação.</p>`);
+
+LV('palma-em-pg',`<h3>A palma que se multiplica</h3>
+<p>O agricultor plantou 10 raquetes de palma forrageira. A cada ano, cada raquete rende 3 novas, que são plantadas. No 2º ano, são 30 raquetes novas; no 3º, 90; no 4º, 270. A quantidade não aumenta somando, mas <b>multiplicando</b> pelo mesmo número. É uma <b>progressão geométrica</b>.</p>
+[[fig:|10 raquetes, cada uma dando 3 mudas por ano: no 5º ano são plantadas 810, e 1 210 ao todo.]]
+<h3>Progressão geométrica (PG)</h3>
+<p>Uma <b>PG</b> é uma sequência em que cada termo é o anterior <b>multiplicado</b> por um valor fixo, a <b>razão</b> q. Exemplo: 10, 30, 90, 270... (q = 3). O termo de posição n é:</p>
+<div class="lveq">aₙ = a₁ · qⁿ⁻¹</div>
+<h3>A soma dos termos</h3>
+<p>Para somar os n primeiros termos de uma PG com q ≠ 1:</p>
+<div class="lveq">Sₙ = a₁ · (qⁿ − 1) / (q − 1)</div>
+<p>A PG está ligada à função exponencial: os termos crescem como qⁿ. Por isso, mesmo com razão pequena, em poucos anos os números ficam enormes:</p>
+[[fig:q=2|Com 2 mudas por raquete, no 5º ano são plantadas 160 raquetes, e 310 ao todo.]]
+<p>[[exp:a1=10,q=1,n=5|Razão 1 (não multiplica)]] [[exp:a1=10,q=5,n=5|5 mudas por raquete]] [[exp:a1=1,q=3,n=8|Uma raquete por 8 anos]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Na PA, soma-se a razão; na PG, multiplica-se. E o expoente do termo geral é (n − 1): o 1º termo é a₁ · q⁰ = a₁.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um agricultor planta 10 raquetes de palma. A cada ano, cada raquete rende 3 novas, que são plantadas. Quantas raquetes são plantadas no 4º ano? E no total, nos 4 anos?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Sequência: 10, 30, 90, 270 (q = 3).</li><li>a₄ = 10 · 3³ = <b>270 raquetes</b>.</li><li>S₄ = 10 · (3⁴ − 1) ÷ (3 − 1) = 10 · 80 ÷ 2 = <b>400 raquetes</b>.</li><li>No 6º ano, seriam 10 · 3⁵ = 2 430 raquetes.</li></ul>
+<p>[[exp:a1=10,q=3,n=4|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>A palma forrageira é base da alimentação do rebanho no semiárido, e os bancos de raquetes multiplicam as variedades resistentes à cochonilha. A multiplicação de mudas de mandioca, de cana e de abelhas (divisão de colmeias) também segue, nos primeiros anos, um crescimento geométrico.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que, na prática, o palmal não cresce em PG para sempre? Que fatores limitam a multiplicação?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>PG: multiplica-se sempre pela mesma razão q.</li><li>Termo geral: aₙ = a₁·qⁿ⁻¹.</li><li>Soma: Sₙ = a₁(qⁿ − 1)/(q − 1).</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra PG em crescimento de populações, juros compostos, fractais e propagação de mensagens. Os vestibulares pedem termo geral, soma finita e soma infinita.</p>`);
+
+LV('tesoura-do-telhado',`<h3>A altura da cumeeira</h3>
+<p>O carpinteiro vai fazer a tesoura do telhado da casa de farinha. Ele sabe a largura do vão e a inclinação que a telha precisa para a água escorrer. Com isso, precisa descobrir a altura da cumeeira e o comprimento das pernas da tesoura. Esse é um problema de <b>trigonometria no triângulo retângulo</b>.</p>
+[[fig:|Vão de 8 m com telhado a 30°: cumeeira a 2,31 m de altura e pernas de 4,62 m.]]
+<h3>O triângulo retângulo da tesoura</h3>
+<p>Metade da tesoura forma um triângulo retângulo: a metade do vão é o <b>cateto adjacente</b> ao ângulo do telhado; a altura da cumeeira é o <b>cateto oposto</b>; e a perna da tesoura é a <b>hipotenusa</b>.</p>
+<h3>Seno, cosseno e tangente</h3>
+<p>Num triângulo retângulo, as razões entre os lados dependem só do ângulo:</p>
+<div class="lveq">sen α = oposto / hipotenusa &nbsp;·&nbsp; cos α = adjacente / hipotenusa &nbsp;·&nbsp; tg α = oposto / adjacente</div>
+<p>Assim, a altura é h = (vão/2) · tg α, e a perna é c = (vão/2) ÷ cos α. A inclinação em porcentagem, usada pelos pedreiros e fabricantes de telha, é a tangente vezes 100: 30° correspondem a cerca de 58%.</p>
+[[fig:a=15|O mesmo vão a 15°: cumeeira de só 1,07 m e inclinação de 27%, pouca para telha de barro.]]
+<p>[[exp:L=8,a=45|Telhado a 45°]] [[exp:L=12,a=30|Galpão de 12 m]] [[exp:L=4,a=20|Varanda pequena]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Inclinação em graus e em porcentagem são coisas diferentes: 45° corresponde a 100% (a altura é igual ao avanço), e não a 45%. E as razões trigonométricas só valem para triângulos retângulos.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um galpão tem 8 m de vão e telhado de duas águas com inclinação de 30°. Qual a altura da cumeeira e o comprimento de cada perna da tesoura? (tg 30° ≈ 0,58; cos 30° ≈ 0,87)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Metade do vão: 4 m.</li><li>Altura: h = 4 · 0,58 ≈ <b>2,3 m</b>.</li><li>Perna: c = 4 ÷ 0,87 ≈ <b>4,6 m</b>.</li><li>Conferindo por Pitágoras: √(4² + 2,3²) ≈ √21,3 ≈ 4,6 m.</li></ul>
+<p>[[exp:L=8,a=30|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Cada tipo de telha tem uma inclinação mínima recomendada para a água escorrer bem; as de barro pedem mais inclinação que as de fibrocimento. Carpinteiros calculam a altura da cumeeira e o tamanho das peças pela inclinação desejada. Rampas, escadas e encostas de roçado também são medidas em porcentagem de inclinação.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Uma rampa de acessibilidade deve ter no máximo cerca de 8% de inclinação. Que comprimento ela precisa ter para vencer um degrau de 40 cm?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>sen = oposto/hipotenusa; cos = adjacente/hipotenusa; tg = oposto/adjacente.</li><li>Altura da cumeeira: h = (vão/2)·tg α.</li><li>Inclinação (%) = tg α · 100.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra trigonometria em rampas, telhados, escadas e distâncias inacessíveis, com valores de seno, cosseno e tangente fornecidos. Os vestibulares pedem também a lei dos senos e dos cossenos.</p>`);
