@@ -196,3 +196,98 @@ LV('preco-do-queijo',`<h3>O preço que dá mais lucro</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Lucro = (preço − custo) × quantidade vendida.</li><li>Função quadrática com a &lt; 0: parábola com ponto máximo.</li><li>Vértice no meio das raízes: x<sub>v</sub> = −b/(2a).</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra máximos e mínimos de funções quadráticas em lucro, área, trajetórias e arrecadação. Os vestibulares pedem o vértice, as raízes e o estudo do sinal.</p>`);
+
+LV('germinacao',`<h3>Quantas sementes em cada cova?</h3>
+<p>Nem toda semente nasce. Por isso, muitos agricultores botam duas ou três sementes em cada cova. Mas quantas valem a pena? Pouca semente deixa falhas no roçado; muita semente é desperdício e as plantas competem entre si. A <b>probabilidade</b> ajuda a encontrar o equilíbrio.</p>
+[[fig:|Sementes com 60% de germinação, 2 por cova: cada cova tem 84% de chance de nascer pelo menos uma planta.]]
+<h3>Probabilidade</h3>
+<p>A <b>probabilidade</b> de um evento é um número entre 0 (impossível) e 1 (certo), que pode ser escrito em porcentagem. Se a semente germina com probabilidade p, ela falha com probabilidade 1 − p: é o <b>evento complementar</b>.</p>
+<h3>Eventos independentes</h3>
+<p>Se o nascimento de uma semente não interfere no da outra, os eventos são <b>independentes</b>, e a probabilidade de os dois acontecerem é o produto das probabilidades. A cova só fica vazia se <b>todas</b> as k sementes falharem:</p>
+<div class="lveq">P(cova vazia) = (1 − p)ᵏ &nbsp;&nbsp;·&nbsp;&nbsp; P(pelo menos uma) = 1 − (1 − p)ᵏ</div>
+<p>Calcular "pelo menos uma" pelo complementar é muito mais fácil do que somar todos os casos em que nascem 1, 2 ou mais plantas.</p>
+[[fig:k=1|Uma semente só por cova: 40% das covas ficam vazias.]]
+<p>[[exp:p=60,k=3,n=50|3 sementes por cova]] [[exp:p=90,k=1,n=50|Semente de boa qualidade, 1 por cova]] [[exp:p=40,k=4,n=50|Semente velha, 4 por cova]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Não se somam as probabilidades: com 2 sementes de 60%, a chance <b>não</b> é 120%. E probabilidade é uma tendência: num roçado pequeno, o número de covas vazias pode se afastar do esperado.</div>
+<h3>Exemplo resolvido</h3>
+<p>As sementes de milho germinam com probabilidade 0,6. Colocando 2 sementes por cova, qual a chance de a cova ficar vazia? E de nascer pelo menos uma planta? E com 3 sementes?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Vazia com 2 sementes: 0,4 · 0,4 = <b>0,16</b> (16%); pelo menos uma: 1 − 0,16 = <b>0,84</b> (84%).</li><li>Com 3 sementes: vazia 0,4³ = 0,064; pelo menos uma: <b>0,936</b> (93,6%).</li><li>A terceira semente aumentou a chance em só 9,6 pontos, e o gasto de semente subiu 50%.</li></ul>
+<p>[[exp:p=60,k=2,n=100|Conferir: 2 sementes]] [[exp:p=60,k=3,n=100|Conferir: 3 sementes]]</p>
+<h3>No dia a dia do campo</h3>
+<p>O agricultor decide quantas sementes jogar na cova conforme a qualidade da semente e o preço. Sementes mal guardadas ou velhas germinam menos. Um teste de germinação simples, com 100 sementes num pano úmido, estima p antes do plantio e ajuda a calcular a quantidade certa.</p>
+<div class="lvq"><b>💭 Para refletir.</b> No teste do pano úmido, 72 de 100 sementes nasceram. Quantas sementes por cova você usaria para ter pelo menos 90% das covas com planta?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Probabilidade: número entre 0 e 1; complementar = 1 − p.</li><li>Eventos independentes: multiplicam-se as probabilidades.</li><li>"Pelo menos um": 1 − P(nenhum).</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra probabilidade com eventos independentes, complementar e "pelo menos um" em situações do cotidiano. Os vestibulares pedem também probabilidade condicional e distribuição binomial.</p>`);
+
+LV('sombra-do-cajueiro',`<h3>A altura do cajueiro sem subir nele</h3>
+<p>Como saber a altura de um cajueiro, de um poste ou da torre da igreja sem subir? Basta uma vara, uma trena e um dia de sol. Diz-se que o matemático grego Tales de Mileto mediu a altura de uma pirâmide do Egito dessa forma, há mais de 2 500 anos. O segredo está na <b>semelhança de triângulos</b>.</p>
+[[fig:|Vara de 1,5 m com sombra de 1,2 m e cajueiro com sombra de 7 m: o cajueiro tem cerca de 8,75 m.]]
+<h3>Triângulos semelhantes</h3>
+<p>Os raios de sol chegam praticamente paralelos. Num mesmo instante, eles fazem o mesmo ângulo com o chão, tanto na vara quanto na árvore. A vara, sua sombra e o raio de sol formam um triângulo retângulo; o cajueiro, sua sombra e o raio formam outro, com os <b>mesmos ângulos</b>. Triângulos com os mesmos ângulos são <b>semelhantes</b>: seus lados correspondentes são proporcionais.</p>
+<div class="lveq">H / S = h / s &nbsp;⇒&nbsp; H = S · h / s<small>H, S = altura e sombra da árvore · h, s = altura e sombra da vara</small></div>
+<p>A razão altura ÷ sombra é a mesma para todos os objetos naquele instante. Ela depende da altura do sol: é a <b>tangente</b> do ângulo de elevação do sol.</p>
+[[fig:sa=12|Se a sombra do cajueiro medir 12 m, ele terá 15 m de altura.]]
+<p>[[exp:v=1.5,sv=.5,sa=3|Sol alto (sombras curtas)]] [[exp:v=1.5,sv=3,sa=18|Fim da tarde (sombras longas)]] [[exp:v=2,sv=2,sa=8|Sombra igual à altura]]</p>
+<div class="lva"><b>⚠ Atenção.</b> As duas sombras precisam ser medidas no <b>mesmo instante</b>: alguns minutos depois, o sol muda de altura e a razão muda. E use a mesma unidade em todas as medidas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma vara de 1,5 m faz sombra de 1,2 m. No mesmo instante, a sombra de um cajueiro mede 6 m. Qual é a altura do cajueiro?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Semelhança: H ÷ 6 = 1,5 ÷ 1,2 = 1,25.</li><li>H = 6 · 1,25 = <b>7,5 m</b>.</li><li>Conferindo: a razão altura ÷ sombra é 1,25 para os dois objetos.</li></ul>
+<p>[[exp:v=1.5,sv=1.2,sa=6|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Com uma vara e uma trena, dá para medir a altura de árvores, postes, caixas-d'água e da torre da igreja sem subir em nada. A mesma ideia aparece em mapas (escalas), plantas de casas e ampliação de fotos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Em que horário do dia a sombra de uma pessoa tem o mesmo comprimento que a sua altura? Que ângulo o sol faz com o chão nesse momento?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Triângulos com os mesmos ângulos são semelhantes.</li><li>Lados correspondentes são proporcionais: H/S = h/s.</li><li>A razão altura/sombra é a tangente da altura do sol.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra semelhança de triângulos em sombras, rampas, escadas e mapas, e razões trigonométricas. Os vestibulares pedem o teorema de Tales e problemas com tangente.</p>`);
+
+LV('diagrama-de-venn',`<h3>Quem planta milho, quem planta feijão?</h3>
+<p>Na pesquisa da associação, perguntaram aos agricultores o que plantam. Muitos plantam milho e feijão juntos, no consórcio. Se alguém somar "quem planta milho" com "quem planta feijão", vai contar duas vezes quem planta os dois. Para organizar essa contagem sem erro, usamos os <b>conjuntos</b> e o <b>diagrama de Venn</b>.</p>
+[[fig:|100 entrevistados: 70 plantam milho, 55 plantam feijão e 35 plantam os dois. São 90 que plantam pelo menos um e 10 que não plantam nenhum.]]
+<h3>Conjuntos e operações</h3>
+<p>Chamemos de M o conjunto de quem planta milho e de F o de quem planta feijão:</p>
+<ul><li><b>Interseção</b> (M ∩ F): quem está nos dois conjuntos, ou seja, planta milho <b>e</b> feijão.</li><li><b>União</b> (M ∪ F): quem está em pelo menos um, ou seja, planta milho <b>ou</b> feijão.</li><li><b>Diferença</b> (M − F): quem planta só milho.</li><li><b>Complementar</b>: quem não está em nenhum dos dois.</li></ul>
+<h3>O princípio da inclusão-exclusão</h3>
+<p>Ao somar os dois conjuntos, a interseção é contada duas vezes; por isso, subtrai-se uma vez:</p>
+<div class="lveq">n(M ∪ F) = n(M) + n(F) − n(M ∩ F)</div>
+<p>No diagrama, começa-se sempre pela <b>interseção</b> e depois se completam as outras regiões. Quando um conjunto está inteiro dentro do outro, a interseção é o próprio conjunto menor:</p>
+[[fig:I=55|Se todos os 55 que plantam feijão também plantam milho, o feijão está contido no milho: a união é 70 e 30 não plantam nenhum.]]
+<p>[[exp:T=100,A=70,B=55,I=0|Ninguém planta os dois]] [[exp:T=100,A=80,B=60,I=20|Impossível: a união passa de 100]] [[exp:T=200,A=120,B=90,I=60|Pesquisa com 200]]</p>
+<div class="lva"><b>⚠ Atenção.</b> "Plantam milho" inclui quem planta milho e feijão. Para achar quem planta <b>só</b> milho, subtrai-se a interseção.</div>
+<h3>Exemplo resolvido</h3>
+<p>Numa pesquisa com 100 agricultores, 60 plantam milho, 50 plantam feijão e 30 plantam os dois. Quantos plantam só milho, só feijão, pelo menos um, e nenhum dos dois?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Interseção: 30.</li><li>Só milho: 60 − 30 = <b>30</b>; só feijão: 50 − 30 = <b>20</b>.</li><li>União: 60 + 50 − 30 = <b>80</b>.</li><li>Nenhum: 100 − 80 = <b>20</b>.</li></ul>
+<p>[[exp:T=100,A=60,B=50,I=30|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Pesquisas na comunidade (quem planta o quê, quem cria quais animais, quem participa de quais programas) usam a lógica dos conjuntos. Ao organizar a feira ou a merenda escolar, saber quantos produtores fornecem cada alimento, sem contar ninguém duas vezes, ajuda no planejamento.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se a pesquisa perguntasse também sobre mandioca, como ficaria o diagrama? Quantas regiões ele teria?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Interseção: "e"; união: "ou".</li><li>n(A ∪ B) = n(A) + n(B) − n(A ∩ B).</li><li>No diagrama, comece pela interseção.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra problemas de pesquisa e contagem com diagramas de Venn, às vezes com três conjuntos. Os vestibulares pedem operações com conjuntos e o princípio da inclusão-exclusão.</p>`);
+
+LV('galinhas-exponencial',`<h3>O galinheiro que cresce cada vez mais rápido</h3>
+<p>Dona Maria começou com 10 galinhas, e a cada ano o galinheiro cresce 50%. No primeiro ano, ganha 5 galinhas; no segundo, 7 ou 8; no terceiro, mais de 11. O aumento não é sempre o mesmo: ele cresce junto com o plantel. Esse tipo de crescimento, em que o que aumenta é uma <b>porcentagem</b> fixa, é descrito pela <b>função exponencial</b>.</p>
+[[fig:|10 galinhas crescendo 50% ao ano: em 6 anos, cerca de 114 galinhas, contra 40 num aumento fixo de 5 por ano.]]
+<h3>A função exponencial</h3>
+<p>A cada ano, o número de galinhas é multiplicado pelo mesmo <b>fator</b> b = 1 + taxa. Depois de t anos:</p>
+<div class="lveq">f(t) = a · bᵗ<small>a = valor inicial · b = 1 + p/100 (fator de crescimento) · t = tempo</small></div>
+<p>Se b &gt; 1, há <b>crescimento</b> exponencial; se 0 &lt; b &lt; 1, há <b>decrescimento</b> exponencial, como numa perda de 20% ao ano (b = 0,8).</p>
+<h3>Exponencial × afim</h3>
+<p>No crescimento <b>afim</b>, soma-se sempre a mesma quantidade (progressão aritmética). No <b>exponencial</b>, multiplica-se sempre pelo mesmo fator (progressão geométrica). No começo, os dois parecem parecidos; com o tempo, o exponencial dispara:</p>
+[[fig:p=-20|Perdendo 20% ao ano (por doença ou venda), as 10 galinhas viram menos de 3 em 6 anos.]]
+<p>[[exp:a=10,p=100,n=6|Dobrando a cada ano]] [[exp:a=10,p=10,n=10|10% ao ano por 10 anos]] [[exp:a=10,p=50,n=1|Só 1 ano]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Crescer 50% ao ano por 2 anos não é crescer 100%: é multiplicar por 1,5 · 1,5 = 2,25, ou seja, 125%. As porcentagens se acumulam por multiplicação, não por soma.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um galinheiro começa com 10 galinhas e cresce 50% ao ano. Quantas galinhas haverá após 3 anos? Compare com um aumento fixo de 5 galinhas por ano.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Fator: 1 + 0,5 = 1,5; f(t) = 10 · 1,5ᵗ.</li><li>f(3) = 10 · 3,375 ≈ <b>34 galinhas</b>.</li><li>Aumento fixo (afim): 10 + 5 · 3 = <b>25 galinhas</b>.</li><li>Em 6 anos: exponencial ≈ 114; afim 40. A diferença dispara com o tempo.</li></ul>
+<p>[[exp:a=10,p=50,n=3|Conferir: 3 anos]] [[exp:a=10,p=50,n=6|Conferir: 6 anos]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Uma criação de galinhas caipiras pode crescer rápido se os ovos forem chocados, mas logo esbarra no espaço, na ração e nas doenças. O modelo exponencial também explica por que juros do cartão ou uma praga não controlada fogem do controle tão depressa.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Em quantos anos, aproximadamente, o galinheiro de 10 galinhas chega a 100, crescendo 50% ao ano? Como os logaritmos ajudam nessa conta?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Exponencial: f(t) = a·bᵗ, com b = 1 + taxa.</li><li>b &gt; 1: crescimento; 0 &lt; b &lt; 1: decrescimento.</li><li>Afim soma o mesmo valor; exponencial multiplica pelo mesmo fator.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a função exponencial em populações, juros, medicamentos e decaimento radioativo, muitas vezes com logaritmos. Os vestibulares pedem equações exponenciais e gráficos.</p>`);
