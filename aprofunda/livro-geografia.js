@@ -457,3 +457,92 @@ LV('transposicao-sao-francisco',`<h3>A água do Velho Chico no Ceará</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Vazão: m³ por segundo; volume diário = vazão × 86 400.</li><li>A transposição leva água do São Francisco ao semiárido setentrional.</li><li>Debate central: distribuição da água entre cidades, agronegócio e comunidades rurais.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a transposição do São Francisco, a gestão da água, a "indústria da seca" e as políticas de convivência com o semiárido. Os vestibulares pedem as bacias hidrográficas brasileiras e os conflitos pelo uso da água.</p>`);
+
+LV('acude-que-seca',`<h3>Para onde vai a água do açude?</h3>
+<p>Depois de uma quadra chuvosa fraca, o açude que abastece a cidade ficou com pouca água. A população pergunta quanto tempo ainda dá. Muita gente pensa que a água vai embora principalmente pelo consumo das casas. Mas, no sertão, o maior "consumidor" do açude é outro: o <b>sol</b>, pela <b>evaporação</b>.</p>
+[[fig:|Açude com 8 milhões de m³ abastecendo 20 mil pessoas: sem chuva, a água dura cerca de 18 meses.]]
+<h3>O balanço hídrico do açude</h3>
+<p>O volume do açude muda conforme o que entra (chuva e rios) e o que sai (consumo, irrigação, infiltração e evaporação). Na seca, quase nada entra:</p>
+<div class="lveq">perda = evaporação + consumo &nbsp;·&nbsp; evaporação = área do espelho d'água × lâmina evaporada</div>
+<h3>A evaporação no semiárido</h3>
+<p>Com sol forte, calor, vento e ar seco, a água evapora muito: no sertão, cerca de 2 metros de lâmina por ano, mais do que o dobro da chuva. Açudes rasos e largos, com grande espelho d'água, perdem proporcionalmente mais. Por isso, mesmo abastecendo poucas pessoas, o açude seca:</p>
+[[fig:p=5|Com só 5 mil pessoas, a água dura cerca de 22 meses: pouco mais, porque a maior perda é a evaporação.]]
+<p>[[exp:V=30,p=20|Açude grande]] [[exp:V=4,p=60|Açude pequeno e cidade grande]] [[exp:V=1,p=5|Açude quase seco]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Economizar água em casa é importante, mas o maior desafio do semiárido é a evaporação. Guardar água em reservatórios fechados e profundos, como cisternas e barragens subterrâneas, protege a água do sol.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um açude tem 10 milhões de m³ e espelho d'água de 4 km². Abastece 30 mil pessoas (150 L por pessoa por dia). Sem chuva, quanto tempo a água dura, aproximadamente?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Evaporação anual: 4 000 000 m² · 2 m = <b>8 milhões de m³</b>.</li><li>Consumo anual: 30 000 · 0,15 m³ · 365 ≈ <b>1,64 milhão de m³</b>.</li><li>Perda total ≈ 9,64 milhões de m³ por ano: duração de cerca de <b>1 ano</b>. A evaporação é quase 5 vezes o consumo.</li><li>Na prática, o espelho diminui à medida que o açude seca, a evaporação cai, e a água dura um pouco mais, como mostra o experimento (cerca de 18 meses).</li></ul>
+<p>[[exp:V=10,p=30|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>O Castanhão, o maior açude do Ceará, e os açudes menores mostram bem o problema: em anos secos, o nível baixa rapidamente. As cisternas de placas guardam a água de beber protegida do sol, e as barragens subterrâneas permitem plantar nos baixios mesmo no período seco.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que um açude fundo e estreito conserva melhor a água que um açude raso e largo com o mesmo volume?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Balanço hídrico: entradas menos saídas.</li><li>No semiárido, a evaporação é a maior perda dos açudes.</li><li>Reservatórios fechados ou subterrâneos protegem a água.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a escassez hídrica no semiárido, açudagem, cisternas e tecnologias de convivência com a seca. Os vestibulares pedem o ciclo hidrológico e a gestão de recursos hídricos.</p>`);
+
+LV('globalizacao-e-blocos',`<h3>O sertão no mercado mundial</h3>
+<p>A castanha de caju e a cera de carnaúba do Ceará vão para outros países; o celular vem da Ásia; o trigo do pão, muitas vezes, da Argentina. O mundo está ligado por fluxos de mercadorias, dinheiro, informações e pessoas: é a <b>globalização</b>. Para facilitar o comércio entre vizinhos, os países formam <b>blocos econômicos</b>.</p>
+[[fig:|Mercosul, com 60% de redução das tarifas entre os membros: o comércio entre eles tende a crescer.]]
+<h3>Globalização</h3>
+<p>A globalização se intensificou a partir dos anos 1980 e 1990, com o avanço dos transportes, das telecomunicações e da internet, e com a abertura dos mercados. As <b>empresas transnacionais</b> distribuem a produção por vários países em busca de custos menores. Ela aproxima lugares, mas também aprofunda desigualdades entre países e dentro deles.</p>
+<h3>Níveis de integração dos blocos</h3>
+<ul><li><b>Zona de livre comércio</b>: eliminação de tarifas entre os membros (USMCA, antigo Nafta; Asean).</li><li><b>União aduaneira</b>: livre comércio e uma <b>Tarifa Externa Comum</b> para os produtos de fora (Mercosul, ainda incompleta).</li><li><b>Mercado comum</b>: também livre circulação de pessoas, serviços e capitais.</li><li><b>União econômica e monetária</b>: além disso, políticas econômicas comuns e moeda única (União Europeia, com o euro).</li></ul>
+[[fig:b=1|União Europeia: o nível mais alto de integração, com livre circulação e moeda comum.]]
+<p>[[exp:b=2,r=60|USMCA]] [[exp:b=3,r=60|Asean]] [[exp:b=4,r=60|Brics]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O Brics não é um bloco comercial com tarifas comuns, mas um grupo de cooperação política e econômica entre grandes economias emergentes. E o nível de integração não depende do tamanho do bloco.</div>
+<h3>Exemplo resolvido</h3>
+<p>Classifique o Mercosul e a União Europeia quanto ao nível de integração.</p>
+<p><b>Resolução:</b></p>
+<ul><li>O Mercosul reduziu tarifas entre os membros e adotou uma Tarifa Externa Comum, com exceções: é uma <b>união aduaneira imperfeita</b>.</li><li>A União Europeia tem livre circulação de mercadorias, pessoas, serviços e capitais e, em boa parte dos países, moeda comum.</li><li>Portanto, a UE está no nível mais alto: <b>união econômica e monetária</b>.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Frutas, castanha de caju, cera de carnaúba e calçados produzidos no Ceará são exportados para vários países, enquanto celulares e máquinas vêm da Ásia. A globalização chega ao sertão pelos produtos, pela internet e pelos preços: uma variação no preço internacional do milho muda o custo da ração do rebanho.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Quais produtos da sua casa vieram de outros países? E quais produtos da sua região vão para fora?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Globalização: intensificação dos fluxos mundiais.</li><li>Níveis: livre comércio, união aduaneira, mercado comum, união econômica e monetária.</li><li>Mercosul: união aduaneira incompleta; UE: integração mais profunda.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a globalização, as transnacionais, a divisão internacional do trabalho e os blocos econômicos. Os vestibulares pedem a classificação dos blocos e o papel do Brasil no comércio mundial.</p>`);
+
+LV('aquecimento-global',`<h3>Um cobertor cada vez mais grosso</h3>
+<p>Os mais velhos do sertão dizem que o tempo mudou: o calor está mais forte, as chuvas mais irregulares. A ciência confirma que a temperatura média do planeta subiu desde a Revolução Industrial. A causa principal é o aumento dos <b>gases de efeito estufa</b> lançados pelas atividades humanas.</p>
+[[fig:|Com 420 ppm de CO₂, o aquecimento de equilíbrio estimado é de cerca de 1,75 °C desde 1850.]]
+<h3>O efeito estufa natural</h3>
+<p>A luz do Sol atravessa a atmosfera e aquece a superfície. A Terra devolve parte desse calor como radiação infravermelha. Alguns gases, como o gás carbônico (CO₂), o metano (CH₄) e o vapor d'água, absorvem parte desse calor e o mantêm perto da superfície, como um cobertor. Sem esse <b>efeito estufa natural</b>, a temperatura média da Terra seria de cerca de −18 °C, e não os cerca de 15 °C atuais.</p>
+<h3>O aquecimento global</h3>
+<p>Desde 1850, a queima de carvão, petróleo e gás natural, o desmatamento e a pecuária aumentaram a concentração desses gases. O CO₂ passou de cerca de 280 ppm para mais de 420 ppm. O cobertor ficou mais grosso, e o planeta aquece. Estima-se que, a cada duplicação do CO₂, a temperatura de equilíbrio suba cerca de 3 °C:</p>
+<div class="lveq">ΔT ≈ 3 °C × log₂(CO₂ / 280)</div>
+[[fig:c=280|Com 280 ppm, a concentração pré-industrial, não haveria aquecimento.]]
+<p>[[exp:c=560|O dobro do CO₂ pré-industrial]] [[exp:c=800|800 ppm]] [[exp:c=350|350 ppm]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Efeito estufa e buraco na camada de ozônio são problemas diferentes. E o efeito estufa em si é natural e necessário; o problema é a sua <b>intensificação</b> pelas atividades humanas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que o desmatamento é a principal fonte de emissões de gases de efeito estufa do Brasil, ao contrário dos países industrializados?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Nos países industrializados, a maior parte das emissões vem da queima de combustíveis fósseis em usinas, indústrias e transportes.</li><li>O Brasil tem matriz elétrica majoritariamente renovável, o que reduz essas emissões.</li><li>Já o desmatamento e as queimadas na Amazônia e no Cerrado liberam o carbono guardado na vegetação e no solo, e a pecuária emite metano.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>No semiárido, os estudos indicam risco de mais calor, mais evaporação e chuvas mais irregulares. Cisternas, sementes crioulas adaptadas, manejo da caatinga e energia solar são formas de adaptação e de redução de emissões. O Acordo de Paris busca limitar o aquecimento a bem menos de 2 °C, de preferência a 1,5 °C.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Países ricos emitiram a maior parte dos gases ao longo da história. Como deve ser dividida a responsabilidade de reduzir as emissões entre países ricos e pobres?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Efeito estufa natural mantém a Terra habitável.</li><li>Atividades humanas aumentaram o CO₂ de 280 para mais de 420 ppm.</li><li>No Brasil, desmatamento e agropecuária são as maiores fontes de emissões.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra efeito estufa, aquecimento global, acordos climáticos e as emissões brasileiras, com frequência. Os vestibulares pedem a diferença entre efeito estufa e camada de ozônio e as conferências do clima.</p>`);
+
+LV('desmatamento-amazonia',`<h3>Os rios que voam sobre o Brasil</h3>
+<p>A Amazônia não é importante só para quem vive nela. As árvores da floresta "bombeiam" água do solo para o ar, e os ventos levam essa umidade para o Centro-Oeste e o Sudeste, onde ela vira chuva. São os <b>rios voadores</b>. O desmatamento ameaça esse sistema, a biodiversidade e o clima de todo o país.</p>
+[[fig:|20% da floresta desmatada: a umidade transportada cai para cerca de 78% da original.]]
+<h3>A floresta e o ciclo da água</h3>
+<p>Uma árvore grande da Amazônia pode transpirar centenas de litros de água por dia. Somando bilhões de árvores, forma-se um fluxo de vapor comparável a um grande rio. Os ventos alísios trazem umidade do Atlântico, a floresta a recicla várias vezes, e a cordilheira dos Andes desvia esse fluxo para o sul do continente.</p>
+<h3>As causas do desmatamento</h3>
+<ul><li><b>Pecuária extensiva</b>: a principal causa; a floresta vira pasto.</li><li><b>Soja e grãos</b>: avançam sobre áreas já abertas e pressionam novas fronteiras.</li><li><b>Extração ilegal de madeira</b>: abre caminho para o desmatamento.</li><li><b>Garimpo ilegal</b>: destrói rios, contamina com mercúrio e invade terras indígenas.</li></ul>
+<h3>O ponto de não retorno</h3>
+<p>Cientistas alertam que, se o desmatamento passar de uns 20% a 25% da floresta, parte da Amazônia pode não conseguir mais se manter úmida e se transformar numa vegetação parecida com savana, liberando enormes quantidades de carbono:</p>
+[[fig:d=40|40% desmatado: a umidade transportada despenca para cerca de um terço, além do provável ponto de não retorno.]]
+<p>[[exp:d=10,c=1|Soja e grãos]] [[exp:d=30,c=2|Garimpo ilegal]] [[exp:d=0,c=0|Floresta intacta]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A Amazônia não é o "pulmão do mundo": ela consome quase todo o oxigênio que produz. Sua importância está no carbono que armazena, na biodiversidade, nos povos que nela vivem e no ciclo da água.</div>
+<h3>Exemplo resolvido</h3>
+<p>Explique como o desmatamento da Amazônia pode afetar a agricultura no Centro-Oeste e no Sudeste.</p>
+<p><b>Resolução:</b></p>
+<ul><li>As árvores transpiram grandes quantidades de água, que formam correntes de umidade (rios voadores).</li><li>Os ventos levam essa umidade para o interior do continente, onde ela ajuda a formar chuvas no Centro-Oeste e no Sudeste.</li><li>Com menos floresta, há menos umidade transportada, o que pode reduzir as chuvas e prejudicar lavouras, reservatórios e hidrelétricas.</li></ul>
+<h3>No dia a dia</h3>
+<p>Muitos migrantes nordestinos foram para a Amazônia nos ciclos da borracha e nos projetos de colonização dos anos 1970. Hoje, povos indígenas, ribeirinhos e extrativistas defendem a floresta em pé, que gera renda com açaí, castanha e pesca. O que acontece na floresta afeta o país inteiro.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que as terras indígenas e as unidades de conservação aparecem nas imagens de satélite como as áreas mais preservadas da Amazônia?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Rios voadores levam umidade da Amazônia para outras regiões.</li><li>Principais causas do desmatamento: pecuária, grãos, madeira ilegal e garimpo.</li><li>Risco de ponto de não retorno com 20% a 25% de floresta perdida.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra desmatamento, arco do desmatamento, rios voadores, povos da floresta e conflitos de terra na Amazônia. Os vestibulares pedem as frentes de expansão agropecuária e as políticas ambientais.</p>`);
