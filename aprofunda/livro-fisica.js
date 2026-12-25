@@ -333,3 +333,100 @@ LV('bate-estaca',`<h3>Quanta força tem a pancada do bate-estaca?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Energia potencial: m·g·h; na queda, vira energia cinética: m·v²/2.</li><li>Velocidade no impacto: v = √(2gh).</li><li>Força média = energia ÷ distância de parada: distância curta, força grande.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem explora a conservação da energia em quedas, usinas hidrelétricas, montanhas-russas e dispositivos de segurança como airbag e capacete. Os vestibulares relacionam trabalho, energia e força média em colisões.</p>`);
+
+LV('ladeira',`<h3>Para onde vai a energia na descida?</h3>
+<p>Solta no alto da ladeira, a carroça desce cada vez mais depressa, sem que ninguém a empurre. De onde vem essa velocidade? E por que, numa estrada de terra, ela chega lá embaixo mais devagar do que no asfalto? A resposta está num dos princípios mais importantes da Física: a <b>conservação da energia</b>.</p>
+[[fig:|Carroça de 300 kg descendo uma ladeira de 8 m de desnível no asfalto: chega ao pé da ladeira a mais de 40 km/h.]]
+<h3>Energia potencial e energia cinética</h3>
+<p>No alto da ladeira, a carroça tem <b>energia potencial gravitacional</b>, que depende da altura. Ao descer, essa energia se transforma em <b>energia cinética</b>, a energia do movimento:</p>
+<div class="lveq">E<sub>p</sub> = m · g · h &nbsp;&nbsp;·&nbsp;&nbsp; E<sub>c</sub> = m · v² / 2</div>
+<p>Se não houvesse atrito, toda a energia potencial viraria cinética, e a velocidade no pé da ladeira seria v = √(2gh). Repare que a massa se cancela: sem atrito, uma carroça vazia e uma carregada chegariam com a mesma velocidade. O que importa é a altura:</p>
+[[fig:h=16|Com o dobro do desnível, a carroça chega bem mais rápido, numa velocidade perigosa.]]
+<h3>A energia que "some"</h3>
+<p>Na prática, parte da energia é transformada em <b>calor e som</b> pelo atrito das rodas, dos eixos e do ar. Essa energia não desaparece: ela é dissipada, e a energia mecânica final fica menor que a inicial. Quanto mais áspera a estrada, maior a perda e menor a velocidade final:</p>
+<p>[[exp:h=8,m=300,mu=0|Sem atrito (ideal)]] [[exp:h=8,m=300,mu=.12|Estrada de terra]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A energia <b>nunca é destruída</b>: no atrito, ela se transforma em formas menos aproveitáveis, como calor. E a velocidade final, sem atrito, não depende da massa nem do formato da ladeira, apenas do desnível.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma carroça de 300 kg desce, a partir do repouso, uma ladeira de 5 m de desnível. Qual seria a velocidade no pé da ladeira sem atrito? Se ela chega a 6 m/s, quanta energia se dissipou? Use g = 9,8 m/s².</p>
+<p><b>Resolução:</b></p>
+<ul><li>Sem atrito: v = √(2 · 9,8 · 5) ≈ <b>9,9 m/s</b> (cerca de 36 km/h).</li><li>Energia inicial: 300 · 9,8 · 5 = 14 700 J.</li><li>Energia final real: 300 · 6² / 2 = 5 400 J.</li><li>Dissipada: 14 700 − 5 400 = <b>9 300 J</b>, cerca de 63% da energia inicial.</li></ul>
+<p>[[exp:h=5,m=300,mu=0|Conferir: 5 m sem atrito]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Quem desce ladeira de carroça ou de bicicleta sente a velocidade aumentar sozinha: é energia potencial virando cinética. Os freios transformam essa energia em calor, e por isso as lonas esquentam. As áreas de escape das estradas de serra usam areia fofa para dissipar a energia de caminhões sem freio.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que os caminhões descem a serra com marcha reduzida, em vez de usar só o freio?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Na descida, a energia potencial (m·g·h) vira energia cinética (m·v²/2).</li><li>Sem atrito, v = √(2gh), independentemente da massa.</li><li>Com atrito, parte da energia é dissipada como calor e som.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra conservação e dissipação de energia em montanhas-russas, skates, escorregadores, freios e usinas. Os vestibulares pedem o cálculo da energia dissipada e da velocidade em diferentes pontos de uma trajetória.</p>`);
+
+LV('roda-dagua',`<h3>Quantas casas a sangria do açude pode iluminar?</h3>
+<p>Nos anos de chuva boa, o açude sangra e a água desce o sangradouro com força. Uma pequena turbina instalada nessa queda pode transformar o movimento da água em eletricidade para o sítio. É o mesmo princípio das grandes hidrelétricas, em escala reduzida.</p>
+[[fig:|Vazão de 50 L/s numa queda de 6 m, com turbina de 70% de rendimento: cerca de 2 kW, o suficiente para umas 10 casas.]]
+<h3>A energia da água que cai</h3>
+<p>A cada segundo, uma certa massa de água desce uma altura h, transformando energia potencial gravitacional em energia cinética, que a turbina converte em energia elétrica. A <b>potência</b> é a energia transformada por segundo. Para uma vazão Q (em m³/s) de água, com densidade ρ = 1 000 kg/m³:</p>
+<div class="lveq">P = η · ρ · Q · g · h<small>η = rendimento da turbina · Q = vazão (m³/s; 1 L/s = 0,001 m³/s) · h = altura da queda (m)</small></div>
+<p>A potência é proporcional à vazão e à altura: dobrar qualquer uma delas dobra a energia gerada. Quando a vazão diminui no fim da quadra chuvosa, a geração cai junto:</p>
+[[fig:Q=10|Com a vazão reduzida a 10 L/s, a potência cai a um quinto e atende apenas duas casas.]]
+<h3>Rendimento: nem toda energia vira eletricidade</h3>
+<p>Nenhuma máquina aproveita 100% da energia que recebe. Parte se perde por atrito e aquecimento na turbina e no gerador. O <b>rendimento</b> η é a fração aproveitada: uma turbina de 70% transforma 70% da energia da água em eletricidade.</p>
+<p>[[exp:Q=50,h=6,e=50|Turbina de 50%]] [[exp:Q=50,h=6,e=85|Turbina de 85%]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Não confunda <b>potência</b> (watt, energia por segundo) com <b>energia</b> (joule ou kWh). A conta de luz cobra energia: kWh = potência em kW × tempo em horas.</div>
+<h3>Exemplo resolvido</h3>
+<p>A sangria de um açude tem vazão de 100 L/s e queda de 8 m. Uma microusina com 75% de rendimento é instalada. Quantas casas com consumo de 150 kWh por mês ela abastece? Use g = 9,8 m/s².</p>
+<p><b>Resolução:</b></p>
+<ul><li>Vazão: Q = 100 L/s = 0,1 m³/s.</li><li>Potência: P = 0,75 · 1 000 · 0,1 · 9,8 · 8 ≈ <b>5 900 W</b> (5,9 kW).</li><li>Energia em 30 dias: 5,88 kW · 24 h · 30 ≈ 4 230 kWh.</li><li>Casas: 4 230 ÷ 150 ≈ <b>28 casas</b>, desde que a sangria corra o mês inteiro.</li></ul>
+<p>[[exp:Q=100,h=8,e=75|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>No Ceará, os açudes só sangram nos anos de boas chuvas, por isso microusinas no semiárido têm geração irregular. O Brasil tem uma das matrizes elétricas mais renováveis do mundo graças às hidrelétricas, mas as secas obrigam a ligar termelétricas, mais caras e poluentes, e encarecem a conta de luz.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que uma hidrelétrica numa serra, com grande queda, pode gerar muita energia mesmo com pouca vazão, enquanto uma no rio da planície precisa de muita água?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>A hidrelétrica transforma energia potencial da água em energia elétrica.</li><li>Potência: P = η·ρ·Q·g·h, proporcional à vazão e à altura.</li><li>Energia = potência × tempo (kWh).</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a potência de usinas como Itaipu e Belo Monte, o rendimento e os impactos ambientais das hidrelétricas. Os vestibulares pedem cálculos de potência a partir da vazão e da altura de queda.</p>`);
+
+LV('catavento',`<h3>Quanta água o cata-vento consegue puxar?</h3>
+<p>O cata-vento de ferro é um velho conhecido do sertão: com vento constante, ele bombeia água do poço o dia inteiro, sem gastar eletricidade nem combustível. A energia vem do movimento do ar, e o quanto ele rende depende muito do tamanho das pás e, principalmente, da força do vento.</p>
+[[fig:|Cata-vento de 3 m de diâmetro com vento de 6 m/s e rendimento de 25%: cerca de 230 W de potência útil.]]
+<h3>A potência do vento</h3>
+<p>O vento é ar em movimento, e todo corpo em movimento tem energia cinética. A potência disponível no vento que atravessa a área A varrida pelas pás é:</p>
+<div class="lveq">P = ½ · ρ · A · v³ · η<small>ρ = densidade do ar ≈ 1,2 kg/m³ · A = π·r² · v = velocidade do vento · η = rendimento</small></div>
+<p>O detalhe mais importante é o <b>cubo da velocidade</b>. Se o vento dobra de velocidade, a potência fica <b>oito vezes maior</b>: chega o dobro de ar por segundo, e cada porção de ar traz quatro vezes mais energia.</p>
+[[fig:v=12|Com o vento a 12 m/s, o dobro da Figura 1, a potência fica oito vezes maior.]]
+<h3>O tamanho das pás</h3>
+<p>A área varrida é A = π·r². Dobrando o diâmetro das pás, a área e a potência ficam quatro vezes maiores. Por isso os aerogeradores modernos têm pás enormes, com mais de 50 metros.</p>
+<p>[[exp:v=6,d=2,e=25|Pás de 2 m]] [[exp:v=6,d=4,e=25|Pás de 4 m]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A potência cresce com o <b>cubo</b> da velocidade do vento, não com o quadrado. E nenhum cata-vento aproveita toda a energia do vento: pelo limite de Betz, no máximo cerca de 59%.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um cata-vento tem pás de 4 m de diâmetro, rendimento de 30% e vento de 6 m/s. Qual é a potência útil? Quantos litros por hora ele eleva a 15 m de altura? Use ρ = 1,2 kg/m³ e g = 9,8 m/s².</p>
+<p><b>Resolução:</b></p>
+<ul><li>Área: A = π · 2² ≈ 12,6 m².</li><li>Potência do vento: 0,5 · 1,2 · 12,6 · 6³ ≈ 1 630 W.</li><li>Potência útil: 0,30 · 1 630 ≈ <b>490 W</b>.</li><li>Água elevada: 490 ÷ (9,8 · 15) ≈ 3,3 kg por segundo, cerca de <b>12 000 litros por hora</b>.</li></ul>
+<p>[[exp:v=6,d=4,e=30|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>O cata-vento de ferro, com uma cauda que o vira para o vento, ainda puxa água de poços profundos em fazendas sem energia elétrica. No litoral do Ceará e nas serras, os parques eólicos fizeram do estado um dos grandes produtores de energia eólica do Brasil, aproveitando ventos fortes e constantes.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que os aerogeradores são instalados em torres altas e no alto das serras, e não perto do chão?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>A energia eólica vem da energia cinética do ar em movimento.</li><li>Potência: P = ½·ρ·A·v³·η.</li><li>Dobrar o vento multiplica a potência por 8; dobrar o diâmetro, por 4.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra energia eólica na matriz energética brasileira, suas vantagens e impactos, e a relação entre velocidade do vento e potência. Os vestibulares pedem cálculos com a fórmula da potência do vento.</p>`);
+
+LV('bomba-solar',`<h3>Quantos litros o sol consegue bombear por dia?</h3>
+<p>No sertão, o sol forte pode encher a cisterna. As placas fotovoltaicas transformam a luz em eletricidade, que move uma bomba, que eleva a água do poço até a caixa no alto. Para saber quanta água sai por dia, seguimos o caminho da energia: do sol à placa, da placa à bomba, da bomba à água.</p>
+[[fig:|Três placas de 550 W, 5,5 horas de sol pleno e bomba de 40% elevando a água a 25 m: mais de 40 mil litros por dia.]]
+<h3>Da luz à eletricidade</h3>
+<p>Cada placa tem uma potência nominal, como 550 W, que ela fornece sob sol pleno. A energia gerada no dia depende das <b>horas de sol pleno</b>, um número médio que no sertão cearense fica entre 5 e 6 horas, descontadas as perdas de cabos e do controlador (cerca de 20%):</p>
+<div class="lveq">E = n · P<sub>placa</sub> · horas de sol · 0,8<small>em kWh; 1 kWh = 3,6 milhões de joules</small></div>
+<h3>Da eletricidade à água elevada</h3>
+<p>A bomba aproveita apenas uma parte dessa energia, dada pelo seu rendimento η. A energia útil eleva a água, ganhando energia potencial m·g·H. Assim, a massa de água bombeada por dia é:</p>
+<div class="lveq">m = η · E / (g · H)<small>1 litro de água ≈ 1 kg · H = altura de bombeamento (m)</small></div>
+<p>Quanto mais alto for preciso elevar a água, menos litros se consegue com a mesma energia: a quantidade é inversamente proporcional à altura.</p>
+[[fig:H=60|Com a caixa a 60 m de altura, a mesma energia eleva menos da metade da água.]]
+<p>[[exp:n=1,hsp=5.5,H=25,eta=40|Uma placa]] [[exp:n=6,hsp=5.5,H=25,eta=40|Seis placas]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A potência da placa, em watts, <b>não é</b> a energia do dia: é preciso multiplicar pelas horas de sol. E converta kWh para joules (× 3 600 000) antes de usar m·g·H.</div>
+<h3>Exemplo resolvido</h3>
+<p>Duas placas de 550 W recebem 5 h de sol pleno por dia e alimentam uma bomba de rendimento 30%. Considerando 20% de perdas elétricas, quantos litros por dia ela eleva até uma caixa 20 m acima do poço? Use g = 9,8 m/s².</p>
+<p><b>Resolução:</b></p>
+<ul><li>Energia elétrica: 2 · 0,55 kW · 5 h · 0,8 = 4,4 kWh = 4,4 · 3,6·10⁶ ≈ 1,58·10⁷ J.</li><li>Energia útil: 0,30 · 1,58·10⁷ ≈ 4,75·10⁶ J.</li><li>Massa elevada: 4,75·10⁶ ÷ (9,8 · 20) ≈ 24 000 kg, ou seja, cerca de <b>24 000 litros por dia</b>.</li></ul>
+<p>[[exp:n=2,hsp=5,H=20,eta=30|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Bombas solares abastecem bebedouros de gado, cisternas e irrigação em lugares sem rede elétrica. Para dimensionar o sistema, o técnico considera a altura de bombeamento, o consumo diário de água e as horas de sol da região. Com sol abundante, o semiárido tem um grande potencial para essa tecnologia.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que, num sistema de bombeamento solar, é comum guardar a energia como água na caixa elevada, em vez de usar baterias?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Energia do dia = potência das placas × horas de sol × perdas.</li><li>A bomba transforma parte dessa energia em energia potencial da água.</li><li>Litros por dia = η·E/(g·H): quanto mais alto, menos água.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra energia solar fotovoltaica e térmica, rendimento e conversões entre kWh e joules. Os vestibulares combinam potência elétrica, rendimento e energia potencial gravitacional.</p>`);
