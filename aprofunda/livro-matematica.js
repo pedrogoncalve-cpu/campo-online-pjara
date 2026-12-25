@@ -585,3 +585,104 @@ LV('silo-de-milho',`<h3>Quanto milho cabe no silo?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Cilindro: V = πr²h; cone: V = πr²h/3.</li><li>Sólidos compostos: somam-se os volumes das partes.</li><li>Massa = volume × densidade.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra volumes de cilindros, cones, esferas e prismas em silos, reservatórios, embalagens e copos. Os vestibulares pedem troncos de cone e semelhança entre sólidos.</p>`);
+
+LV('mapa-do-sitio',`<h3>A casa na origem, o poço nas coordenadas</h3>
+<p>No mapa do sítio, a casa fica no ponto (0, 0). O poço está 60 m para o leste e 45 m para o norte. Com esses dois números, sem medir nada no chão, dá para saber a distância até o poço, onde fica o ponto do meio para a caixa-d'água e qual é a linha reta da mangueira. É a <b>geometria analítica</b>: geometria feita com coordenadas.</p>
+[[fig:|Poço no ponto (60, 45): fica a 75 m da casa.]]
+<h3>O plano cartesiano</h3>
+<p>O <b>plano cartesiano</b> tem dois eixos perpendiculares: o eixo x (horizontal) e o eixo y (vertical), que se cruzam na <b>origem</b>. Cada ponto é localizado por um par ordenado (x, y). Valores negativos indicam oeste (x) ou sul (y) da origem.</p>
+<h3>Distância entre dois pontos</h3>
+<p>A diferença das coordenadas forma os catetos de um triângulo retângulo; a distância é a hipotenusa, pelo teorema de Pitágoras:</p>
+<div class="lveq">d = √[(x₂ − x₁)² + (y₂ − y₁)²]</div>
+<h3>Ponto médio e reta</h3>
+<p>O <b>ponto médio</b> tem como coordenadas a média das coordenadas dos extremos. A reta que passa pela origem e pelo ponto (x, y) tem <b>coeficiente angular</b> m = y/x, que mede sua inclinação, e equação y = m·x:</p>
+<div class="lveq">M = ((x₁ + x₂)/2 ; (y₁ + y₂)/2) &nbsp;&nbsp;·&nbsp;&nbsp; m = Δy / Δx</div>
+[[fig:x=-40,y=30|Poço em (−40, 30), a oeste da casa: distância de 50 m e reta com inclinação negativa.]]
+<p>[[exp:x=80,y=60|Poço em (80, 60)]] [[exp:x=0,y=-50|Poço ao sul]] [[exp:x=30,y=0|Poço no eixo x]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Na fórmula da distância, os quadrados eliminam os sinais: a distância nunca é negativa. Já o coeficiente angular depende do sinal: positivo, a reta sobe; negativo, desce.</div>
+<h3>Exemplo resolvido</h3>
+<p>Com a casa na origem, o poço está em (60, 45), em metros. Qual a distância até o poço? Onde fica o ponto médio, para a caixa-d'água? Qual é a equação da reta da mangueira?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Distância: √(60² + 45²) = √(3 600 + 2 025) = √5 625 = <b>75 m</b>.</li><li>Ponto médio: <b>(30; 22,5)</b>.</li><li>Coeficiente angular: m = 45/60 = 0,75; reta: <b>y = 0,75·x</b>. Conferindo: 22,5 = 0,75 · 30.</li></ul>
+<p>[[exp:x=60,y=45|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Mapas de propriedades, croquis para o Cadastro Ambiental Rural (CAR) e o GPS do celular usam coordenadas. Com elas, calculam-se distâncias para cercas, encanamentos e linhas de energia sem precisar medir tudo no chão.</p>
+<div class="lvq"><b>💭 Para refletir.</b> O GPS do celular dá latitude e longitude. Que semelhanças e diferenças há entre esse sistema e o plano cartesiano do mapa do sítio?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Ponto no plano: par ordenado (x, y).</li><li>Distância: d = √(Δx² + Δy²).</li><li>Ponto médio: média das coordenadas; reta pela origem: y = m·x, com m = y/x.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra coordenadas em mapas, plantas e telas, distância entre pontos e equação da reta. Os vestibulares pedem também retas paralelas e perpendiculares e a equação da circunferência.</p>`);
+
+LV('esquadro-do-pedreiro',`<h3>O canto da casa no esquadro</h3>
+<p>Para marcar o canto da casa com ângulo reto, o pedreiro não precisa de um esquadro enorme. Ele estica uma corda de 3 m numa direção e outra de 4 m na outra, a partir do canto. Se a distância entre as pontas der 5 m, o canto está no esquadro. O segredo é o <b>teorema de Pitágoras</b> e a sua recíproca.</p>
+[[fig:|Cordas de 3 m e 4 m com diagonal de 5 m: ângulo de exatamente 90°.]]
+<h3>O teorema de Pitágoras</h3>
+<p>Num triângulo retângulo, o lado oposto ao ângulo reto é a <b>hipotenusa</b> (a), e os outros dois são os <b>catetos</b> (b e c). O quadrado da hipotenusa é igual à soma dos quadrados dos catetos:</p>
+<div class="lveq">a² = b² + c² &nbsp;&nbsp;·&nbsp;&nbsp; 5² = 3² + 4² &nbsp;(25 = 9 + 16)</div>
+<p>A <b>recíproca</b> também vale: se os lados de um triângulo satisfazem a² = b² + c², o ângulo oposto a a é reto. É isso que o pedreiro usa.</p>
+<h3>Ângulo aberto ou fechado</h3>
+<p>Se a diagonal medida for <b>maior</b> que a ideal (a² &gt; b² + c²), o ângulo é <b>obtuso</b>, maior que 90°: as paredes estão "abertas". Se for <b>menor</b>, o ângulo é <b>agudo</b>: estão "fechadas". O ângulo exato pode ser calculado pela <b>lei dos cossenos</b>:</p>
+<div class="lveq">a² = b² + c² − 2bc · cos α</div>
+[[fig:a=5.5|Diagonal de 5,5 m: o ângulo é de cerca de 103°, as paredes estão abertas.]]
+<p>[[exp:b=3,c=4,a=4.5|Diagonal curta]] [[exp:b=6,c=8,a=10|Terno 6, 8, 10]] [[exp:b=5,c=5,a=7.1|Cordas iguais]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A hipotenusa é sempre o <b>maior</b> lado e fica oposta ao ângulo reto. E os ternos múltiplos de 3-4-5 também funcionam: 6-8-10, 1,2-1,6-2,0, 30-40-50.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um pedreiro marca 1,2 m numa parede e 1,6 m na outra, a partir do canto. Que diagonal ele deve medir? Se medir 2,1 m, o ângulo é maior ou menor que 90°?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Para ângulo reto: d² = 1,2² + 1,6² = 1,44 + 2,56 = 4,00 ⇒ <b>d = 2,0 m</b> (o terno 3-4-5 multiplicado por 0,4).</li><li>Medindo 2,1 m: 2,1² = 4,41 &gt; 4,00, então o ângulo é <b>obtuso</b>, cerca de 96°: as paredes precisam ser fechadas um pouco.</li></ul>
+<p>[[exp:b=1.2,c=1.6,a=2|Conferir: no esquadro]] [[exp:b=1.2,c=1.6,a=2.1|Conferir: aberto]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Na construção de casas, galpões, currais e cisternas, o método 3-4-5 com trena ou cordas garante cantos retos sem esquadro grande. Também se usa para conferir se um terreno retangular está bem demarcado: as duas diagonais devem ter o mesmo tamanho.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Uma escada de 5 m está apoiada num muro, com o pé a 3 m da parede. Até que altura do muro ela chega?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Pitágoras: a² = b² + c² no triângulo retângulo.</li><li>Recíproca: se a² = b² + c², o ângulo é reto (método 3-4-5).</li><li>a² &gt; b² + c²: obtuso; a² &lt; b² + c²: agudo.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra Pitágoras em escadas, rampas, telhados, telas de TV e distâncias, quase todo ano. Os vestibulares pedem a lei dos cossenos e relações métricas no triângulo retângulo.</p>`);
+
+LV('escala-do-mapa',`<h3>Do mapa da escola à estrada de verdade</h3>
+<p>No mapa do município pendurado na escola, a distância entre o povoado e a sede mede 8 cm com a régua. Mas quantos quilômetros são na estrada? A resposta está num número escrito no canto do mapa: a <b>escala</b>, que diz quantas vezes a realidade foi reduzida.</p>
+[[fig:|Escala 1 : 250 000 e 8 cm na régua: 20 km na realidade, cerca de 30 minutos de moto a 40 km/h.]]
+<h3>O que é a escala</h3>
+<p>A escala é a <b>razão</b> entre uma medida no desenho e a medida real correspondente, na mesma unidade. A escala 1 : 250 000 significa que 1 cm no mapa equivale a 250 000 cm na realidade, ou seja, 2,5 km:</p>
+<div class="lveq">escala = medida no desenho / medida real &nbsp;⇒&nbsp; real = desenho · denominador</div>
+<h3>Escala grande e escala pequena</h3>
+<p>Quanto <b>menor o denominador</b>, maior a escala e mais detalhes aparecem: uma planta de casa em 1 : 50 mostra portas e janelas; um mapa do Brasil em 1 : 5 000 000 mostra só as grandes cidades. Mapas de escala pequena cobrem áreas enormes com poucos detalhes:</p>
+[[fig:E=1000000|Os mesmos 8 cm num mapa de escala 1 : 1 000 000 representam 80 km.]]
+<p>[[exp:E=50000,d=8|Escala 1 : 50 000]] [[exp:E=250000,d=20|20 cm na régua]] [[exp:E=1000000,d=.5|Meio centímetro no mapa do estado]]</p>
+<h3>Escala e área</h3>
+<p>Nas áreas, a escala atua ao <b>quadrado</b>: se cada lado é reduzido 100 000 vezes, a área é reduzida 100 000² vezes. Numa escala 1 : 100 000, 1 cm² no mapa corresponde a 1 km² na realidade.</p>
+<div class="lva"><b>⚠ Atenção.</b> Faça as contas numa unidade e só depois converta: 1 km = 1 000 m = 100 000 cm. E a escala vale para comprimentos; para áreas, é preciso elevar ao quadrado.</div>
+<h3>Exemplo resolvido</h3>
+<p>Num mapa na escala 1 : 100 000, a estrada do sítio até a sede mede 4,5 cm. Qual a distância real? E numa planta em escala 1 : 50, que tamanho tem uma parede de 10 m?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Mapa: 4,5 · 100 000 = 450 000 cm = 4 500 m = <b>4,5 km</b>.</li><li>Planta: 10 m = 1 000 cm; 1 000 ÷ 50 = <b>20 cm</b> no desenho.</li><li>No mapa, uma área de 2 cm × 3 cm (6 cm²) corresponde a <b>6 km²</b>.</li></ul>
+<p>[[exp:E=100000,d=4.5|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Mapas do IBGE, da prefeitura e do Google Maps têm escala, numa barrinha ou numa razão. Com eles, estima-se a distância até a escola, o posto de saúde ou a feira. Técnicos usam plantas em escala para construir cisternas, casas e açudes.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a distância medida em linha reta no mapa costuma ser menor que a distância percorrida de moto pela estrada?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Escala = desenho ÷ real, na mesma unidade.</li><li>Real = medida no desenho × denominador.</li><li>Para áreas, a escala atua ao quadrado.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra escalas em mapas, plantas baixas, maquetes e miniaturas, com conversão de unidades, quase todo ano. Os vestibulares pedem a relação entre escala, área e volume.</p>`);
+
+LV('juros-simples-compostos',`<h3>2% ao mês é o mesmo que 24% ao ano?</h3>
+<p>Para comprar uma forrageira, o agricultor pega um empréstimo com taxa mensal. Parece natural multiplicar por 12 para achar a taxa anual. Mas com juros compostos essa conta engana: os juros de cada mês rendem juros nos meses seguintes. Entender a diferença entre <b>juros simples</b>, <b>compostos</b> e <b>taxas equivalentes</b> evita surpresas no fim do contrato.</p>
+[[fig:|R$ 10 000 a 3% ao mês por 24 meses: R$ 17 200 com juros simples e mais de R$ 20 300 com juros compostos.]]
+<h3>Simples e compostos</h3>
+<div class="lveq">simples: M = C · (1 + i·t) &nbsp;&nbsp;·&nbsp;&nbsp; compostos: M = C · (1 + i)ᵗ</div>
+<p>Nos simples, os juros são sempre calculados sobre o capital inicial. Nos compostos, sobre o montante do período anterior. Quanto maiores a taxa e o prazo, maior a distância entre os dois.</p>
+<h3>Taxas equivalentes</h3>
+<p>Duas taxas são <b>equivalentes</b> quando produzem o mesmo montante no mesmo prazo. Nos juros compostos, uma taxa mensal i corresponde à taxa anual:</p>
+<div class="lveq">(1 + i<sub>anual</sub>) = (1 + i<sub>mensal</sub>)¹²</div>
+<p>Com 2% ao mês: 1,02¹² ≈ 1,268, ou seja, cerca de <b>26,8% ao ano</b>, e não 24%:</p>
+[[fig:i=8|A 8% ao mês, típico do cartão de crédito, a dívida de R$ 10 000 passa de R$ 63 000 em 24 meses.]]
+<p>[[exp:C=10000,i=.5,t=24|Taxa baixa]] [[exp:C=10000,i=3,t=48|Prazo de 4 anos]] [[exp:C=10000,i=3,t=1|Só 1 mês]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Taxa e prazo devem estar na mesma unidade: taxa mensal com prazo em meses. E as linhas de crédito rural, como o Pronaf, têm taxas <b>anuais</b> baixas; taxas de 3% ou 8% <b>ao mês</b> são típicas de empréstimos pessoais e do cartão.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um agricultor pega R$ 5 000 a 2% ao mês por 12 meses. Quanto deve em juros simples e em juros compostos? (1,02¹² ≈ 1,268)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Simples: M = 5 000 · (1 + 0,02 · 12) = 5 000 · 1,24 = <b>R$ 6 200</b>.</li><li>Compostos: M = 5 000 · 1,268 ≈ <b>R$ 6 340</b>.</li><li>Diferença: R$ 140, causada pelos juros sobre juros. A taxa anual equivalente é cerca de 26,8%.</li></ul>
+<p>[[exp:C=5000,i=2,t=12|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Antes de financiar sementes, adubo ou uma máquina, vale procurar as linhas de crédito para a agricultura familiar no banco ou na assistência técnica, que costumam ter juros bem menores. Evitar o rotativo do cartão e o empréstimo com agiota protege a renda da família.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Uma loja anuncia "juros de apenas 1,5% ao mês". Qual é, aproximadamente, a taxa anual equivalente?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Simples: M = C(1 + it); compostos: M = C(1 + i)ᵗ.</li><li>Taxas equivalentes: (1 + i<sub>a</sub>) = (1 + i<sub>m</sub>)¹².</li><li>Nos compostos, a taxa anual é maior que 12 vezes a mensal.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra juros compostos, taxas equivalentes e comparação de financiamentos, às vezes com tabelas de potências. Os vestibulares pedem também sistemas de amortização.</p>`);
