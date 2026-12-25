@@ -348,10 +348,102 @@ LV('quilombo-dos-palmares',`<h3>Quase um século de liberdade</h3>
 <h3>Exemplo resolvido</h3>
 <p>Palmares existiu do fim do século XVI até 1694–1695. Por que sua duração e organização são importantes para entender a resistência à escravidão?</p>
 <p><b>Resolução:</b></p>
-<ul><li><b>Duração</b>: cerca de 100 anos, resistindo a dezenas de expedições militares.</li><li><b>Organização</b>: vários mocambos, agricultura diversificada, comércio com vizinhos e lideranças próprias.</li><li>Os quilombolas construíram uma sociedade alternativa à escravidão. Por isso, Palmares e Zumbi se tornaram símbolos da luta negra, e o 20 de novembro, Dia da Consciência Negra, virou feriado nacional em 2024.</li></ul>
+<ul><li><b>Duração</b>: cerca de 100 anos, resistindo a dezenas de expedições militares.</li><li><b>Organização</b>: vários mocambos, agricultura diversificada, comércio com vizinhos e lideranças próprias.</li><li>Os quilombolas construíram uma sociedade alternativa à escravidão. Por isso, Palmares e Zumbi se tornaram símbolos da luta negra, e o 20 de novembro, Dia da Consciência Negra, tornou-se feriado nacional por lei de 2023.</li></ul>
 <h3>No dia a dia do campo</h3>
 <p>O Ceará tem dezenas de comunidades quilombolas reconhecidas, como as de Conceição dos Caetanos (Tururu) e Sítio Veiga (Quixadá). Elas lutam pela titulação de suas terras, garantida pela Constituição de 1988, e mantêm tradições como o maneiro-pau, as rezas e os saberes de plantas medicinais.</p>
 <div class="lvq"><b>💭 Para refletir.</b> Por que o movimento negro escolheu o 20 de novembro, data da morte de Zumbi, em vez do 13 de maio, data da Lei Áurea, como dia de referência?</div>
 <div class="lvr"><b>Em resumo</b><ul><li>Palmares: federação de mocambos na Serra da Barriga, que resistiu por quase cem anos.</li><li>Ganga Zumba aceitou um acordo em 1678; Zumbi continuou a resistência e morreu em 1695.</li><li>Quilombos: sociedades alternativas à escravidão; comunidades quilombolas existem até hoje.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra Palmares, os quilombos, a resistência negra e os direitos das comunidades quilombolas. Os vestibulares pedem o contexto da economia açucareira e das invasões holandesas.</p>`);
+
+LV('partilha-da-africa',`<h3>Um continente dividido numa mesa de reunião</h3>
+<p>Em 1870, a maior parte da África era governada por reinos, impérios e povos africanos. Em 1914, quase todo o continente estava sob o domínio de potências europeias, com fronteiras traçadas em linhas retas sobre o mapa. Essa conquista rápida e violenta foi a <b>partilha da África</b>, parte do <b>imperialismo</b> do século XIX.</p>
+[[fig:|1890: cerca de metade da África já estava sob domínio europeu.]]
+<h3>O imperialismo</h3>
+<p>Na segunda metade do século XIX, as potências industrializadas da Europa disputaram territórios na África e na Ásia em busca de:</p>
+<ul><li><b>matérias-primas</b> para as indústrias, como borracha, algodão, minérios e petróleo;</li><li><b>mercados</b> para vender produtos industrializados;</li><li>áreas para investir capitais e enviar população;</li><li>prestígio e poder entre as potências rivais.</li></ul>
+<p>A dominação era justificada por ideias racistas, como a de uma suposta "missão civilizadora" dos europeus e o darwinismo social.</p>
+<h3>A Conferência de Berlim</h3>
+<p>Na <b>Conferência de Berlim</b> (1884–1885), as potências europeias estabeleceram regras para dividir a África entre si, sem a presença de nenhum representante africano. As fronteiras foram traçadas de acordo com os interesses europeus, separando povos aparentados e juntando povos rivais numa mesma colônia:</p>
+[[fig:a=1914|1914: cerca de 90% da África sob domínio europeu; só a Etiópia e a Libéria mantinham a independência.]]
+<p>[[exp:a=1870|1870]] [[exp:a=1880|1880]] [[exp:a=1900|1900]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Os africanos resistiram à conquista de muitas formas, com guerras, revoltas e negociação. A Etiópia, por exemplo, derrotou o exército italiano na batalha de Adwa, em 1896, e manteve sua independência.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um mapa da África em 1914 mostra quase todo o continente dividido entre potências europeias, com fronteiras retas. Que consequências isso trouxe?</p>
+<p><b>Resolução:</b></p>
+<ul><li><b>Fronteiras artificiais</b>: grupos étnicos separados entre colônias diferentes e grupos rivais reunidos.</li><li><b>Economia</b> voltada à exportação de matérias-primas para as metrópoles, sem desenvolvimento interno.</li><li><b>Trabalho forçado</b>, violência e imposição de línguas e instituições europeias.</li><li>Após as independências, no século XX, muitos países herdaram essas fronteiras, o que contribuiu para guerras civis e conflitos étnicos.</li></ul>
+<h3>No dia a dia</h3>
+<p>A história da África está ligada à do Brasil pela diáspora africana. Estudar a história e a cultura africanas e afro-brasileiras, como determina a Lei 10.639/2003, ajuda a combater estereótipos sobre o continente, que tem 54 países, centenas de línguas e uma história milenar de reinos e impérios.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que muitos países africanos falam hoje francês, inglês ou português como língua oficial? O que isso revela sobre a colonização?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Imperialismo: busca de matérias-primas, mercados e poder, justificada por ideias racistas.</li><li>Conferência de Berlim (1884–1885): divisão da África sem os africanos.</li><li>Fronteiras artificiais e economias dependentes marcam o continente até hoje.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o imperialismo, a partilha da África, o racismo científico e as consequências atuais da colonização. Os vestibulares pedem as independências africanas e asiáticas no século XX.</p>`);
+
+LV('crise-de-1929-e-cafe',`<h3>Por que o governo queimou café?</h3>
+<p>Em outubro de 1929, a Bolsa de Valores de Nova York quebrou. Os Estados Unidos, principal comprador do café brasileiro, entraram em crise, e o preço do café despencou. Para salvar os cafeicultores, o governo brasileiro comprou e queimou milhões de sacas. A cena de café sendo destruído, enquanto muita gente passava fome, é um retrato das contradições da economia.</p>
+[[fig:|28 milhões de sacas produzidas para uma demanda de 14 milhões: o preço desaba para cerca de um terço do normal.]]
+<h3>A crise de 1929</h3>
+<p>Nos anos 1920, a economia dos Estados Unidos cresceu muito, com especulação nas bolsas e produção maior que o consumo. Em 1929, a bolsa quebrou: empresas faliram, bancos fecharam e o desemprego explodiu. A <b>Grande Depressão</b> se espalhou pelo mundo, reduzindo o comércio internacional.</p>
+<h3>Oferta e procura</h3>
+<p>O preço de uma mercadoria depende da relação entre o que se produz (<b>oferta</b>) e o que se quer comprar (<b>demanda</b>). Quando a oferta é muito maior que a demanda, o preço cai. O Brasil dependia de um só produto de exportação, o café, e a superprodução já era um problema antes de 1929.</p>
+<div class="lveq">excedente = produção − demanda &nbsp;·&nbsp; excedente grande → preço baixo</div>
+<h3>A política de valorização do café</h3>
+<p>Desde o Convênio de Taubaté (1906), o governo comprava o café que sobrava para manter os preços altos, protegendo os cafeicultores com dinheiro de toda a sociedade. Depois de 1930, o governo Vargas comprou e queimou dezenas de milhões de sacas ao longo da década:</p>
+[[fig:q=14|Queimando 14 milhões de sacas, a oferta se iguala à demanda e o preço volta ao equilíbrio.]]
+<p>[[exp:p=28,d=14,q=7|Queimando metade do excedente]] [[exp:p=20,d=14,q=0|Safra menor]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A crise de 1929 também abriu caminho para mudanças: com menos dinheiro para importar, o Brasil passou a produzir mais bens no próprio país, impulsionando a <b>industrialização por substituição de importações</b>.</div>
+<h3>Exemplo resolvido</h3>
+<p>Suponha que o Brasil produza 28 milhões de sacas de café, mas o mundo compre só 15 milhões. O que acontece com o preço? Quantas sacas o governo precisaria retirar do mercado para equilibrar oferta e demanda?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Excedente: 28 − 15 = <b>13 milhões de sacas</b>.</li><li>Com tanta oferta sobrando, os compradores pagam cada vez menos: o preço despenca.</li><li>Para equilibrar, o governo precisaria retirar cerca de <b>13 milhões de sacas</b>, comprando e queimando ou estocando.</li><li>Quem pagava a conta era o Estado, com recursos de toda a sociedade, para proteger a renda dos cafeicultores.</li></ul>
+<p>[[exp:p=28,d=15,q=13|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>O mesmo mecanismo aparece na roça: quando todo mundo planta e colhe o mesmo produto ao mesmo tempo, o preço cai na feira. Armazenar, beneficiar o produto e vender por cooperativas ajuda os agricultores a não depender do preço do dia da colheita. Diversificar a produção também reduz o risco.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que depender de um único produto de exportação deixa uma economia vulnerável? Que exemplos atuais você conhece?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Crise de 1929: quebra da bolsa de Nova York e Grande Depressão.</li><li>Superprodução de café e queda dos preços; o governo comprou e queimou sacas.</li><li>A crise impulsionou a industrialização brasileira.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a crise de 1929, a economia cafeeira, a política de valorização e a Revolução de 1930. Os vestibulares pedem o New Deal e as consequências mundiais da Grande Depressão.</p>`);
+
+LV('era-vargas-direitos',`<h3>"Pai dos pobres" ou ditador?</h3>
+<p>Getúlio Vargas governou o Brasil de 1930 a 1945. Nesse período, foram criados o salário mínimo, a carteira de trabalho e a CLT. Mas também houve fechamento do Congresso, censura, prisões e tortura. Por isso, Vargas é lembrado de formas opostas. Entender a <b>Era Vargas</b> exige olhar para as duas faces.</p>
+[[fig:|1943: com a CLT, as cinco grandes conquistas trabalhistas do período já estavam criadas, em plena ditadura do Estado Novo.]]
+<h3>As fases da Era Vargas</h3>
+<ul><li><b>Governo Provisório</b> (1930–1934): após a Revolução de 1930, Vargas cria o Ministério do Trabalho. Em 1932, o novo Código Eleitoral garante o voto feminino e secreto.</li><li><b>Governo Constitucional</b> (1934–1937): a Constituição de 1934 inclui direitos trabalhistas.</li><li><b>Estado Novo</b> (1937–1945): golpe e ditadura, com censura, perseguição a opositores e controle dos sindicatos. Criação do salário mínimo (1940) e da <b>CLT</b> (1943).</li><li>Em <b>1945</b>, Vargas é deposto.</li></ul>
+<h3>Trabalhismo e controle</h3>
+<p>Os direitos trabalhistas foram resultado de décadas de lutas operárias, mas foram concedidos pelo Estado de forma a controlar os trabalhadores: os sindicatos precisavam ser reconhecidos pelo governo e ficavam sob sua tutela. Essa política, que buscava o apoio das massas urbanas a um líder, é chamada de <b>populismo</b> ou <b>trabalhismo</b>.</p>
+[[fig:a=1937|1937: golpe do Estado Novo, início de uma ditadura com censura.]]
+<p>[[exp:a=1930|1930]] [[exp:a=1932|1932]] [[exp:a=1940|1940]] [[exp:a=1945|1945]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Os trabalhadores rurais, a maioria da população na época, ficaram fora da CLT. Os direitos do trabalhador rural só vieram com o Estatuto do Trabalhador Rural (1963) e, de forma mais completa, com a Constituição de 1988.</div>
+<h3>Exemplo resolvido</h3>
+<p>Avalie a afirmação: "Vargas deu os direitos trabalhistas a todos os brasileiros".</p>
+<p><b>Resolução:</b></p>
+<ul><li><b>Parte verdadeira</b>: na Era Vargas foram criados o salário mínimo, a CLT, as férias e a jornada de 8 horas.</li><li><b>Ressalva 1</b>: esses direitos foram também resultado de décadas de lutas e greves operárias.</li><li><b>Ressalva 2</b>: os trabalhadores rurais ficaram de fora; os sindicatos ficaram sob controle do Estado; e o Estado Novo foi uma ditadura.</li><li><b>Conclusão</b>: houve ampliação de direitos, mas limitada, controlada pelo Estado e excludente em relação ao campo.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Para quem vive no campo, a aposentadoria rural e os direitos do trabalhador rural, garantidos plenamente só com a Constituição de 1988, mudaram a vida de muitas famílias do sertão. O sindicato dos trabalhadores rurais é a organização que defende esses direitos nos municípios.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Um governo que cria direitos sociais e, ao mesmo tempo, restringe a liberdade pode ser considerado democrático? Por quê?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Era Vargas (1930–1945): Governo Provisório, Constitucional e Estado Novo.</li><li>Direitos: voto feminino, salário mínimo e CLT.</li><li>Controle dos sindicatos, ditadura no Estado Novo e exclusão dos trabalhadores rurais.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a Era Vargas, o trabalhismo, a CLT, o Estado Novo e a propaganda política. Os vestibulares pedem a Revolução de 1930, a Intentona Comunista e o segundo governo Vargas.</p>`);
+
+LV('guerra-fria-ogivas',`<h3>O mundo à beira da destruição</h3>
+<p>Em agosto de 1945, os Estados Unidos lançaram bombas atômicas sobre Hiroshima e Nagasaki, no Japão. Pouco depois, a União Soviética também teve a sua bomba. Por mais de quatro décadas, as duas superpotências acumularam milhares de armas nucleares, capazes de destruir o planeta várias vezes. Esse período de tensão é a <b>Guerra Fria</b>.</p>
+[[fig:|1986: o pico dos arsenais, com cerca de 70 mil ogivas nucleares no mundo.]]
+<h3>Dois blocos, dois modelos</h3>
+<p>Após a Segunda Guerra Mundial, o mundo se dividiu em dois blocos:</p>
+<ul><li>o bloco <b>capitalista</b>, liderado pelos <b>Estados Unidos</b>;</li><li>o bloco <b>socialista</b>, liderado pela <b>União Soviética</b> (URSS).</li></ul>
+<p>Foi uma guerra "fria" porque as superpotências não se enfrentaram diretamente: o medo de uma destruição mútua total, garantida pelas armas nucleares, impedia o confronto. Mas houve corrida armamentista, corrida espacial, espionagem, propaganda e guerras "quentes" em outros países, como Coreia, Vietnã e Afeganistão.</p>
+<h3>Momentos de tensão e de desarmamento</h3>
+<p>Na <b>Crise dos Mísseis de Cuba</b> (1962), o mundo esteve muito perto de uma guerra nuclear. A partir dos anos 1970 e, sobretudo, no fim dos anos 1980, tratados de limitação e redução de armas diminuíram os arsenais. A Guerra Fria terminou com a queda do Muro de Berlim (1989) e o fim da União Soviética (1991):</p>
+[[fig:a=2024|2024: cerca de 12 mil ogivas, bem menos que no auge, mas o bastante para uma catástrofe global.]]
+<p>[[exp:a=1950|1950]] [[exp:a=1962|Crise dos Mísseis]] [[exp:a=1991|Fim da URSS]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A Guerra Fria não foi só uma disputa entre duas potências distantes: ela influenciou golpes, ditaduras e guerras em todo o mundo, inclusive na América Latina.</div>
+<h3>Exemplo resolvido</h3>
+<p>O número de ogivas nucleares no mundo era cerca de 70 mil em 1986 e cerca de 12 mil nos anos 2020. Calcule a redução e discuta o que ela significa.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Redução: 70 000 − 12 000 = <b>58 000 ogivas</b>.</li><li>Em porcentagem: 58 000 ÷ 70 000 ≈ <b>83%</b>.</li><li>Os tratados de desarmamento e o fim da Guerra Fria reduziram muito os arsenais, mas 12 mil ogivas ainda bastam para uma catástrofe: o risco nuclear não desapareceu.</li></ul>
+<h3>No dia a dia</h3>
+<p>A Guerra Fria teve efeitos diretos no Brasil: o golpe de 1964 ocorreu nesse contexto, com apoio dos Estados Unidos, sob o argumento de combater o comunismo. A repressão atingiu também o campo, com a perseguição às Ligas Camponesas e aos sindicatos rurais.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que um país que tem armas nucleares raramente é atacado diretamente? Essa lógica torna o mundo mais seguro ou mais perigoso?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Guerra Fria (1947–1991): EUA capitalista contra URSS socialista.</li><li>Corrida nuclear: pico de cerca de 70 mil ogivas em 1986.</li><li>Fim com a queda do Muro de Berlim (1989) e da URSS (1991).</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a Guerra Fria, a corrida armamentista e espacial, a bipolaridade e os reflexos na América Latina. Os vestibulares pedem a Revolução Cubana, a Guerra do Vietnã e a queda do Muro de Berlim.</p>`);
