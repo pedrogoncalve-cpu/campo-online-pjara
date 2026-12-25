@@ -270,3 +270,88 @@ LV('guerra-de-canudos',`<h3>O arraial que venceu três exércitos</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Canudos (1893 a 1897): comunidade sertaneja liderada por Antônio Conselheiro.</li><li>Resistiu a três expedições; a quarta destruiu o arraial.</li><li>Expressão da miséria, da concentração da terra e do coronelismo no sertão.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra Canudos, Contestado, cangaço e os movimentos sociais da Primeira República, muitas vezes com trechos de <i>Os sertões</i>. Os vestibulares pedem o messianismo e o coronelismo.</p>`);
+
+LV('cangaco-e-lampiao',`<h3>Herói ou bandido?</h3>
+<p>Na feira, o folheto de cordel conta as façanhas de Lampião; nas famílias do sertão, ainda se lembram dos ataques dos cangaceiros. Virgulino Ferreira da Silva, o <b>Lampião</b>, foi o mais famoso chefe do <b>cangaço</b>, um fenômeno de bandos armados que percorreram o sertão nordestino entre o fim do século XIX e 1940. Sua figura até hoje divide opiniões.</p>
+[[fig:|1926: em Juazeiro do Norte, Lampião recebe a patente de "capitão" para combater a Coluna Prestes.]]
+<h3>O sertão que gerou o cangaço</h3>
+<p>O cangaço nasce de um sertão marcado pela <b>concentração da terra</b>, pelo poder dos <b>coronéis</b>, pelas secas, pela pobreza e pela ausência da justiça do Estado. Rixas de família, vinganças e a violência dos próprios coronéis e da polícia empurravam homens para os bandos armados.</p>
+<h3>A trajetória de Lampião</h3>
+<ul><li><b>1898</b>: nasce em Vila Bela, hoje Serra Talhada (PE).</li><li><b>1922</b>: passa a chefiar um bando de cangaceiros.</li><li><b>1926</b>: em Juazeiro do Norte, recebe a patente de "capitão" para combater a Coluna Prestes.</li><li><b>1930</b>: Maria Bonita entra no bando; mulheres passam a fazer parte do cangaço.</li><li><b>1938</b>: Lampião, Maria Bonita e companheiros são mortos pela volante (tropa policial) na Grota de Angico (SE).</li><li><b>1940</b>: morte de Corisco, considerado o fim do cangaço.</li></ul>
+[[fig:a=1938|1938: Lampião e Maria Bonita são mortos na Grota de Angico, em Sergipe.]]
+<p>[[exp:a=1922|1922]] [[exp:a=1930|1930]] [[exp:a=1940|1940]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Evite as visões simplificadas: Lampião não era um "Robin Hood" que roubava dos ricos para dar aos pobres, nem apenas um criminoso sem contexto. A história pede que se analise a estrutura social que gerou o cangaço e as relações dele com o poder.</div>
+<h3>Exemplo resolvido</h3>
+<p>Analise a afirmação: "Lampião era um herói que lutava contra os coronéis em defesa dos pobres".</p>
+<p><b>Resolução:</b></p>
+<ul><li><b>Parte verdadeira</b>: o cangaço nasce da injustiça do sertão, e muitos pobres viam os cangaceiros como rebeldes contra os poderosos.</li><li><b>Parte problemática</b>: Lampião fez alianças com coronéis, recebeu patente do governo em 1926, e seus bandos também atacaram e mataram pessoas pobres.</li><li><b>Conclusão</b>: o cangaço não era um movimento político de transformação social, mas uma forma de violência ligada às próprias estruturas de poder do sertão. Lampião é uma figura ambígua.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>O xaxado, dança dos cangaceiros, é apresentado em festas juninas e grupos culturais do sertão. Museus e roteiros em Serra Talhada (PE), Piranhas (AL) e Poço Redondo (SE) contam essa história. O cordel e a xilogravura ajudaram a construir o mito de Lampião, e a estética do cangaço inspira artistas até hoje.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que figuras como Lampião viram mitos? O que a memória popular escolhe lembrar e o que escolhe esquecer?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Cangaço: bandos armados no sertão, do fim do século XIX a 1940.</li><li>Raízes: concentração da terra, coronelismo, secas e ausência do Estado.</li><li>Lampião: figura ambígua, nem só herói nem só bandido.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o cangaço como fenômeno social do sertão, o coronelismo e a representação do sertanejo na cultura, como no cordel e no cinema. Os vestibulares pedem a Primeira República e o banditismo social.</p>`);
+
+LV('secas-e-retirantes',`<h3>A seca é só falta de chuva?</h3>
+<p>Em <i>O Quinze</i>, Rachel de Queiroz conta a seca de 1915 e a caminhada de Chico Bento e sua família até Fortaleza. As grandes secas marcaram a história do Ceará com fome, mortes e migrações. Mas, comparando as secas ao longo do tempo, percebe-se que as consequências dependem tanto da falta de chuva quanto das escolhas políticas.</p>
+[[fig:|Seca de 1932: sete campos de concentração no Ceará, com cerca de 73 mil retirantes.]]
+<h3>As grandes secas</h3>
+<ul><li><b>1877 a 1879 – a Grande Seca</b>: centenas de milhares de mortes no Nordeste; migração em massa para Fortaleza e para a Amazônia da borracha.</li><li><b>1915</b>: retratada em <i>O Quinze</i>; o governo criou o campo de concentração do Alagadiço, em Fortaleza, para impedir a entrada de retirantes na cidade.</li><li><b>1932</b>: sete campos de concentração no Ceará, com frentes de trabalho em açudes e estradas.</li><li><b>1958</b>: frentes de emergência; no ano seguinte, é criada a <b>Sudene</b>, com Celso Furtado.</li><li><b>2012 a 2017</b>: uma das mais longas; cisternas e políticas sociais evitaram a fome em massa.</li></ul>
+<h3>A "indústria da seca"</h3>
+<p>Por muito tempo, os recursos contra a seca foram usados para construir açudes em terras de grandes proprietários e para manter o poder político de coronéis, que controlavam a distribuição de água, alimentos e frentes de trabalho. Essa prática ficou conhecida como <b>indústria da seca</b>.</p>
+[[fig:s=4|Seca de 2012 a 2017: seis anos de estiagem, mas cisternas, programas sociais e aposentadoria rural evitaram a fome em massa.]]
+<p>[[exp:s=0|Grande Seca de 1877]] [[exp:s=1|Seca de 1915]] [[exp:s=3|Seca de 1958]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Os chamados "campos de concentração" das secas eram áreas cercadas onde os retirantes eram confinados para não entrar nas cidades, com fome e doenças. Não se deve confundir com os campos nazistas, mas também não se deve esquecer essa violência contra os pobres do sertão.</div>
+<h3>Exemplo resolvido</h3>
+<p>Compare as consequências da seca de 1877 a 1879 e da seca de 2012 a 2017 no Ceará. O que mudou?</p>
+<p><b>Resolução:</b></p>
+<ul><li>1877 a 1879: sem reservas de água para os pobres e sem assistência; centenas de milhares de mortos e migração em massa.</li><li>2012 a 2017: seca igualmente severa e mais longa, mas com cisternas nas casas, carros-pipa, transferência de renda, aposentadoria rural e Garantia-Safra.</li><li>Resultado: perdas na agricultura e no rebanho, mas <b>não houve fome em massa</b>. As consequências da seca dependem de políticas públicas.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Os mais velhos do sertão guardam memórias das grandes secas, dos retirantes e das frentes de serviço. Hoje, as cisternas de placas, os açudes e os programas sociais mudaram essa realidade, mas a seca ainda afeta a produção e a renda. A ideia de "convivência com o semiárido" substituiu a de "combate à seca".</p>
+<div class="lvq"><b>💭 Para refletir.</b> Qual a diferença entre "combater a seca" e "conviver com o semiárido"? O que muda na forma de agir?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Grandes secas: 1877 a 1879, 1915, 1932, 1958 e 2012 a 2017.</li><li>Indústria da seca: uso político dos recursos contra a seca.</li><li>Políticas públicas e convivência com o semiárido reduziram a fome nas secas recentes.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra as secas, a migração nordestina, a indústria da seca e trechos de obras como <i>O Quinze</i> e <i>Vidas secas</i>. Os vestibulares pedem a Sudene e as políticas para o semiárido.</p>`);
+
+LV('movimentos-do-campo',`<h3>A luta pela terra</h3>
+<p>Num país com terra tão concentrada, a luta dos camponeses para viver e trabalhar na terra atravessa toda a história. De comunidades religiosas destruídas pelo Exército a movimentos organizados que conquistaram assentamentos, os <b>movimentos sociais do campo</b> mostram que a questão agrária nunca foi resolvida no Brasil.</p>
+[[fig:|Caldeirão, no Crato (1926 a 1937): comunidade do beato José Lourenço que dividia a produção, destruída pelo governo.]]
+<h3>Movimentos de base religiosa</h3>
+<ul><li><b>Canudos</b> (BA, 1893 a 1897): comunidade de Antônio Conselheiro, destruída pelo Exército.</li><li><b>Contestado</b> (SC/PR, 1912 a 1916): camponeses expulsos de suas terras pela construção de uma ferrovia e por uma madeireira enfrentaram o Exército.</li><li><b>Caldeirão</b> (Crato, CE, 1926 a 1937): comunidade do beato José Lourenço, que trabalhava a terra coletivamente; destruída pelas forças do governo.</li></ul>
+<h3>Movimentos organizados</h3>
+<ul><li><b>Ligas Camponesas</b> (PE, a partir de 1955): começaram no Engenho Galileia e, com Francisco Julião, lutaram por reforma agrária; foram reprimidas após o golpe de 1964.</li><li><b>MST</b> (a partir de 1984): o Movimento dos Trabalhadores Rurais Sem Terra, fundado em Cascavel (PR), ocupa terras improdutivas para pressionar pela reforma agrária.</li></ul>
+<p>A violência no campo continua: no <b>Massacre de Eldorado dos Carajás</b> (PA, 1996), 19 trabalhadores sem terra foram mortos pela polícia; o 17 de abril virou Dia Internacional da Luta Camponesa.</p>
+[[fig:m=4|MST, fundado em 1984: ocupações de terras improdutivas e assentamentos de reforma agrária.]]
+<p>[[exp:m=0|Canudos]] [[exp:m=3|Ligas Camponesas]] [[exp:m=5|Eldorado dos Carajás]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A Constituição de 1988 determina que a propriedade rural cumpra sua <b>função social</b>; a desapropriação de terras improdutivas para reforma agrária, com indenização, está prevista na lei.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma fazenda de 5 000 ha tem só 500 ha cultivados e o restante abandonado, sem preservação ambiental. Pela Constituição de 1988, o que pode acontecer com ela?</p>
+<p><b>Resolução:</b></p>
+<ul><li>A Constituição exige que a propriedade cumpra a função social: aproveitamento racional, preservação ambiental, respeito às leis trabalhistas e bem-estar.</li><li>Com 90% da área sem uso e sem preservação, ela pode ser considerada <b>improdutiva</b>.</li><li>A União pode <b>desapropriá-la</b> para reforma agrária, com indenização em títulos da dívida agrária.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Muitos assentamentos de reforma agrária no Ceará se tornaram comunidades produtivas, com escolas do campo, cooperativas e produção agroecológica. A própria educação do campo, com suas escolas e o Tempo Comunidade, é uma conquista dos movimentos sociais do campo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que movimentos tão diferentes, em épocas tão distantes, foram reprimidos com violência? O que eles tinham em comum?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Canudos, Contestado e Caldeirão: comunidades camponesas destruídas.</li><li>Ligas Camponesas e MST: organização pela reforma agrária.</li><li>A Constituição de 1988 exige a função social da terra.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra os movimentos sociais do campo, a reforma agrária, a função social da terra e a violência no campo. Os vestibulares pedem o Estatuto da Terra e as Ligas Camponesas.</p>`);
+
+LV('quilombo-dos-palmares',`<h3>Quase um século de liberdade</h3>
+<p>Na Serra da Barriga, no atual estado de Alagoas, pessoas que fugiram da escravidão nos engenhos de Pernambuco construíram, a partir do fim do século XVI, uma grande federação de comunidades: o <b>Quilombo dos Palmares</b>. Ele resistiu por quase cem anos a dezenas de expedições militares e se tornou o maior símbolo da resistência negra no Brasil.</p>
+[[fig:|1678: auge de Palmares, com vários mocambos; Ganga Zumba aceita um acordo de paz, recusado por Zumbi.]]
+<h3>O que era Palmares</h3>
+<p>Palmares era formado por vários <b>mocambos</b> (aldeias) espalhados pela serra, com milhares de habitantes. Além de africanos e afrodescendentes fugidos, havia indígenas e brancos pobres. Os quilombolas praticavam uma agricultura diversificada, com milho, feijão, mandioca e banana, faziam artesanato e trocavam produtos com os vizinhos. Tinham lideranças políticas e militares próprias.</p>
+<h3>A resistência</h3>
+<ul><li>Durante a ocupação holandesa de Pernambuco (1630 a 1654), Palmares cresceu, aproveitando a desorganização dos engenhos.</li><li>Em <b>1678</b>, o líder <b>Ganga Zumba</b> aceitou um acordo com o governo de Pernambuco; <b>Zumbi</b> recusou e assumiu a liderança da resistência.</li><li>Em <b>1694</b>, uma grande expedição comandada pelo bandeirante Domingos Jorge Velho destruiu a capital, o mocambo do Macaco.</li><li>Em <b>20 de novembro de 1695</b>, Zumbi foi morto.</li></ul>
+[[fig:a=1695|1695: Zumbi é morto em 20 de novembro, depois da destruição da capital de Palmares.]]
+<p>[[exp:a=1620|1620]] [[exp:a=1645|Durante a ocupação holandesa]] [[exp:a=1690|1690]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A resistência à escravidão não foi só fuga individual: os quilombos foram sociedades organizadas, alternativas à escravidão. Houve quilombos em todo o Brasil, e muitas comunidades quilombolas existem até hoje.</div>
+<h3>Exemplo resolvido</h3>
+<p>Palmares existiu do fim do século XVI até 1694–1695. Por que sua duração e organização são importantes para entender a resistência à escravidão?</p>
+<p><b>Resolução:</b></p>
+<ul><li><b>Duração</b>: cerca de 100 anos, resistindo a dezenas de expedições militares.</li><li><b>Organização</b>: vários mocambos, agricultura diversificada, comércio com vizinhos e lideranças próprias.</li><li>Os quilombolas construíram uma sociedade alternativa à escravidão. Por isso, Palmares e Zumbi se tornaram símbolos da luta negra, e o 20 de novembro, Dia da Consciência Negra, virou feriado nacional em 2024.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>O Ceará tem dezenas de comunidades quilombolas reconhecidas, como as de Conceição dos Caetanos (Tururu) e Sítio Veiga (Quixadá). Elas lutam pela titulação de suas terras, garantida pela Constituição de 1988, e mantêm tradições como o maneiro-pau, as rezas e os saberes de plantas medicinais.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o movimento negro escolheu o 20 de novembro, data da morte de Zumbi, em vez do 13 de maio, data da Lei Áurea, como dia de referência?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Palmares: federação de mocambos na Serra da Barriga, que resistiu por quase cem anos.</li><li>Ganga Zumba aceitou um acordo em 1678; Zumbi continuou a resistência e morreu em 1695.</li><li>Quilombos: sociedades alternativas à escravidão; comunidades quilombolas existem até hoje.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra Palmares, os quilombos, a resistência negra e os direitos das comunidades quilombolas. Os vestibulares pedem o contexto da economia açucareira e das invasões holandesas.</p>`);
