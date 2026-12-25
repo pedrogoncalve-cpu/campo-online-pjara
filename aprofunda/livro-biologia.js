@@ -869,3 +869,74 @@ LV('heranca-ligada-ao-sexo',`<h3>Por que há mais homens daltônicos?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Mulher XX, homem XY; genes ligados ao X.</li><li>Homem com um Xᵈ já é daltônico; mulher precisa de dois.</li><li>O filho homem recebe o X da mãe; o pai passa o X só para as filhas.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra daltonismo, hemofilia e heredogramas de herança ligada ao X. Os vestibulares pedem probabilidades para filhos e filhas e a identificação do tipo de herança.</p>`);
+
+LV('caminho-do-alimento',`<h3>O cuscuz com leite dentro do corpo</h3>
+<p>O cuscuz com leite do café da manhã precisa ser quebrado em moléculas pequenas para passar para o sangue e chegar às células. Essa é a tarefa do <b>sistema digestório</b>. Depois, o que sobra no sangue, como a ureia e o excesso de sais, é filtrado pelos rins, no <b>sistema urinário</b>. Seguir o alimento pelo corpo mostra como esses sistemas trabalham juntos.</p>
+[[fig:|Cuscuz no estômago: o amido quase não é digerido ali; o estômago, com pH ácido, digere proteínas.]]
+<h3>Digestão mecânica e química</h3>
+<p>A <b>digestão mecânica</b> tritura e mistura o alimento (mastigação, movimentos do estômago e do intestino). A <b>digestão química</b> é feita por <b>enzimas</b>, cada uma específica para um tipo de nutriente e ativa num pH próprio.</p>
+<h3>O caminho</h3>
+<ul><li><b>Boca</b> (pH ≈ 7): a amilase da saliva começa a digerir o amido.</li><li><b>Estômago</b> (pH ≈ 2): a pepsina digere proteínas; o ácido clorídrico mata micróbios.</li><li><b>Duodeno</b> (pH ≈ 8): o suco pancreático (amilase, tripsina, lipase) e a bile, que emulsiona as gorduras, completam a digestão.</li><li><b>Intestino delgado</b>: nas vilosidades, os nutrientes (glicose, aminoácidos, ácidos graxos) são absorvidos para o sangue.</li><li><b>Intestino grosso</b>: absorção de água e formação das fezes; bactérias produzem vitamina K.</li></ul>
+<div class="lveq">amido → maltose → glicose &nbsp;·&nbsp; proteína → peptídeos → aminoácidos &nbsp;·&nbsp; gordura → ácidos graxos + glicerol</div>
+[[fig:e=2,a=1|Leite e queijo no duodeno: a bile emulsiona a gordura e a lipase do pâncreas a digere.]]
+<h3>Os rins limpam o sangue</h3>
+<p>No <b>néfron</b>, a unidade funcional do rim, o sangue é filtrado no glomérulo. Depois, a água, a glicose e os sais úteis são <b>reabsorvidos</b>, e o que sobra, com a ureia, forma a urina. O hormônio <b>ADH</b> controla quanta água é reabsorvida: com pouca água no corpo, a urina fica concentrada e escura.</p>
+<p>[[exp:e=0,a=0|Cuscuz na boca]] [[exp:e=3,a=0|Absorção da glicose]] [[exp:e=5,a=0|O rim]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O fígado não produz enzimas digestivas: ele produz a <b>bile</b>, que só emulsiona as gorduras, separando-as em gotículas. Quem digere a gordura é a lipase do pâncreas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma pessoa comeu queijo coalho. Onde a proteína e a gordura do queijo são digeridas?</p>
+<p><b>Resolução:</b></p>
+<ul><li>A proteína começa a ser digerida no <b>estômago</b>, pela pepsina, em pH ácido.</li><li>No <b>duodeno</b>, a tripsina continua a digestão das proteínas; a bile emulsiona a gordura e a lipase pancreática a digere.</li><li>Aminoácidos, ácidos graxos e glicerol são absorvidos nas vilosidades do <b>intestino delgado</b>.</li></ul>
+<p>[[exp:e=1,a=1|Conferir: estômago]] [[exp:e=2,a=1|Conferir: duodeno]]</p>
+<h3>No dia a dia do campo</h3>
+<p>No calor do sertão, quem trabalha no sol perde muita água no suor; o ADH faz os rins economizarem água, e a urina fica escura e concentrada. Beber água ao longo do dia protege os rins e evita cálculos renais.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o cuscuz mastigado devagar fica com um gosto levemente adocicado na boca?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Digestão química por enzimas, cada uma com seu substrato e pH.</li><li>Absorção dos nutrientes nas vilosidades do intestino delgado.</li><li>Rins: filtração, reabsorção e formação da urina, controladas pelo ADH.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra digestão, enzimas, absorção, funcionamento dos rins e hidratação. Os vestibulares pedem a localização das enzimas e o funcionamento do néfron.</p>`);
+
+LV('ciclo-menstrual',`<h3>Um ciclo comandado por hormônios</h3>
+<p>Todo mês, o corpo feminino se prepara para uma possível gravidez. Se ela não acontece, a menstruação marca o início de um novo ciclo. Esse ciclo é coordenado por <b>hormônios</b> produzidos pela hipófise e pelos ovários. Entendê-lo ajuda a cuidar da saúde, a reconhecer alterações e a fazer escolhas responsáveis sobre contracepção.</p>
+[[fig:|14º dia de um ciclo de 28 dias: pico do hormônio LH e ovulação.]]
+<h3>Os hormônios do ciclo</h3>
+<ul><li><b>FSH</b> (hipófise): estimula o amadurecimento de um folículo no ovário.</li><li><b>Estrógeno</b> (folículo): faz a parede do útero, o <b>endométrio</b>, engrossar.</li><li><b>LH</b> (hipófise): seu pico, por volta do 14º dia, provoca a <b>ovulação</b>, a liberação do óvulo.</li><li><b>Progesterona</b> (corpo lúteo, que se forma do folículo após a ovulação): mantém o endométrio pronto para receber o embrião.</li></ul>
+<h3>As fases</h3>
+<p>Num ciclo típico de 28 dias: <b>menstruação</b> (cerca dos dias 1 a 5, descamação do endométrio), <b>fase folicular</b> (até a ovulação), <b>ovulação</b> (por volta do dia 14) e <b>fase lútea</b> (dias 15 a 28). Se não houver fecundação, o corpo lúteo regride, a progesterona cai e o endométrio descama: começa nova menstruação.</p>
+[[fig:d=21|21º dia, fase lútea: a progesterona está alta, mantendo o endométrio espesso.]]
+<p>[[exp:d=2,mt=0|Menstruação]] [[exp:d=10,mt=0|Fase folicular]] [[exp:d=27,mt=0|Fim do ciclo]]</p>
+<h3>Métodos contraceptivos</h3>
+<ul><li><b>Camisinha</b> (masculina ou feminina): barreira; é o único método que também protege contra infecções sexualmente transmissíveis (ISTs).</li><li><b>Pílula</b>: hormônios que impedem a ovulação.</li><li><b>DIU</b>: dispositivo colocado no útero que impede a fecundação.</li><li><b>Tabelinha</b>: evitar relações no período fértil; pouco segura, porque os ciclos variam.</li></ul>
+<p>[[exp:d=14,mt=2|Pílula]] [[exp:d=14,mt=3|DIU]] [[exp:d=14,mt=4|Tabelinha]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Pílula, DIU e tabelinha não protegem contra ISTs: só a camisinha faz isso. E os ciclos variam de pessoa para pessoa e de mês para mês; 28 dias é apenas uma média.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma mulher tem ciclos regulares de 28 dias, e a última menstruação começou no dia 1º do mês. Estime a ovulação e o período fértil.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Ovulação por volta do <b>14º dia</b>.</li><li>Os espermatozoides sobrevivem alguns dias, e o óvulo, cerca de 1 dia: o período fértil vai de uns 4 a 5 dias antes até 1 dia depois.</li><li>Período fértil aproximado: <b>dias 10 a 15</b>. Como os ciclos variam, a tabelinha é pouco segura como método.</li></ul>
+<h3>No dia a dia</h3>
+<p>Os postos de saúde e as escolas do programa Saúde na Escola oferecem informação, camisinhas, testes rápidos de HIV e sífilis e a vacina contra o HPV, que previne o câncer do colo do útero. Cólicas muito fortes ou ciclos muito irregulares devem ser avaliados num serviço de saúde.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o teste de gravidez detecta um hormônio que só é produzido quando há um embrião implantado?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>FSH e estrógeno: fase folicular; pico de LH: ovulação.</li><li>Progesterona mantém o endométrio; sua queda leva à menstruação.</li><li>Só a camisinha previne gravidez e ISTs ao mesmo tempo.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o ciclo menstrual, gráficos hormonais, métodos contraceptivos e prevenção de ISTs. Os vestibulares pedem a função de cada hormônio e o mecanismo de ação dos métodos.</p>`);
+
+LV('hormonios-vegetais',`<h3>Como a planta "sabe" para onde crescer?</h3>
+<p>A muda de feijão na janela entorta em direção à luz. A banana embrulhada no jornal amadurece mais depressa. A planta da caatinga fecha os estômatos assim que o solo seca. As plantas não têm sistema nervoso, mas respondem ao ambiente por meio de substâncias químicas: os <b>hormônios vegetais</b>, ou <b>fitormônios</b>.</p>
+[[fig:|Auxina: acumula-se no lado sombreado do caule, que cresce mais, e a planta se curva para a luz.]]
+<h3>Os principais fitormônios</h3>
+<ul><li><b>Auxina</b>: produzida nas pontas do caule; promove o alongamento das células, o crescimento em direção à luz (<b>fototropismo</b>) e o enraizamento de estacas.</li><li><b>Giberelina</b>: alongamento do caule, germinação das sementes e formação de frutos sem semente.</li><li><b>Citocinina</b>: estimula a divisão celular e a brotação das gemas laterais; retarda o envelhecimento das folhas.</li><li><b>Etileno</b>: um gás que promove o amadurecimento dos frutos e a queda das folhas.</li><li><b>Ácido abscísico</b>: fecha os estômatos na seca e mantém a dormência das sementes.</li></ul>
+<h3>O fototropismo explicado</h3>
+<p>Com a luz vindo de um lado, a auxina migra para o lado sombreado do caule. Lá, as células se alongam mais; o caule se curva em direção à luz. Na raiz, que é muito mais sensível à auxina, o mesmo acúmulo inibe o crescimento, e ela cresce para baixo, em direção à gravidade (<b>geotropismo</b>).</p>
+[[fig:h=3|Etileno: um gás liberado pelos frutos maduros, que acelera o amadurecimento dos frutos ao redor.]]
+<p>[[exp:h=1,q=6|Giberelina]] [[exp:h=2,q=6|Citocinina]] [[exp:h=4,q=10|Ácido abscísico na seca forte]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O mesmo hormônio pode ter efeitos opostos conforme o órgão e a concentração: a auxina que estimula o caule inibe a raiz em concentrações maiores. E o etileno é um <b>gás</b>, por isso age em frutos vizinhos.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma muda de feijão colocada perto da janela cresce torta em direção à luz. Explique.</p>
+<p><b>Resolução:</b></p>
+<ul><li>A auxina é produzida no ápice do caule.</li><li>Com a luz vindo de um lado, ela se acumula no lado <b>sombreado</b>.</li><li>As células do lado sombreado se alongam mais, e o caule se curva para a luz: <b>fototropismo positivo</b>.</li></ul>
+<p>[[exp:h=0,q=8|Conferir: auxina]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Quem faz mudas de estaca usa enraizadores, com auxinas sintéticas ou caseiros. Quem vende frutas sabe que um fruto maduro no meio dos verdes acelera o amadurecimento de todos, por causa do etileno; por isso frutos para viagens longas são colhidos verdes. Na seca, o ácido abscísico ajuda as plantas da caatinga a economizar água.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a poda da ponta de um pé de pimenta faz ele ficar mais "cheio", com mais galhos laterais?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Fitormônios controlam crescimento, desenvolvimento e respostas ao ambiente.</li><li>Auxina: fototropismo e enraizamento; etileno: amadurecimento; ácido abscísico: fechamento dos estômatos.</li><li>Efeitos dependem do órgão e da concentração.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra fitormônios em situações práticas, como amadurecimento de frutos, enraizamento e tropismos. Os vestibulares pedem os efeitos de cada hormônio e a dominância apical.</p>`);
