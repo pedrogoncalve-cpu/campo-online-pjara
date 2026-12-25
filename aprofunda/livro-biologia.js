@@ -588,3 +588,96 @@ LV('camuflagem-selecao',`<h3>O calango da cor do chão</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Seleção natural: variação, herança e sobrevivência diferencial.</li><li>A população muda; o indivíduo não.</li><li>O ambiente determina qual característica é vantajosa.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra camuflagem, mimetismo, seleção natural e o caso clássico das mariposas da Revolução Industrial. Os vestibulares pedem a interpretação de gráficos de frequência e a comparação entre Darwin e Lamarck.</p>`);
+
+LV('leguminosa-nitrogenio',`<h3>A planta que aduba a terra</h3>
+<p>O milho plantado depois do feijão-de-corda costuma crescer mais verde e produzir mais. Arrancando um pé de feijão, aparecem nas raízes umas bolinhas rosadas, os <b>nódulos</b>. Dentro deles vivem bactérias capazes de algo que nem a planta nem o animal conseguem: retirar o nitrogênio do ar e transformá-lo em adubo. É a <b>fixação biológica do nitrogênio</b>.</p>
+[[fig:|Feijão-de-corda antes do milho, com 20 kg de N/ha de adubo: o solo fica com cerca de 80 kg de N/ha e o milho produz uns 3 500 kg/ha.]]
+<h3>O nitrogênio e os seres vivos</h3>
+<p>O nitrogênio é essencial para formar proteínas e ácidos nucleicos (DNA e RNA). O ar tem cerca de 78% de gás nitrogênio (N₂), mas nessa forma ele é inútil para as plantas e os animais: a ligação entre os dois átomos é muito forte. As plantas absorvem o nitrogênio do solo na forma de <b>nitrato</b> (NO₃⁻) ou <b>amônio</b> (NH₄⁺).</p>
+<h3>O ciclo do nitrogênio</h3>
+<ul><li><b>Fixação</b>: bactérias (como o <i>Rhizobium</i> dos nódulos das leguminosas) transformam N₂ em amônia. Raios e a indústria de adubos também fixam nitrogênio.</li><li><b>Nitrificação</b>: outras bactérias transformam amônia em nitrito e depois em nitrato.</li><li><b>Assimilação</b>: as plantas absorvem nitrato e amônio e formam proteínas; os animais obtêm nitrogênio comendo as plantas.</li><li><b>Decomposição</b>: restos e excrementos devolvem amônia ao solo.</li><li><b>Desnitrificação</b>: bactérias devolvem N₂ ao ar.</li></ul>
+<h3>Mutualismo nos nódulos</h3>
+<p>A leguminosa fornece açúcares e abrigo às bactérias; as bactérias fornecem nitrogênio à planta. É um <b>mutualismo</b>. Quando os restos da leguminosa são incorporados ao solo, esse nitrogênio fica disponível para a cultura seguinte:</p>
+[[fig:leg=2,ad=0|Feijão-de-porco incorporado como adubação verde, sem nenhum adubo: o milho passa de 4 000 kg/ha.]]
+<p>[[exp:leg=0,ad=20|Pousio]] [[exp:leg=0,ad=100|Pousio com muito adubo]] [[exp:leg=2,ad=20|Adubação verde e um pouco de adubo]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Não é a planta que fixa o nitrogênio do ar: são as <b>bactérias</b> dos nódulos. E o feijão colhido leva parte do nitrogênio nos grãos; incorporar a planta inteira ao solo deixa mais nitrogênio para a cultura seguinte.</div>
+<h3>Exemplo resolvido</h3>
+<p>O milho precisa de 100 kg de N/ha, e a adubação verde com feijão-de-porco deixa cerca de 80 kg de N/ha no solo. Quanto adubo nitrogenado (ureia, 45% de N) o agricultor economiza?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Faltam só 100 − 80 = 20 kg de N/ha.</li><li>Ureia necessária: 20 ÷ 0,45 ≈ <b>44 kg/ha</b>, contra 100 ÷ 0,45 ≈ 222 kg/ha sem a leguminosa.</li><li>Economia: cerca de <b>178 kg de ureia por hectare</b>, além da melhoria da matéria orgânica do solo.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>O consórcio milho-feijão, tradicional no roçado sertanejo, aproveita esse princípio. Leguminosas da caatinga, como o sabiá e a jurema, também fixam nitrogênio e melhoram a pastagem e o solo. Bancos de proteína com leucena e gliricídia alimentam o rebanho e adubam a terra.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a ração do gado com leguminosas (feijão, leucena) é mais rica em proteína que a feita só com capim?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>N₂ do ar não é aproveitado diretamente pelas plantas.</li><li>Bactérias dos nódulos das leguminosas fixam o nitrogênio (mutualismo).</li><li>Rotação e adubação verde reduzem a necessidade de adubo.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o ciclo do nitrogênio, a fixação biológica, a rotação de culturas e a adubação verde com muita frequência. Os vestibulares pedem as etapas do ciclo e as bactérias envolvidas.</p>`);
+
+LV('caatinga-e-erosao',`<h3>A chuva que leva o roçado embora</h3>
+<p>Na encosta onde a caatinga foi derrubada e queimada, a primeira chuva forte do inverno escorre barrenta, levando a camada mais fértil do solo. Ano após ano, aparecem sulcos, pedras afloram e a terra fica pobre. A <b>erosão</b> é um dos caminhos da <b>desertificação</b> do semiárido, e a vegetação é a principal proteção contra ela.</p>
+[[fig:|Encosta com 30% de cobertura, 10% de inclinação e 700 mm de chuva: perda de cerca de 7 toneladas de solo por hectare por ano.]]
+<h3>Como a vegetação protege o solo</h3>
+<ul><li>As copas e a serrapilheira (folhas caídas) amortecem o impacto das gotas de chuva, que desagregam o solo.</li><li>As raízes seguram a terra e abrem caminhos para a água infiltrar.</li><li>A matéria orgânica deixa o solo mais poroso, e a água escorre menos pela superfície.</li></ul>
+<h3>Os fatores da erosão</h3>
+<p>A perda de solo aumenta com a quantidade e a força da chuva, com a inclinação do terreno e, principalmente, com a falta de cobertura vegetal. O solo exposto pode perder dezenas de vezes mais terra que o protegido:</p>
+[[fig:cob=0|A mesma encosta totalmente desmatada: a perda passa de 28 t/ha por ano, erosão grave.]]
+<p>[[exp:cob=90,inc=10,ch=700|Caatinga preservada]] [[exp:cob=0,inc=30,ch=1200|Encosta íngreme, nua, ano chuvoso]] [[exp:cob=60,inc=10,ch=700|Cobertura morta e rebrota]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Desertificação não é o avanço de um deserto de areia: é a degradação da terra em regiões secas, causada por clima e, sobretudo, por uso inadequado (desmatamento, queimadas, superpastoreio). E o solo perdido leva séculos para se formar de novo.</div>
+<h3>Para onde vai o solo</h3>
+<p>A terra arrastada pela enxurrada vai parar nos riachos e açudes, provocando o <b>assoreamento</b>: o açude fica mais raso, guarda menos água e seca mais rápido.</p>
+<h3>Exemplo resolvido</h3>
+<p>Uma encosta sem vegetação perde 40 t de solo por hectare por ano; com cobertura morta e cordões de pedra, a perda cai para 4 t/ha. Em 5 ha e 10 anos, quanto solo se deixa de perder?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Sem conservação: 40 · 5 · 10 = 2 000 t.</li><li>Com conservação: 4 · 5 · 10 = 200 t.</li><li>Diferença: <b>1 800 t</b> de solo fértil mantidas na propriedade, que não vão assorear o açude.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>No sertão, a lenha, o carvão, a abertura de roçados com fogo e o excesso de animais na caatinga contribuem para a degradação. Técnicas de convivência com o semiárido, como cordões de pedra em curva de nível, barragens subterrâneas, cobertura morta e manejo da caatinga, mostram que é possível produzir conservando o solo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que plantar em fileiras que acompanham a curva de nível do terreno, e não morro abaixo, reduz a erosão?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>A vegetação protege o solo do impacto da chuva e da enxurrada.</li><li>Erosão aumenta com chuva, inclinação e solo descoberto.</li><li>Erosão leva à desertificação e ao assoreamento dos açudes.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra erosão, desertificação no semiárido, assoreamento e técnicas de conservação do solo. Os vestibulares pedem a relação entre desmatamento, solo e recursos hídricos.</p>`);
+
+LV('cabras-capacidade-suporte',`<h3>Quantas cabras cabem na caatinga?</h3>
+<p>Um rebanho de cabras solto numa área de caatinga cresce rápido nos primeiros anos. Depois, o crescimento diminui, porque a comida começa a faltar, e a população se estabiliza. Se o criador forçar e colocar mais animais do que a área aguenta, a vegetação não se recupera. Esse limite tem nome: <b>capacidade de suporte</b>.</p>
+[[fig:|30 ha de caatinga, crescimento de 40% ao ano, partindo de 10 cabras: o rebanho se estabiliza em cerca de 36 animais.]]
+<h3>Crescimento exponencial e logístico</h3>
+<p>Com recursos ilimitados, uma população cresce de forma <b>exponencial</b>: quanto mais indivíduos, mais filhotes, e a curva dispara. Na natureza, porém, alimento, água e espaço são limitados. A <b>resistência do meio</b> freia o crescimento, e a curva assume a forma de "S": é o crescimento <b>logístico</b>.</p>
+<div class="lveq">ΔN = r · N · (1 − N/K)<small>r = taxa de crescimento · N = tamanho da população · K = capacidade de suporte</small></div>
+<p>Com N pequeno, o fator (1 − N/K) é quase 1 e o crescimento é quase exponencial. Com N perto de K, ele vai a zero e a população se estabiliza. O crescimento mais rápido ocorre quando N = K/2.</p>
+<h3>Acima da capacidade de suporte</h3>
+<p>Se a população passa de K, falta alimento, os animais emagrecem, adoecem e morrem, e a própria área se degrada, reduzindo K nos anos seguintes:</p>
+[[fig:N0=60|Começando com 60 cabras na mesma área: o rebanho está acima da capacidade e diminui até cerca de 36.]]
+<p>[[exp:A=100,r=.4,N0=10|Área maior]] [[exp:A=30,r=.8,N0=10|Crescimento rápido]] [[exp:A=10,r=.4,N0=30|Área pequena demais]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A capacidade de suporte não é fixa: na seca, a caatinga produz menos forragem e K cai. Um rebanho que estava adequado no inverno pode estar acima do limite no verão.</div>
+<h3>Exemplo resolvido</h3>
+<p>Numa área com capacidade de suporte K = 80 cabras e taxa r = 0,5 por ano, quanto o rebanho cresce num ano partindo de 20, de 40 e de 80 cabras?</p>
+<p><b>Resolução:</b></p>
+<ul><li>N = 20: ΔN = 0,5 · 20 · (1 − 20/80) = <b>7,5 cabras</b>.</li><li>N = 40: ΔN = 0,5 · 40 · (1 − 40/80) = <b>10 cabras</b>, o crescimento máximo (N = K/2).</li><li>N = 80: ΔN = 0: a população se estabiliza.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Na caprinocultura do semiárido, a lotação adequada da caatinga costuma ser de poucos animais por hectare na seca. Rebanhos grandes demais acabam com a rebrota e as sementes das espécies nativas. Guardar forragem do período chuvoso (silagem, feno, palma) e vender animais antes da seca ajudam a manter o rebanho dentro da capacidade.</p>
+<div class="lvq"><b>💭 Para refletir.</b> A população humana também tem uma capacidade de suporte? Que fatores a tecnologia muda nessa conta?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Recursos limitados freiam o crescimento: curva logística em "S".</li><li>ΔN = r·N·(1 − N/K); crescimento máximo em N = K/2.</li><li>Acima de K: falta alimento, mortes e degradação da área.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra curvas de crescimento populacional, resistência do meio e superpastoreio. Os vestibulares pedem a interpretação de curvas exponencial e logística.</p>`);
+
+LV('codigo-genetico',`<h3>A receita guardada no DNA</h3>
+<p>Cada célula de um pé de milho guarda, no DNA, as receitas de milhares de proteínas: as que formam a folha, as que fazem a fotossíntese, as que dão a cor ao grão. Para fabricar uma proteína, a célula copia a receita para uma molécula intermediária, o <b>RNA</b>, e depois a "lê" em grupos de três letras. Essa linguagem é o <b>código genético</b>.</p>
+[[fig:|DNA TAC AAA CCG GTA ATC ATT: o RNA transcrito é AUG UUU GGC CAU UAG, que codifica metionina, fenilalanina, glicina e histidina, e depois para.]]
+<h3>DNA, RNA e proteínas</h3>
+<p>O DNA é formado por quatro bases: adenina (A), timina (T), citosina (C) e guanina (G). Elas se pareiam sempre do mesmo jeito: A com T, C com G. O RNA tem uracila (U) no lugar da timina.</p>
+<ul><li><b>Transcrição</b> (no núcleo): uma fita do DNA serve de molde para formar o RNA mensageiro (RNAm). A do DNA vira U no RNA, T vira A, C vira G e G vira C.</li><li><b>Tradução</b> (nos ribossomos): o RNAm é lido em <b>códons</b>, trincas de bases. Cada códon corresponde a um aminoácido; os aminoácidos se ligam formando a proteína.</li></ul>
+<div class="lveq">DNA → (transcrição) → RNAm → (tradução) → proteína</div>
+<p>O códon AUG inicia a leitura (metionina); UAA, UAG e UGA são <b>códons de parada</b>. Como há 64 códons e só 20 aminoácidos, vários códons codificam o mesmo aminoácido: o código é <b>degenerado</b>.</p>
+<h3>Mutações</h3>
+<p>Uma <b>mutação</b> é uma mudança na sequência do DNA. Trocar uma base pode não mudar nada (mutação silenciosa, por causa da degeneração do código), trocar um aminoácido ou criar um códon de parada antes da hora:</p>
+[[fig:p=9,b=0|Trocar o G da posição 9 por A: o códon vira GGU, que também codifica glicina. A proteína não muda.]]
+<p>[[exp:p=4,b=1|Trocar a posição 4 por T]] [[exp:p=1,b=2|Estragar o códon de início]] [[exp:p=0,b=3|Sem mutação]]</p>
+<div class="lva"><b>⚠ Atenção.</b> No RNA não há timina: o par de A é a <b>uracila</b>. E nem toda mutação é prejudicial: muitas não têm efeito, e algumas trazem vantagens, sendo a matéria-prima da evolução.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um trecho da fita-molde do DNA é TAC GGA TTT ACT. Qual o RNAm transcrito? Quantos aminoácidos ele codifica?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Transcrição base a base: T→A, A→U, C→G, G→C.</li><li>RNAm: <b>AUG CCU AAA UGA</b>.</li><li>AUG (metionina), CCU (prolina), AAA (lisina) e UGA (parada): <b>3 aminoácidos</b>.</li></ul>
+<h3>No dia a dia</h3>
+<p>A biotecnologia usa o código genético para produzir variedades resistentes a pragas, insulina em bactérias e vacinas. Testes de DNA identificam a paternidade de animais de raça e a origem de produtos. A anemia falciforme, mais comum na população negra brasileira, resulta da troca de uma única base no gene da hemoglobina.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a insulina humana produzida por bactérias funciona igual à do pâncreas, se a bactéria é um ser tão diferente de nós?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Transcrição: DNA → RNAm (A–U, T–A, C–G, G–C).</li><li>Tradução: códons de 3 bases → aminoácidos → proteína.</li><li>Mutações podem ser silenciosas, trocar aminoácidos ou criar paradas.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a síntese de proteínas, mutações, transgênicos e o código genético universal. Os vestibulares pedem a transcrição e a tradução de sequências e o efeito de mutações.</p>`);
