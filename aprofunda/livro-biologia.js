@@ -776,3 +776,96 @@ LV('eutrofizacao-do-acude',`<h3>O açude que ficou verde</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Excesso de nitrogênio e fósforo causa explosão de algas.</li><li>A decomposição das algas consome o oxigênio da água.</li><li>Prevenção: tratar esgoto, dosar adubos e proteger a mata ciliar.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra eutrofização quase todo ano, com esgoto, fertilizantes, oxigênio dissolvido e mortandade de peixes. Os vestibulares pedem a sequência de etapas e a relação com os ciclos biogeoquímicos.</p>`);
+
+LV('relacoes-ecologicas',`<h3>Quem ganha e quem perde?</h3>
+<p>Na caatinga e no roçado, as espécies não vivem isoladas: a abelha visita a flor do cajueiro, o carrapato suga o boi, o capim disputa água com o milho, o anu come os carrapatos do gado. Essas interações são as <b>relações ecológicas</b>, classificadas pelo efeito que têm sobre cada participante: ganho (+), prejuízo (−) ou nenhum efeito (0).</p>
+[[fig:|Abelha e flor do cajueiro: mutualismo, as duas espécies ganham (+/+).]]
+<h3>Relações harmônicas</h3>
+<p>Nenhum dos participantes é prejudicado:</p>
+<ul><li><b>Mutualismo</b> (+/+): as duas ganham; pode ser obrigatório, como no líquen (fungo + alga), em que um não vive sem o outro.</li><li><b>Protocooperação</b> (+/+): as duas ganham, mas podem viver separadas, como o anu e o gado.</li><li><b>Comensalismo</b> (+/0): uma aproveita os restos da outra, como o urubu e os restos da caça.</li><li><b>Inquilinismo</b> (+/0): uma usa a outra como abrigo ou apoio, como a bromélia sobre a árvore.</li></ul>
+<h3>Relações desarmônicas</h3>
+<p>Pelo menos um dos participantes é prejudicado:</p>
+<ul><li><b>Parasitismo</b> (+/−): o parasita vive à custa do hospedeiro, geralmente sem matá-lo, como o carrapato no boi.</li><li><b>Predação</b> (+/−): o predador mata e come a presa, como o gavião e o preá.</li><li><b>Competição</b> (−/−): as duas disputam o mesmo recurso escasso, como o capim e o milho pela água.</li></ul>
+[[fig:r=4|Carrapato e boi: parasitismo, o carrapato ganha e o boi perde (+/−).]]
+<p>[[exp:r=1,t=10|Líquen]] [[exp:r=3,t=10|Bromélia na árvore]] [[exp:r=6,t=20|Competição por 20 meses]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Também existem relações <b>intraespecíficas</b>, entre indivíduos da mesma espécie, como as sociedades de abelhas e a competição entre plantas de milho muito próximas. E nem todo parasita é pequeno: a erva-de-passarinho é uma planta parasita de árvores.</div>
+<h3>Exemplo resolvido</h3>
+<p>Classifique: (a) carrapato no boi; (b) fungo e alga formando líquen; (c) capim e milho disputando água; (d) bromélia sobre um tronco.</p>
+<p><b>Resolução:</b></p>
+<ul><li>(a) <b>Parasitismo</b> (+/−).</li><li>(b) <b>Mutualismo obrigatório</b> (+/+): os dois dependem um do outro.</li><li>(c) <b>Competição interespecífica</b> (−/−).</li><li>(d) <b>Inquilinismo</b> (+/0): a bromélia usa a árvore só como apoio.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>No roçado, o anu-preto come carrapatos do gado, as abelhas polinizam o cajueiro e o feijão, e as plantas daninhas competem com a lavoura pela água. Conhecer essas relações ajuda a produzir com menos veneno: atrair os inimigos naturais das pragas e controlar a competição no momento certo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> As bactérias do intestino da vaca, que digerem a celulose do capim, têm que tipo de relação com ela?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Harmônicas: mutualismo, protocooperação, comensalismo e inquilinismo.</li><li>Desarmônicas: parasitismo, predação e competição.</li><li>Classifique pelo efeito em cada lado: +, − ou 0.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra relações ecológicas em situações reais, como pragas, polinização, controle biológico e espécies invasoras. Os vestibulares pedem a classificação das relações e exemplos.</p>`);
+
+LV('sucessao-ecologica',`<h3>O roçado que vira mata de novo</h3>
+<p>Uma área de roçado foi abandonada depois de anos de uso. No primeiro inverno, nascem capins e ervas; alguns anos depois, aparecem o marmeleiro e a jurema; com décadas sem fogo e sem gado, voltam as árvores grandes da caatinga. Essa substituição gradual de comunidades ao longo do tempo é a <b>sucessão ecológica</b>.</p>
+[[fig:|Roçado abandonado há 15 anos: a vegetação está na fase de capins e arbustos.]]
+<h3>As etapas da sucessão</h3>
+<ul><li><b>Comunidade pioneira</b>: as primeiras espécies, resistentes e de crescimento rápido, ocupam o terreno descoberto. Elas modificam o ambiente: fazem sombra, acumulam matéria orgânica, seguram umidade.</li><li><b>Comunidades intermediárias (séries)</b>: as mudanças feitas pelas pioneiras permitem a chegada de outras espécies, como arbustos e árvores jovens.</li><li><b>Comunidade clímax</b>: a comunidade mais estável e diversa possível para aquele clima e solo.</li></ul>
+<p>Ao longo da sucessão, aumentam a biomassa, a diversidade de espécies e a complexidade das relações.</p>
+<h3>Sucessão primária e secundária</h3>
+<p>A sucessão <b>primária</b> começa num ambiente que nunca teve vida, como uma rocha nua: os pioneiros são liquens e musgos, que vão formando um pouco de solo, e o processo leva séculos. A sucessão <b>secundária</b> acontece onde já havia vida e ainda há solo e sementes, como um roçado abandonado, e é bem mais rápida:</p>
+[[fig:a=60|60 anos depois do abandono: a caatinga arbórea está de volta, próxima do clímax.]]
+<p>[[exp:a=3,tp=1|3 anos]] [[exp:a=30,tp=1|30 anos]] [[exp:a=30,tp=0|Rocha nua, 30 anos]] [[exp:a=80,tp=0|Rocha nua, 80 anos]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O clímax não é uma floresta alta em todo lugar: no semiárido, o clímax é a <b>caatinga</b>, adaptada ao clima seco. E perturbações frequentes, como o fogo, mantêm a comunidade nas fases iniciais.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma área de caatinga foi desmatada para plantar milho e, após alguns anos, abandonada. Descreva o que deve acontecer.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Como o solo e as sementes ficaram, ocorre <b>sucessão secundária</b>.</li><li>Primeiro surgem capins e ervas de crescimento rápido; depois arbustos, como o marmeleiro e a jurema.</li><li>Com décadas sem fogo e sem pastoreio intenso, voltam as árvores da caatinga e aumenta a diversidade, aproximando-se do <b>clímax</b>.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Queimadas repetidas e gado solto em excesso interrompem a sucessão e empobrecem o solo, abrindo caminho para a desertificação. Cercar áreas para descanso, deixar a capoeira crescer e plantar espécies nativas aceleram a recuperação.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que os liquens conseguem viver sobre a rocha nua, onde nenhuma planta com raiz sobreviveria?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Sucessão: substituição gradual de comunidades até o clímax.</li><li>Pioneiras modificam o ambiente e abrem caminho para outras espécies.</li><li>Primária (rocha nua, lenta) e secundária (área perturbada, mais rápida).</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra sucessão ecológica em áreas degradadas, recuperação de matas e espécies pioneiras. Os vestibulares pedem a comparação entre sucessão primária e secundária e as mudanças ao longo do processo.</p>`);
+
+LV('resistencia-antibioticos',`<h3>"Tome até o fim, mesmo que melhore antes"</h3>
+<p>Na farmácia, o atendente avisa: o antibiótico deve ser tomado todos os dias, no horário, até completar o tratamento, mesmo que a dor de garganta passe no terceiro dia. Parar antes pode deixar a infecção voltar mais difícil de tratar. A explicação é a mesma da lagarta resistente ao veneno: <b>seleção natural</b>.</p>
+[[fig:|Tratamento de 7 dias interrompido no 3º dia: sobram bactérias, e uma parte maior delas é resistente.]]
+<h3>Antibióticos e bactérias</h3>
+<p><b>Antibióticos</b> são substâncias que matam bactérias ou impedem que se multipliquem, atacando estruturas que só elas têm, como a parede celular bacteriana ou os ribossomos bacterianos. Por isso eles <b>não agem contra vírus</b>, que não têm essas estruturas: tomar antibiótico para gripe não ajuda e ainda favorece bactérias resistentes no corpo.</p>
+<h3>Como a resistência aumenta</h3>
+<p>Numa infecção, há bilhões de bactérias, e por variação genética algumas já são mais resistentes ao antibiótico. Nos primeiros dias, o remédio mata principalmente as sensíveis, e os sintomas melhoram. Se o tratamento para, sobram as mais resistentes, que se multiplicam sem concorrência. Bactérias ainda podem trocar genes de resistência entre si, pelos plasmídeos.</p>
+<div class="lveq">antibiótico seleciona → sobram as resistentes → nova população mais resistente</div>
+[[fig:d=7|Tratamento completo de 7 dias: as bactérias sensíveis e também as mais resistentes são eliminadas.]]
+<p>[[exp:d=0,p=7,m=0|Sem tratamento]] [[exp:d=5,p=7,m=0|Parou no 5º dia]] [[exp:d=7,p=7,m=1|Antibiótico para gripe]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Quem fica resistente é a <b>bactéria</b>, e não a pessoa. E o antibiótico não "ensina" a bactéria a resistir: ele seleciona as que já eram resistentes.</div>
+<h3>Exemplo resolvido</h3>
+<p>Explique, com base na seleção natural, por que tomar antibiótico só por 2 ou 3 dias pode ser pior do que não tomar.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Numa infecção há bactérias sensíveis (maioria) e algumas mais resistentes, por variação genética.</li><li>Nos primeiros dias, o antibiótico mata principalmente as sensíveis; os sintomas melhoram.</li><li>Se o tratamento para, sobram as mais resistentes, que se multiplicam sem concorrência: a infecção volta, e o mesmo remédio funciona pior.</li></ul>
+<p>[[exp:d=3,p=7,m=0|Conferir: interrompido]] [[exp:d=7,p=7,m=0|Conferir: completo]]</p>
+<h3>No dia a dia</h3>
+<p>É comum alguém tomar antibiótico para gripe ou guardar sobras do remédio para usar depois. Os dois hábitos favorecem bactérias resistentes. O antibiótico deve ser usado só com receita, na dose e no tempo indicados. Na criação de animais, o uso de antibióticos sem orientação veterinária também espalha resistência.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que os hospitais são os lugares onde mais aparecem as "superbactérias", resistentes a vários antibióticos?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Antibióticos atacam bactérias, não vírus.</li><li>O uso seleciona as bactérias resistentes.</li><li>Tratamento incompleto favorece a resistência.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a resistência bacteriana como exemplo de seleção natural, o uso correto de antibióticos e a diferença entre vírus e bactérias. Os vestibulares pedem a explicação evolutiva e os mecanismos de resistência.</p>`);
+
+LV('heranca-ligada-ao-sexo',`<h3>Por que há mais homens daltônicos?</h3>
+<p>Na turma, dois meninos confundem o verde com o vermelho no mapa, mas nenhuma menina. Isso não é coincidência: o daltonismo é muito mais comum em homens. O gene que determina essa característica está no <b>cromossomo X</b>, e homens e mulheres têm números diferentes desse cromossomo.</p>
+[[fig:|Mãe portadora (XᴰXᵈ) e pai normal: metade dos filhos homens deve ser daltônica; nenhuma filha, mas metade delas será portadora.]]
+<h3>Os cromossomos sexuais</h3>
+<p>Na espécie humana, as mulheres têm dois cromossomos X (XX) e os homens têm um X e um Y (XY). O cromossomo X é grande e tem muitos genes; o Y é pequeno e quase não tem genes correspondentes aos do X. Genes localizados na parte do X sem correspondente no Y seguem a <b>herança ligada ao sexo</b>.</p>
+<h3>Por que os homens são mais afetados</h3>
+<p>O daltonismo é recessivo: o alelo Xᵈ causa o daltonismo, e Xᴰ, a visão normal.</p>
+<ul><li>A mulher precisa de dois alelos Xᵈ para ser daltônica (XᵈXᵈ); com um só (XᴰXᵈ), é <b>portadora</b> e tem visão normal.</li><li>O homem tem um só X: basta um Xᵈ (XᵈY) para ser daltônico. Não existe homem portador.</li></ul>
+<div class="lveq">filho homem: X da mãe + Y do pai &nbsp;·&nbsp; filha: X da mãe + X do pai</div>
+<p>Por isso o pai <b>nunca</b> passa o daltonismo para o filho homem (ele passa o Y), e a característica parece "pular" gerações, do avô para o neto, através da filha portadora:</p>
+[[fig:m=0,p=1|Pai daltônico e mãe não portadora: todos os filhos homens são normais e todas as filhas são portadoras.]]
+<p>[[exp:m=2,p=0|Mãe daltônica, pai normal]] [[exp:m=1,p=1|Mãe portadora, pai daltônico]] [[exp:m=2,p=1|Os dois daltônicos]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O filho homem recebe o cromossomo X da <b>mãe</b>, nunca do pai. A hemofilia, distúrbio da coagulação do sangue, segue o mesmo padrão de herança.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um homem daltônico (XᵈY) casa-se com uma mulher normal não portadora (XᴰXᴰ). Quais são as probabilidades para os filhos?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Filhas: Xᵈ do pai + Xᴰ da mãe = XᴰXᵈ: <b>100% portadoras</b>, com visão normal.</li><li>Filhos homens: Y do pai + Xᴰ da mãe = XᴰY: <b>100% normais</b>.</li><li>Na geração seguinte, os filhos homens dessas filhas portadoras terão 50% de chance de ser daltônicos.</li></ul>
+<p>[[exp:m=0,p=1|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>O daltonismo é mais comum do que parece: alguns alunos confundem cores no quadro, nos mapas ou em fios elétricos. Usar símbolos e textos, além das cores, ajuda essas pessoas. Conhecer a herança explica por que avô e neto podem ter a mesma característica.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Uma mulher de visão normal cujo pai era daltônico é, com certeza, portadora? Por quê?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Mulher XX, homem XY; genes ligados ao X.</li><li>Homem com um Xᵈ já é daltônico; mulher precisa de dois.</li><li>O filho homem recebe o X da mãe; o pai passa o X só para as filhas.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra daltonismo, hemofilia e heredogramas de herança ligada ao X. Os vestibulares pedem probabilidades para filhos e filhas e a identificação do tipo de herança.</p>`);
