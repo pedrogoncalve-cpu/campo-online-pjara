@@ -365,3 +365,95 @@ LV('agricultura-familiar',`<h3>Quem planta a comida da nossa mesa?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Agricultura familiar: maioria dos estabelecimentos e das pessoas ocupadas, menor parte da área.</li><li>Agronegócio: maior parte da terra, mecanizado, voltado a commodities.</li><li>Políticas públicas: Pronaf, PNAE, PAA e Garantia-Safra.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra agricultura familiar, agronegócio, segurança alimentar e modernização do campo, com dados do Censo Agropecuário. Os vestibulares pedem a revolução verde e os impactos sociais e ambientais da agricultura.</p>`);
+
+LV('idh-do-municipio',`<h3>O que é "se desenvolver"?</h3>
+<p>Na campanha, o prefeito diz que o município "se desenvolveu" porque a arrecadação cresceu. Mas desenvolvimento é só dinheiro? Uma cidade pode ter renda maior e, ao mesmo tempo, crianças fora da escola e pessoas morrendo cedo. Para medir o desenvolvimento de forma mais completa, a ONU criou o <b>Índice de Desenvolvimento Humano</b> (IDH).</p>
+[[fig:|Saúde 0,80, educação 0,55 e renda 0,60: IDH municipal de cerca de 0,642, médio. A educação puxa o índice para baixo.]]
+<h3>As três dimensões do IDH</h3>
+<ul><li><b>Saúde (longevidade)</b>: medida pela esperança de vida ao nascer.</li><li><b>Educação</b>: escolaridade dos adultos e frequência escolar das crianças e jovens.</li><li><b>Renda</b>: renda por pessoa.</li></ul>
+<p>Cada dimensão vira um índice de 0 a 1. O IDH é a <b>média geométrica</b> dos três:</p>
+<div class="lveq">IDH = ∛(saúde × educação × renda)<small>muito baixo &lt; 0,5 · baixo 0,5 a 0,599 · médio 0,6 a 0,699 · alto 0,7 a 0,799 · muito alto ≥ 0,8</small></div>
+<h3>Por que a média geométrica</h3>
+<p>Na média geométrica, um índice muito baixo pesa mais que na média aritmética. Assim, um município não consegue "compensar" uma educação ruim só com renda alta: para subir de faixa, precisa avançar em todas as dimensões, sobretudo na mais fraca:</p>
+[[fig:ed=.8|Se a educação subisse para 0,80, o IDH passaria para cerca de 0,727, desenvolvimento alto.]]
+<p>[[exp:sa=.8,ed=.55,re=.9|Mais renda, mesma educação]] [[exp:sa=.9,ed=.9,re=.9|Tudo alto]] [[exp:sa=.6,ed=.3,re=.4|Município muito pobre]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O IDH não mede tudo: não capta a desigualdade dentro do município, a qualidade do ensino, o meio ambiente ou a participação política. Um IDH médio pode esconder bairros e comunidades rurais em situação muito pior.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um município tem índices de longevidade 0,8, educação 0,6 e renda 0,7. Calcule o IDHM e classifique-o.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Produto: 0,8 · 0,6 · 0,7 = 0,336.</li><li>Raiz cúbica: ∛0,336 ≈ <b>0,695</b>.</li><li>Faixa entre 0,600 e 0,699: desenvolvimento humano <b>médio</b>.</li><li>A média aritmética daria 0,70 (alto). A geométrica, ao penalizar a educação mais baixa, mantém o município na faixa média: melhorar a educação seria a prioridade.</li></ul>
+<p>[[exp:sa=.8,ed=.6,re=.7|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Os IDHs dos municípios do sertão cearense melhoraram muito desde 1991, principalmente na educação e na longevidade. Ainda assim, muitos continuam abaixo da média nacional. Conhecer o cálculo ajuda a ver onde o município está mais atrasado e a cobrar políticas: escolas, postos de saúde, saneamento e geração de renda.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Que indicador você criaria para medir o "bem viver" na sua comunidade, além de saúde, educação e renda?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>IDH: saúde, educação e renda, de 0 a 1.</li><li>É a média geométrica dos três índices.</li><li>Não mede desigualdade interna nem qualidade de vida em todos os aspectos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o IDH, seus limites e a comparação entre países e regiões, muitas vezes com mapas e tabelas. Os vestibulares pedem outros indicadores, como o coeficiente de Gini.</p>`);
+
+LV('matriz-energetica',`<h3>De onde vem a energia?</h3>
+<p>O trator usa diesel; o carro, gasolina ou etanol; a casa, eletricidade; a padaria do povoado, lenha. Somando todas as fontes de energia usadas por um país, obtém-se a sua <b>matriz energética</b>. A do Brasil é uma das mais renováveis do mundo, mas ainda depende muito do petróleo.</p>
+[[fig:|Hidráulica 12%, eólica e solar 8%, biomassa 28%: 48% de energia renovável, perfil parecido com o do Brasil.]]
+<h3>Fontes renováveis e não renováveis</h3>
+<ul><li><b>Não renováveis</b>: petróleo, gás natural, carvão mineral e urânio. Formaram-se em milhões de anos e se esgotam com o uso. Os combustíveis fósseis emitem muito CO₂.</li><li><b>Renováveis</b>: hidráulica, eólica, solar, biomassa (cana, lenha de manejo, biogás). Renovam-se em pouco tempo e emitem pouco CO₂ fóssil.</li></ul>
+<h3>Matriz energética e matriz elétrica</h3>
+<p>A <b>matriz energética</b> inclui toda a energia usada: transportes, indústria, cozinha. A <b>matriz elétrica</b> inclui só a geração de eletricidade. No Brasil, a matriz elétrica é bem mais renovável que a energética, por causa das hidrelétricas, dos parques eólicos e da energia solar; já os transportes dependem muito do petróleo.</p>
+<div class="lveq">parcela renovável = soma das fontes renováveis ÷ total × 100</div>
+[[fig:h=0,e=0,b=5|Uma matriz quase toda fóssil, com só 5% renovável, como a de muitos países industrializados.]]
+<p>[[exp:h=30,e=30,b=30|Matriz muito limpa]] [[exp:h=12,e=30,b=28|Mais vento e sol]] [[exp:h=12,e=8,b=0|Sem biomassa]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Renovável não significa "sem impacto": hidrelétricas alagam terras e deslocam comunidades; parques eólicos e solares ocupam territórios; a lenha sem manejo desmata a caatinga.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um país usa: petróleo 35%, gás natural 10%, carvão 5%, hidráulica 12%, biomassa 26%, eólica e solar 8%, urânio 1%, outras renováveis 3%. Qual a parcela renovável?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Renováveis: 12 + 26 + 8 + 3 = <b>49%</b>.</li><li>Não renováveis: 35 + 10 + 5 + 1 = <b>51%</b>. Conferindo: 49 + 51 = 100%.</li><li>Esse perfil é parecido com o do Brasil: cerca de metade renovável, bem acima da média mundial.</li></ul>
+<p>[[exp:h=12,e=8,b=29|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>No Ceará, aerogeradores aparecem no litoral e nas serras, e placas solares se espalham por casas e propriedades rurais. A energia solar pode reduzir a conta de luz do agricultor e alimentar bombas de poços. Mas é preciso garantir que as comunidades sejam ouvidas antes da instalação de grandes parques e recebam parte dos benefícios.</p>
+<div class="lvq"><b>💭 Para refletir.</b> O Ceará tem muito sol e vento. Por que, mesmo assim, ainda há comunidades rurais com dificuldade de acesso à energia ou pagando contas altas?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Matriz energética: todas as fontes de energia de um país.</li><li>Renováveis: hidráulica, eólica, solar, biomassa; não renováveis: fósseis e urânio.</li><li>O Brasil tem cerca de metade da matriz renovável.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra matriz energética, fontes renováveis, impactos ambientais e sociais das usinas e a comparação Brasil × mundo. Os vestibulares pedem as vantagens e desvantagens de cada fonte.</p>`);
+
+LV('ilha-de-calor',`<h3>Por que a cidade é mais quente?</h3>
+<p>Quem vai do sítio para a cidade ao meio-dia sente a diferença: no centro, o asfalto queima os pés e o ar parece mais abafado. Na praça arborizada, é mais fresco. As cidades criam o seu próprio microclima, mais quente que o campo em volta: a <b>ilha de calor</b>.</p>
+[[fig:|60% de asfalto e concreto e só 10% de árvores: a cidade fica cerca de 3,3 °C mais quente que o campo.]]
+<h3>As causas da ilha de calor</h3>
+<ul><li><b>Materiais</b>: asfalto, concreto e telhas escuras absorvem muita radiação solar e liberam esse calor lentamente, inclusive à noite.</li><li><b>Impermeabilização</b>: sem solo exposto e plantas, há pouca água para evaporar; a evaporação, que retira calor, quase não acontece.</li><li><b>Falta de vegetação</b>: sem árvores, não há sombra nem transpiração.</li><li><b>Calor das atividades</b>: carros, máquinas e aparelhos de ar-condicionado liberam calor.</li><li><b>Prédios</b>: dificultam a circulação do vento.</li></ul>
+<div class="lveq">intensidade da ilha de calor = temperatura urbana − temperatura rural</div>
+<h3>O papel das árvores</h3>
+<p>As árvores fazem sombra e transpiram, retirando calor do ar pela evaporação da água das folhas. Mesmo dentro da cidade, bairros arborizados são bem mais frescos:</p>
+[[fig:a=50|Com 50% de área arborizada, a diferença cai para menos de 1 °C.]]
+<p>[[exp:i=90,a=0|Centro só de concreto]] [[exp:i=30,a=30|Cidade pequena arborizada]] [[exp:i=0,a=0|Campo]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A ilha de calor é um fenômeno <b>local</b>, causado pela própria cidade; é diferente do aquecimento global, que é planetário. Os dois, porém, se somam e tornam as cidades cada vez mais quentes.</div>
+<h3>Exemplo resolvido</h3>
+<p>Num dia de verão, mediu-se: centro (só asfalto e prédios) 34 °C; bairro arborizado 30 °C; zona rural 28 °C. Calcule a intensidade da ilha de calor e explique.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Intensidade: 34 − 28 = <b>6 °C</b>.</li><li>O bairro arborizado ficou <b>4 °C</b> mais fresco que o centro, apesar de também ser urbano.</li><li>As árvores fazem sombra e transpiram; o asfalto absorve calor e não tem água para evaporar.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Mesmo em cidades pequenas do sertão, a praça arborizada e as calçadas com sombra são muito mais frescas que as ruas só de calçamento. Plantar árvores nativas, como a oiticica e o juazeiro, em escolas e ruas é uma forma simples de reduzir o calor.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a ilha de calor costuma ser mais forte à noite, quando o campo esfria rápido e a cidade continua quente?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Ilha de calor: cidade mais quente que o campo em volta.</li><li>Causas: asfalto e concreto, pouca vegetação, impermeabilização e calor das atividades.</li><li>Arborização e áreas permeáveis reduzem o efeito.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra ilha de calor, inversão térmica, poluição urbana e planejamento das cidades. Os vestibulares pedem a distinção entre fenômenos climáticos urbanos e globais.</p>`);
+
+LV('transposicao-sao-francisco',`<h3>A água do Velho Chico no Ceará</h3>
+<p>Por décadas, a ideia de levar água do rio São Francisco para o semiárido setentrional foi debatida. Hoje, os canais do Projeto de Integração levam parte dessa água até os açudes do Ceará, da Paraíba, de Pernambuco e do Rio Grande do Norte. A transposição envolve contas de vazão, mas também perguntas sobre quem recebe a água.</p>
+[[fig:|26 m³/s bombeados, metade para abastecimento humano: água para cerca de 7,5 milhões de pessoas.]]
+<h3>Bacia hidrográfica e vazão</h3>
+<p>Uma <b>bacia hidrográfica</b> é a área drenada por um rio e seus afluentes. A <b>vazão</b> é o volume de água que passa por um ponto por segundo, em m³/s. Para saber quanta água chega por dia, multiplica-se a vazão pelos segundos do dia:</p>
+<div class="lveq">volume diário = vazão (m³/s) × 86 400 s &nbsp;·&nbsp; 1 m³ = 1 000 L</div>
+<h3>O projeto</h3>
+<p>A integração do São Francisco tem dois eixos: o <b>Eixo Norte</b>, que leva água ao Ceará, à Paraíba e ao Rio Grande do Norte, e o <b>Eixo Leste</b>, para Pernambuco e Paraíba. A água é bombeada para subir as serras e segue por canais, túneis e reservatórios até os rios e açudes, como o Castanhão.</p>
+[[fig:h=100|Se toda a vazão de 26 m³/s fosse para consumo humano, daria para cerca de 15 milhões de pessoas.]]
+<p>[[exp:q=10,h=50|Vazão pequena]] [[exp:q=127,h=50|Vazão máxima]] [[exp:q=26,h=20|Mais para irrigação]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A conta é uma estimativa teórica: perdas por evaporação, infiltração e na distribuição reduzem muito a água que chega às torneiras. E a grande pergunta não é só quanta água chega, mas <b>para quem</b>: cidades, indústrias, irrigação ou comunidades rurais difusas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Com vazão de 26 m³/s, quanta água a transposição fornece por dia? Para quantas pessoas daria, considerando 150 litros por pessoa por dia?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Volume diário: 26 · 86 400 = 2 246 400 m³ = 2,25·10⁹ L.</li><li>Pessoas: 2,25·10⁹ ÷ 150 ≈ <b>15 milhões</b>.</li><li>Na prática, perdas e outros usos reduzem esse número.</li></ul>
+<p>[[exp:q=26,h=100|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>O Castanhão, no Jaguaribe, recebe água da transposição e abastece Fortaleza e várias cidades. Para quem vive no sertão central, a questão é se a água chega às comunidades rurais ou fica só nas grandes adutoras. Participar dos comitês de bacia, onde se decide o uso da água, é um direito da população.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Cisternas, barragens subterrâneas e adutoras locais também levam água ao semiárido. Que vantagens têm as soluções pequenas e espalhadas em relação às grandes obras?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Vazão: m³ por segundo; volume diário = vazão × 86 400.</li><li>A transposição leva água do São Francisco ao semiárido setentrional.</li><li>Debate central: distribuição da água entre cidades, agronegócio e comunidades rurais.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a transposição do São Francisco, a gestão da água, a "indústria da seca" e as políticas de convivência com o semiárido. Os vestibulares pedem as bacias hidrográficas brasileiras e os conflitos pelo uso da água.</p>`);
