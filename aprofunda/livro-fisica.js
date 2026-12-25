@@ -926,3 +926,98 @@ LV('pesca-de-zagaia',`<h3>Por que o pescador erra o peixe?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Refração: mudança de direção da luz ao trocar de meio.</li><li>Lei de Snell: n₁·sen θ₁ = n₂·sen θ₂.</li><li>Visto do ar, o objeto na água parece mais raso: h' ≈ h/n.</li><li>Acima do ângulo limite, ocorre reflexão total.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a profundidade aparente, a reflexão total em fibras ópticas e a dispersão da luz. Os vestibulares pedem a lei de Snell e o cálculo do ângulo limite.</p>`);
+
+LV('arco-iris',`<h3>De onde vêm as cores do arco-íris?</h3>
+<p>Depois de uma pancada de chuva no fim da tarde, o arco-íris aparece no céu, sempre do lado oposto ao Sol. Ele nunca aparece ao meio-dia, e as cores vêm sempre na mesma ordem: vermelho por fora, violeta por dentro. Para entender, é preciso juntar três fenômenos que acontecem dentro de cada gota de chuva: <b>refração</b>, <b>reflexão</b> e <b>dispersão</b>.</p>
+[[fig:|Sol a 15° de altura: o topo do arco-íris fica a cerca de 27° acima do horizonte.]]
+<h3>A luz branca é uma mistura de cores</h3>
+<p>A luz do Sol parece branca, mas é a mistura de todas as cores. O índice de refração da água é um pouco diferente para cada cor: maior para o violeta (≈ 1,343) e menor para o vermelho (≈ 1,331). Por isso, ao entrar na água, cada cor se desvia um pouco diferente e elas se separam. Essa separação é a <b>dispersão da luz</b>, a mesma que ocorre num prisma.</p>
+<div class="lveq">n₁ · sen θ₁ = n₂ · sen θ₂<small>lei de Snell · n depende da cor: n<sub>violeta</sub> &gt; n<sub>vermelho</sub></small></div>
+<h3>O caminho da luz na gota</h3>
+<p>O raio de sol entra na gota (refração), bate no fundo dela e volta (reflexão), e sai de novo (outra refração). A luz sai concentrada num ângulo de cerca de <b>42° para o vermelho</b> e <b>40° para o violeta</b>, medidos a partir da direção da sombra da cabeça de quem observa. Cada pessoa vê o arco formado pelas gotas que estão exatamente nesse ângulo; por isso o arco-íris é um círculo centrado no ponto oposto ao Sol.</p>
+<p>Se o Sol está alto, o centro desse círculo fica muito abaixo do horizonte, e o arco desaparece:</p>
+[[fig:h=45|Sol a 45°: o arco ficaria abaixo do horizonte, por isso não se vê arco-íris perto do meio-dia.]]
+<p>[[exp:h=0|Sol se pondo]] [[exp:h=30|Sol a 30°]] [[exp:h=42|Sol a 42°]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O arco-íris não está num lugar fixo do céu: cada observador vê o seu, formado por gotas diferentes. E é a <b>dispersão</b>, e não a reflexão, que separa as cores.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um raio de luz passa do ar (n = 1,00) para a água (n = 1,33) com ângulo de incidência de 53° (sen 53° = 0,80). Qual é o ângulo de refração? (sen 37° = 0,60)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Snell: 1,00 · 0,80 = 1,33 · sen θ₂, então sen θ₂ ≈ 0,60.</li><li>θ₂ ≈ <b>37°</b>: a luz se aproxima da normal ao entrar na água.</li><li>Velocidade na água: v = c/n = 3·10⁸ ÷ 1,33 ≈ 2,26·10⁸ m/s.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>No sertão, o arco-íris aparece no fim da tarde, depois da chuva, sempre do lado oposto ao Sol: a leste, quando o Sol se põe a oeste. Também se vê arco-íris no borrifo da mangueira ou do aspersor, com o Sol às costas. Às vezes surge um segundo arco, mais fraco e com as cores invertidas, formado por duas reflexões dentro da gota.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que, de dentro de um avião, às vezes se vê o arco-íris como um círculo completo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>A luz branca é a mistura das cores.</li><li>Dispersão: cada cor tem um índice de refração diferente.</li><li>Na gota: refração, reflexão e refração; o arco fica a cerca de 42° da sombra do observador.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a dispersão da luz em prismas e no arco-íris, a cor dos objetos e a lei de Snell. Os vestibulares pedem a ordem das cores e o desvio da luz em prismas.</p>`);
+
+LV('lupa-na-folha',`<h3>A mesma lente que amplia e que queima</h3>
+<p>Com a lupa, o menino lê a bula do remédio do gado, de letra miúda. Com a mesma lupa ao sol, ele queima uma folha seca. Uma única lente faz as duas coisas porque é uma <b>lente convergente</b>: o tipo de imagem que ela forma depende de onde está o objeto em relação ao seu <b>foco</b>.</p>
+[[fig:|Lupa de foco 10 cm com a bula a 6 cm: imagem virtual, direita e 2,5 vezes maior.]]
+<h3>Lentes convergentes</h3>
+<p>Uma lente mais grossa no meio que nas bordas é <b>convergente</b>: os raios de sol, que chegam paralelos, saem dela e se cruzam no <b>foco</b>, a uma distância f da lente. Ali a energia se concentra, e a folha seca pega fogo.</p>
+<h3>A equação das lentes</h3>
+<p>A posição da imagem p' e o aumento A se calculam pela <b>equação de Gauss</b>:</p>
+<div class="lveq">1/f = 1/p + 1/p' &nbsp;&nbsp;·&nbsp;&nbsp; A = −p'/p<small>p = distância do objeto · p' &gt; 0: imagem real · p' &lt; 0: imagem virtual · A &gt; 0: imagem direita</small></div>
+<p>Com o objeto <b>entre o foco e a lente</b> (p &lt; f), a imagem é virtual, direita e maior: é a lupa. Com o objeto <b>além do foco</b> (p &gt; f), a imagem é real e invertida, e pode ser projetada numa parede:</p>
+[[fig:p=15|Bula a 15 cm, além do foco: imagem real, invertida e 2 vezes maior, formada a 30 cm da lente.]]
+<p>[[exp:f=10,p=9|Quase no foco]] [[exp:f=10,p=10|Exatamente no foco]] [[exp:f=10,p=30|Bem longe]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Na equação de Gauss, o sinal de p' diz se a imagem é real ou virtual. E a lupa só funciona como lupa com o objeto <b>mais perto que o foco</b>.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma lupa tem distância focal de 10 cm. Uma bula é posta a 5 cm da lente. Onde se forma a imagem e qual é o aumento?</p>
+<p><b>Resolução:</b></p>
+<ul><li>1/p' = 1/10 − 1/5 = −1/10, então p' = <b>−10 cm</b> (virtual, do mesmo lado da bula).</li><li>A = −(−10) ÷ 5 = <b>+2</b>: imagem direita e duas vezes maior.</li></ul>
+<p>[[exp:f=10,p=5|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Com uma lupa, os mais velhos leem bulas e letras miúdas. Ao sol, ela queima folhas secas, o que pode iniciar incêndios no mato seco do sertão. Garrafas PET cheias de água e cacos de vidro abandonados no pasto também funcionam como lentes e podem provocar queimadas.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que uma gota de água sobre a folha de uma planta, ao sol, pode deixar uma manchinha queimada?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Lente convergente concentra os raios de sol no foco.</li><li>Gauss: 1/f = 1/p + 1/p'; aumento A = −p'/p.</li><li>Objeto antes do foco: imagem virtual, direita e maior (lupa).</li><li>Objeto além do foco: imagem real e invertida.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra lupas, projetores, câmeras e o olho humano, quase sempre perguntando sobre o tipo de imagem. Os vestibulares pedem a equação de Gauss e o aumento linear.</p>`);
+
+LV('oculos-da-vovo',`<h3>Por que a vovó estica o braço para ler?</h3>
+<p>A vovó não consegue ler a Bíblia de perto e afasta o livro até o braço esticado. O neto, ao contrário, não enxerga o quadro da sala de aula de longe. Os dois precisam de óculos, mas de lentes opostas. Para entender por quê, é preciso olhar o <b>olho como um instrumento óptico</b>.</p>
+[[fig:|Vovó que só lê a partir de 1 m: precisa de lente convergente de +3 di.]]
+<h3>O olho e a acomodação</h3>
+<p>O cristalino, atrás da pupila, é uma lente convergente que forma a imagem na retina. Para ver nitidamente objetos a diferentes distâncias, músculos mudam a sua curvatura: é a <b>acomodação</b>. O olho normal enxerga bem de cerca de 25 cm (o <b>ponto próximo</b>) até o infinito (o <b>ponto remoto</b>).</p>
+<h3>Os defeitos da visão</h3>
+<p>Na <b>miopia</b>, o olho é "comprido demais": a imagem de objetos distantes se forma antes da retina, e o ponto remoto fica perto. Corrige-se com lente <b>divergente</b>. Na <b>hipermetropia</b> e na <b>presbiopia</b> (vista cansada), o olho não consegue focalizar de perto, e o ponto próximo se afasta. Corrige-se com lente <b>convergente</b>. O "grau" dos óculos é a <b>vergência</b>, medida em dioptrias:</p>
+<div class="lveq">V = 1/f &nbsp;&nbsp;(f em metros)<small>miopia: V = −1/PR · vista cansada: V = 1/0,25 − 1/PP · PR e PP em metros</small></div>
+[[fig:tp=1,d=50|Neto míope que só vê bem até 50 cm: precisa de lente divergente de −2 di.]]
+<p>[[exp:tp=0,d=50|Vista cansada leve]] [[exp:tp=0,d=200|Vista muito cansada]] [[exp:tp=1,d=200|Miopia leve]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Use as distâncias <b>em metros</b> para obter a vergência em dioptrias. Lente convergente tem vergência positiva; divergente, negativa.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um jovem míope só vê nitidamente até 50 cm. Sua avó só lê com o papel a 1 m de distância. Quais lentes cada um precisa?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Neto: V = −1/0,5 = <b>−2 di</b>, lente divergente ("2 graus de miopia").</li><li>Avó: V = 1/0,25 − 1/1 = 4 − 1 = <b>+3 di</b>, lente convergente.</li></ul>
+<p><b>Interpretação:</b> os óculos da avó funcionam como lupa, aumentando as letras; os do neto diminuem as letras quando colocados sobre um texto.</p>
+<p>[[exp:tp=0,d=100|Conferir: avó]] [[exp:tp=1,d=50|Conferir: neto]]</p>
+<h3>No dia a dia do campo</h3>
+<p>A vista cansada atinge quase todo mundo depois dos 40 anos. No campo, muitas crianças têm miopia não diagnosticada e acham que "são ruins na leitura do quadro". Campanhas de saúde ocular nas escolas e consultas pelo SUS fazem diferença no aprendizado.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Como você descobriria, só olhando através dos óculos de alguém para um texto, se a lente é para miopia ou para vista cansada?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>O cristalino é uma lente convergente que se acomoda.</li><li>Miopia: lente divergente, V = −1/PR.</li><li>Hipermetropia e presbiopia: lente convergente.</li><li>Vergência V = 1/f, em dioptrias ("graus").</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra os defeitos da visão e o tipo de lente que os corrige, muitas vezes com esquemas do olho. Os vestibulares pedem o cálculo da vergência a partir dos pontos próximo e remoto.</p>`);
+
+LV('balanco',`<h3>O ritmo certo para empurrar o balanço</h3>
+<p>O balanço de pneu pendurado no pé de manga sobe cada vez mais quando a gente empurra no ritmo certo. Fora do ritmo, os empurrões se atrapalham e ele quase não sai do lugar. Esse ritmo certo não depende da força de quem empurra: depende do <b>comprimento da corda</b>. E o fenômeno de crescer cada vez mais tem nome: <b>ressonância</b>.</p>
+[[fig:|Corda de 2,5 m, empurrões a cada 3,2 s: o ritmo coincide com o período natural (3,17 s) e o balanço entra em ressonância.]]
+<h3>O pêndulo simples</h3>
+<p>Um peso preso a um fio, oscilando com pequenas amplitudes, é um <b>pêndulo simples</b>. O tempo de uma ida e volta completa é o <b>período</b> T. Para ângulos pequenos, ele não depende da massa nem da amplitude, só do comprimento L e da gravidade g:</p>
+<div class="lveq">T = 2π · √(L/g) &nbsp;&nbsp;·&nbsp;&nbsp; f = 1/T</div>
+<p>Esse é o período natural do balanço, o ritmo em que ele "gosta" de oscilar. Quadruplicando o comprimento, o período dobra.</p>
+<h3>A ressonância</h3>
+<p>Quando um sistema recebe impulsos periódicos com a mesma frequência da sua oscilação natural, cada empurrão chega no momento certo e acrescenta energia: a amplitude cresce. Isso é a <b>ressonância</b>. Com outro ritmo, alguns empurrões chegam a favor e outros contra:</p>
+[[fig:Te=2|Empurrões a cada 2 s, fora do ritmo: os impulsos se anulam e o balanço quase não sobe.]]
+<p>[[exp:L=1,Te=2|Corda de 1 m]] [[exp:L=4,Te=4|Corda de 4 m]] [[exp:L=2.5,Te=4.5|Ritmo lento demais]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O período do pêndulo <b>não depende da massa</b>: uma criança e um adulto no mesmo balanço oscilam no mesmo ritmo. E empurrar a cada duas oscilações (2T) também funciona, com menos ganho.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um balanço de pneu tem corda de 2,5 m. Qual é o seu período? A cada quanto tempo convém empurrar? (g = 9,8 m/s²)</p>
+<p><b>Resolução:</b></p>
+<ul><li>T = 2π · √(2,5 ÷ 9,8) ≈ 6,28 · 0,505 ≈ <b>3,17 s</b>.</li><li>Frequência: f = 1 ÷ 3,17 ≈ 0,32 Hz.</li><li>Para ressonância, empurre a cada 3,17 s (ou a cada 6,34 s).</li></ul>
+<p>[[exp:L=2.5,Te=3.2|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>O balanço no galho do cajueiro é um pêndulo, e quem empurra aprende sozinho o ritmo certo. Relógios de pêndulo usavam o período fixo para marcar o tempo. A ressonância também explica por que uma ponte pode balançar perigosamente com o passo cadenciado de uma tropa, e por que um cantor consegue quebrar uma taça com a voz.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se o balanço fosse levado para a Lua, onde a gravidade é seis vezes menor, o ritmo certo de empurrar ficaria mais rápido ou mais lento?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Pêndulo simples: T = 2π√(L/g), independente da massa.</li><li>Cada sistema tem uma frequência natural de oscilação.</li><li>Ressonância: impulsos na frequência natural aumentam a amplitude.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a ressonância em pontes, taças, micro-ondas e na sintonia do rádio, e o período do pêndulo. Os vestibulares pedem cálculos com T = 2π√(L/g) e comparações entre planetas.</p>`);
