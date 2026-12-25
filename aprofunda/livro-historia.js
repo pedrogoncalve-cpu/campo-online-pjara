@@ -624,3 +624,111 @@ LV('primeira-guerra-mundial',`<h3>Meses de lama para avançar alguns metros</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Causas: imperialismo, nacionalismos, alianças e corrida armamentista; estopim em Sarajevo.</li><li>Guerra de trincheiras, com milhões de mortos.</li><li>Tratado de Versalhes: semente de novos conflitos.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra as causas e consequências da Primeira Guerra, a guerra industrial e o Tratado de Versalhes. Os vestibulares pedem o sistema de alianças e a participação do Brasil no conflito.</p>`);
+
+LV('segunda-guerra-e-totalitarismos',`<h3>A guerra mais mortal da história</h3>
+<p>Entre 1939 e 1945, a <b>Segunda Guerra Mundial</b> envolveu países de todos os continentes e causou entre 60 e 70 milhões de mortes, a maioria de civis. Antes dela, regimes <b>totalitários</b> haviam chegado ao poder na Europa, prometendo ordem e grandeza nacional e destruindo a democracia.</p>
+[[fig:|1939: a Alemanha invade a Polônia e começa a Segunda Guerra Mundial.]]
+<h3>O que é totalitarismo</h3>
+<p>Totalitarismo é um regime em que o Estado procura controlar todos os aspectos da vida: política, economia, educação, imprensa e cultura. Suas marcas são o <b>partido único</b>, o <b>culto ao líder</b>, a <b>propaganda</b> intensa, a polícia política, a perseguição a opositores e o nacionalismo extremo. Os principais exemplos são o <b>fascismo</b> italiano de Mussolini (no poder desde 1922) e o <b>nazismo</b> alemão de Hitler (desde 1933); muitos historiadores também incluem o stalinismo na URSS.</p>
+<h3>Por que o nazifascismo cresceu</h3>
+<ul><li>O ressentimento contra o Tratado de Versalhes.</li><li>A crise econômica, com a hiperinflação alemã de 1923 e a crise de 1929, que trouxe desemprego em massa.</li><li>O medo das elites e das classes médias diante do crescimento dos comunistas.</li><li>A propaganda, que apontava "culpados", sobretudo os judeus, e prometia emprego e grandeza.</li></ul>
+<p>O nazismo era também <b>racista</b> e <b>antissemita</b>. Isso levou ao <b>Holocausto</b>: o assassinato sistemático de cerca de 6 milhões de judeus, além de ciganos, pessoas com deficiência, homossexuais e opositores, em campos de concentração e extermínio.</p>
+<h3>A guerra</h3>
+<p>De um lado, o <b>Eixo</b> (Alemanha, Itália e Japão); de outro, os <b>Aliados</b> (Reino Unido, França, URSS a partir de 1941, EUA a partir de 1941, e outros). O Brasil declarou guerra ao Eixo em 1942, após o afundamento de navios brasileiros, e enviou a Força Expedicionária Brasileira (FEB) à Itália em 1944.</p>
+[[fig:a=1945|1945: rendição alemã em maio, bombas atômicas em Hiroshima e Nagasaki em agosto e fim da guerra.]]
+<p>[[exp:a=1933|Hitler no poder]] [[exp:a=1943|Stalingrado]] [[exp:a=1944|FEB na Itália]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A batalha de Stalingrado (1942–1943), vencida pela URSS, é considerada a virada da guerra na Europa. O Exército Vermelho teve papel decisivo na derrota da Alemanha.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que a crise de 1929 favoreceu a ascensão do nazismo na Alemanha?</p>
+<p><b>Resolução:</b></p>
+<ul><li>A crise provocou desemprego em massa e miséria numa Alemanha já humilhada pelo Tratado de Versalhes.</li><li>Os partidos democráticos não conseguiam resolver a crise, e muitos temiam o crescimento dos comunistas.</li><li>O nazismo prometeu ordem, emprego e grandeza nacional e apontou "culpados" (judeus, comunistas), conquistando votos e o apoio de setores da elite.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Durante a guerra, milhares de nordestinos, muitos deles cearenses, foram recrutados como "soldados da borracha" para extrair látex na Amazônia, destinado aos Aliados. Muitos morreram de doenças e nunca voltaram, e seus direitos só foram reconhecidos décadas depois.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Que sinais de alerta da ascensão do nazismo, como o ódio a grupos minoritários e os ataques à imprensa, ainda merecem atenção nas democracias de hoje?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Totalitarismo: partido único, culto ao líder, propaganda e repressão.</li><li>Crise de 1929 e Versalhes favoreceram o nazifascismo.</li><li>Eixo × Aliados; Holocausto; Brasil na guerra com a FEB.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra as características dos regimes totalitários, a propaganda, o Holocausto e a participação do Brasil na guerra. Os vestibulares pedem as causas do conflito e a origem da ONU e da Guerra Fria.</p>`);
+
+LV('brasil-1945-1964',`<h3>Dezenove anos de democracia</h3>
+<p>Com o fim do Estado Novo, em 1945, o Brasil viveu uma experiência democrática, com eleições para presidente, partidos e liberdade de imprensa. Foi um período de industrialização, crescimento das cidades e grandes debates sobre o rumo do país, que terminou com o golpe civil-militar de 1964.</p>
+[[fig:|Juscelino Kubitschek (1956–1961): o Plano de Metas e a construção de Brasília.]]
+<h3>Os governos</h3>
+<ul><li><b>Dutra (1946–1951)</b>: nova Constituição democrática (1946); alinhamento aos EUA no início da Guerra Fria; o Partido Comunista é colocado na ilegalidade.</li><li><b>Vargas (1951–1954)</b>: volta eleito, com nacionalismo econômico: criação da <b>Petrobras</b> (1953), após a campanha "O petróleo é nosso". Pressionado por uma grave crise política, suicida-se em 1954.</li><li><b>JK (1956–1961)</b>: o <b>Plano de Metas</b>, "50 anos em 5", trouxe a indústria automobilística, estradas, energia e a construção de <b>Brasília</b>, inaugurada em 1960. O preço foi o aumento da inflação e da dívida externa.</li><li><b>Jânio Quadros (1961)</b>: renuncia após sete meses.</li><li><b>João Goulart (1961–1964)</b>: propõe as <b>reformas de base</b> (agrária, urbana, educacional); a polarização cresce, e ele é deposto pelo golpe de 1964.</li></ul>
+<div class="lveq">populismo + nacional-desenvolvimentismo + Guerra Fria → polarização → golpe de 1964</div>
+[[fig:p=4|João Goulart: reformas de base, inflação alta e polarização que termina no golpe de 1964.]]
+<p>[[exp:p=1|Vargas e a Petrobras]] [[exp:p=2,o=100|Brasília inaugurada]] [[exp:p=2,o=20|Início das obras]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O termo <b>populismo</b> é discutido pelos historiadores: ele descreve líderes que buscavam apoio direto das massas urbanas, mas também foi usado de forma pejorativa. No campo, as <b>Ligas Camponesas</b> cresceram no período, lutando pela reforma agrária.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que a construção de Brasília é vista como símbolo do nacional-desenvolvimentismo?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Expressava a ideia de que o Estado deveria liderar a modernização e a integração do país.</li><li>Interiorizou a capital, estimulando a ocupação do Centro-Oeste e a abertura de rodovias.</li><li>Mobilizou grandes recursos públicos e trabalhadores migrantes (os candangos), mas também aumentou a inflação e a dívida.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Muitos nordestinos migraram nos anos 1950 e 1960 para construir Brasília e trabalhar nas fábricas do Sudeste. A migração de cearenses para o Sudeste e o Centro-Oeste marcou a história de muitas famílias, e quase toda família do sertão tem alguém que "foi para São Paulo".</p>
+<div class="lvq"><b>💭 Para refletir.</b> As reformas de base de Jango, como a reforma agrária, continuam em debate no Brasil de hoje? Por que são temas tão disputados?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>1945–1964: democracia, industrialização e urbanização.</li><li>Vargas e a Petrobras; JK, o Plano de Metas e Brasília.</li><li>Reformas de base e polarização levam ao golpe de 1964.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o nacional-desenvolvimentismo, a construção de Brasília, a migração nordestina e as reformas de base. Os vestibulares pedem o populismo, a campanha do petróleo e as causas do golpe.</p>`);
+
+LV('independencias-america',`<h3>Um continente se liberta</h3>
+<p>Em cerca de 50 anos, entre 1776 e 1825, quase toda a América deixou de ser colônia de potências europeias. As ideias do <b>Iluminismo</b>, o exemplo das revoluções e o enfraquecimento de Espanha e Portugal com as guerras napoleônicas favoreceram esses movimentos. Mas cada independência teve protagonistas e resultados muito diferentes.</p>
+[[fig:|1804: no Haiti, africanos escravizados fazem uma revolução, abolem a escravidão e fundam a primeira república negra.]]
+<h3>Estados Unidos e Haiti</h3>
+<p>As treze colônias inglesas declararam independência em 1776 e criaram a primeira república moderna das Américas, mas mantiveram a escravidão. No Haiti, então colônia francesa e grande produtora de açúcar, a revolução iniciada em 1791 e liderada por <b>Toussaint Louverture</b> e <b>Dessalines</b> derrotou os franceses. A independência, em 1804, veio junto com o fim da escravidão.</p>
+<h3>A América espanhola</h3>
+<p>Na América espanhola, os <b>criollos</b> (descendentes de espanhóis nascidos na América) lideraram as lutas, insatisfeitos com o monopólio comercial e com a exclusão dos altos cargos. Líderes como <b>Simón Bolívar</b> e <b>San Martín</b> comandaram exércitos que libertaram o continente. Apesar do sonho de união de Bolívar, a região se fragmentou em várias repúblicas.</p>
+[[fig:a=1822|1822: o Brasil se torna independente, mantendo a monarquia e a escravidão.]]
+<p>[[exp:a=1776|Estados Unidos]] [[exp:a=1819|Bolívar]] [[exp:a=1825|Bolívia]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Na maior parte da América, a independência foi conduzida pelas elites locais e pouco mudou a vida dos indígenas, dos escravizados e dos pobres. O Haiti foi a grande exceção, e por isso foi isolado e punido pelas potências da época.</div>
+<h3>Exemplo resolvido</h3>
+<p>Compare a independência do Haiti com a do Brasil.</p>
+<p><b>Resolução:</b></p>
+<ul><li>No <b>Haiti</b>, os próprios escravizados lideraram a luta, aboliram a escravidão e fundaram uma república.</li><li>No <b>Brasil</b>, as elites e o príncipe D. Pedro conduziram o processo, mantendo a monarquia e a escravidão.</li><li>O exemplo haitiano reforçou o medo das elites brasileiras de revoltas escravas e sua opção por uma transição controlada.</li></ul>
+<h3>No dia a dia</h3>
+<p>A Revolução Haitiana é pouco estudada, mas teve grande impacto no Brasil: depois dela, as autoridades vigiavam com mais rigor as reuniões de negros, e as revoltas escravas, como a dos Malês (1835), eram duramente reprimidas.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o Brasil continuou unido em um só país, enquanto a América espanhola se dividiu em muitas repúblicas?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Iluminismo e crise das metrópoles favoreceram as independências.</li><li>Haiti: revolução escrava, abolição e república.</li><li>América espanhola: liderança criolla e fragmentação; Brasil: monarquia e escravidão mantidas.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a comparação entre as independências, o papel das elites, a Revolução Haitiana e o pensamento de Bolívar. Os vestibulares pedem a sociedade colonial espanhola e a fragmentação política.</p>`);
+
+LV('reinos-africanos',`<h3>A África antes dos europeus</h3>
+<p>Durante muito tempo, livros escolares ensinaram que a África "não tinha história" antes da chegada dos europeus. Isso é falso. O continente teve reinos e impérios ricos, cidades de pedra, comércio de longa distância, universidades e uma tradição oral guardada pelos <b>griôs</b>. Conhecer essa história faz parte da história do Brasil, para onde milhões de africanos foram trazidos à força.</p>
+[[fig:|Império do Mali: em 1324, Mansa Musa peregrinou a Meca levando tanto ouro que afetou o preço do metal no Egito.]]
+<h3>Os grandes reinos</h3>
+<ul><li><b>Axum</b> (séculos I a VII), na atual Etiópia: cunhava moedas, comerciava pelo Mar Vermelho e adotou o cristianismo no século IV.</li><li><b>Gana, Mali e Songai</b>, no oeste da África: enriqueceram com o comércio de ouro e sal pelo deserto do Saara, em caravanas de camelos. Tombuctu tornou-se um centro de estudos islâmicos.</li><li><b>Grande Zimbábue</b> (séculos XI a XV), no sudeste: cidade de pedra com muralhas erguidas sem argamassa, ligada ao comércio do Oceano Índico.</li><li><b>Congo</b> (séculos XIV a XIX), na África Central: reino organizado em províncias, em contato com Portugal desde o fim do século XV. Seu rei Afonso I escreveu ao rei português contra o tráfico de escravizados.</li></ul>
+<div class="lveq">carga da caravana ≈ número de camelos × 150 kg</div>
+[[fig:k=4,c=100|Grande Zimbábue: cidade de pedra e comércio de ouro com o Oceano Índico.]]
+<p>[[exp:k=0,c=500|Grande caravana de Gana]] [[exp:k=3|Reino do Congo]] [[exp:k=5|Axum]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A ideia de uma África "sem história" é uma visão <b>eurocêntrica</b>, usada para justificar a escravidão e a colonização. A Lei 10.639/2003 tornou obrigatório o ensino de história e cultura afro-brasileira nas escolas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Com 200 camelos, cada um levando cerca de 150 kg, quanto uma caravana transportava pelo Saara?</p>
+<p><b>Resolução:</b> carga ≈ 200 × 150 kg = 30 000 kg, ou seja, cerca de <b>30 toneladas</b> de sal, ouro, tecidos e outros produtos. [[exp:k=1,c=200|Conferir no experimento]]</p>
+<p>Explique por que a afirmação "a África não tinha história antes dos europeus" é equivocada.</p>
+<ul><li>Existiram reinos e impérios organizados, como Gana, Mali, Songai, Congo, Axum e Grande Zimbábue.</li><li>Havia comércio de longa distância, cidades, arquitetura monumental, escrita (em árabe e outras línguas) e tradição oral.</li><li>A afirmação reflete uma visão eurocêntrica usada para justificar a escravidão e a colonização.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Muitos saberes africanos estão presentes no Nordeste: técnicas de cultivo, a culinária, palavras de origem banta (como cachimbo, moleque e cafuné), a capoeira, o maracatu e as religiões de matriz africana.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a história dos reinos africanos foi tão pouco ensinada nas escolas brasileiras durante tanto tempo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>A África teve reinos e impérios complexos antes dos europeus.</li><li>Comércio transaariano de ouro e sal; cidades e centros de estudo.</li><li>A visão de uma África "sem história" é eurocêntrica.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a diversidade dos povos africanos, a crítica ao eurocentrismo, a tradição oral e a herança africana no Brasil. Os vestibulares pedem o comércio transaariano e o Reino do Congo.</p>`);
+
+LV('fontes-historicas',`<h3>O historiador como investigador</h3>
+<p>Ninguém pode voltar ao passado para ver o que aconteceu. Para conhecê-lo, o historiador trabalha como um investigador: reúne vestígios, as <b>fontes históricas</b>, faz perguntas a elas, compara versões e constrói uma interpretação. Por isso, a história não é uma lista de fatos prontos, mas um conhecimento que se renova com novas fontes e novas perguntas.</p>
+[[fig:|A entrevista com um idoso é uma fonte oral: dá voz a pessoas comuns, mas a memória seleciona e reinterpreta.]]
+<h3>Os tipos de fonte</h3>
+<ul><li><b>Escritas</b>: leis, cartas, jornais, diários, processos, registros de igreja.</li><li><b>Orais</b>: depoimentos e entrevistas, que registram a experiência de quem não deixou textos.</li><li><b>Iconográficas</b>: fotografias, pinturas, mapas, desenhos.</li><li><b>Materiais</b>: objetos, construções, ferramentas, vestígios arqueológicos.</li><li><b>Imateriais</b>: festas, músicas, saberes e modos de fazer.</li></ul>
+<h3>A crítica das fontes</h3>
+<p>Nenhuma fonte é neutra. Toda fonte foi produzida por alguém, em um momento, com uma intenção. Por isso o historiador pergunta:</p>
+<div class="lveq">quem produziu? · quando e onde? · para quem? · com qual intenção? · o que deixou de fora?</div>
+[[fig:f=0|Um documento oficial registra a visão de quem tinha poder e pode esconder os conflitos e a visão dos dominados.]]
+<p>[[exp:f=1|Jornal antigo]] [[exp:f=2|Entrevista com um idoso]]</p>
+<div class="lva"><b>⚠ Atenção.</b> História e memória não são a mesma coisa. A memória é a lembrança viva de um grupo, afetiva e seletiva; a história é o estudo crítico do passado, que compara fontes. As duas se complementam.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um historiador quer estudar a seca de 1932 no Ceará. Que fontes ele poderia usar e que cuidados deve ter?</p>
+<p><b>Resolução:</b></p>
+<ul><li><b>Fontes escritas</b>: jornais da época, relatórios do governo sobre os campos de concentração de retirantes, cartas.</li><li><b>Fontes orais e iconográficas</b>: entrevistas com idosos que viveram a seca ou ouviram relatos dos pais; fotografias.</li><li><b>Cuidados</b>: os relatórios oficiais podem esconder a violência; os jornais tinham posições políticas; as memórias podem misturar épocas. Comparar as fontes torna a interpretação mais confiável.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Cada comunidade tem fontes sobre sua própria história: fotos de família, documentos de terra, a capela, a casa de farinha, as histórias dos mais velhos. O Inventário da Realidade é uma forma de produzir e organizar essas fontes, e os próprios alunos podem ser historiadores da sua comunidade.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se um historiador do futuro estudasse a sua comunidade apenas pelas redes sociais de hoje, que parte da história ficaria de fora?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Fontes: escritas, orais, iconográficas, materiais e imateriais.</li><li>Toda fonte deve ser questionada e comparada.</li><li>História e memória se complementam, mas não são iguais.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem traz quase sempre uma fonte (texto, imagem, charge) e pede sua interpretação, o contexto em que foi produzida e a intenção do autor. Saber fazer a crítica das fontes é uma das habilidades mais cobradas na área de Humanas.</p>`);
