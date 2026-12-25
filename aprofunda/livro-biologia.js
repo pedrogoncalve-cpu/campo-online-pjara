@@ -391,3 +391,99 @@ LV('vacina-do-rebanho',`<h3>Quanto do rebanho precisa ser vacinado?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Vacina: antígenos estimulam anticorpos e memória (imunização ativa).</li><li>R<sub>ef</sub> = R₀·(1 − v); a doença some quando R<sub>ef</sub> &lt; 1.</li><li>Limiar de imunidade de rebanho: 1 − 1/R₀.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra vacinas, soros, imunidade coletiva e campanhas de saúde pública com frequência. Os vestibulares pedem a diferença entre imunização ativa e passiva e a resposta imune.</p>`);
+
+LV('folha-transpirando',`<h3>Por que o feijão murcha ao meio-dia e o mandacaru não?</h3>
+<p>Num dia quente, seco e com vento, o pé de feijão murcha ao meio-dia, e o mandacaru ao lado continua firme. As duas plantas perdem água para o ar, mas em quantidades muito diferentes. Essa perda de água pelas folhas é a <b>transpiração</b>, e as plantas da caatinga têm adaptações notáveis para controlá-la.</p>
+[[fig:|Feijão num dia de 33 °C, 40% de umidade e vento de 10 km/h: perde cerca de 4,5 L de água por metro quadrado de folha por dia.]]
+<h3>Os estômatos</h3>
+<p>Na superfície das folhas há poros microscópicos, os <b>estômatos</b>, cercados por duas células que abrem e fecham o poro. Por eles entra o CO₂ da fotossíntese e sai o vapor d'água. Abrir os estômatos é necessário para fazer fotossíntese, mas custa água: a planta vive esse equilíbrio o tempo todo.</p>
+<h3>O caminho da água</h3>
+<p>A água entra pelas raízes, sobe pelo <b>xilema</b> até as folhas e evapora pelos estômatos. A transpiração "puxa" a coluna de água de baixo para cima, como num canudo. Se a perda supera a absorção, as células perdem turgor e a planta murcha.</p>
+<h3>O que aumenta a transpiração</h3>
+<p>Calor, ar seco e vento aceleram a evaporação nas folhas. Folhas largas e finas perdem mais água; folhas com <b>cutícula</b> grossa, cobertas de cera, ou transformadas em espinhos perdem muito menos:</p>
+[[fig:pl=.35|Mandacaru nas mesmas condições: sem folhas, com cutícula grossa e caule que guarda água, perde cerca de 1,6 L/m² por dia.]]
+<p>[[exp:T=25,UR=80,vt=0,pl=1|Dia fresco e úmido]] [[exp:T=40,UR=15,vt=30,pl=1|Seca com ventania]] [[exp:T=33,UR=40,vt=10,pl=.6|Juazeiro]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Fechar os estômatos economiza água, mas também impede a entrada de CO₂ e reduz a fotossíntese. Por isso as plantas que fecham os estômatos no calor crescem mais devagar nessas horas.</div>
+<h3>Adaptações da caatinga</h3>
+<p>Muitas árvores da caatinga perdem as folhas na seca (<b>caducifólias</b>). Cactos como o mandacaru e a palma fazem o metabolismo <b>CAM</b>: abrem os estômatos à noite, quando é mais fresco, guardam o CO₂ e fazem a fotossíntese de dia, com os estômatos fechados.</p>
+<h3>Exemplo resolvido</h3>
+<p>Num dia quente, seco e com vento, um pé de feijão murcha ao meio-dia, enquanto o mandacaru ao lado não. Por quê?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Calor, ar seco e vento aumentam muito a transpiração das folhas largas do feijão; a perda supera a absorção e a planta murcha.</li><li>O mandacaru não tem folhas (são espinhos), tem cutícula grossa e caule que armazena água.</li><li>Como planta CAM, ele abre os estômatos à noite, perdendo muito menos água.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Plantar feijão e milho na época certa das chuvas, usar cobertura morta no solo e quebra-ventos reduzem a perda de água das culturas. A palma forrageira é a base da alimentação do rebanho na seca porque produz muita massa verde com pouca água.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que as árvores grandes da beira do açude ajudam a manter o ar mais úmido e fresco ao redor?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Transpiração: perda de vapor d'água pelos estômatos.</li><li>Calor, ar seco e vento aumentam a transpiração.</li><li>Caatinga: folhas que caem, espinhos, cutícula e metabolismo CAM.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra adaptações das plantas da caatinga e do cerrado, transpiração, estômatos e o transporte de seiva. Os vestibulares pedem os fatores que controlam a abertura estomática.</p>`);
+
+LV('abelhas-e-polinizacao',`<h3>Sem abelha, pouca castanha</h3>
+<p>O cajueiro floresce, mas só vira caju e castanha a flor que for <b>polinizada</b>. Quem faz esse serviço, de graça, são principalmente as abelhas. Colocar caixas de abelhas perto do cajual aumenta muito a safra; usar inseticida na florada pode derrubá-la. A polinização é uma das <b>relações ecológicas</b> mais importantes para a agricultura.</p>
+[[fig:|2 caixas de abelhas por hectare, sem inseticida: cerca de 640 kg de castanha por hectare.]]
+<h3>Reprodução das plantas com flores</h3>
+<p>Nas angiospermas, as plantas com flores, a flor é o órgão reprodutor. O <b>pólen</b>, produzido nas anteras, precisa chegar ao <b>estigma</b> de uma flor: é a <b>polinização</b>. Depois, ocorre a fecundação, o ovário se desenvolve em <b>fruto</b>, e os óvulos, em <b>sementes</b>. No caju, a castanha é o fruto verdadeiro, e a parte suculenta é o pedúnculo da flor, um pseudofruto.</p>
+<h3>Mutualismo</h3>
+<p>A abelha visita a flor em busca de néctar e pólen, que são seu alimento, e, sem querer, leva pólen de uma flor para outra. As duas espécies ganham: é um <b>mutualismo</b>. Muitas plantas dependem de polinizadores específicos; sem eles, a produção de frutos cai.</p>
+<div class="lveq">mais abelhas → mais flores polinizadas → mais frutos</div>
+<p>Os inseticidas aplicados durante a florada matam as abelhas e quebram essa relação:</p>
+[[fig:ins=1|As mesmas 2 caixas, com inseticida na florada: as abelhas morrem e a produção cai para cerca de 280 kg/ha.]]
+<p>[[exp:cx=0,ins=0|Sem abelhas]] [[exp:cx=6,ins=0|6 caixas por hectare]] [[exp:cx=6,ins=1|6 caixas com veneno]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Polinização e fecundação não são a mesma coisa: a polinização é o transporte do pólen até o estigma; a fecundação é a união das células reprodutoras, que vem depois.</div>
+<h3>Exemplo resolvido</h3>
+<p>No experimento, um cajueiral sem abelhas produz cerca de 160 kg de castanha por hectare, e com 4 caixas por hectare, cerca de 765 kg/ha. Quanto se ganha em 5 ha?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Sem abelhas: 160 · 5 = 800 kg.</li><li>Com abelhas: 765 · 5 ≈ 3 825 kg.</li><li>Ganho: cerca de <b>3 000 kg</b> de castanha, além do mel das 20 caixas.</li></ul>
+<p>[[exp:cx=0,ins=0|Conferir: sem abelhas]] [[exp:cx=4,ins=0|Conferir: 4 caixas]]</p>
+<h3>No dia a dia do campo</h3>
+<p>No Ceará, um dos maiores produtores de caju do Brasil, muitos agricultores combinam o cajueiral com a criação de abelhas, tanto a <i>Apis</i> quanto as nativas sem ferrão, como a jandaíra. Evitar inseticidas na florada, ou aplicá-los no fim da tarde, quando as abelhas não estão no campo, protege os polinizadores e a safra.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o desaparecimento das abelhas no mundo preocupa não só os apicultores, mas também quem produz frutas, café e algodão?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Polinização: transporte do pólen até o estigma.</li><li>Abelha e flor: mutualismo, as duas espécies ganham.</li><li>Inseticida na florada mata polinizadores e reduz a safra.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra polinização, relações ecológicas, o declínio das abelhas e o uso de agrotóxicos. Os vestibulares pedem a estrutura da flor, a formação do fruto e os tipos de polinização.</p>`);
+
+LV('esquistossomose-no-acude',`<h3>A "barriga d'água" e o banho no açude</h3>
+<p>Em várias regiões do Nordeste, tomar banho, pescar ou lavar roupa em certos açudes e lagoas pode transmitir a <b>esquistossomose</b>, a "barriga d'água". A doença é causada por um verme que passa parte da vida num caramujo e parte no ser humano. Entender esse <b>ciclo de vida</b> mostra onde é possível cortá-lo.</p>
+[[fig:|40% das casas sem fossa, poucos caramujos e 3 horas por semana na água: risco de infecção de cerca de 34% em um ano.]]
+<h3>O ciclo do Schistosoma mansoni</h3>
+<ul><li>O verme adulto vive nas veias do intestino da pessoa infectada (<b>hospedeiro definitivo</b>) e põe ovos que saem nas fezes.</li><li>Sem saneamento, as fezes chegam à água; dos ovos saem larvas, os <b>miracídios</b>.</li><li>Os miracídios penetram no caramujo <i>Biomphalaria</i> (<b>hospedeiro intermediário</b>), onde se multiplicam.</li><li>Do caramujo saem as <b>cercárias</b>, larvas que nadam e penetram ativamente pela pele de quem entra na água.</li></ul>
+<div class="lveq">fezes na água → miracídio → caramujo → cercária → pele humana</div>
+<h3>Onde cortar o ciclo</h3>
+<p>Cada elo do ciclo depende do anterior. Sem fezes chegando à água, os caramujos não se infectam; sem caramujos, não há cercárias; sem contato com a água contaminada, as pessoas não se infectam. O risco cresce muito quando todos os elos estão presentes:</p>
+[[fig:car=3|Com muitos caramujos no mesmo açude, o risco sobe para mais de 70%.]]
+<p>[[exp:esg=0,car=3,h=3|Todas as casas com fossa]] [[exp:esg=40,car=0,h=3|Sem caramujos]] [[exp:esg=40,car=3,h=10|Muito tempo na água]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A esquistossomose não é transmitida por beber a água nem de pessoa para pessoa: a cercária entra <b>pela pele</b>. E o caramujo não é o causador da doença, mas o hospedeiro intermediário do verme.</div>
+<h3>Exemplo resolvido</h3>
+<p>Num açude, 40% das casas próximas não têm fossa e há muitos caramujos. Quais elos do ciclo estão presentes? Qual medida corta o ciclo de forma mais duradoura?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Elo 1: fezes de pessoas infectadas chegam à água (casas sem fossa).</li><li>Elo 2: caramujos <i>Biomphalaria</i> recebem os miracídios.</li><li>Elo 3: pessoas que entram na água recebem as cercárias pela pele.</li><li>A medida mais duradoura é o <b>saneamento</b> (fossas e esgoto), junto com o tratamento dos doentes.</li></ul>
+<p>[[exp:esg=40,car=3,h=3|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>A esquistossomose está ligada a açudes, rios e lagoas usados para banho, pesca, lavagem de roupa e irrigação, perto de casas sem saneamento. Exames de fezes oferecidos pelos postos de saúde e o tratamento coletivo ajudam a interromper a transmissão.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que construir fossas nas casas da beira do açude protege até quem mora longe dele?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Agente: <i>Schistosoma mansoni</i>; hospedeiro intermediário: caramujo <i>Biomphalaria</i>.</li><li>Transmissão: cercárias penetram pela pele na água contaminada.</li><li>Prevenção: saneamento, tratamento dos doentes e evitar contato com água suspeita.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a esquistossomose e outras verminoses ligadas ao saneamento, com foco nas formas de prevenção. Os vestibulares pedem os ciclos de vida, os hospedeiros e as formas de contágio.</p>`);
+
+LV('bicho-do-sertao',`<h3>Quem é parente de quem?</h3>
+<p>Abelha, escorpião, minhoca, caramujo, tilápia, sapo, calango, asa-branca e tatu-bola: todos vivem no sertão, mas pertencem a grupos muito diferentes. Para organizar a enorme diversidade dos seres vivos, a Biologia usa a <b>classificação</b>, que agrupa os organismos pelas semelhanças de estrutura e pelo parentesco evolutivo.</p>
+[[fig:|Calango: vertebrado do grupo dos répteis, com pele seca coberta de escamas e temperatura do corpo variável.]]
+<h3>A organização da classificação</h3>
+<p>Os seres vivos são organizados em categorias, da mais ampla para a mais específica: <b>reino</b>, <b>filo</b>, <b>classe</b>, <b>ordem</b>, <b>família</b>, <b>gênero</b> e <b>espécie</b>. Cada espécie recebe um nome científico com duas palavras, em latim: o gênero e o epíteto específico, como <i>Apis mellifera</i>, a abelha-europeia.</p>
+<h3>Invertebrados</h3>
+<ul><li><b>Artrópodes</b>: exoesqueleto, corpo segmentado e patas articuladas. Insetos (abelha, 6 patas e antenas) e aracnídeos (escorpião, 8 patas e sem antenas).</li><li><b>Anelídeos</b>: corpo em anéis, como a minhoca, que respira pela pele.</li><li><b>Moluscos</b>: corpo mole, muitos com concha, como o caramujo.</li></ul>
+<h3>Vertebrados</h3>
+<ul><li><b>Peixes</b> (tilápia): respiração por brânquias.</li><li><b>Anfíbios</b> (sapo): pele úmida, larva aquática (girino).</li><li><b>Répteis</b> (calango): pele seca com escamas, ovo com casca.</li><li><b>Aves</b> (asa-branca): penas, bico, ovo com casca.</li><li><b>Mamíferos</b> (tatu-bola): pelos e glândulas mamárias.</li></ul>
+<p>Aves e mamíferos são <b>endotérmicos</b>: mantêm a temperatura do corpo constante. Os demais são <b>ectotérmicos</b>: a temperatura varia com o ambiente, e por isso o calango toma sol de manhã.</p>
+[[fig:b=8|Tatu-bola: mamífero exclusivo da caatinga, com pelos e mamas, e endotérmico.]]
+<p>[[exp:b=0|Abelha]] [[exp:b=1|Escorpião]] [[exp:b=5|Sapo]] [[exp:b=7|Asa-branca]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Aranha e escorpião não são insetos: são aracnídeos, com 8 patas. E o morcego, que voa, é mamífero, não ave.</div>
+<h3>Exemplo resolvido</h3>
+<p>Classifique o escorpião, a abelha, o sapo-cururu e o tatu-bola. O que o escorpião e a abelha têm em comum?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Escorpião: artrópode, aracnídeo (4 pares de patas, sem antenas).</li><li>Abelha: artrópode, inseto (3 pares de patas, antenas, asas).</li><li>Sapo-cururu: vertebrado anfíbio; tatu-bola: vertebrado mamífero.</li><li>Escorpião e abelha são do mesmo <b>filo</b>: exoesqueleto, corpo segmentado e patas articuladas.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>O tatu-bola, mamífero exclusivo da caatinga, está ameaçado de extinção pela caça e pela destruição do hábitat. A asa-branca, cantada por Luiz Gonzaga, é uma pomba que migra conforme as chuvas. Conhecer a fauna da caatinga, bioma que só existe no Brasil, ajuda a valorizá-la e protegê-la.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o calango fica parado no sol de manhã cedo, e a asa-branca não precisa disso?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Classificação: reino, filo, classe, ordem, família, gênero, espécie.</li><li>Artrópodes, anelídeos e moluscos são invertebrados.</li><li>Vertebrados: peixes, anfíbios, répteis, aves e mamíferos; aves e mamíferos são endotérmicos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a classificação dos seres vivos, adaptações dos animais e a biodiversidade dos biomas brasileiros. Os vestibulares pedem as características de cada grupo e a nomenclatura científica.</p>`);
