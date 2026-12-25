@@ -108,3 +108,115 @@ LV('justica-da-agua',`<h3>Água para três famílias</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Utilitarismo: maior benefício total.</li><li>Igualdade simples: partes iguais.</li><li>Rawls: priorizar quem está em pior situação; véu da ignorância.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra as teorias da justiça de Aristóteles, do utilitarismo e de Rawls aplicadas a políticas públicas, como as cotas. Os vestibulares pedem o véu da ignorância e a crítica ao utilitarismo.</p>`);
+
+LV('contrato-social',`<h3>Por que obedecemos?</h3>
+<p>Ninguém assinou um papel concordando em pagar impostos ou obedecer às leis. Ainda assim, aceitamos governos e regras. Por quê? Nos séculos XVII e XVIII, os filósofos <b>contratualistas</b> responderam com uma hipótese: a sociedade política nasce de um <b>contrato social</b>, um acordo pelo qual as pessoas abrem mão de parte da liberdade em troca de algo. Para pensar isso, eles imaginaram a vida antes de qualquer governo, o <b>estado de natureza</b>.</p>
+[[fig:|Hobbes (1651): sem governo, haveria a "guerra de todos contra todos"; o contrato cria um soberano forte, o Leviatã.]]
+<h3>Três contratualistas</h3>
+<ul><li><b>Thomas Hobbes</b> (<i>Leviatã</i>, 1651): no estado de natureza, cada um luta por si, e a vida seria "solitária, pobre, sórdida, brutal e curta". Para ter segurança, todos entregam sua liberdade a um soberano absoluto.</li><li><b>John Locke</b> (<i>Segundo Tratado sobre o Governo</i>, 1689): as pessoas já têm direitos naturais à vida, à liberdade e à propriedade. O governo existe para protegê-los; se não o fizer, o povo tem <b>direito de resistência</b>. É a base do liberalismo.</li><li><b>Jean-Jacques Rousseau</b> (<i>Do Contrato Social</i>, 1762): o ser humano nasce livre e bom, e a propriedade privada traz a desigualdade. O contrato legítimo faz do povo o soberano, guiado pela <b>vontade geral</b>, que busca o bem comum.</li></ul>
+<div class="lveq">estado de natureza → contrato social → sociedade política (Estado)</div>
+[[fig:f=2|Rousseau (1762): o povo é soberano e segue a vontade geral; governo ideal com participação direta.]]
+<p>[[exp:f=0|Hobbes]] [[exp:f=1|Locke]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O estado de natureza é uma <b>hipótese</b> para pensar a origem do poder legítimo, não um fato histórico. E "vontade geral" não é a soma das vontades individuais, mas o que visa ao bem comum.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um governo passa a confiscar terras dos camponeses e prender quem reclama. Como Hobbes, Locke e Rousseau avaliariam a reação do povo?</p>
+<p><b>Resolução:</b></p>
+<ul><li><b>Hobbes</b>: o soberano é absoluto; resistir seria voltar ao caos. Só se admite resistência se o soberano ameaçar a própria vida do súdito.</li><li><b>Locke</b>: o governo violou os direitos naturais (liberdade e propriedade) e quebrou o contrato; o povo pode resistir e trocar o governo.</li><li><b>Rousseau</b>: um governo que age contra a vontade geral perde a legitimidade; a soberania pertence ao povo, que pode retomá-la.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Uma associação comunitária ou um sindicato rural funciona como um pequeno contrato social: as pessoas aceitam regras comuns para ganhar segurança e força coletiva. A legitimidade da diretoria depende da vontade da assembleia.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Qual dos três contratualistas está mais presente na Constituição brasileira de 1988? Procure no artigo 1º a frase "todo o poder emana do povo".</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Hobbes: segurança em troca da liberdade; soberano absoluto.</li><li>Locke: governo limitado para proteger direitos naturais; direito de resistência.</li><li>Rousseau: soberania popular e vontade geral.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra muito os contratualistas, com trechos de Hobbes, Locke e Rousseau para comparar. Os vestibulares pedem os conceitos de estado de natureza, direito natural e vontade geral.</p>`);
+
+LV('separacao-dos-poderes',`<h3>Quem faz, quem executa, quem julga</h3>
+<p>Se a mesma pessoa fizesse as leis, governasse e julgasse, quem a impediria de abusar? Essa pergunta guiou o filósofo francês <b>Montesquieu</b> (1689–1755), que, em <i>O espírito das leis</i> (1748), defendeu a <b>separação dos poderes</b>: para evitar a tirania, "o poder deve frear o poder".</p>
+[[fig:|Parlamento faz as leis, o rei governa e os juízes julgam: 3 de 3 poderes em mãos diferentes. O poder freia o poder.]]
+<h3>Os três poderes</h3>
+<ul><li><b>Legislativo</b>: faz as leis. No Brasil: Congresso Nacional, Assembleias Legislativas e Câmaras de Vereadores.</li><li><b>Executivo</b>: governa e executa as leis. Presidente, governadores e prefeitos.</li><li><b>Judiciário</b>: julga os conflitos conforme as leis e a Constituição. Juízes e tribunais.</li></ul>
+<h3>Freios e contrapesos</h3>
+<p>Separar não basta: cada poder precisa poder <b>controlar</b> os outros. O Executivo pode vetar leis; o Legislativo pode derrubar vetos, aprovar o orçamento e fiscalizar o governo; o Judiciário pode anular atos e leis contrários à Constituição. É o sistema de <b>freios e contrapesos</b>.</p>
+<div class="lveq">3 poderes em mãos diferentes + controle mútuo = liberdade protegida</div>
+[[fig:l=0,e=0,j=0|O rei faz as leis, governa e julga: um só poder faz tudo. É a tirania.]]
+<p>[[exp:l=1,e=1,j=2|Parlamento faz e executa]] [[exp:l=0,e=0,j=2|Rei faz as leis e governa]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A separação dos poderes é uma marca dos Estados democráticos modernos e aparece na Constituição de 1988 como cláusula pétrea: os poderes são "independentes e harmônicos entre si".</div>
+<h3>Exemplo resolvido</h3>
+<p>Na Câmara de Jaguaretama, um vereador propõe uma lei; o prefeito a veta; os vereadores derrubam o veto; um cidadão questiona a lei na Justiça. Identifique os poderes e os freios e contrapesos.</p>
+<p><b>Resolução:</b></p>
+<ul><li>A Câmara Municipal exerce o <b>Legislativo</b> (faz as leis).</li><li>O prefeito exerce o <b>Executivo</b> e, ao vetar, limita o Legislativo (freio).</li><li>A Câmara, ao derrubar o veto, limita o Executivo (contrapeso).</li><li>O <b>Judiciário</b>, ao julgar se a lei respeita a Constituição, controla os dois. Nenhum poder age sozinho.</li></ul>
+<h3>No dia a dia do município</h3>
+<p>No município não existe Judiciário próprio (os juízes são do estado), mas existem o Executivo (prefeitura) e o Legislativo (Câmara de Vereadores). Fiscalizar a prefeitura, aprovar o orçamento e julgar as contas do prefeito são tarefas dos vereadores, eleitos pela população.</p>
+<div class="lvq"><b>💭 Para refletir.</b> O que acontece com a separação dos poderes quando a Câmara de Vereadores aprova tudo o que o prefeito quer, sem fiscalizar?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Montesquieu: "o poder freia o poder".</li><li>Legislativo, Executivo e Judiciário.</li><li>Freios e contrapesos: controle mútuo entre os poderes.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a tripartição dos poderes, os freios e contrapesos e sua presença na Constituição. Os vestibulares pedem Montesquieu no contexto do Iluminismo e a crítica ao absolutismo.</p>`);
+
+LV('inducao-e-falseabilidade',`<h3>Mil mandacarus provam uma lei?</h3>
+<p>Você observou centenas de mandacarus, e todos tinham espinhos. Pode afirmar com certeza que <b>todo</b> mandacaru tem espinhos? Essa pergunta está no centro de um dos grandes problemas da filosofia da ciência: o <b>problema da indução</b>.</p>
+[[fig:|Com 300 observações e nenhum contraexemplo, a afirmação está corroborada, com confiança de cerca de 99,67%, mas nunca 100%.]]
+<h3>Indução e dedução</h3>
+<p>Na <b>dedução</b>, partimos de premissas gerais e chegamos a uma conclusão que decorre necessariamente delas. Na <b>indução</b>, partimos de casos particulares observados e chegamos a uma generalização. A indução amplia o conhecimento, mas sua conclusão vai além do que foi observado.</p>
+<h3>Hume e o hábito</h3>
+<p>O filósofo escocês <b>David Hume</b> (1711–1776) mostrou que nenhuma quantidade de observações garante que o futuro será igual ao passado. Acreditamos nas regularidades por <b>hábito</b>, não por uma prova racional. Mesmo assim, a confiança cresce com o número de casos, como mostra a <b>regra de Laplace</b>, usada no experimento:</p>
+<div class="lveq">confiança ≈ 1 − 1 ÷ (n + 2), que se aproxima de 100% sem nunca chegar</div>
+<h3>Popper e a falseabilidade</h3>
+<p><b>Karl Popper</b> (1902–1994) propôs inverter o problema: teorias científicas não podem ser provadas, mas podem ser <b>refutadas</b>. Um único contraexemplo confiável derruba uma lei universal. Uma teoria é científica quando é <b>falseável</b>, isto é, quando é possível imaginar um teste que a mostre falsa.</p>
+[[fig:k=1|Basta 1 mandacaru sem espinhos para refutar a afirmação "todo mandacaru tem espinhos".]]
+<p>[[exp:n=1,k=0|Uma só observação]] [[exp:n=1000,k=0|Mil observações]] [[exp:n=1000,k=1|Mil e um contraexemplo]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Para Popper, uma teoria que "explica tudo" e nunca pode ser contrariada por nenhum fato não é científica. Ser falseável não é defeito: é o que permite à ciência corrigir seus erros.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um estudante observou 1 000 mandacarus, todos com espinhos, e concluiu "todo mandacaru tem espinhos". Depois, encontrou um sem espinhos. O que aconteceu, segundo Hume e Popper?</p>
+<p><b>Resolução:</b></p>
+<ul><li>As 1 000 observações davam confiança de cerca de 99,9%, mas nunca provaram a regra: a indução não garante certeza (Hume). [[exp:n=1000,k=0|Conferir]]</li><li>Um único contraexemplo confiável basta para refutar a lei universal (Popper). [[exp:n=1000,k=1|Conferir]]</li><li>A conclusão correta é reformular ("quase todos os mandacarus têm espinhos") e investigar a exceção. A ciência avança corrigindo suas teorias.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Os agricultores fazem induções o tempo todo: "sempre que as formigas carregam ovos para o alto, chove". Muitas vezes acertam, mas o conhecimento é provável, não certo. Registrar quantas vezes a previsão acertou e errou é aplicar o espírito científico ao saber popular.</p>
+<div class="lvq"><b>💭 Para refletir.</b> A afirmação "este remédio milagroso cura quem tem fé, e quem não sarou é porque não tinha fé suficiente" é falseável? Por quê?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Indução: do particular ao geral; não garante certeza.</li><li>Hume: acreditamos nas regularidades por hábito.</li><li>Popper: teorias científicas são falseáveis e podem ser refutadas.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o método científico, o problema da indução e o critério de falseabilidade, muitas vezes com textos de Popper. Os vestibulares pedem a diferença entre indução e dedução.</p>`);
+
+LV('imperativo-categorico',`<h3>E se todo mundo fizesse isso?</h3>
+<p>Antes de agir, o filósofo alemão <b>Immanuel Kant</b> (1724–1804) propõe uma pergunta: "e se todo mundo fizesse isso?". Para ele, uma ação é moral quando a regra que a orienta pode valer para todos, sem contradição. Esse teste é o <b>imperativo categórico</b>.</p>
+[[fig:|Pedir dinheiro prometendo pagar, sabendo que não vai pagar: se todos fizessem, ninguém acreditaria em promessas. Não é universalizável.]]
+<h3>Dever e autonomia</h3>
+<p>Para Kant, o valor moral de uma ação não está nas consequências, mas na <b>intenção</b>: agir <b>por dever</b>, porque é o correto, e não por medo, interesse ou inclinação. A razão dá a si mesma a lei moral: é a <b>autonomia</b>. Kant chama de <b>máxima</b> a regra pessoal que orienta uma ação.</p>
+<h3>As fórmulas do imperativo categórico</h3>
+<div class="lveq">"Age apenas segundo uma máxima tal que possas querer que ela se torne lei universal."</div>
+<p>Uma segunda fórmula diz: trata a humanidade, em ti e nos outros, sempre como <b>fim</b> e nunca apenas como <b>meio</b>. Enganar, explorar ou manipular alguém é usá-lo só como meio.</p>
+<p>O imperativo é <b>categórico</b> porque vale sem condições. Já o <b>imperativo hipotético</b> depende de um objetivo: "se quer passar na prova, estude".</p>
+[[fig:m=1|Ajudar o vizinho quando ele precisar: é possível querer que todos o façam. Universalizável.]]
+<p>[[exp:m=2|Lixo no açude]] [[exp:m=3|Dizer a verdade]] [[exp:m=4|Furar a fila da cisterna]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A ética de Kant é <b>deontológica</b> (do dever), ao contrário do utilitarismo, que julga pelas consequências. Para Kant, mentir é errado mesmo que traga um bom resultado.</div>
+<h3>Exemplo resolvido</h3>
+<p>Aplique o imperativo categórico à máxima: "Furar a fila da cisterna quando eu estiver com pressa".</p>
+<p><b>Resolução:</b></p>
+<ul><li>Máxima: sempre que estiver com pressa, passo na frente dos outros.</li><li>Universalizar: todos, sempre que estivessem com pressa, furariam a fila.</li><li>Como todos têm pressa em algum momento, a fila deixaria de existir: a regra destrói a situação de que depende. Há <b>contradição</b>.</li><li>A máxima não pode ser universalizada; é imoral, e ainda trata os outros apenas como meio. [[exp:m=4|Conferir no experimento]]</li></ul>
+<h3>No dia a dia da comunidade</h3>
+<p>Muitas regras de convivência passam no teste de Kant: devolver a ferramenta emprestada, não jogar lixo no açude, respeitar a vez na distribuição de água. Fazer isso mesmo quando ninguém está vendo é agir por dever, e não por medo da punição.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se um criminoso perguntasse onde está escondido o seu amigo, seria errado mentir? Por que esse exemplo é um desafio para a ética de Kant?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Ética do dever: a intenção, e não as consequências, define o valor moral.</li><li>Imperativo categórico: agir segundo máximas universalizáveis.</li><li>Tratar as pessoas sempre como fim, nunca apenas como meio.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o imperativo categórico, a autonomia e a comparação entre Kant e o utilitarismo. Os vestibulares pedem a diferença entre imperativo categórico e hipotético.</p>`);
+
+LV('justa-medida',`<h3>A virtude está no meio</h3>
+<p>Diante de um incêndio no pasto, uma pessoa foge sem avisar ninguém; outra entra sozinha no fogo; uma terceira avisa os vizinhos e combate o fogo com cuidado. Qual agiu bem? Para <b>Aristóteles</b>, a virtude é a <b>justa medida</b> (o meio-termo) entre dois vícios: um por falta e outro por excesso.</p>
+[[fig:|No ponto 50, a coragem: a justa medida entre a covardia e a temeridade.]]
+<h3>A ética das virtudes</h3>
+<p>Em <i>Ética a Nicômaco</i>, Aristóteles afirma que todos buscam a <b>felicidade</b> (<i>eudaimonia</i>), entendida como a realização plena das capacidades humanas, vivendo de acordo com a razão. Para isso, é preciso desenvolver <b>virtudes</b>: disposições de caráter para agir bem.</p>
+<ul><li>Coragem: entre a covardia (falta) e a temeridade (excesso).</li><li>Generosidade: entre a avareza e o esbanjamento.</li><li>Amabilidade: entre a grosseria e a bajulação.</li></ul>
+<div class="lveq">vício por falta ← virtude (meio-termo) → vício por excesso</div>
+[[fig:v=1,x=90|Generosidade levada ao extremo vira esbanjamento: vício por excesso.]]
+<p>[[exp:v=0,x=10|Covardia]] [[exp:v=2,x=0|Grosseria]] [[exp:v=2,x=100|Bajulação]]</p>
+<h3>Prudência e hábito</h3>
+<p>O meio-termo não é uma média matemática igual para todos: depende da situação. Quem identifica o que é adequado em cada caso é a <b>prudência</b> (<i>phronesis</i>), a sabedoria prática. E as virtudes se formam pelo <b>hábito</b>: tornamo-nos corajosos praticando atos de coragem, e justos praticando a justiça.</p>
+<div class="lva"><b>⚠ Atenção.</b> Justa medida não significa "ficar em cima do muro" nem ser medíocre. A virtude é uma excelência: fazer a coisa certa, na hora certa, da maneira certa e pelo motivo certo.</div>
+<h3>Exemplo resolvido</h3>
+<p>Classifique as atitudes diante de um incêndio no pasto do vizinho: (a) fugir sem avisar ninguém; (b) entrar sozinho no fogo sem equipamento; (c) avisar os vizinhos, fazer aceiros e combater o fogo com cuidado.</p>
+<p><b>Resolução:</b></p>
+<ul><li>(a) Falta de coragem: <b>covardia</b>, vício por falta. [[exp:v=0,x=15|Conferir]]</li><li>(b) Excesso de ousadia, sem medir o risco: <b>temeridade</b>, vício por excesso. [[exp:v=0,x=85|Conferir]]</li><li>(c) Enfrentar o perigo de forma adequada: <b>coragem</b>, a justa medida, indicada pela prudência.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Na roça, aprendemos fazendo: ninguém aprende a cuidar dos animais só lendo. Aristóteles diz o mesmo sobre o caráter: a honestidade, a solidariedade e a coragem se formam na prática diária, nos mutirões, na divisão da água e no cuidado com os mais velhos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Qual seria a justa medida no uso do celular? Como seriam o vício por falta e o vício por excesso?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>A felicidade é o fim da vida humana.</li><li>Virtude: meio-termo entre dois vícios, guiado pela prudência.</li><li>As virtudes se formam pelo hábito.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a ética aristotélica, a justa medida e a felicidade como fim. Os vestibulares pedem a comparação entre a ética das virtudes, Kant e o utilitarismo.</p>`);
