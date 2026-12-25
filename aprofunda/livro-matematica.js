@@ -488,3 +488,100 @@ LV('consorcio-combinatoria',`<h3>De quantas maneiras montar o consórcio?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Princípio fundamental: multiplica-se o número de opções de cada etapa.</li><li>Arranjo: a ordem importa; combinação: a ordem não importa.</li><li>A(n, k) = C(n, k)·k!.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra contagem, arranjos, combinações e permutações em senhas, placas, cardápios, equipes e anagramas. Os vestibulares pedem permutações com repetição e problemas de probabilidade com combinatória.</p>`);
+
+LV('dados-da-quermesse',`<h3>Qual soma apostar na quermesse?</h3>
+<p>Na barraca da quermesse, joga-se dois dados e ganha quem acertar a soma. As somas possíveis vão de 2 a 12, mas será que todas têm a mesma chance? Quem conhece <b>probabilidade</b> sabe que não, e sabe qual número escolher.</p>
+[[fig:|Soma 7: 6 combinações em 36 possíveis, probabilidade de 1/6, a maior de todas.]]
+<h3>O espaço amostral</h3>
+<p>O <b>espaço amostral</b> é o conjunto de todos os resultados possíveis. Com dois dados, cada um com 6 faces, há 6 · 6 = <b>36 resultados</b> igualmente prováveis, contando como diferentes, por exemplo, (1, 6) e (6, 1). Quando os resultados são igualmente prováveis:</p>
+<div class="lveq">P(evento) = casos favoráveis / casos possíveis</div>
+<h3>Por que o 7 é a melhor aposta</h3>
+<p>A soma 7 pode sair de 6 jeitos: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). Já a soma 2 só sai com (1,1), e a soma 12, só com (6,6). As probabilidades formam uma "montanha" com o pico no 7:</p>
+[[fig:s=12|Soma 12: só 1 combinação em 36, probabilidade de cerca de 2,8%.]]
+<h3>Frequência e probabilidade</h3>
+<p>Jogando poucas vezes, a frequência observada pode se afastar bastante da probabilidade. Jogando muitas vezes, ela tende a se aproximar: é a <b>lei dos grandes números</b>.</p>
+<p>[[exp:s=7,n=10|Só 10 jogadas]] [[exp:s=7,n=2000|2 000 jogadas]] [[exp:s=4,n=500|Apostando no 4]]</p>
+<div class="lva"><b>⚠ Atenção.</b> As somas de 2 a 12 são 11 resultados, mas <b>não</b> são igualmente prováveis; o espaço amostral correto tem 36 pares. E os dados não têm memória: depois de sair 7 várias vezes, a chance da próxima jogada continua a mesma.</div>
+<h3>Exemplo resolvido</h3>
+<p>Qual soma escolher? Qual a chance de acertar? Em 360 jogadas, quantas vezes se espera essa soma?</p>
+<p><b>Resolução:</b></p>
+<ul><li>A soma 7 tem 6 combinações em 36: P = 1/6 ≈ <b>16,7%</b>, a maior.</li><li>A soma 12 tem 1 combinação: P = 1/36 ≈ 2,8%.</li><li>Em 360 jogadas, esperam-se cerca de 360 · 1/6 = <b>60 somas 7</b>, e cerca de 10 somas 12.</li></ul>
+<p>[[exp:s=7,n=360|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>Jogos de quermesse, rifas e loterias são exemplos de probabilidade no dia a dia. Entender que nem todos os resultados têm a mesma chance ajuda a não cair em armadilhas. Nas loterias, a chance de ganhar o prêmio máximo é minúscula: na Mega-Sena, com uma aposta simples, cerca de 1 em 50 milhões.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se o prêmio para quem acerta o 12 fosse 30 vezes o valor da aposta, o jogo seria vantajoso para o jogador ou para a barraca?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Dois dados: 36 resultados igualmente prováveis.</li><li>P = favoráveis ÷ possíveis; a soma 7 é a mais provável (1/6).</li><li>Com muitas jogadas, a frequência se aproxima da probabilidade.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra probabilidade com dados, moedas, urnas, sorteios e loterias, e a comparação entre frequência e probabilidade. Os vestibulares pedem espaço amostral, eventos e probabilidade condicional.</p>`);
+
+LV('producao-media-mediana',`<h3>A vaca de raça e a média do rebanho</h3>
+<p>A associação anotou a produção de leite de 9 vacas. Oito produzem entre 6 e 10 litros por dia; uma, de raça, produz 30 litros. Quando se calcula a média, o rebanho parece produzir bem mais do que a maioria das vacas de fato produz. Qual número descreve melhor o rebanho: a <b>média</b>, a <b>mediana</b> ou a <b>moda</b>?</p>
+[[fig:|8 vacas de 6 a 10 L e uma de raça com 30 L: a média é cerca de 10,3 L, mas a mediana é 8 L.]]
+<h3>As medidas de tendência central</h3>
+<ul><li><b>Média</b>: soma dos valores dividida pela quantidade.</li><li><b>Mediana</b>: valor central dos dados em ordem.</li><li><b>Moda</b>: valor mais frequente.</li></ul>
+<h3>Medidas de dispersão</h3>
+<p>Além do "centro", importa saber o quanto os dados se espalham. A <b>amplitude</b> é a diferença entre o maior e o menor valor. O <b>desvio padrão</b> mede o afastamento médio dos valores em relação à média: quanto maior, mais heterogêneo o rebanho.</p>
+<div class="lveq">amplitude = máximo − mínimo &nbsp;&nbsp;·&nbsp;&nbsp; σ = √[Σ(x − média)² / n]</div>
+<h3>O efeito de um valor extremo</h3>
+<p>Um valor muito diferente dos outros, um <b>valor discrepante</b>, puxa a média e aumenta o desvio padrão, mas quase não muda a mediana. Por isso, quando há valores extremos, a mediana representa melhor o valor típico:</p>
+[[fig:x=8|Se a vaca de raça produzisse 8 L como as outras, a média cairia para cerca de 7,9 L, e a mediana continuaria 8 L.]]
+<p>[[exp:x=40|Vaca de raça com 40 L]] [[exp:x=4|Vaca doente com 4 L]] [[exp:x=10|Vaca de 10 L]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Com quantidade <b>par</b> de valores, a mediana é a média dos dois centrais. E a média não precisa ser um dos valores observados: pode não haver nenhuma vaca produzindo exatamente a média.</div>
+<h3>Exemplo resolvido</h3>
+<p>A produção diária (L) de 8 vacas é: 8, 10, 10, 12, 12, 12, 14 e 30. Calcule média, mediana, moda e amplitude. E sem a vaca de raça?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Soma: 108 L; média: 108 ÷ 8 = <b>13,5 L</b>.</li><li>Mediana: (12 + 12) ÷ 2 = <b>12 L</b>; moda: <b>12 L</b>; amplitude: 30 − 8 = <b>22 L</b>.</li><li>Sem a vaca de raça: média 78 ÷ 7 ≈ 11,1 L; mediana 12 L.</li><li>A vaca de 30 L aumentou a média em mais de 2 litros, mas não mudou a mediana.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>O controle leiteiro, anotar quanto cada vaca produz, ajuda a decidir quais animais manter, quais descartar e como alimentar o rebanho. Nas cooperativas de leite, médias e medianas da produção por produtor ajudam a planejar a coleta e a remuneração.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Um comprador de gado vai escolher entre dois rebanhos com a mesma média de produção, mas desvios padrão diferentes. Qual ele deveria preferir, e por quê?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Média, mediana e moda descrevem o centro dos dados.</li><li>Amplitude e desvio padrão descrevem a dispersão.</li><li>Valores extremos afetam a média, mas pouco a mediana.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra média, mediana, moda e desvio padrão em tabelas de produção, notas e salários, muitas vezes pedindo qual medida é mais adequada. Os vestibulares pedem cálculos de variância e interpretação de dados agrupados.</p>`);
+
+LV('area-do-terreno',`<h3>Quanto mede o terreno?</h3>
+<p>O terreno da família tem a frente para a estrada menor que o fundo, que dá no riacho: os lados da frente e do fundo são paralelos, mas de tamanhos diferentes. A figura é um <b>trapézio</b>. Saber a área é essencial para comprar sementes e adubo, fazer o cadastro rural ou negociar a terra.</p>
+[[fig:|Frente de 90 m, fundo de 150 m e comprimento de 120 m: área de 14 400 m², ou 1,44 hectare.]]
+<h3>A área do trapézio</h3>
+<p>Um trapézio tem duas bases paralelas, a maior (B) e a menor (b), e uma altura h, a distância entre elas. Juntando dois trapézios iguais, um deles virado, forma-se um paralelogramo de base B + b e altura h. Por isso a área do trapézio é a metade disso:</p>
+<div class="lveq">A = (B + b) · h / 2<small>a altura é perpendicular às bases, e não o lado inclinado</small></div>
+<p>É como se fosse um retângulo com a <b>média</b> das duas bases como largura.</p>
+<h3>De m² para hectare</h3>
+<p>1 hectare (ha) = 10 000 m², um quadrado de 100 m de lado. Para converter, divide-se a área em m² por 10 000. A quantidade de calcário, adubo ou semente costuma ser recomendada por hectare:</p>
+[[fig:b=150|Se a frente também medisse 150 m, o terreno seria um retângulo de 18 000 m², ou 1,8 ha.]]
+<p>[[exp:B=300,b=10,h=120|Terreno quase triangular]] [[exp:B=200,b=100,h=300|Terreno comprido]] [[exp:B=100,b=100,h=100|Quadrado de 1 ha]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A altura do trapézio é a distância <b>perpendicular</b> entre as bases, e não o comprimento da cerca lateral inclinada. E 1 ha = 10 000 m², não 1 000 m².</div>
+<h3>Exemplo resolvido</h3>
+<p>Um terreno em forma de trapézio tem fundo de 120 m, frente de 80 m e 100 m de distância entre a frente e o fundo. Qual sua área em hectares? Quanto calcário seria preciso, a 2 t/ha?</p>
+<p><b>Resolução:</b></p>
+<ul><li>A = (120 + 80) · 100 ÷ 2 = 200 · 50 = <b>10 000 m²</b> = <b>1 ha</b>.</li><li>Calcário: 1 · 2 = <b>2 toneladas</b>.</li></ul>
+<p>[[exp:B=120,b=80,h=100|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Saber calcular a área do terreno é essencial para comprar ou vender terra, calcular sementes e adubo e fazer o Cadastro Ambiental Rural. Terrenos irregulares podem ser divididos em triângulos, retângulos e trapézios, e as áreas somadas. Pivôs de irrigação formam áreas circulares visíveis em imagens de satélite.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Como você calcularia a área de um terreno de quatro lados que não é trapézio nem retângulo? (Dica: trace uma diagonal.)</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Trapézio: A = (B + b)·h/2.</li><li>A altura é perpendicular às bases.</li><li>1 ha = 10 000 m².</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra áreas de figuras planas em terrenos, plantas de casas e pisos, quase sempre com conversão de unidades. Os vestibulares pedem decomposição de figuras e áreas de polígonos regulares.</p>`);
+
+LV('silo-de-milho',`<h3>Quanto milho cabe no silo?</h3>
+<p>O silo da associação é formado por um corpo cilíndrico com um telhado em forma de cone. Antes da colheita, a diretoria quer saber quantos sacos de milho cabem nele. Para isso, é preciso calcular o <b>volume</b> de dois sólidos geométricos e somá-los.</p>
+<div class="lveq">V<sub>cilindro</sub> = π · r² · h &nbsp;&nbsp;·&nbsp;&nbsp; V<sub>cone</sub> = π · r² · h<sub>c</sub> / 3</div>
+[[fig:|Silo de 2,5 m de raio, 6 m de cilindro e 1,5 m de cone: cerca de 128 m³, uns 1 600 sacos de 60 kg.]]
+<h3>Cilindro e cone</h3>
+<p>O cilindro tem duas bases circulares iguais; seu volume é a área da base vezes a altura. O cone, com a mesma base e a mesma altura, tem exatamente <b>um terço</b> do volume do cilindro: dá para conferir enchendo de areia um cone e despejando num cilindro de mesma base e altura; são necessárias três medidas.</p>
+<h3>De volume para massa</h3>
+<p>Para saber a quantidade de milho, multiplica-se o volume pela <b>densidade</b> do grão a granel, cerca de 750 kg por metro cúbico. Dividindo por 60 kg, obtém-se o número de sacas. Como o raio entra ao quadrado, aumentar o raio aumenta muito o volume:</p>
+[[fig:r=5|Com o dobro do raio (5 m), o volume quadruplica: mais de 500 m³ e cerca de 6 400 sacas.]]
+<p>[[exp:r=2.5,h=10,hc=1.5|Silo mais alto]] [[exp:r=2.5,h=6,hc=0|Sem telhado cônico]] [[exp:r=1,h=2,hc=.5|Paiol pequeno]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Não esqueça a divisão por 3 no volume do cone. E dobrar o raio <b>quadruplica</b> o volume, enquanto dobrar a altura só o duplica.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um silo tem corpo cilíndrico de raio 2 m e altura 6 m, com teto cônico de 1,5 m de altura. Qual o volume total? Quantas toneladas de milho cabem? (π = 3; milho: 750 kg/m³)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Cilindro: 3 · 2² · 6 = 72 m³.</li><li>Cone: 3 · 2² · 1,5 ÷ 3 = 6 m³.</li><li>Total: <b>78 m³</b>; milho: 78 · 750 = 58 500 kg ≈ <b>58,5 t</b>, ou 975 sacas de 60 kg.</li></ul>
+<p><b>Interpretação:</b> com π ≈ 3,14, como no experimento, o volume fica em cerca de 82 m³, um pouco mais.</p>
+<p>[[exp:r=2,h=6,hc=1.5|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Silos, paióis, caixas-d'água e tambores guardam a produção e a água do sítio. Silos de superfície e silos-bolsa guardam o milho para o rebanho na seca. Calcular o volume ajuda a dimensionar a estrutura e a saber quantos animais se consegue alimentar.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Um monte de milho despejado no chão forma um cone. Se ele tem 2 m de raio e 1,2 m de altura, quantas sacas há no monte?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Cilindro: V = πr²h; cone: V = πr²h/3.</li><li>Sólidos compostos: somam-se os volumes das partes.</li><li>Massa = volume × densidade.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra volumes de cilindros, cones, esferas e prismas em silos, reservatórios, embalagens e copos. Os vestibulares pedem troncos de cone e semelhança entre sólidos.</p>`);
