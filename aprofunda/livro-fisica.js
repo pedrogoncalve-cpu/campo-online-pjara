@@ -1208,3 +1208,98 @@ LV('doppler',`<h3>Por que a voz do carro de som muda ao passar?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Fonte se aproximando: som mais agudo; se afastando: mais grave.</li><li>f' = f·v/(v ∓ v<sub>f</sub>).</li><li>A frequência emitida não muda; muda a percebida.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra o efeito Doppler em sirenes, radares, ultrassom médico e na expansão do Universo. Os vestibulares pedem o cálculo da frequência percebida.</p>`);
+
+LV('duas-pedras',`<h3>Água agitada e água calma lado a lado</h3>
+<p>Jogue duas pedras juntas no açude. Os dois conjuntos de ondas se cruzam, e algo curioso aparece: em algumas direções a água fica muito agitada, em outras quase não se mexe. As ondas não se destroem ao se cruzar; elas se <b>somam</b>. Esse fenômeno é a <b>interferência</b>, uma das marcas mais claras do comportamento ondulatório.</p>
+[[fig:|Pedras a 1,2 m uma da outra, ondas de 40 cm: saem 7 faixas de água agitada, separadas por 1,67 m na margem a 5 m.]]
+<h3>Construtiva e destrutiva</h3>
+<p>Num ponto qualquer, chegam ondas das duas pedras, que percorreram distâncias d₁ e d₂. O que decide o efeito é a <b>diferença de caminho</b> Δ = |d₂ − d₁|:</p>
+<div class="lveq">Construtiva: Δ = n · λ &nbsp;&nbsp;·&nbsp;&nbsp; Destrutiva: Δ = (n + ½) · λ<small>n = 0, 1, 2...</small></div>
+<p>Se a diferença é um número inteiro de comprimentos de onda, crista encontra crista e a água se agita muito. Se é um número inteiro mais meio, crista encontra vale e a água fica calma.</p>
+<h3>As faixas na margem</h3>
+<p>As linhas de água agitada e de água calma se alternam. Na margem, a uma distância D das pedras, a separação entre duas faixas agitadas vizinhas é aproximadamente:</p>
+<div class="lveq">Δy ≈ λ · D / d<small>d = distância entre as pedras</small></div>
+[[fig:d=2.4|Pedras a 2,4 m: as faixas ficam mais próximas (0,83 m) e mais numerosas.]]
+<p>[[exp:d=.6,L=.4|Pedras juntinhas]] [[exp:d=1.2,L=.8|Ondas mais longas]] [[exp:d=2.5,L=.2|Ondas curtas, pedras afastadas]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A interferência destrutiva não "destrói" energia: ela é redistribuída, ficando mais concentrada nas faixas construtivas. E a interferência só aparece com fontes de mesma frequência.</div>
+<h3>Exemplo resolvido</h3>
+<p>Duas pedras caem juntas a 1 m uma da outra, gerando ondas de λ = 0,5 m. Um ponto P está a 3,0 m de uma e a 4,0 m da outra; um ponto Q, a 3,0 m e a 3,75 m. O que ocorre em cada um? Qual a separação das faixas na margem a 5 m?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Em P: Δ = 1,0 m = 2λ: <b>construtiva</b>, a água se agita muito.</li><li>Em Q: Δ = 0,75 m = 1,5λ: <b>destrutiva</b>, a água quase não se mexe.</li><li>Na margem: Δy ≈ 0,5 · 5 ÷ 1 = <b>2,5 m</b>.</li></ul>
+<p>[[exp:d=1,L=.5|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>Num show com duas caixas de som, há lugares em que certas notas ficam mais fracas pelo mesmo motivo. O brilho colorido de uma mancha de óleo numa poça e das bolhas de sabão é interferência da luz. Os fones com cancelamento de ruído produzem uma onda oposta ao barulho para anulá-lo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se as duas pedras fossem jogadas com um pequeno atraso uma da outra, as faixas de água calma continuariam no mesmo lugar?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Ondas que se cruzam se somam (superposição).</li><li>Construtiva: Δ = nλ; destrutiva: Δ = (n + ½)λ.</li><li>Separação das faixas: Δy ≈ λD/d.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a interferência em bolhas de sabão, CDs, fones antirruído e na experiência de Young. Os vestibulares pedem a diferença de caminho e a posição das franjas.</p>`);
+
+LV('difracao',`<h3>Ouvir sem ver</h3>
+<p>Do outro lado do muro do curral, dá para ouvir o vaqueiro chamando o gado, mas não dá para vê-lo. O som contorna o muro; a luz não. Os dois são ondas, mas se comportam de modo diferente diante do obstáculo. A explicação está no tamanho da onda comparado ao tamanho da abertura: é a <b>difração</b>.</p>
+[[fig:|Chamado de 300 Hz passando por uma porteira de 1,2 m: o comprimento de onda (1,13 m) é parecido com a abertura, e o som se espalha atrás do muro.]]
+<h3>O que é difração</h3>
+<p><b>Difração</b> é a capacidade de uma onda contornar obstáculos e se espalhar ao passar por uma abertura. Ela é intensa quando o comprimento de onda é <b>comparável ou maior</b> que o tamanho da abertura ou do obstáculo, e fraca quando a onda é muito menor:</p>
+<div class="lveq">λ = v / f &nbsp;&nbsp;·&nbsp;&nbsp; difração forte quando λ ≳ abertura<small>v ≈ 340 m/s (som no ar)</small></div>
+<p>Os sons graves têm comprimentos de onda de metros, do tamanho de portas e muros, e se espalham muito. Os sons agudos têm ondas mais curtas e passam pela abertura mais como um feixe:</p>
+[[fig:f=3000|Um assobio de 3 000 Hz: a onda tem só 11 cm, bem menor que a porteira, e quase não se espalha.]]
+<p>[[exp:f=100,a=1.2|Som bem grave]] [[exp:f=300,a=.3|Fresta estreita]] [[exp:f=4000,a=3|Agudo e porteira larga]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A luz também sofre difração, mas o seu comprimento de onda é de cerca de 0,0000005 m. Só se nota difração da luz em aberturas muito estreitas, como uma fresta fina entre os dedos ou as trilhas de um CD.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma vaca muge com frequência de 170 Hz atrás de uma porteira de 1 m de largura. O som se espalha muito ao passar? E um assobio de 3 400 Hz? (v = 340 m/s)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Mugido: λ = 340 ÷ 170 = <b>2 m</b>, maior que a porteira: difração intensa, o som se espalha para todos os lados.</li><li>Assobio: λ = 340 ÷ 3 400 = <b>0,1 m</b>, dez vezes menor que a porteira: difrata pouco, e quem está de lado ouve menos.</li></ul>
+<p>[[exp:f=170,a=1|Conferir: mugido]] [[exp:f=3400,a=1|Conferir: assobio]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Ouvir o chamado do vizinho atrás do muro, ouvir o radinho na cozinha estando na sala e ouvir a batida grave da festa do outro lado da rua são exemplos de difração. Por isso, de longe, a gente ouve mais o grave do paredão de som que o agudo. No mar, as ondas se espalham ao passar pela abertura de um quebra-mar.</p>
+<div class="lvq"><b>💭 Para refletir.</b> As ondas de rádio AM têm centenas de metros de comprimento. Por que isso ajuda o sinal a chegar a um sítio atrás de uma serra?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Difração: a onda contorna obstáculos e se espalha em aberturas.</li><li>É intensa quando λ é comparável ou maior que a abertura.</li><li>Sons graves difratam mais; a luz difrata pouco no dia a dia.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a difração do som e das ondas de rádio, comparando-a com a da luz. Os vestibulares pedem a relação entre comprimento de onda e tamanho do obstáculo.</p>`);
+
+LV('radio-do-sitio',`<h3>Como a rádio chega ao sítio sem fio nenhum?</h3>
+<p>A rádio da cidade chega ao radinho do sítio, a dezenas de quilômetros, sem nenhum fio ligando os dois. A voz do locutor viaja pelo ar, e até pelo vácuo, como uma <b>onda eletromagnética</b>. Rádio AM, rádio FM, celular, wi-fi, luz e raio X são todos ondas desse mesmo tipo, que diferem só na frequência.</p>
+[[fig:|Rádio FM de 88,1 MHz: o comprimento de onda é de cerca de 3,4 m, e o sinal leva só 100 microssegundos para percorrer 30 km.]]
+<h3>Ondas eletromagnéticas</h3>
+<p>Uma onda eletromagnética é formada por um campo elétrico e um campo magnético que oscilam juntos e se sustentam mutuamente. Ela é produzida por cargas elétricas que oscilam, como os elétrons na antena da rádio, e não precisa de meio material. No vácuo (e, quase igual, no ar), todas viajam à mesma velocidade, a da luz:</p>
+<div class="lveq">c = λ · f ≈ 3 · 10⁸ m/s</div>
+<p>Quanto maior a frequência, menor o comprimento de onda. As rádios AM operam em centenas de quilohertz, com ondas de centenas de metros; as FM, em torno de 100 MHz, com ondas de uns 3 m:</p>
+[[fig:e=.6|Rádio AM de 600 kHz: onda de 500 m de comprimento, que contorna morros e chega mais longe.]]
+<p>[[exp:e=1.2,d=30|AM 1 200 kHz]] [[exp:e=107.9,d=30|FM 107,9 MHz]] [[exp:e=850,d=30|Celular 4G]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Ondas de rádio não são som: são ondas eletromagnéticas, invisíveis, que o rádio converte em som. E todas as ondas eletromagnéticas têm a mesma velocidade no vácuo, qualquer que seja a frequência.</div>
+<h3>Exemplo resolvido</h3>
+<p>Qual é o comprimento de onda de uma rádio FM de 98,5 MHz? E o tamanho de uma antena de λ/4?</p>
+<p><b>Resolução:</b></p>
+<ul><li>λ = c/f = 3·10⁸ ÷ 98,5·10⁶ ≈ <b>3,05 m</b>.</li><li>Antena de λ/4: 3,05 ÷ 4 ≈ <b>0,76 m</b>, como a antena telescópica do radinho.</li></ul>
+<p><b>Interpretação:</b> uma rádio AM de 600 kHz tem λ = 500 m; uma antena de λ/4 teria 125 m. Por isso os rádios AM usam bobinas de ferrite em vez de antenas longas.</p>
+<p>[[exp:e=98.5|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>No interior, muita gente ainda ouve rádio AM porque o sinal chega a sítios longe da cidade, contornando serras. A FM tem som melhor, mas cobre uma área menor. O celular usa ondas de 700 MHz a 2,6 GHz: no alto do morro ou do telhado o sinal melhora porque há linha de visada até a torre.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o sinal do celular some dentro de uma caixa-d'água de metal, mas não dentro de uma casa de taipa?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Ondas eletromagnéticas não precisam de meio e viajam a 3·10⁸ m/s.</li><li>c = λ·f: mais frequência, menor comprimento de onda.</li><li>AM: ondas longas, vão longe; FM e celular: ondas curtas, precisam de visada.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o espectro eletromagnético, rádio, TV, celular e antenas, com cálculos de λ = c/f. Os vestibulares pedem a classificação das ondas e suas aplicações.</p>`);
+
+LV('espectro-sol',`<h3>O que vem junto com a luz do sol?</h3>
+<p>Quem trabalha no roçado ao meio-dia sente o calor do sol na pele e enxerga tudo claro. Mas o sol envia também radiações que não vemos nem sentimos na hora e que podem queimar a pele. Todas elas são <b>ondas eletromagnéticas</b>, distribuídas no <b>espectro eletromagnético</b> conforme o comprimento de onda.</p>
+[[fig:|Luz verde de 550 nm: cada fóton carrega 2,25 eV, e ao meio-dia o índice UV no sertão chega a 13, extremo.]]
+<h3>O espectro do Sol</h3>
+<p>A maior parte da energia solar chega em três faixas: a <b>luz visível</b>, de cerca de 400 nm (violeta) a 700 nm (vermelho); o <b>infravermelho</b>, acima de 700 nm, que sentimos como calor; e o <b>ultravioleta</b> (UV), abaixo de 400 nm, invisível, que causa bronzeamento, queimaduras e câncer de pele.</p>
+<h3>A energia do fóton</h3>
+<p>A luz é emitida e absorvida em pacotes de energia, os <b>fótons</b>. A energia de cada fóton depende só da frequência:</p>
+<div class="lveq">E = h · f = h · c / λ<small>h = 6,6·10⁻³⁴ J·s · em elétron-volts: E (eV) ≈ 1 240 / λ (nm)</small></div>
+<p>Quanto menor o comprimento de onda, mais energia tem cada fóton. Os fótons de UV têm energia suficiente para quebrar ligações das moléculas de DNA da pele; os de luz visível e infravermelho, não:</p>
+[[fig:l=300|Ultravioleta de 300 nm: 4,13 eV por fóton, energia capaz de danificar o DNA das células da pele.]]
+<p>[[exp:l=400,h=12|Violeta]] [[exp:l=700,h=12|Vermelho]] [[exp:l=1000,h=12|Infravermelho]] [[exp:l=300,h=8|UV às 8 h]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Uma luz mais intensa tem <b>mais fótons</b>, e não fótons mais energéticos. O perigo do UV está na energia de cada fóton, e o risco é maior ao meio-dia, mesmo em dias nublados.</div>
+<h3>Exemplo resolvido</h3>
+<p>Qual é a energia de um fóton de luz violeta (400 nm)? E de UV (300 nm)? (h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Violeta: E = 6,6·10⁻³⁴ · 3·10⁸ ÷ 4·10⁻⁷ ≈ <b>4,95·10⁻¹⁹ J</b> (cerca de 3,1 eV).</li><li>UV: E = 6,6·10⁻³⁴ · 3·10⁸ ÷ 3·10⁻⁷ = <b>6,6·10⁻¹⁹ J</b> (cerca de 4,1 eV).</li></ul>
+<p><b>Interpretação:</b> o fóton UV tem cerca de 33% mais energia que o violeta.</p>
+<p>[[exp:l=400|Conferir: violeta]] [[exp:l=300|Conferir: UV]]</p>
+<h3>No dia a dia do campo</h3>
+<p>No sertão cearense, o índice UV passa de 11 (extremo) em boa parte do ano. Trabalhar na roça entre 10 h e 16 h sem chapéu de aba larga, camisa de manga comprida e protetor solar aumenta muito o risco de câncer de pele, e os trabalhadores rurais estão entre os grupos mais afetados.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a gente se queima de sol na praia mesmo sentindo o vento fresco, mas não se queima perto de uma fogueira, que esquenta muito mais?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Espectro solar: UV (&lt; 400 nm), visível (400–700 nm) e infravermelho (&gt; 700 nm).</li><li>Energia do fóton: E = hc/λ.</li><li>O UV tem fótons energéticos que danificam o DNA.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o espectro eletromagnético, os efeitos do UV, filtros solares e a energia dos fótons. Os vestibulares pedem cálculos com E = hf e a ordem das faixas do espectro.</p>`);
