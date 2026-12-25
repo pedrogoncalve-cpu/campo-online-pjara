@@ -732,3 +732,98 @@ LV('engenho-rapadura',`<h3>Por que a garapa ferve tanto tempo sem esquentar mais
 <div class="lvr"><b>Em resumo</b><ul><li>Calor sensível muda a temperatura: Q = m·c·ΔT.</li><li>Calor latente muda o estado, a temperatura constante: Q = m·L.</li><li>Evaporar a água exige muito mais energia que aquecê-la.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra calor latente na produção de doces, na transpiração, em panelas de pressão e em gráficos de aquecimento com patamares de mudança de estado, como na questão do tacho de doce de leite. Os vestibulares combinam calor sensível e latente em problemas de calorimetria.</p>`);
+
+LV('pote-de-barro',`<h3>Como o pote de barro mantém a água fresca?</h3>
+<p>Muito antes da geladeira, o sertanejo já tinha água fresca no pote de barro. A água sai alguns graus abaixo da temperatura do ar, mesmo num dia de calor forte. O segredo não está no barro ser "frio", mas nos seus poros e num fenômeno físico: a <b>evaporação</b>, que retira calor da água.</p>
+[[fig:|Pote de barro num dia de 34 °C com ar seco: a água fica vários graus mais fria que o ambiente.]]
+<h3>A evaporação rouba calor</h3>
+<p>O barro é poroso: um pouco de água atravessa a parede do pote e molha a superfície externa. Ali ela evapora. Para passar do estado líquido para o vapor, a água precisa de energia, o <b>calor latente de vaporização</b>, cerca de 2 400 J por grama na temperatura ambiente. Essa energia é retirada do próprio pote e da água que está dentro dele, que assim esfria.</p>
+<div class="lveq">Q = m<sub>evaporada</sub> · L<small>L ≈ 2 400 J/g (calor latente de vaporização perto da temperatura ambiente)</small></div>
+<p>A garrafa de plástico não tem poros: sem evaporação, a água fica na temperatura do ar.</p>
+[[fig:rec=0|A mesma situação com uma garrafa de plástico: sem evaporação na parede, a água não esfria.]]
+<h3>O papel da umidade e do vento</h3>
+<p>A evaporação é mais intensa quando o ar está <b>seco</b>, porque ele ainda pode receber muito vapor, e quando há <b>vento</b>, que leva embora o ar úmido perto do pote. Por isso o pote funciona tão bem no sertão seco e ventilado, e quase não funciona num dia abafado de chuva:</p>
+<p>[[exp:T=34,UR=20,ven=.75,rec=1|Ar seco e ventilado]] [[exp:T=34,UR=85,ven=.45,rec=1|Ar úmido e parado]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A evaporação acontece a qualquer temperatura, não só na fervura. E o pote não "produz frio": ele apenas transfere calor da água para o vapor que escapa.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um pote contém 8 kg de água a 32 °C. Quanta água precisa evaporar para que ela chegue a 26 °C? Use c = 4,2 J/(g·°C) e L = 2 400 J/g, desprezando a troca de calor com o ar.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Calor que a água precisa perder: Q = 8 000 · 4,2 · 6 = 201 600 J.</li><li>Água evaporada: 201 600 ÷ 2 400 = <b>84 g</b>.</li></ul>
+<p><b>Interpretação:</b> basta evaporar cerca de 1% da água para baixar 6 °C. Na prática, o ar quente também cede calor ao pote, e a água se equilibra alguns graus abaixo da temperatura do ambiente.</p>
+<h3>No dia a dia do campo</h3>
+<p>O pote, a moringa e a quartinha funcionam melhor à sombra e em lugar ventilado. Pendurar um pano molhado na janela, molhar o chão num dia quente e o suor no corpo funcionam pelo mesmo princípio. O frio que se sente ao sair do banho numa ventania também é calor latente: a água que evapora da pele leva calor do corpo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o pote "sua" mais e esfria melhor em agosto, no sertão, do que em março, na quadra chuvosa?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Para evaporar, a água absorve calor latente, retirado do pote e da água.</li><li>Os poros do barro permitem a evaporação na superfície.</li><li>Ar seco e vento aumentam o resfriamento.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o resfriamento por evaporação em potes de barro, moringas, transpiração e climatizadores evaporativos. Os vestibulares combinam calor latente e calor sensível.</p>`);
+
+LV('telhado-quente',`<h3>Por que a casa com telha de zinco vira um forno?</h3>
+<p>No sol forte do sertão, a temperatura dentro de casa depende muito do telhado. A casa coberta de zinco fica abafada à tarde; a de telha de barro é mais fresca; e a coberta de palha de carnaúba é a mais agradável de todas. A diferença está na <b>condução de calor</b> através de cada material.</p>
+[[fig:|Telhado de telha de barro sob o sol: uma quantidade grande de calor atravessa a cobertura e entra na casa.]]
+<h3>Os três modos de transmissão do calor</h3>
+<p>O calor pode passar de um lugar a outro de três maneiras: por <b>condução</b>, de partícula em partícula, através de um material; por <b>convecção</b>, carregado por correntes de ar ou de água; e por <b>radiação</b>, por ondas eletromagnéticas, como o calor do sol, que atravessa até o vácuo.</p>
+<h3>A condução e a lei de Fourier</h3>
+<p>No telhado, o sol aquece a face de cima, e o calor atravessa o material por condução até a face de baixo. A rapidez com que isso acontece, o <b>fluxo de calor</b>, é dada pela lei de Fourier:</p>
+<div class="lveq">Φ = k · A · ΔT / e<small>k = condutividade térmica do material · A = área · ΔT = diferença de temperatura · e = espessura</small></div>
+<p>Materiais com condutividade alta, como os metais, são <b>bons condutores</b>; materiais com condutividade baixa, como palha, madeira, isopor e ar parado, são <b>isolantes</b>. Aumentar a espessura também reduz o fluxo:</p>
+[[fig:k=.06,e=10|Telhado de palha de carnaúba com 10 cm: um material isolante e espesso deixa passar muito menos calor.]]
+<p>[[exp:k=50,e=.5,dT=25|Zinco]] [[exp:k=1,e=1.5,dT=25|Telha de barro]] [[exp:k=.06,e=10,dT=25|Palha]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Isolante não "produz frio": apenas dificulta a passagem do calor, nos dois sentidos. A mesma palha que mantém a casa fresca de dia retarda a perda de calor à noite.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma parede de tijolo (k = 0,7 W/m·K) tem 10 m² e 14 cm de espessura. A diferença de temperatura entre o lado do sol e o de dentro é de 10 °C. Qual é o fluxo de calor? E se a parede tivesse o dobro da espessura?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Φ = 0,7 · 10 · 10 ÷ 0,14 = <b>500 W</b>, como cinco lâmpadas incandescentes de 100 W aquecendo a casa.</li><li>Com o dobro da espessura, o fluxo cai pela metade: <b>250 W</b>.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>As casas de taipa, com paredes grossas, e os telhados de palha de carnaúba são frescos porque usam materiais isolantes. Pé-direito alto, cobogós e lanternins favorecem a convecção, deixando o ar quente sair por cima. Pintar o telhado de branco reduz a absorção da radiação solar.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a cerâmica do chão parece mais fria que o tapete, se os dois estão na mesma temperatura?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>O calor se transmite por condução, convecção e radiação.</li><li>Condução: Φ = k·A·ΔT/e.</li><li>Metais conduzem bem; palha, madeira e ar parado são isolantes.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra os modos de transmissão de calor em garrafas térmicas, geladeiras, estufas, roupas de frio, ilhas de calor e conforto térmico nas casas. Os vestibulares pedem a lei de Fourier e a comparação entre materiais.</p>`);
+
+LV('panela-de-pressao',`<h3>Por que o feijão cozinha mais rápido na panela de pressão?</h3>
+<p>O feijão de corda que leva mais de uma hora numa panela comum fica pronto em poucos minutos na panela de pressão. A panela não usa mais fogo; ela muda a <b>temperatura em que a água ferve</b>. E isso tem a ver com o comportamento dos gases e com a relação entre pressão e ebulição.</p>
+[[fig:|Panela fechada com o gás a 100 °C: a pressão interna passa de 1,2 atm e a água só ferve perto de 110 °C.]]
+<h3>Os gases e a temperatura</h3>
+<p>Num gás, as moléculas se movem em todas as direções e colidem com as paredes do recipiente. Essas colisões produzem a <b>pressão</b>. Aquecendo o gás, as moléculas ficam mais rápidas e batem com mais força e mais frequência. Num recipiente fechado, de volume constante, a pressão aumenta proporcionalmente à temperatura absoluta:</p>
+<div class="lveq">P₁ / T₁ = P₂ / T₂<small>transformação isovolumétrica · T sempre em kelvin (K = °C + 273)</small></div>
+<h3>Pressão maior, fervura mais quente</h3>
+<p>A água ferve quando a pressão do seu vapor iguala a pressão sobre a superfície do líquido. Ao nível do mar, isso acontece a 100 °C. Dentro da panela de pressão, a pressão é maior, e a água precisa chegar a uma temperatura mais alta, entre 110 °C e 120 °C, para ferver. Como as reações de cozimento são mais rápidas a temperaturas maiores, o feijão cozinha em muito menos tempo.</p>
+[[fig:val=0|Com a válvula aberta, a pressão fica em 1 atm e a água ferve a 100 °C, como numa panela comum.]]
+<p>[[exp:Tc=60,val=1|Gás a 60 °C]] [[exp:Tc=120,val=1|Gás a 120 °C]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Nas leis dos gases, a temperatura deve estar <b>em kelvin</b>. Usar graus Celsius leva a resultados absurdos. E a temperatura de ebulição não é fixa: depende da pressão.</div>
+<h3>Exemplo resolvido</h3>
+<p>O ar de uma panela de pressão fechada está a 27 °C e 1 atm. Se for aquecido a 127 °C, sem escapar, qual será a pressão?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Em kelvin: T₁ = 27 + 273 = 300 K; T₂ = 127 + 273 = 400 K.</li><li>Volume constante: P₂ = 1 · 400 ÷ 300 ≈ <b>1,33 atm</b>.</li></ul>
+<p><b>Interpretação:</b> usar Celsius daria 127 ÷ 27 ≈ 4,7 atm, um erro grave. Na panela real, o vapor de água eleva bastante a pressão, até a válvula começar a liberar o excesso.</p>
+<h3>No dia a dia do campo</h3>
+<p>A panela de pressão é indispensável para cozinhar feijão de corda, mocotó e carne de bode. A válvula precisa estar sempre limpa: se entupir, a pressão sobe sem controle, e por isso existe também a válvula de segurança. Nas serras mais altas, como a da Ibiapaba, a pressão atmosférica é menor, e a água ferve um pouco abaixo de 100 °C.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que é difícil cozinhar feijão no alto de uma montanha muito elevada, mesmo com a água fervendo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Volume constante: P/T = constante, com T em kelvin.</li><li>A temperatura de ebulição aumenta com a pressão.</li><li>Na panela de pressão, a água ferve acima de 100 °C e os alimentos cozinham mais rápido.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a relação entre pressão e ebulição em panelas de pressão, altitude e na experiência da seringa com água quente. Os vestibulares pedem as transformações gasosas e a equação geral dos gases.</p>`);
+
+LV('motor-do-trator',`<h3>Por que o motor do trator esquenta tanto?</h3>
+<p>O motor do trator queima diesel e transforma parte dessa energia em trabalho para puxar o arado. Mas boa parte da energia sai pelo escapamento e pelo radiador, na forma de calor. Isso não é defeito: é uma lei da natureza. A <b>segunda lei da Termodinâmica</b> impõe um limite ao rendimento de qualquer motor.</p>
+[[fig:|Combustão a 1 000 °C e ambiente a 30 °C: o rendimento máximo teórico é de cerca de 76%; o motor real, com 35%, é possível.]]
+<h3>Máquinas térmicas</h3>
+<p>Uma <b>máquina térmica</b> funciona em ciclos: recebe calor Q<sub>q</sub> de uma fonte quente (a combustão), transforma uma parte em trabalho τ e rejeita o restante Q<sub>f</sub> para uma fonte fria (o ambiente). Pela conservação da energia:</p>
+<div class="lveq">Q<sub>q</sub> = τ + Q<sub>f</sub> &nbsp;&nbsp;·&nbsp;&nbsp; η = τ / Q<sub>q</sub><small>η = rendimento</small></div>
+<h3>O limite de Carnot</h3>
+<p>A segunda lei da Termodinâmica afirma que é impossível uma máquina transformar todo o calor recebido em trabalho: parte sempre precisa ser rejeitada. O engenheiro francês Sadi Carnot mostrou que o maior rendimento possível depende só das temperaturas das fontes, em kelvin:</p>
+<div class="lveq">η<sub>máx</sub> = 1 − T<sub>f</sub> / T<sub>q</sub></div>
+<p>Quanto maior a diferença entre a fonte quente e a fria, maior o rendimento possível. Se o motor real anunciar um rendimento acima desse limite, ele é impossível:</p>
+[[fig:Tq=300,eta=50|Com combustão a apenas 300 °C, o limite cai para cerca de 47%: um motor de 50% seria impossível.]]
+<p>[[exp:Tq=600,Tf=30,eta=35|Combustão a 600 °C]] [[exp:Tq=1500,Tf=30,eta=35|Combustão a 1 500 °C]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Use as temperaturas <b>em kelvin</b> na fórmula de Carnot. E nenhum motor real atinge o rendimento de Carnot: atritos e perdas o mantêm bem abaixo.</div>
+<h3>Exemplo resolvido</h3>
+<p>No motor de um trator, a combustão ocorre a cerca de 930 °C e o ambiente está a 27 °C. Qual é o rendimento máximo teórico? Se o motor real tem 30% e recebe 1 000 J por ciclo, quanto trabalho realiza e quanto calor rejeita?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Em kelvin: T<sub>q</sub> = 1 203 K; T<sub>f</sub> = 300 K.</li><li>Carnot: η = 1 − 300 ÷ 1 203 ≈ <b>75%</b>.</li><li>Trabalho real: 0,30 · 1 000 = <b>300 J</b> por ciclo.</li><li>Calor rejeitado: 1 000 − 300 = <b>700 J</b>, que saem pelo escapamento e pelo radiador.</li></ul>
+<p>[[exp:Tq=930,Tf=27,eta=30|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>O trator aquece muito porque mais da metade da energia do diesel vira calor rejeitado; o radiador e a ventoinha existem para retirar esse calor. Motores bem regulados, com filtros limpos e bicos em bom estado, aproximam-se mais do rendimento de projeto e gastam menos combustível.</p>
+<div class="lvq"><b>💭 Para refletir.</b> A geladeira tira calor do interior frio e joga no ambiente quente. Isso contradiz a segunda lei? Do que ela precisa para funcionar?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Máquina térmica: Q<sub>q</sub> = τ + Q<sub>f</sub>; rendimento η = τ/Q<sub>q</sub>.</li><li>Nenhuma máquina converte todo o calor em trabalho (segunda lei).</li><li>Limite de Carnot: η<sub>máx</sub> = 1 − T<sub>f</sub>/T<sub>q</sub>, em kelvin.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a segunda lei da Termodinâmica em motores, usinas termelétricas e geladeiras, muitas vezes perguntando por que o rendimento é limitado. Os vestibulares pedem o ciclo de Carnot e o cálculo de rendimentos.</p>`);

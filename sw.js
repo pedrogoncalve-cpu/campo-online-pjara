@@ -1,4 +1,4 @@
-const CACHE = 'campo-online-v182';
+const CACHE = 'campo-online-v183';
 const FILES = ['./', './index.html', './app.html', './manifest.json', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './campina.webp', './jspdf.umd.min.js', './three.module.min.js', './three-extras.js', './qrcode.min.js', './jsQR.min.js', './turma-apps-script.gs', './aprofunda/fisica.js', './aprofunda/quimica.js', './aprofunda/biologia.js', './aprofunda/matematica.js', './aprofunda/historia.js', './aprofunda/geografia.js', './aprofunda/filosofia.js', './aprofunda/sociologia.js', './aprofunda/portugues.js', './aprofunda/ingles.js', './aprofunda/enem.js', './aprofunda/livro-fisica.js', './aprofunda/espanhol.js', './aprofunda/artes.js', './aprofunda/edfisica.js'];
 
 self.addEventListener('install', e => {
