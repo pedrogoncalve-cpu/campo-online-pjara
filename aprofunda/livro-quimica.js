@@ -98,3 +98,99 @@ LV('leite-azedo',`<h3>Por que o leite azeda mais rápido no calor?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Reações dependem de colisões eficazes entre partículas.</li><li>Temperatura maior: reação mais rápida (cerca de 2× a cada 10 °C).</li><li>Concentração, superfície de contato e catalisadores também aceleram.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra os fatores que alteram a velocidade das reações em situações de conservação de alimentos, cozimento e uso de enzimas. Os vestibulares pedem gráficos de energia de ativação e leis de velocidade.</p>`);
+
+LV('ferrugem',`<h3>Por que o arame da cerca arrebenta?</h3>
+<p>Com o tempo, o arame da cerca fica avermelhado, quebradiço e arrebenta. Perto do mar, isso acontece em poucos anos; no sertão seco, demora muito mais. O arame galvanizado, coberto de zinco, resiste bem mais. A ferrugem é uma <b>reação de oxirredução</b>: o ferro perde elétrons para o oxigênio do ar, com ajuda da água.</p>
+[[fig:|Arame comum no sertão, com 70% de umidade, depois de 6 anos: cerca de 24% já está corroído.]]
+<h3>Oxidação e redução</h3>
+<p>Numa reação de <b>oxirredução</b>, há transferência de elétrons. Quem <b>perde</b> elétrons sofre <b>oxidação</b> e seu número de oxidação (Nox) aumenta; quem <b>ganha</b> elétrons sofre <b>redução</b> e seu Nox diminui. Na ferrugem, o ferro metálico (Nox 0) vira íon Fe³⁺ (Nox +3), e o oxigênio (Nox 0) vira óxido ou hidróxido (Nox −2):</p>
+<div class="lveq">4 Fe + 3 O₂ + 6 H₂O → 4 Fe(OH)₃<small>o Fe(OH)₃ perde água e forma a ferrugem, Fe₂O₃·nH₂O</small></div>
+<h3>O que acelera a corrosão</h3>
+<p>A água é essencial: em ar muito seco, o ferro quase não enferruja. Sais dissolvidos, como os da maresia, tornam a água condutora e aceleram muito a transferência de elétrons:</p>
+[[fig:sa=4|O mesmo arame comum perto do mar: em 6 anos, mais de 90% corroído.]]
+<h3>A proteção pelo zinco</h3>
+<p>O arame <b>galvanizado</b> é coberto por uma camada de zinco. O zinco se oxida mais facilmente que o ferro: ele é "sacrificado" no lugar do ferro, que só começa a enferrujar quando o zinco acaba. Pintura, óleo e graxa protegem de outro jeito: isolam o metal do ar e da água.</p>
+<p>[[exp:U=70,an=6,sa=1,g=1|Galvanizado no sertão]] [[exp:U=70,an=20,sa=4,g=1|Galvanizado na praia, 20 anos]] [[exp:U=30,an=20,sa=1,g=0|Ar bem seco]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Na oxidação, o elemento <b>perde</b> elétrons, mesmo que o nome sugira "ganhar oxigênio". E o zinco protege o ferro justamente porque se oxida <b>antes</b> dele.</div>
+<h3>Exemplo resolvido</h3>
+<p>Quantos gramas de Fe(OH)₃ se formam a partir de 112 g de ferro? Quantos elétrons cada átomo de ferro perde? (Fe = 56 g/mol; Fe(OH)₃ = 107 g/mol)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Mols de ferro: 112 ÷ 56 = 2 mol.</li><li>Pela equação, 4 Fe → 4 Fe(OH)₃: proporção 1 : 1, então 2 mol de Fe(OH)₃ = 2 · 107 = <b>214 g</b>.</li><li>Cada Fe passa de Nox 0 para +3: perde <b>3 elétrons</b>, recebidos pelo oxigênio.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Na beira-mar, cercas de arame comum enferrujam em poucos anos; no sertão seco, duram muito mais. O arame galvanizado, mais caro, compensa pela durabilidade. Ferramentas guardadas secas e com uma camada de óleo, e porteiras pintadas, enferrujam menos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Cascos de barcos de aço costumam ter blocos de zinco parafusados. Para que eles servem e por que precisam ser trocados de tempos em tempos?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Oxidação: perda de elétrons (Nox aumenta); redução: ganho (Nox diminui).</li><li>Ferrugem: o ferro se oxida com O₂ e água; sais aceleram.</li><li>Galvanização: o zinco se oxida no lugar do ferro.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra corrosão, galvanização, metais de sacrifício e proteção de estruturas. Os vestibulares pedem números de oxidação, balanceamento redox e potenciais de redução.</p>`);
+
+LV('dessalinizador',`<h3>Água doce a partir da água salobra</h3>
+<p>Em muitas comunidades do semiárido, a água do poço é salobra: serve para os animais e para lavar, mas não para beber. Uma caixa com fundo escuro e tampa de vidro inclinada, deixada ao sol, transforma essa água em água doce. É o <b>dessalinizador solar</b>, que usa um método clássico de separação de misturas: a <b>destilação</b>.</p>
+[[fig:|Dessalinizador de 1 m² sob 5,5 kWh/m² de sol, com rendimento de 35%: cerca de 2,9 L de água doce por dia.]]
+<h3>Misturas e separação</h3>
+<p>A água salobra é uma <b>mistura homogênea</b>: o sal está dissolvido e não dá para separá-lo por filtração nem decantação. A diferença está nos <b>pontos de ebulição</b>: a água evapora facilmente, e o sal não evapora. Na <b>destilação</b>, a água vira vapor, deixa o sal para trás e depois se <b>condensa</b> novamente, já pura.</p>
+<h3>Quanta água o sol consegue evaporar</h3>
+<p>No dessalinizador, o sol aquece a água; o vapor sobe, encontra o vidro mais frio, condensa e escorre para uma calha. Para evaporar, a água precisa receber o calor latente de vaporização:</p>
+<div class="lveq">m<sub>água</sub> = E<sub>útil</sub> / L &nbsp;&nbsp;·&nbsp;&nbsp; E<sub>útil</sub> = η · A · S<small>L ≈ 2,4 MJ/kg · S = energia solar por m² no dia · 1 kWh = 3,6 MJ</small></div>
+[[fig:A=2|Com 2 m² de vidro, a produção dobra para quase 5,8 L por dia.]]
+<p>[[exp:A=1,S=3,e=35|Dia nublado]] [[exp:A=4,S=7,e=50|Grande e bem feito]] [[exp:A=1,S=5.5,e=20|Mal vedado]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A quantidade de sal na água do poço não muda a quantidade de água doce produzida: muda a concentração do <b>rejeito</b>, a água que sobra no fundo, cada vez mais salgada.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um dessalinizador solar tem 2 m² de vidro, recebe 5 kWh/m² de sol por dia e tem rendimento de 30%. Quantos litros de água doce produz por dia? (L ≈ 2,4 MJ/kg)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Energia recebida: 2 · 5 = 10 kWh.</li><li>Energia útil: 0,30 · 10 = 3 kWh = 10,8 MJ.</li><li>Água evaporada: 10,8 ÷ 2,4 = <b>4,5 kg</b>, ou cerca de 4,5 L por dia.</li></ul>
+<p>[[exp:A=2,S=5,e=30|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Em comunidades com poços salobros, dessalinizadores solares ou de osmose reversa, como os do Programa Água Doce, fornecem água para beber. O rejeito precisa de destino adequado, como tanques para criação de tilápia ou irrigação de erva-sal; jogado no chão, ele saliniza o solo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> A água da chuva é naturalmente destilada. Que etapas do ciclo da água correspondem à evaporação e à condensação do dessalinizador?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Água salobra é mistura homogênea: não se separa por filtração.</li><li>Destilação: evapora a água, condensa o vapor, o sal fica.</li><li>Produção: m = η·A·S / L.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra os métodos de separação de misturas, dessalinização, destilação e o ciclo da água. Os vestibulares pedem a escolha do método adequado para cada mistura.</p>`);
+
+LV('lenha-ou-gas',`<h3>Quanto combustível vai embora num panelão de feijão?</h3>
+<p>Para cozinhar um panelão de feijão, pode-se usar lenha, carvão, gás de botijão ou biogás. Cada um libera uma quantidade diferente de energia por quilo, e cada fogão aproveita uma fração diferente dessa energia. Para comparar, a Química usa duas ideias: o <b>poder calorífico</b> do combustível e o <b>rendimento</b> do fogão.</p>
+[[fig:|6 kg de feijão com água no fogão a lenha aberto: são precisos quase 1,8 kg de lenha, e 85% do calor se perde.]]
+<h3>Combustão e poder calorífico</h3>
+<p>Combustão é a reação de um combustível com o oxigênio, que libera energia na forma de calor e luz. Lenha, carvão, gás e biogás contêm carbono e hidrogênio, e queimam formando CO₂ e H₂O. O <b>poder calorífico</b> (PC) é a energia liberada por quilograma (ou metro cúbico) de combustível: cerca de 16 MJ/kg para a lenha, 30 MJ/kg para o carvão e 46 MJ/kg para o gás de botijão.</p>
+<h3>Quanto combustível é preciso</h3>
+<p>Nem toda a energia chega à panela: parte esquenta o ar, as paredes e escapa pela fumaça. A massa de combustível necessária é:</p>
+<div class="lveq">m = E<sub>útil</sub> / (PC · η)<small>η = rendimento do fogão (fração da energia que chega à panela)</small></div>
+<p>O gás tem poder calorífico alto e o fogão aproveita mais da metade do calor; por isso gasta-se muito menos massa:</p>
+[[fig:f=2|O mesmo feijão no fogão a gás: menos de 170 g de gás.]]
+<p>[[exp:f=1,m=6|Carvão]] [[exp:f=3,m=6|Biogás]] [[exp:f=0,m=20|Panelão de 20 kg na lenha]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Combustível com maior poder calorífico não significa menos poluição: o que importa também é quanto CO₂ e fumaça ele emite por unidade de energia útil. E a fumaça do fogão a lenha sem chaminé, dentro de casa, faz mal à saúde.</div>
+<h3>Exemplo resolvido</h3>
+<p>Para cozinhar uma panela de feijão são necessários 3 MJ de energia útil. Quanto de gás (PC = 46 MJ/kg, η = 55%) e quanto de lenha (PC = 16 MJ/kg, η = 15%) se gasta?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Gás: m = 3 ÷ (46 · 0,55) ≈ <b>0,12 kg</b>.</li><li>Lenha: m = 3 ÷ (16 · 0,15) = <b>1,25 kg</b>.</li></ul>
+<p><b>Interpretação:</b> a lenha exige cerca de 10 vezes mais massa de combustível para o mesmo cozimento. Um fogão a lenha eficiente, com chaminé e câmara fechada (η = 30%), cortaria esse consumo pela metade.</p>
+<h3>No dia a dia do campo</h3>
+<p>No semiárido, a lenha da Caatinga ainda é muito usada para cozinhar, em casas, padarias, olarias e casas de farinha, o que pressiona a vegetação nativa. Fogões eficientes, biogás e manejo florestal sustentável reduzem o desmatamento e a fumaça dentro de casa, ligada a doenças respiratórias.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que um fogão a lenha com a panela encaixada numa chapa e uma chaminé gasta menos lenha que um fogareiro de três pedras?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Combustão: combustível + O₂ → CO₂ + H₂O + energia.</li><li>Poder calorífico: energia por kg de combustível.</li><li>Massa necessária: m = E<sub>útil</sub> / (PC·η).</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a comparação entre combustíveis, poder calorífico, emissão de CO₂ e impactos ambientais. Os vestibulares pedem cálculos de entalpia de combustão e estequiometria.</p>`);
+
+LV('repolho-roxo',`<h3>Um detetive de ácidos na cozinha</h3>
+<p>Ferva um pouco de repolho roxo picado e coe: o suco arroxeado muda de cor conforme o que se mistura nele. Com limão fica vermelho, com bicarbonato fica verde-azulado, com água de cal fica amarelo. O repolho roxo é um <b>indicador ácido-base</b> natural, capaz de revelar o pH de uma substância.</p>
+[[fig:|Suco de limão (pH 2) com extrato de repolho roxo: cor vermelha, típica de meio ácido forte.]]
+<h3>Indicadores ácido-base</h3>
+<p>O repolho roxo contém <b>antocianinas</b>, pigmentos cuja estrutura muda conforme a quantidade de H⁺ no meio. Cada forma tem uma cor: vermelho em meio muito ácido, roxo perto do neutro, azul e verde em meio básico, amarelo em meio muito básico. Outros indicadores comuns no laboratório são a fenolftaleína (incolor no ácido, rosa no básico) e o papel de tornassol.</p>
+<h3>Ácidos, bases e pH</h3>
+<p>Pela teoria de Arrhenius, <b>ácidos</b> liberam H⁺ em água e <b>bases</b> liberam OH⁻. O pH mede a concentração de H⁺:</p>
+<div class="lveq">pH = −log [H⁺]<small>pH &lt; 7: ácido · pH = 7: neutro · pH &gt; 7: básico (a 25 °C)</small></div>
+[[fig:s=8.3|Bicarbonato de sódio (pH 8,3): o extrato fica verde-azulado, sinal de meio básico.]]
+<p>[[exp:s=3,dil=1|Vinagre]] [[exp:s=7,dil=1|Água da cisterna]] [[exp:s=12.4,dil=1|Água de cal]] [[exp:s=10,dil=100|Sabão diluído 100 vezes]]</p>
+<h3>O efeito da diluição</h3>
+<p>Diluir uma solução ácida em água diminui a concentração de H⁺, e o pH sobe em direção a 7. Diluir 10 vezes aumenta o pH em 1 unidade; diluir 100 vezes, em 2 unidades. Com uma base, a diluição faz o pH descer em direção a 7.</p>
+<div class="lva"><b>⚠ Atenção.</b> Por mais que se dilua um ácido, ele não fica básico: o pH se aproxima de 7, mas não passa dele. E um pH baixo não significa necessariamente "muito ácido em quantidade", mas sim alta concentração de H⁺.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um suco de limão tem pH 2 e é diluído 100 vezes com água. Qual é o novo pH e que cor terá com extrato de repolho roxo?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Diluir 100 vezes reduz [H⁺] em 10² vezes.</li><li>O pH sobe 2 unidades: de 2 para <b>4</b>.</li><li>Em pH 4, o extrato fica rosa-arroxeado: o meio ainda é ácido.</li></ul>
+<p>[[exp:s=2,dil=100|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Com um repolho roxo e água quente, dá para montar uma escala de cores e testar o que há na cozinha e no sítio: limão, vinagre, leite, água da cisterna, bicarbonato, sabão, cinza, cal. É uma forma barata de estimar se a água ou o solo (misturado em água) estão ácidos ou básicos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> As flores da hortênsia mudam de azul para rosa conforme o solo. Que relação isso pode ter com o repolho roxo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Indicadores mudam de cor conforme o pH.</li><li>Ácidos liberam H⁺; bases liberam OH⁻ (Arrhenius).</li><li>Diluir 10 vezes muda o pH em 1 unidade, sempre em direção a 7.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra indicadores naturais, a escala de pH de produtos do cotidiano e a neutralização. Os vestibulares pedem cálculos de pH, diluição e a teoria ácido-base.</p>`);
