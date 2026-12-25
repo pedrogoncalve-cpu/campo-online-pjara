@@ -214,3 +214,105 @@ LV('nota-da-redacao',`<h3>Mil pontos em cinco partes</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Cinco competências de 0 a 200, em níveis de 40.</li><li>Dois corretores; terceiro se a diferença for grande.</li><li>C5 exige uma proposta de intervenção completa.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>Conhecer a matriz de correção da redação é essencial para o Enem. A cartilha do participante, publicada pelo Inep todo ano, traz as competências e exemplos de redações nota 1 000.</p>`);
+
+LV('proposta-de-intervencao',`<h3>Não basta apontar o problema</h3>
+<p>Na redação do Enem, depois de discutir um problema, o estudante precisa propor uma solução concreta. É a <b>proposta de intervenção</b>, avaliada na <b>Competência 5</b>, que vale até 200 pontos. Muitos candidatos perdem pontos aqui porque escrevem algo vago, como "o governo deve fazer algo".</p>
+[[fig:|Com agente, ação e finalidade, mas sem meio e sem detalhamento: 3 elementos, 120 pontos na C5.]]
+<h3>Os cinco elementos</h3>
+<p>A matriz de correção considera cinco elementos, cada um valendo 40 pontos:</p>
+<ul><li><b>Agente</b>: quem vai executar a ação (Ministério da Educação, prefeituras, escolas, ONGs, mídia).</li><li><b>Ação</b>: o que deve ser feito.</li><li><b>Modo ou meio</b>: como, ou por meio de quê, a ação será feita.</li><li><b>Efeito ou finalidade</b>: para que a ação será feita, qual resultado se espera.</li><li><b>Detalhamento</b>: uma informação a mais sobre qualquer um dos elementos.</li></ul>
+<div class="lveq">nota da C5 = número de elementos válidos × 40 pontos</div>
+[[fig:ag=1,ac=1,me=1,fi=1,de=1|Proposta completa, com os cinco elementos: 200 pontos na C5.]]
+<p>[[exp:ag=0,ac=1,me=0,fi=0,de=0|Só a ação]] [[exp:ag=1,ac=1,me=1,fi=0,de=0|Sem finalidade]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A proposta deve <b>respeitar os direitos humanos</b>: propostas como pena de morte, tortura ou exclusão de grupos são penalizadas. Ela também deve estar articulada à discussão feita no texto, e não aparecer solta no final.</div>
+<h3>Exemplo resolvido</h3>
+<p>Avalie a proposta: "Portanto, as escolas devem promover palestras sobre o uso consciente da água."</p>
+<p><b>Resolução:</b></p>
+<ul><li><b>Agente</b>: "as escolas" (presente). <b>Ação</b>: "promover palestras sobre o uso consciente da água" (presente).</li><li><b>Modo</b>, <b>efeito</b> e <b>detalhamento</b>: ausentes. Pontuação: 2 elementos = <b>80 pontos</b>. [[exp:ag=1,ac=1,me=0,fi=0,de=0|Conferir]]</li><li>Melhorando: "..., em parceria com agentes da Cogerh, por meio de oficinas práticas sobre cisternas e reúso, a fim de reduzir o desperdício nas comunidades" (meio, efeito e detalhamento) chega a <b>200</b>. [[exp:ag=1,ac=1,me=1,fi=1,de=1|Conferir]]</li></ul>
+<h3>No dia a dia</h3>
+<p>O mesmo raciocínio serve para projetos comunitários e pedidos a órgãos públicos: dizer quem faz, o que faz, como faz e para quê torna a proposta concreta e mais fácil de ser aprovada.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Escreva uma proposta completa para um problema da sua comunidade, marcando cada um dos cinco elementos.</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Cinco elementos: agente, ação, modo/meio, efeito/finalidade e detalhamento.</li><li>Cada elemento vale 40 pontos na C5.</li><li>A proposta deve respeitar os direitos humanos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>A proposta de intervenção é exclusiva da redação do Enem e é onde muitos candidatos podem ganhar pontos com treino. A cartilha do Inep traz exemplos de propostas completas.</p>`);
+
+LV('legibilidade-do-texto',`<h3>Um texto para quem vai ler</h3>
+<p>A Secretaria de Agricultura vai mandar um aviso para as famílias do campo. Se o texto tiver frases enormes e palavras difíceis, muita gente não vai entender. Existem fórmulas que estimam a <b>legibilidade</b> de um texto, isto é, quão fácil ele é de ler. A mais conhecida é o <b>índice de Flesch</b>, adaptado para o português.</p>
+[[fig:|22 palavras por frase e 2,4 sílabas por palavra: índice 23, texto muito difícil.]]
+<h3>O índice de Flesch adaptado</h3>
+<div class="lveq">ILF = 248,835 − 1,015 × P − 84,6 × S</div>
+<p>Aqui, <b>P</b> é a média de palavras por frase e <b>S</b>, a média de sílabas por palavra. Quanto maior o índice, mais fácil o texto:</p>
+<ul><li>75 ou mais: muito fácil (anos iniciais do fundamental).</li><li>50 a 75: fácil (anos finais do fundamental).</li><li>25 a 50: difícil (ensino médio e superior).</li><li>Abaixo de 25: muito difícil (textos acadêmicos e técnicos).</li></ul>
+[[fig:p=10,s=1.8|10 palavras por frase e 1,8 sílaba por palavra: índice 86, texto muito fácil.]]
+<p>[[exp:p=20,s=2|Aviso da prefeitura]] [[exp:p=35,s=2.6|Contrato de crédito]] [[exp:p=12,s=2|Frases curtas]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O peso das sílabas (84,6) é muito maior que o das palavras por frase (1,015). Trocar palavras longas e técnicas por palavras comuns melhora muito mais a leitura do que só encurtar as frases. Mas a fórmula não mede tudo: um texto pode ter frases curtas e ser confuso.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um aviso da prefeitura tem, em média, 20 palavras por frase e 2 sílabas por palavra. Um contrato de crédito tem 35 palavras por frase e 2,6 sílabas por palavra. Compare.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Aviso: 248,835 − 1,015 × 20 − 84,6 × 2 = 248,835 − 20,3 − 169,2 ≈ <b>59,3</b>: fácil. [[exp:p=20,s=2|Conferir]]</li><li>Contrato: 248,835 − 1,015 × 35 − 84,6 × 2,6 = 248,835 − 35,525 − 219,96 ≈ <b>−6,7</b>: muito difícil. [[exp:p=35,s=2.6|Conferir]]</li><li>A diferença vem das frases mais longas e, sobretudo, das palavras mais longas. Frases curtas, palavras comuns e explicação dos termos técnicos ajudariam mais agricultores a entender o que estão assinando.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Contratos de crédito rural, bulas de defensivos e regulamentos de programas costumam ser muito difíceis de ler. Ler com atenção, pedir explicação ao técnico ou ao sindicato e cobrar linguagem simples são formas de proteger os direitos do agricultor.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Pegue um aviso da escola ou da prefeitura e reescreva-o com frases mais curtas e palavras mais simples. O sentido continua o mesmo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Legibilidade: facilidade de leitura de um texto.</li><li>Índice de Flesch: palavras por frase e sílabas por palavra.</li><li>Linguagem simples é uma forma de garantir direitos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a adequação da linguagem ao público e à situação, e a clareza é valorizada na redação. A linguagem simples também é tema de leis e políticas públicas recentes.</p>`);
+
+LV('escolas-literarias',`<h3>Cinco séculos de literatura</h3>
+<p>Da carta de Pero Vaz de Caminha, em 1500, aos romances de Conceição Evaristo, a literatura brasileira passou por vários <b>estilos de época</b>, ou <b>escolas literárias</b>. Cada uma reflete o contexto histórico, as ideias e as formas de escrever do seu tempo.</p>
+[[fig:|1930: Modernismo, 2ª fase. O romance de 30 e o regionalismo nordestino de Rachel de Queiroz e Graciliano Ramos.]]
+<h3>A linha do tempo</h3>
+<ul><li><b>Quinhentismo</b> (século XVI): textos de viajantes (Carta de Caminha) e dos jesuítas (Anchieta).</li><li><b>Barroco</b> (século XVII): conflito entre fé e prazer, linguagem rebuscada; Gregório de Matos e Padre Vieira.</li><li><b>Arcadismo</b> (século XVIII): vida simples no campo, natureza idealizada.</li><li><b>Romantismo</b> (a partir de 1836): sentimentalismo, nacionalismo e indianismo; José de Alencar, cearense, e Castro Alves.</li><li><b>Realismo e Naturalismo</b> (a partir de 1881): crítica social e objetividade; Machado de Assis e Aluísio Azevedo.</li><li><b>Simbolismo</b>: musicalidade e espiritualidade; Cruz e Sousa.</li><li><b>Pré-Modernismo</b> (1902–1922): o Brasil esquecido; Euclides da Cunha e Lima Barreto.</li><li><b>Modernismo</b> (a partir de 1922): ruptura (1ª fase), romance regionalista de 30 (2ª fase) e pesquisa da linguagem (3ª fase, com Guimarães Rosa, Clarice Lispector e João Cabral).</li><li><b>Literatura contemporânea</b>: pluralidade de vozes, como as literaturas negra, indígena, periférica e feminina.</li></ul>
+[[fig:a=1865|1865: Romantismo. É o ano de Iracema, de José de Alencar.]]
+<p>[[exp:a=1650|Barroco]] [[exp:a=1885|Realismo]] [[exp:a=1922|Semana de 22]] [[exp:a=2010|Contemporânea]]</p>
+<div class="lva"><b>⚠ Atenção.</b> As datas são aproximadas e as escolas convivem e se misturam. Um autor pode ter obras de mais de uma escola, e o importante é reconhecer as características de cada estilo no texto.</div>
+<h3>Exemplo resolvido</h3>
+<p>Relacione cada obra à escola e ao contexto: <i>Iracema</i> (1865), <i>Memórias Póstumas de Brás Cubas</i> (1881), <i>Os Sertões</i> (1902), <i>Vidas Secas</i> (1938).</p>
+<p><b>Resolução:</b></p>
+<ul><li><i>Iracema</i>: <b>Romantismo</b> (indianismo), busca de uma identidade nacional após a Independência. [[exp:a=1865|Conferir]]</li><li><i>Memórias Póstumas</i>: <b>Realismo</b>, crítica às elites do Segundo Reinado, ironia e análise psicológica. [[exp:a=1885|Conferir]]</li><li><i>Os Sertões</i>: <b>Pré-Modernismo</b>, denúncia da Guerra de Canudos. [[exp:a=1902|Conferir]]</li><li><i>Vidas Secas</i>: <b>Modernismo, 2ª fase</b>, denúncia da seca, da miséria e da exploração. [[exp:a=1940|Conferir]]</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>O sertão nordestino aparece em várias escolas: no regionalismo romântico de Alencar, no Pré-Modernismo de Euclides, no romance de 30 de Rachel de Queiroz e Graciliano, e na 3ª fase com Guimarães Rosa e João Cabral. Ler essas obras é ver a própria região pelos olhos da literatura.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a literatura sobre o sertão muda tanto da idealização romântica para a denúncia do romance de 30?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Escolas literárias refletem o contexto histórico.</li><li>Do Quinhentismo à literatura contemporânea.</li><li>As datas são aproximadas; o importante são as características.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra mais a leitura das características de cada estilo no texto do que a memorização de datas. Os vestibulares pedem a relação entre obra, autor e escola.</p>`);
+
+LV('literatura-do-sertao',`<h3>O sertão como personagem</h3>
+<p>A seca, a caatinga, o vaqueiro, o retirante e o jagunço estão em alguns dos maiores livros da literatura brasileira. O sertão nordestino não é só cenário: muitas vezes é o próprio <b>personagem</b> e o centro do debate sobre o Brasil.</p>
+[[fig:|O Quinze (1930), de Rachel de Queiroz, cearense: a seca de 1915 no Ceará, os retirantes e o campo de concentração.]]
+<h3>As grandes obras</h3>
+<ul><li><i>Iracema</i> (1865), de José de Alencar, cearense: romance indianista sobre a origem lendária do Ceará; "Iracema" é anagrama de "América".</li><li><i>Os Sertões</i> (1902), de Euclides da Cunha: relato da Guerra de Canudos, dividido em "A terra", "O homem" e "A luta".</li><li><i>O Quinze</i> (1930), de Rachel de Queiroz: publicado quando a autora tinha 19 anos.</li><li><i>Vidas Secas</i> (1938), de Graciliano Ramos: Fabiano, Sinhá Vitória, os meninos e a cachorra Baleia fogem da seca, numa linguagem seca e enxuta.</li><li><i>Morte e Vida Severina</i> (1955), de João Cabral de Melo Neto: o retirante Severino desce o rio Capibaribe até Recife.</li><li><i>Auto da Compadecida</i> (1955), de Ariano Suassuna: João Grilo e Chicó enganam os poderosos, unindo cordel, humor e religiosidade popular.</li><li><i>Grande Sertão: Veredas</i> (1956), de Guimarães Rosa: Riobaldo narra sua vida de jagunço, reinventando a linguagem do sertão.</li></ul>
+[[fig:o=3|Vidas Secas (1938), de Graciliano Ramos: linguagem seca e enxuta para personagens quase sem palavras.]]
+<p>[[exp:o=0|Iracema]] [[exp:o=1|Os Sertões]] [[exp:o=5|Auto da Compadecida]] [[exp:o=6|Grande Sertão]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Rachel de Queiroz foi a primeira mulher eleita para a Academia Brasileira de Letras, em 1977. Em <i>Vidas Secas</i>, cada capítulo pode ser lido quase como um conto independente: por isso o livro é chamado de "romance desmontável".</div>
+<h3>Exemplo resolvido</h3>
+<p>Compare a representação do sertão em <i>Iracema</i>, <i>Os Sertões</i> e <i>Vidas Secas</i>.</p>
+<p><b>Resolução:</b></p>
+<ul><li><i>Iracema</i> (Romantismo): paisagem idealizada e mítica, ligada à origem da nação; não há foco na miséria.</li><li><i>Os Sertões</i> (Pré-Modernismo): o sertão como realidade esquecida e massacrada pelo Estado em Canudos; mistura ciência, com teorias deterministas, e denúncia.</li><li><i>Vidas Secas</i> (romance de 30): o sertão da seca, da fome e da exploração; personagens vítimas de uma estrutura social injusta.</li><li>A mudança mostra a passagem da idealização para a denúncia crítica.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Ler <i>O Quinze</i> no Ceará é reconhecer lugares, como Quixadá e o campo de concentração de Fortaleza, e histórias contadas pelos avós. A literatura do sertão ajuda os estudantes do campo a se verem representados e a entender criticamente sua história.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se você escrevesse um romance sobre o sertão de hoje, que personagens e conflitos ele teria?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>O sertão é personagem de obras de várias escolas literárias.</li><li>Da idealização romântica à denúncia do romance de 30.</li><li>Guimarães Rosa e Suassuna reinventam a linguagem e a cultura popular.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem traz com frequência trechos de <i>Vidas Secas</i>, <i>O Quinze</i>, <i>Morte e Vida Severina</i> e <i>Grande Sertão</i>. Os vestibulares do Ceará costumam incluir autores cearenses nas listas de leitura.</p>`);
+
+LV('tipos-de-discurso',`<h3>Como o narrador mostra a fala</h3>
+<p>Numa narrativa, o narrador precisa mostrar o que os personagens dizem e pensam. Ele pode reproduzir a fala exatamente como foi dita, contá-la com as próprias palavras ou misturar sua voz à do personagem. São os três <b>tipos de discurso</b>.</p>
+[[fig:|Discurso direto: "— Vai chover, se Deus quiser." A fala aparece como foi dita, com travessão.]]
+<h3>Os três tipos</h3>
+<ul><li><b>Discurso direto</b>: a fala do personagem aparece do jeito que ele falou, geralmente com travessão ou aspas, e um <b>verbo de elocução</b> (disse, perguntou, respondeu).</li><li><b>Discurso indireto</b>: o narrador conta o que o personagem disse, com verbo de elocução e a conjunção "que". Pronomes, tempos verbais e advérbios mudam.</li><li><b>Discurso indireto livre</b>: o pensamento ou a fala do personagem se mistura à voz do narrador, sem travessão nem "disse que". É muito usado em <i>Vidas Secas</i>.</li></ul>
+<div class="lveq">direto: — Vai chover · indireto: disse que ia chover · indireto livre: Ia chover.</div>
+[[fig:d=2|Indireto livre: "Ia chover, se Deus quisesse. Tinha de chover." O pensamento de Fabiano se mistura à voz do narrador.]]
+<p>[[exp:d=1|Discurso indireto]]</p>
+<h3>As mudanças na passagem do direto para o indireto</h3>
+<ul><li>Pronomes: eu → ele/ela; meu → seu.</li><li>Tempos verbais: presente → pretérito imperfeito; futuro → futuro do pretérito ("vou levar" → "ia levar").</li><li>Advérbios: hoje → naquele dia; amanhã → no dia seguinte; aqui → ali.</li></ul>
+<div class="lva"><b>⚠ Atenção.</b> O discurso indireto livre aproxima o leitor da interioridade do personagem. Graciliano Ramos o usa para dar voz a Fabiano, que quase não fala, e mostrar seus pensamentos e angústias.</div>
+<h3>Exemplo resolvido</h3>
+<p>Passe para o discurso indireto: A agricultora disse: — Amanhã eu vou levar meus queijos para a feira.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Verbo de elocução no passado: "disse" → oração com "que".</li><li>Pronomes: "eu" → "ela"; "meus" → "seus".</li><li>Advérbio: "amanhã" → "no dia seguinte". Tempo: "vou levar" → "ia levar".</li><li>Resultado: A agricultora disse <b>que no dia seguinte ia levar seus queijos</b> para a feira.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Nos causos contados nas calçadas do sertão, o contador mistura as vozes: "Aí o compadre disse: — Isso não é boi, é assombração!" (direto), "ele jurou que nunca mais passava naquela estrada" (indireto). O causo é uma escola de discursos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Conte um causo da sua comunidade usando os três tipos de discurso. Qual deles deixa a história mais viva?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Direto: a fala como foi dita, com travessão.</li><li>Indireto: o narrador conta a fala, com "que".</li><li>Indireto livre: vozes do narrador e do personagem misturadas.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem pede a identificação dos tipos de discurso e seus efeitos em trechos literários, sobretudo o indireto livre. Os vestibulares cobram a transposição do direto para o indireto.</p>`);
