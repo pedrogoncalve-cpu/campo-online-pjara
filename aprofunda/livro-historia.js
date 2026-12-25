@@ -179,3 +179,94 @@ LV('trafico-atlantico',`<h3>Milhões de vidas arrancadas da África</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>O Brasil recebeu quase 4,9 milhões de africanos escravizados, cerca de 46% do total das Américas.</li><li>O tráfico foi proibido em 1831, mas só reprimido de fato a partir de 1850.</li><li>Os africanos resistiram e deixaram uma herança cultural fundamental.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra o tráfico atlântico, a escravidão, a resistência negra e a herança africana na cultura brasileira com muita frequência. Os vestibulares pedem as leis abolicionistas e as relações entre o Brasil e a África.</p>`);
+
+LV('revolucao-industrial',`<h3>De 20 para 48 mil alfinetes</h3>
+<p>Em 1776, o economista escocês Adam Smith descreveu uma pequena fábrica de alfinetes: um trabalhador sozinho, fazendo todas as etapas, mal produzia 20 alfinetes por dia; dez operários, dividindo as tarefas, faziam cerca de 48 mil. Pouco depois, as máquinas a vapor multiplicariam ainda mais a produção. Começava a <b>Revolução Industrial</b>, que transformou o trabalho, as cidades e a vida de quase toda a humanidade.</p>
+[[fig:|10 operários na manufatura, com as tarefas divididas: cerca de 48 mil alfinetes por dia.]]
+<h3>Do artesanato à maquinofatura</h3>
+<ul><li><b>Artesanato</b>: o artesão domina todas as etapas, usa ferramentas simples e é dono dos meios de produção.</li><li><b>Manufatura</b>: os trabalhadores se reúnem numa oficina e cada um faz uma etapa (<b>divisão do trabalho</b>); a produtividade cresce muito.</li><li><b>Maquinofatura</b>: as máquinas, movidas a vapor, fazem o trabalho; o operário controla a máquina, num ritmo imposto por ela.</li></ul>
+<h3>Por que começou na Inglaterra</h3>
+<p>A Revolução Industrial começou na Inglaterra, na segunda metade do século XVIII, por causa da acumulação de capitais com o comércio e as colônias, das reservas de carvão e ferro, dos <b>cercamentos</b> que expulsaram camponeses para as cidades, formando mão de obra barata, e de um governo favorável à burguesia. A indústria têxtil e a máquina a vapor de James Watt foram marcos iniciais.</p>
+[[fig:m=0|10 artesãos, cada um fazendo tudo: só cerca de 200 alfinetes por dia.]]
+<p>[[exp:n=10,m=2|Máquinas a vapor]] [[exp:n=1,m=1|Um operário na manufatura]]</p>
+<h3>As consequências sociais</h3>
+<p>As fábricas trouxeram jornadas de 14 a 16 horas, trabalho infantil, salários baixos e cidades superlotadas e insalubres. Os trabalhadores reagiram: o <b>ludismo</b> quebrava máquinas, o <b>cartismo</b> lutava por direitos políticos, e surgiram os <b>sindicatos</b>. Pensadores como Karl Marx criticaram a exploração do trabalho no capitalismo industrial.</p>
+<div class="lva"><b>⚠ Atenção.</b> O aumento da produtividade não significou, de início, melhora de vida para os operários: os ganhos ficaram com os donos das fábricas, e os direitos trabalhistas só vieram depois de muitas lutas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Segundo Adam Smith, um artesão fazia no máximo 20 alfinetes por dia, enquanto 10 operários com o trabalho dividido faziam cerca de 48 000. Compare a produtividade por trabalhador.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Artesão: <b>20</b> alfinetes por pessoa por dia.</li><li>Manufatura: 48 000 ÷ 10 = <b>4 800</b> por pessoa por dia.</li><li>A produtividade ficou 4 800 ÷ 20 = <b>240 vezes</b> maior. Em compensação, cada operário passou a repetir uma única operação, sem domínio do processo inteiro.</li></ul>
+<p>[[exp:n=10,m=1|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>No campo, a mecanização (tratores, colheitadeiras, forrageiras) aumentou a produção, mas também reduziu postos de trabalho e levou muita gente para as cidades. A casa de farinha tradicional, em que a família faz todas as etapas, lembra o artesanato; uma fábrica de farinha mecanizada lembra a indústria.</p>
+<div class="lvq"><b>💭 Para refletir.</b> A automação e a inteligência artificial de hoje podem ser comparadas à Revolução Industrial? Quem ganha e quem perde com essas mudanças?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Artesanato, manufatura e maquinofatura.</li><li>Começou na Inglaterra, no século XVIII, com o carvão, o capital e a mão de obra expulsa do campo.</li><li>Gerou produtividade enorme, exploração do trabalho e lutas operárias.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a Revolução Industrial, a divisão do trabalho, as condições operárias e as transformações tecnológicas no mundo do trabalho, inclusive as atuais. Os vestibulares pedem o pioneirismo inglês e o movimento operário.</p>`);
+
+LV('revolucao-francesa',`<h3>Um voto por ordem ou um voto por cabeça?</h3>
+<p>Em 1789, a França estava em crise: dívidas enormes, fome e impostos pesando sobre os mais pobres. O rei Luís XVI convocou os <b>Estados Gerais</b>, uma assembleia com representantes das três ordens da sociedade. A discussão sobre como contar os votos acabou levando a uma das revoluções mais importantes da história.</p>
+[[fig:|Voto por ordem: cada Estado vale 1 voto, e o Terceiro Estado fica com só 33% dos votos.]]
+<h3>A sociedade do Antigo Regime</h3>
+<ul><li><b>Primeiro Estado</b>: o clero.</li><li><b>Segundo Estado</b>: a nobreza.</li><li><b>Terceiro Estado</b>: todo o resto, de burgueses ricos a camponeses e trabalhadores urbanos, a imensa maioria da população.</li></ul>
+<p>O clero e a nobreza tinham privilégios, como isenção de impostos. O Terceiro Estado pagava a maior parte dos tributos.</p>
+<h3>A disputa pela votação</h3>
+<p>Nos Estados Gerais, o Terceiro Estado tinha cerca de 600 deputados, o dobro de cada uma das outras ordens. Mas, se a votação fosse <b>por ordem</b> (um voto por Estado), clero e nobreza venceriam sempre por 2 a 1. O Terceiro Estado exigiu o voto <b>por cabeça</b> (um voto por deputado). Diante da recusa, seus deputados se declararam <b>Assembleia Nacional</b> e juraram dar uma Constituição à França:</p>
+[[fig:r=1,a=50|Voto por cabeça, com 50 deputados do clero apoiando o Terceiro Estado: 650 votos de 1 200, cerca de 54%.]]
+<p>[[exp:r=1,a=0|Voto por cabeça, sem apoio]] [[exp:r=0,a=200|Voto por ordem, com 200 apoios]]</p>
+<h3>As ideias e as conquistas</h3>
+<p>Inspirada pelo <b>Iluminismo</b>, com o lema "Liberdade, Igualdade, Fraternidade", a Revolução tomou a Bastilha (14 de julho de 1789), aboliu os privilégios feudais e aprovou a <b>Declaração dos Direitos do Homem e do Cidadão</b>. A monarquia absolutista caiu, e a França viveu anos de lutas, o período do Terror e, depois, a ascensão de Napoleão.</p>
+<div class="lva"><b>⚠ Atenção.</b> A Declaração de 1789 falava em direitos universais, mas excluía as mulheres e, no início, os escravizados das colônias. Olympe de Gouges escreveu a Declaração dos Direitos da Mulher e da Cidadã (1791), e a revolta dos escravizados no Haiti exigiu que a igualdade valesse para todos.</div>
+<h3>Exemplo resolvido</h3>
+<p>Nos Estados Gerais, o clero tinha cerca de 300 deputados, a nobreza cerca de 300 e o Terceiro Estado cerca de 600. Compare o resultado nos dois sistemas, supondo que 50 deputados do clero apoiem o Terceiro Estado.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Voto por ordem: clero e nobreza (2 votos) vencem o Terceiro (1 voto), qualquer que seja o número de deputados.</li><li>Voto por cabeça: 600 + 50 = <b>650</b> votos a favor; 250 + 300 = <b>550</b> contra.</li><li>O Terceiro Estado venceria por 650 a 550. Por isso, a forma de votar foi o estopim da revolução.</li></ul>
+<p>[[exp:r=1,a=50|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>Os direitos que constam na Constituição brasileira, como a igualdade perante a lei, a liberdade de expressão e a separação entre os poderes Executivo, Legislativo e Judiciário, têm raízes nas ideias iluministas e nas revoluções do século XVIII.</p>
+<div class="lvq"><b>💭 Para refletir.</b> As regras de votação de uma assembleia podem decidir o resultado antes mesmo da votação? Que exemplos atuais você conhece?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Antigo Regime: clero e nobreza privilegiados; Terceiro Estado pagava os impostos.</li><li>A disputa pelo voto por cabeça levou à Assembleia Nacional e à Revolução de 1789.</li><li>Declaração dos Direitos do Homem e do Cidadão; fim dos privilégios feudais.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a Revolução Francesa, o Iluminismo, a Declaração dos Direitos e a ideia de cidadania. Os vestibulares pedem as fases da revolução e o período napoleônico.</p>`);
+
+LV('abolicao-e-o-ceara',`<h3>"No porto do Ceará não se embarcam mais escravos"</h3>
+<p>Em 1881, os jangadeiros de Fortaleza, liderados por Francisco José do Nascimento, o <b>Dragão do Mar</b>, e por José Luís Napoleão, recusaram-se a levar escravizados até os navios que os venderiam para o Sudeste. A greve fortaleceu o movimento abolicionista, e em 25 de março de 1884 o Ceará aboliu a escravidão, quatro anos antes da Lei Áurea.</p>
+[[fig:|1884: o Ceará abole a escravidão, mas ainda há cerca de 880 mil pessoas escravizadas no Brasil.]]
+<h3>O caminho lento das leis</h3>
+<ul><li><b>1850 – Lei Eusébio de Queirós</b>: proíbe de fato o tráfico de africanos, sob pressão inglesa.</li><li><b>1871 – Lei do Ventre Livre</b>: os filhos de escravizadas nascem livres, mas podem ficar sob o poder do senhor até os 21 anos.</li><li><b>1884</b>: o Ceará (em março) e o Amazonas (em julho) abolem a escravidão.</li><li><b>1885 – Lei dos Sexagenários</b>: liberta os escravizados com mais de 60 anos, que eram poucos e já estavam desgastados.</li><li><b>1888 – Lei Áurea</b> (13 de maio): extingue a escravidão no Brasil, o último país das Américas a fazê-lo.</li></ul>
+<h3>A abolição foi uma conquista</h3>
+<p>A abolição não foi só um ato da princesa Isabel: resultou da luta dos próprios escravizados, com fugas, quilombos e revoltas, e do movimento abolicionista, com nomes como Luís Gama, José do Patrocínio, André Rebouças e Maria Firmina dos Reis, além dos jangadeiros cearenses.</p>
+[[fig:a=1888|1888: a Lei Áurea extingue a escravidão em todo o país.]]
+<p>[[exp:a=1850|1850]] [[exp:a=1871|1871]] [[exp:a=1885|1885]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A Lei Áurea não veio acompanhada de terra, indenização, educação ou trabalho para os libertos. Excluídos, muitos foram para as periferias das cidades ou continuaram em trabalhos precários: as desigualdades raciais de hoje têm raízes nessa abolição incompleta.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma criança nasceu de mãe escravizada em 1872, no Rio de Janeiro. Pela Lei do Ventre Livre, ela era livre? Até quando poderia ficar sob o poder do senhor? E se tivesse nascido no Ceará?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Pela Lei do Ventre Livre (1871), nasceu juridicamente livre.</li><li>Mas o senhor podia usar seus serviços até os 21 anos, ou seja, até 1893.</li><li>Na prática, a Lei Áurea (1888) encerrou essa situação antes, quando ela tinha 16 anos.</li><li>No Ceará, a escravidão foi extinta em 1884, quando a criança teria <b>12 anos</b>.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>O Ceará é chamado de "Terra da Luz" por causa da abolição pioneira, e 25 de março é data magna estadual. O Dragão do Mar dá nome ao centro cultural de Fortaleza. Mas o estado também tem comunidades negras e quilombolas que lutam até hoje pelo reconhecimento de suas terras.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a abolição no Ceará foi possível antes de outras províncias? Que papel teve a seca de 1877 a 1879, que levou muitos senhores a vender escravizados para o Sudeste?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Leis graduais: 1850, 1871, 1885 e Lei Áurea em 1888.</li><li>O Ceará aboliu a escravidão em 25 de março de 1884; jangadeiros e o Dragão do Mar foram protagonistas.</li><li>A abolição veio sem reparação aos libertos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o processo abolicionista, a resistência negra, as leis graduais e a exclusão dos libertos após 1888. Os vestibulares pedem o papel do movimento abolicionista e a pressão inglesa contra o tráfico.</p>`);
+
+LV('guerra-de-canudos',`<h3>O arraial que venceu três exércitos</h3>
+<p>No sertão da Bahia, a partir de 1893, milhares de sertanejos pobres seguiram o líder religioso cearense <b>Antônio Conselheiro</b> e formaram o arraial de <b>Belo Monte</b>, às margens do rio Vaza-Barris. Ali, viviam do trabalho coletivo, longe do domínio dos coronéis. A jovem República enviou quatro expedições militares para destruí-lo. As três primeiras foram derrotadas.</p>
+[[fig:|3ª expedição (março de 1897): cerca de 1 300 soldados, comandados pelo coronel Moreira César, que morreu no ataque.]]
+<h3>O contexto</h3>
+<p>No fim do século XIX, o sertão vivia secas, concentração da terra, pobreza e o poder dos coronéis. A República, proclamada em 1889, era recente e insegura. Conselheiro, que pregava no sertão havia décadas, criticava a cobrança de novos impostos e o casamento civil. Canudos chegou a ter, segundo estimativas, cerca de 25 mil habitantes: pobres, negros recém-libertos, indígenas e trabalhadores rurais.</p>
+<h3>As expedições</h3>
+<ul><li><b>1ª</b> (novembro de 1896): cerca de 100 soldados, derrotados em Uauá.</li><li><b>2ª</b> (janeiro de 1897): cerca de 550 soldados, que recuam sem chegar ao arraial.</li><li><b>3ª</b> (março de 1897): cerca de 1 300 soldados; o comandante, Moreira César, morre.</li><li><b>4ª</b> (abril a outubro de 1897): cerca de 8 000 soldados, com canhões, cercam e destroem o arraial em 5 de outubro.</li></ul>
+[[fig:e=3|4ª expedição: cerca de 8 000 soldados com canhões; o arraial é destruído e milhares de pessoas são mortas.]]
+<p>[[exp:e=0|1ª expedição]] [[exp:e=1|2ª expedição]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Canudos foi apresentado pelo governo e pela imprensa da época como um foco de "fanáticos" monarquistas. Os historiadores hoje entendem o movimento como uma resposta à miséria e à exclusão no sertão, e a repressão como um massacre de uma comunidade camponesa.</div>
+<h3>Exemplo resolvido</h3>
+<p>Analise por que uma comunidade de sertanejos pobres foi vista como ameaça pela jovem República.</p>
+<p><b>Resolução:</b></p>
+<ul><li><b>Econômica</b>: o arraial atraía trabalhadores que deixavam as fazendas, prejudicando os coronéis.</li><li><b>Política</b>: a República era recente; as críticas de Conselheiro ao casamento civil e aos impostos foram lidas como monarquismo.</li><li><b>Social</b>: era uma comunidade de pobres, negros e indígenas organizada fora do controle das elites.</li><li>Resultado: uma reação militar desproporcional, com a destruição total do arraial.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Antônio Conselheiro nasceu em Quixeramobim, no sertão central do Ceará. A memória de Canudos está no cordel, na música, no cinema e no livro <i>Os sertões</i>, de Euclides da Cunha, que acompanhou a última expedição. O local do arraial hoje está coberto pelas águas do açude de Cocorobó. O Caldeirão, no Crato, foi outra comunidade camponesa religiosa destruída, nos anos 1930.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a imprensa da época chamava os moradores de Canudos de "fanáticos"? Quem decide como uma revolta popular será lembrada?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Canudos (1893 a 1897): comunidade sertaneja liderada por Antônio Conselheiro.</li><li>Resistiu a três expedições; a quarta destruiu o arraial.</li><li>Expressão da miséria, da concentração da terra e do coronelismo no sertão.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra Canudos, Contestado, cangaço e os movimentos sociais da Primeira República, muitas vezes com trechos de <i>Os sertões</i>. Os vestibulares pedem o messianismo e o coronelismo.</p>`);
