@@ -443,3 +443,93 @@ LV('fe-e-razao',`<h3>Mil anos de debate</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Patrística (Agostinho): fé primeiro, influência de Platão.</li><li>Escolástica (Tomás de Aquino): harmonia entre fé e razão, influência de Aristóteles.</li><li>Ockham: separação entre fé e razão; navalha de Ockham.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a relação entre fé e razão na filosofia medieval, com trechos de Agostinho e Tomás de Aquino. Os vestibulares pedem a diferença entre patrística e escolástica.</p>`);
+
+LV('nietzsche',`<h3>"Deus está morto"</h3>
+<p>A frase mais famosa do filósofo alemão <b>Friedrich Nietzsche</b> (1844–1900), escrita em <i>A gaia ciência</i> (1882), não é um simples anúncio de ateísmo. Ela diagnostica uma crise: no mundo moderno, os valores absolutos da tradição cristã e metafísica perderam a força que tinham para orientar a vida. O que colocar no lugar?</p>
+[[fig:|"Deus está morto": a crise dos valores absolutos no mundo moderno, que abre o risco do niilismo.]]
+<h3>Niilismo e transvaloração</h3>
+<p>Sem os antigos valores, surge o risco do <b>niilismo</b>: a sensação de que nada tem sentido nem valor. Nietzsche propõe superá-lo pela <b>transvaloração de todos os valores</b>: examinar criticamente de onde vêm nossos valores, pelo método da <b>genealogia</b>, e criar novos valores que <b>afirmem a vida</b>.</p>
+<h3>Conceitos principais</h3>
+<ul><li><b>Moral de senhores × moral de escravos</b>: a moral do ressentimento chama de "bom" a fraqueza e a submissão; a moral dos fortes afirma a vida.</li><li><b>Apolíneo × dionisíaco</b>: a medida e a razão (Apolo) e a embriaguez e a força vital (Dionísio), unidas na tragédia grega.</li><li><b>Além-do-homem</b> (<i>Übermensch</i>): quem cria os próprios valores e supera o niilismo.</li><li><b>Eterno retorno</b>: e se você tivesse de viver cada instante de novo, infinitas vezes? A pergunta testa se afirmamos a própria vida.</li></ul>
+<div class="lveq">crítica dos valores → niilismo → transvaloração → criação de novos valores</div>
+[[fig:c=4|Eterno retorno: viverias de novo cada instante, infinitas vezes?]]
+<p>[[exp:c=1|Senhores e escravos]] [[exp:c=2|Apolíneo e dionisíaco]] [[exp:c=3|Além-do-homem]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O "super-homem" de Nietzsche não tem relação com raça ou força física. A irmã de Nietzsche, após a morte dele, manipulou seus textos, e os nazistas os usaram de forma distorcida; Nietzsche criticava o antissemitismo e o nacionalismo alemão.</div>
+<h3>Exemplo resolvido</h3>
+<p>Explique por que, para Nietzsche, a "morte de Deus" é ao mesmo tempo um perigo e uma oportunidade.</p>
+<p><b>Resolução:</b></p>
+<ul><li>É um <b>perigo</b> porque, sem os valores absolutos tradicionais, pode surgir o niilismo: a sensação de que nada vale.</li><li>É uma <b>oportunidade</b> porque o ser humano pode deixar de obedecer a valores impostos e criar os próprios.</li><li>Superar o niilismo pela criação de valores que afirmam a vida é a tarefa do além-do-homem.</li></ul>
+<h3>No dia a dia</h3>
+<p>Muitos jovens se perguntam que valores querem seguir: os herdados da família e da religião, os da mídia ou outros construídos por eles mesmos. Nietzsche provoca essa reflexão sobre a origem dos nossos valores.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Pense em um valor que você segue. De onde ele veio? Você o escolheu ou apenas o recebeu?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>"Deus está morto": crise dos valores absolutos.</li><li>Niilismo e transvaloração; genealogia dos valores.</li><li>Além-do-homem e eterno retorno: afirmar a vida.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra Nietzsche em questões sobre a crítica à moral, o niilismo e a criação de valores. Os vestibulares pedem a oposição entre apolíneo e dionisíaco e a genealogia da moral.</p>`);
+
+LV('sartre-existencialismo',`<h3>"Nasci assim"?</h3>
+<p>"Nasci assim, não tenho escolha." Para o filósofo francês <b>Jean-Paul Sartre</b> (1905–1980), essa frase é quase sempre uma desculpa. Ele defendia que o ser humano não tem uma natureza pronta nem um destino traçado: somos o que fazemos de nós mesmos com nossas escolhas. É o <b>existencialismo</b>.</p>
+[[fig:|Assumindo só 30% da responsabilidade pelas escolhas: má-fé, uma fuga da liberdade.]]
+<h3>A existência precede a essência</h3>
+<p>Um objeto, como uma faca, é feito a partir de uma ideia prévia (a essência vem antes). Com o ser humano é o contrário: primeiro existimos, depois nos definimos pelas escolhas. Por isso, para Sartre, "o homem está <b>condenado a ser livre</b>": até não escolher é uma escolha.</p>
+<h3>Angústia, má-fé e autenticidade</h3>
+<ul><li><b>Angústia</b>: o sentimento diante da responsabilidade total pelas escolhas, que valem como exemplo para toda a humanidade.</li><li><b>Má-fé</b>: fingir para si mesmo que não é livre, culpando o destino, a natureza ou os outros.</li><li><b>Autenticidade</b>: assumir a liberdade e a responsabilidade pelo que se faz.</li></ul>
+<div class="lveq">existência → escolhas → essência (aquilo que nos tornamos)</div>
+[[fig:c=4,d=80|Simone de Beauvoir: "ninguém nasce mulher: torna-se mulher". O existencialismo aplicado ao gênero.]]
+<p>[[exp:c=1,d=70|Condenado a ser livre]] [[exp:c=2,d=60|Angústia]] [[exp:c=3,d=10|Má-fé]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Sartre não nega que existam condições sociais difíceis, que ele chama de <b>situação</b>. Ele afirma que, dentro de qualquer situação, continuamos escolhendo como reagir. Liberdade não é poder fazer tudo, mas ser responsável pelo que fazemos com o que nos foi dado.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um estudante diz: "Não adianta estudar, eu nasci para ser pobre". Analise a frase a partir de Sartre.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Para Sartre, não há uma essência ou destino que defina a pessoa antes de suas escolhas.</li><li>Atribuir o próprio futuro a uma "natureza" ou ao destino é um exemplo de <b>má-fé</b>, uma fuga da liberdade.</li><li>Sartre reconheceria as condições sociais difíceis, mas diria que, dentro delas, o estudante continua escolhendo e é responsável pelo que faz de si.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>A juventude do campo enfrenta escolhas difíceis: ficar ou migrar, estudar ou trabalhar. O existencialismo lembra que, mesmo com limites reais, somos autores de nossas escolhas e responsáveis por elas.</p>
+<div class="lvq"><b>💭 Para refletir.</b> A frase de Beauvoir, "ninguém nasce mulher: torna-se mulher", aplica a ideia de que a existência precede a essência. Como?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>A existência precede a essência: nós nos fazemos pelas escolhas.</li><li>Condenados a ser livres; angústia diante da responsabilidade.</li><li>Má-fé × autenticidade.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra muito Sartre e Simone de Beauvoir; a frase de Beauvoir apareceu no Enem de 2015 e gerou grande repercussão. Os vestibulares pedem os conceitos de liberdade, angústia e má-fé.</p>`);
+
+LV('bacon-metodo',`<h3>Por que acreditamos no que não é verdade?</h3>
+<p>No início do século XVII, o filósofo inglês <b>Francis Bacon</b> (1561–1626) queria renovar a ciência. Para ele, o conhecimento deveria servir para dominar a natureza e melhorar a vida humana: "saber é poder". Mas, antes de investigar, era preciso limpar a mente dos erros que nos enganam, que ele chamou de <b>ídolos</b>.</p>
+[[fig:|Ídolos da tribo, com só 3 casos observados: risco de generalização apressada, e confiança de cerca de 21%.]]
+<h3>Os quatro ídolos</h3>
+<ul><li><b>Ídolos da tribo</b>: erros comuns a toda a espécie humana, como generalizar a partir de poucos casos e ver o que esperamos ver.</li><li><b>Ídolos da caverna</b>: erros de cada indivíduo, causados pela educação, pelos gostos e pelas experiências pessoais.</li><li><b>Ídolos do foro</b> (ou do mercado): confusões causadas pela linguagem e por palavras mal definidas.</li><li><b>Ídolos do teatro</b>: a autoridade de sistemas filosóficos e doutrinas aceitos sem crítica.</li></ul>
+<h3>O método indutivo</h3>
+<p>Em <i>Novum Organum</i> (1620), Bacon propôs um novo método: observar muitos casos, organizá-los em <b>tabelas</b> (de presença, de ausência e de graus) e fazer <b>experimentos</b> controlados, para chegar gradualmente a leis gerais. É a <b>indução</b> sistemática, base do método experimental. No experimento, a confiança ilustrativa cresce com o logaritmo do número de casos:</p>
+<div class="lveq">confiança ilustrativa ≈ 45 × log<sub>10</sub>(casos observados), até 95%</div>
+[[fig:i=3,n=100|Com 100 casos observados, a confiança chega a 90%. Ao lado, os ídolos do teatro: aceitar doutrinas sem crítica.]]
+<p>[[exp:n=10|10 casos]] [[exp:i=1|Ídolos da caverna]] [[exp:i=2|Ídolos do foro]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Mesmo muitas observações não dão certeza absoluta, como mostrariam depois Hume e Popper. Mas Bacon tinha razão em exigir observação cuidadosa e experimentos, em vez de confiar apenas na autoridade e na tradição.</div>
+<h3>Exemplo resolvido</h3>
+<p>Identifique os ídolos: (a) "Meu professor disse, então é verdade"; (b) "Vi dois cachorros bravos dessa raça: todos são bravos"; (c) uma discussão em que cada um entende "justiça" de um jeito.</p>
+<p><b>Resolução:</b></p>
+<ul><li>(a) <b>Ídolo do teatro</b>: aceitar algo pela autoridade, sem examinar.</li><li>(b) <b>Ídolo da tribo</b>: generalização apressada, tendência comum a todos.</li><li>(c) <b>Ídolo do foro</b>: confusão causada pela linguagem e por palavras mal definidas.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Muitas crenças sobre o tempo e o plantio vêm de observações cuidadosas dos agricultores; outras são generalizações apressadas. O método de Bacon ajuda a separar umas das outras: observar muitos anos, registrar e comparar.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Os algoritmos das redes sociais, que mostram o que já concordamos, reforçam qual dos ídolos de Bacon?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>"Saber é poder": a ciência para dominar a natureza.</li><li>Ídolos da tribo, da caverna, do foro e do teatro.</li><li>Método indutivo: observação, tabelas e experimentos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra os ídolos de Bacon e o nascimento do método científico moderno. Os vestibulares pedem a comparação entre Bacon (indução) e Descartes (dedução).</p>`);
+
+LV('estetica',`<h3>O que torna algo belo?</h3>
+<p>Um cordel, uma pintura famosa num museu, uma xilogravura, uma renda de bilro, um meme: o que faz de algo uma obra de arte? O belo está no objeto ou em quem o contempla? A parte da filosofia que estuda essas questões é a <b>estética</b>.</p>
+[[fig:|Kant: o juízo de gosto é desinteressado e pretende validade universal; belo é o que agrada sem conceito.]]
+<h3>A arte como imitação</h3>
+<ul><li><b>Platão</b>: a arte imita (<i>mímese</i>) as coisas sensíveis, que já são cópias das Ideias. Está duplamente afastada da verdade e, por mexer com as emoções, pode enganar.</li><li><b>Aristóteles</b>: imitar é natural ao ser humano e permite aprender. A tragédia provoca a <b>catarse</b>, a purificação das emoções.</li></ul>
+<h3>O juízo de gosto e a história</h3>
+<ul><li><b>Kant</b>: o belo agrada de modo <b>desinteressado</b> (não por utilidade ou desejo de posse) e, ao julgarmos algo belo, esperamos que todos concordem, embora não haja regra para provar isso.</li><li><b>Hegel</b>: a arte é a manifestação sensível do espírito e muda com a história de cada povo.</li></ul>
+<h3>A arte na era da técnica</h3>
+<p><b>Walter Benjamin</b> mostrou que a reprodução técnica (fotografia, cinema) faz a obra perder sua <b>aura</b>, o caráter único, mas também a torna acessível a todos. <b>Adorno</b> criticou a <b>indústria cultural</b>, que transforma a arte em mercadoria padronizada.</p>
+<div class="lveq">mímese (Platão, Aristóteles) → juízo de gosto (Kant) → história (Hegel) → reprodutibilidade (Benjamin)</div>
+[[fig:f=1|Aristóteles: a imitação é natural e ensina; a tragédia provoca a catarse.]]
+<p>[[exp:f=0|Platão]] [[exp:f=3|Hegel]] [[exp:f=4|Benjamin e Adorno]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Durante muito tempo, só as obras das elites europeias foram chamadas de "arte", enquanto as produções populares eram chamadas de "artesanato" ou "folclore". Essa hierarquia é questionada pela estética contemporânea.</div>
+<h3>Exemplo resolvido</h3>
+<p>Compare as visões de Platão e de Aristóteles sobre a imitação na arte.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Para <b>Platão</b>, a arte imita as coisas sensíveis, que já são cópias das Ideias: afasta-se duplamente da verdade e pode enganar.</li><li>Para <b>Aristóteles</b>, imitar é natural e permite aprender; a arte pode mostrar o universal.</li><li>Na tragédia, Aristóteles via um efeito positivo, a catarse; Platão desconfiava do efeito emocional da poesia.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Cordel, xilogravura, renda de bilro e forró são expressões estéticas do sertão. Discutir o que é belo e o que é arte inclui valorizar as artes populares e não apenas as obras de museu.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Uma xilogravura de J. Borges e uma pintura de um museu europeu podem ser igualmente arte? Que critério você usaria?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Platão e Aristóteles: arte como mímese; catarse.</li><li>Kant: juízo de gosto desinteressado e universal.</li><li>Hegel, Benjamin e Adorno: arte, história e técnica.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a estética de Platão, Aristóteles e Kant e a reprodutibilidade técnica de Benjamin, muitas vezes com obras de arte brasileiras. Os vestibulares pedem a catarse e a aura.</p>`);
