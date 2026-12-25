@@ -631,3 +631,104 @@ LV('escalas-termometricas',`<h3>O bezerro está com febre?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Pontos fixos: gelo 0 °C = 32 °F = 273 K; água fervente 100 °C = 212 °F = 373 K.</li><li>C/5 = (F − 32)/9 = (K − 273)/5.</li><li>Kelvin é a escala absoluta: começa no zero absoluto.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra conversões em contextos de saúde, viagens ao exterior e equipamentos importados, além da criação de escalas novas a partir de pontos fixos. Os vestibulares pedem variações de temperatura em diferentes escalas.</p>`);
+
+LV('arame-da-cerca',`<h3>Por que o arame da cerca bambeia ao meio-dia?</h3>
+<p>De manhã cedo, o arame da cerca está bem esticado; ao meio-dia, sob o sol forte, ele fica bambo entre os mourões. Ninguém mexeu na cerca: o arame simplesmente ficou mais comprido. Esse fenômeno, a <b>dilatação térmica</b>, acontece com praticamente todos os materiais quando são aquecidos.</p>
+[[fig:|Um lance de 200 m de arame de aço aquecido em 25 °C cresce cerca de 6 cm.]]
+<h3>Por que os corpos dilatam</h3>
+<p>Num sólido, os átomos estão presos em posições fixas, mas vibram sem parar. Quando a temperatura aumenta, eles vibram com mais intensidade e passam a ocupar, em média, um pouco mais de espaço. O resultado é um aumento das dimensões do corpo.</p>
+<h3>A dilatação linear</h3>
+<p>Num fio ou numa barra, interessa o aumento do comprimento. Ele é proporcional ao comprimento inicial e à variação de temperatura:</p>
+<div class="lveq">ΔL = L₀ · α · ΔT<small>L₀ = comprimento inicial · α = coeficiente de dilatação linear (°C⁻¹) · ΔT = variação de temperatura</small></div>
+<p>O coeficiente α depende do material. O alumínio dilata quase o dobro do aço:</p>
+[[fig:al=.000023|O mesmo lance de 200 m, agora de alumínio: cresce quase o dobro e bambeia bastante.]]
+<p>Como ΔL é proporcional ao comprimento, cercas longas acumulam mais folga:</p>
+<p>[[exp:L=50,dT=25,al=.000012|Lance de 50 m]] [[exp:L=500,dT=25,al=.000012|Lance de 500 m]]</p>
+<p>Em superfícies e volumes vale o mesmo raciocínio, com coeficientes aproximadamente iguais a 2α (dilatação superficial) e 3α (dilatação volumétrica).</p>
+<div class="lva"><b>⚠ Atenção.</b> A dilatação é pequena para cada metro, mas não desprezível em estruturas longas. E o coeficiente vem multiplicado por uma potência de 10 negativa: confira bem os expoentes nas contas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um lance de arame de aço tem 200 m. De madrugada está a 20 °C e ao meio-dia a 50 °C. Quanto ele aumenta? E se fosse de alumínio? Use α<sub>aço</sub> = 1,2·10⁻⁵ °C⁻¹ e α<sub>Al</sub> = 2,3·10⁻⁵ °C⁻¹.</p>
+<p><b>Resolução:</b></p>
+<ul><li>ΔT = 50 − 20 = 30 °C.</li><li>Aço: ΔL = 200 · 1,2·10⁻⁵ · 30 = 0,072 m = <b>7,2 cm</b>.</li><li>Alumínio: ΔL = 200 · 2,3·10⁻⁵ · 30 ≈ <b>13,8 cm</b>.</li></ul>
+<p><b>Interpretação:</b> o arame esticado de manhã fica bambo ao meio-dia; e um arame esticado no calor pode arrebentar ou arrancar os mourões na madrugada fria, quando encolhe.</p>
+<p>[[exp:L=200,dT=30,al=.000012|Conferir: aço]] [[exp:L=200,dT=30,al=.000023|Conferir: alumínio]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Quem faz cerca sabe que o arame estica e afrouxa conforme a hora do dia. Pontes e trilhos têm juntas de dilatação; fios da rede elétrica ficam mais baixos no calor. A tampa metálica emperrada de um vidro de conserva se solta com água quente, porque o metal dilata mais que o vidro.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que um copo de vidro grosso pode trincar quando recebe água fervendo de repente?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Aquecidos, os materiais dilatam porque seus átomos vibram mais.</li><li>Dilatação linear: ΔL = L₀·α·ΔT.</li><li>Cada material tem seu coeficiente: o alumínio dilata mais que o aço.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra dilatação em trilhos, pontes, fios, lâminas bimetálicas e na questão do álcool aquecido no posto de combustível. Os vestibulares pedem dilatação de líquidos e o comportamento anômalo da água.</p>`);
+
+LV('cafe-no-fogao',`<h3>Quanto tempo a água do café leva para esquentar?</h3>
+<p>A água do café precisa sair da temperatura ambiente e chegar perto de 90 °C. Uma chaleira grande demora mais que uma pequena, e no fogão a lenha a espera é maior que na boca grande do gás. Para prever esse tempo, precisamos de dois conceitos: <b>calor</b> e <b>potência</b>.</p>
+[[fig:|1 litro de água de 25 °C a 90 °C numa boca pequena do fogão a gás: cerca de 3 minutos.]]
+<h3>Calor sensível</h3>
+<p><b>Calor</b> é energia que passa de um corpo mais quente para outro mais frio. Quando esse calor muda a temperatura de um corpo, sem mudar seu estado físico, é chamado de <b>calor sensível</b>:</p>
+<div class="lveq">Q = m · c · ΔT<small>m = massa · c = calor específico (água: 1 cal/g·°C) · ΔT = variação de temperatura · 1 cal ≈ 4,18 J</small></div>
+<p>O <b>calor específico</b> indica quanta energia é necessária para aquecer 1 g de uma substância em 1 °C. A água tem um dos maiores calores específicos da natureza: ela demora para esquentar e demora para esfriar.</p>
+<h3>Potência e tempo</h3>
+<p>A chama fornece energia a um certo ritmo, a <b>potência</b>, medida em watts (joules por segundo). O tempo necessário é:</p>
+<div class="lveq">Δt = Q / P</div>
+<p>Dobrar a quantidade de água dobra o calor necessário e, com a mesma chama, dobra o tempo:</p>
+[[fig:m=3000|Com 3 litros de água, o calor necessário e o tempo ficam três vezes maiores.]]
+<p>[[exp:m=1000,Tf=90,P=1000|Fogão a lenha]] [[exp:m=1000,Tf=90,P=2500|Boca grande do gás]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Calor e temperatura não são a mesma coisa: temperatura mede a agitação das partículas; calor é energia em trânsito. Um balde de água morna pode conter mais energia térmica que uma xícara de água fervendo.</div>
+<h3>Exemplo resolvido</h3>
+<p>Quanto tempo uma boca de fogão com potência útil de 1,5 kW leva para levar 1 litro de água de 25 °C a 100 °C? Use 1 cal = 4,18 J.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Calor: Q = 1 000 · 1 · 75 = 75 000 cal.</li><li>Em joules: 75 000 · 4,18 ≈ 313 500 J.</li><li>Tempo: 313 500 ÷ 1 500 ≈ 209 s, cerca de <b>3,5 minutos</b>.</li><li>No fogão a lenha, com 1 kW útil, levaria cerca de 5 minutos.</li></ul>
+<p>[[exp:m=1000,Tf=100,P=1500|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>No fogão a lenha, boa parte do calor escapa pelos lados, e por isso a água demora e se gasta mais lenha. Os fogões ecológicos, com câmara fechada e chaminé, aproveitam muito mais a lenha e tiram a fumaça de dentro de casa. Tampar a panela também ajuda, porque reduz a perda de calor.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a areia da praia fica quente ao meio-dia e a água do mar continua fresca, se as duas recebem o mesmo sol?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Calor sensível: Q = m·c·ΔT.</li><li>A água tem calor específico alto: 1 cal/g·°C.</li><li>Tempo de aquecimento = calor ÷ potência.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra calor específico em aquecedores, chuveiros, climas litorâneos e no resfriamento de motores, como na questão do aquário. Os vestibulares combinam calorimetria com potência elétrica e rendimento.</p>`);
+
+LV('banho-de-cuia',`<h3>Quanto de água quente para um banho na temperatura certa?</h3>
+<p>No inverno, a mãe esquenta água na panela e mistura com a água fria do pote para o banho de cuia do menino. Pouca água quente, e o banho fica gelado; muita, e pode queimar. Esse cálculo, que se faz "no olho" todos os dias, é um problema de <b>equilíbrio térmico</b>.</p>
+[[fig:|3 L de água a 80 °C com 6 L a 24 °C: a mistura chega a quase 43 °C, quente demais para o banho.]]
+<h3>O equilíbrio térmico</h3>
+<p>Quando corpos com temperaturas diferentes entram em contato, o calor passa espontaneamente do mais quente para o mais frio, até que todos atinjam a mesma temperatura: o <b>equilíbrio térmico</b>. Se não houver perdas para o ambiente, toda a energia que a água quente perde é recebida pela fria:</p>
+<div class="lveq">Q<sub>cedido</sub> + Q<sub>recebido</sub> = 0 &nbsp;&nbsp;⇒&nbsp;&nbsp; m<sub>q</sub>·c·(T<sub>q</sub> − T) = m<sub>f</sub>·c·(T − T<sub>f</sub>)</div>
+<h3>Uma média ponderada</h3>
+<p>Quando se misturam porções da mesma substância, como água com água, o calor específico se cancela, e a temperatura final é uma <b>média ponderada</b> das temperaturas, com pesos iguais às massas:</p>
+<div class="lveq">T = (m<sub>q</sub>·T<sub>q</sub> + m<sub>f</sub>·T<sub>f</sub>) / (m<sub>q</sub> + m<sub>f</sub>)</div>
+<p>A temperatura final fica sempre entre as duas iniciais, mais perto da porção que tem mais massa. Acrescentando água fria, a mistura fica no ponto:</p>
+[[fig:mf=9|Com 9 L de água fria, a mistura chega a 38 °C: banho no ponto.]]
+<p>[[exp:mq=3,Tq=80,mf=6,Tf=24|6 L de água fria]] [[exp:mq=3,Tq=80,mf=12,Tf=24|12 L de água fria]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A temperatura final <b>não é</b> a média simples das temperaturas, a não ser que as massas sejam iguais. E num problema real há sempre alguma perda de calor para o ambiente e para o recipiente.</div>
+<h3>Exemplo resolvido</h3>
+<p>Para o banho de cuia, misturam-se 3 L de água a 80 °C com 9 L de água do pote a 24 °C. Qual é a temperatura final? Quanta água fria seria necessária para chegar a 40 °C?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Média ponderada: T = (3 · 80 + 9 · 24) ÷ (3 + 9) = 456 ÷ 12 = <b>38 °C</b>.</li><li>Para 40 °C: 3 · (80 − 40) = m · (40 − 24) ⇒ 120 = 16·m ⇒ m = <b>7,5 L</b>.</li></ul>
+<p>[[exp:mq=3,Tq=80,mf=9,Tf=24|Conferir: 9 L de água fria]] [[exp:mq=3,Tq=80,mf=7.5,Tf=24|Conferir: 7,5 L]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Esquentar um pouco de água e misturar com a do pote para o banho é um cálculo de equilíbrio térmico feito de cabeça. O mesmo raciocínio serve para o banho do recém-nascido, que deve ficar perto de 37 °C, e para amornar a mamadeira.</p>
+<div class="lvq"><b>💭 Para refletir.</b> A água do pote de barro fica mais fria que a do balde de plástico. Por que isso ajuda a acertar a temperatura do banho no verão?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>O calor passa do corpo mais quente para o mais frio até o equilíbrio térmico.</li><li>Sem perdas: calor cedido = calor recebido.</li><li>Misturando água com água, a temperatura final é a média ponderada pelas massas.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra equilíbrio térmico em misturas de água, garrafas térmicas, calorímetros e no preparo de alimentos. Os vestibulares incluem a capacidade térmica do recipiente e as mudanças de estado na mistura.</p>`);
+
+LV('engenho-rapadura',`<h3>Por que a garapa ferve tanto tempo sem esquentar mais?</h3>
+<p>No engenho, a garapa vai para o tacho e esquenta até ferver. A partir daí, algo curioso acontece: a fornalha continua queimando bagaço, mas a temperatura quase não sobe. A energia está sendo usada para outra coisa: transformar a água em vapor, até sobrar o mel que vira rapadura. É o <b>calor latente</b>.</p>
+[[fig:|Para evaporar 80 kg de água da garapa com uma fornalha de 60 kW: quase uma hora de fogo, a maior parte dela com a garapa fervendo.]]
+<h3>Calor sensível e calor latente</h3>
+<p>Enquanto o calor muda a temperatura de uma substância, falamos em <b>calor sensível</b> (Q = m·c·ΔT). Quando a substância muda de estado físico, como de líquido para vapor, a temperatura permanece constante, e toda a energia recebida é usada para romper as ligações entre as moléculas. Essa energia é o <b>calor latente</b>:</p>
+<div class="lveq">Q = m · L<small>L = calor latente de vaporização da água ≈ 540 cal/g (cerca de 2 260 J/g)</small></div>
+<h3>Evaporar custa muito mais que aquecer</h3>
+<p>Aquecer 1 g de água de 30 °C a 100 °C exige 70 cal; transformar esse mesmo grama em vapor exige 540 cal, mais de sete vezes mais. Por isso a etapa da fervura é a mais longa, e por isso o engenho consome tanto bagaço. Uma fornalha mais potente encurta o tempo:</p>
+[[fig:P=120|Com a fornalha de 120 kW, o dobro da potência, o tempo cai pela metade.]]
+<p>[[exp:m=40,P=60|40 kg de água a evaporar]] [[exp:m=160,P=60|160 kg de água a evaporar]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Durante a mudança de estado de uma substância pura, a temperatura <b>não muda</b>, mesmo recebendo calor. Por isso aumentar o fogo debaixo de uma panela que já ferve não a deixa mais quente: só faz a água evaporar mais depressa.</div>
+<h3>Exemplo resolvido</h3>
+<p>No engenho, é preciso evaporar 100 kg de água da garapa, que já está fervendo. Quanta energia isso exige? Quanto tempo leva uma fornalha que entrega 60 kW ao tacho? Use L = 540 cal/g e 1 cal = 4,18 J.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Energia: Q = 100 000 g · 540 cal/g = 5,4·10⁷ cal ≈ 2,26·10⁸ J.</li><li>Tempo: 2,26·10⁸ ÷ 60 000 ≈ 3 760 s, cerca de <b>63 minutos</b>.</li><li>Para comparar, aquecer essa água de 30 °C a 100 °C exigiria 7·10⁶ cal, quase oito vezes menos.</li></ul>
+<p>[[exp:m=100,P=60|Ver no experimento (aquecimento + fervura)]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Nos engenhos de rapadura do Cariri e das serras, a garapa passa por uma sequência de tachos, perdendo água até virar melado e rapadura. O ponto é reconhecido pela consistência: quando quase toda a água saiu, o açúcar começa a se concentrar e a temperatura do mel passa a subir acima de 100 °C.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que suar refresca o corpo? Que relação isso tem com o calor latente de vaporização?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Calor sensível muda a temperatura: Q = m·c·ΔT.</li><li>Calor latente muda o estado, a temperatura constante: Q = m·L.</li><li>Evaporar a água exige muito mais energia que aquecê-la.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra calor latente na produção de doces, na transpiração, em panelas de pressão e em gráficos de aquecimento com patamares de mudança de estado, como na questão do tacho de doce de leite. Os vestibulares combinam calor sensível e latente em problemas de calorimetria.</p>`);
