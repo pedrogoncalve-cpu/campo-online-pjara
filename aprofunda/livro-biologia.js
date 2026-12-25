@@ -487,3 +487,104 @@ LV('bicho-do-sertao',`<h3>Quem é parente de quem?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Classificação: reino, filo, classe, ordem, família, gênero, espécie.</li><li>Artrópodes, anelídeos e moluscos são invertebrados.</li><li>Vertebrados: peixes, anfíbios, répteis, aves e mamíferos; aves e mamíferos são endotérmicos.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a classificação dos seres vivos, adaptações dos animais e a biodiversidade dos biomas brasileiros. Os vestibulares pedem as características de cada grupo e a nomenclatura científica.</p>`);
+
+LV('calango-e-cabra',`<h3>O calango que espera o sol</h3>
+<p>De manhã cedo, o calango fica parado na pedra, esperando esquentar, antes de sair para caçar. A cabra, na mesma hora, já sai andando pelo pasto. Os dois enfrentam o mesmo frio da madrugada e o mesmo calor do meio-dia, mas lidam com a temperatura de formas opostas. A diferença está em <b>de onde vem o calor do corpo</b>.</p>
+[[fig:|Manhã a 20 °C: mesmo tomando sol na pedra, o calango está a cerca de 29 °C, ainda lento; a cabra mantém 39 °C.]]
+<h3>Ectotérmicos e endotérmicos</h3>
+<p>Os <b>ectotérmicos</b>, como répteis, anfíbios, peixes e invertebrados, dependem de fontes externas de calor: a temperatura do corpo acompanha o ambiente. Eles regulam a temperatura pelo <b>comportamento</b>: tomam sol para esquentar e se escondem na sombra ou na toca para não superaquecer.</p>
+<p>Os <b>endotérmicos</b>, aves e mamíferos, produzem calor pelo próprio metabolismo e mantêm a temperatura do corpo praticamente constante, por volta de 37 a 40 °C, qualquer que seja o tempo.</p>
+<h3>O preço de cada estratégia</h3>
+<p>Manter o corpo quente o tempo todo custa muita energia: no frio, o endotérmico queima alimento para gerar calor; no calor, gasta água e energia para resfriar (suor, ofego). Por isso a cabra precisa comer muito mais que um calango do mesmo peso. Em compensação, ela pode ficar ativa a qualquer hora.</p>
+<div class="lveq">endotérmico: temperatura constante, alto gasto de energia &nbsp;·&nbsp; ectotérmico: temperatura variável, baixo gasto</div>
+[[fig:Ta=28|Ar a 28 °C, com sol: o calango chega a cerca de 37 °C e fica ativo, pronto para caçar.]]
+<p>[[exp:Ta=20,sol=0|Calango na sombra, de manhã]] [[exp:Ta=40,sol=1|Meio-dia no sol]] [[exp:Ta=40,sol=0|Meio-dia na sombra]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Os termos antigos "sangue frio" e "sangue quente" enganam: um calango ao sol do meio-dia pode estar mais quente que uma cabra. O que muda é a <b>fonte</b> do calor e a capacidade de manter a temperatura constante.</div>
+<h3>Exemplo resolvido</h3>
+<p>De manhã o ar está a 20 °C; ao meio-dia, a 40 °C. Como variam as temperaturas do corpo de uma cabra e de um calango? Como o calango evita superaquecer?</p>
+<p><b>Resolução:</b></p>
+<ul><li>A cabra mantém cerca de <b>39 °C</b> nos dois horários, gastando energia para isso.</li><li>O calango, de manhã, está frio e lento; ele se aquece ao sol para caçar.</li><li>Ao meio-dia, no sol, ele passaria dos 45 °C: por isso se abriga na <b>sombra</b> ou na toca.</li></ul>
+<p>[[exp:Ta=20,sol=1|Conferir: manhã]] [[exp:Ta=40,sol=0|Conferir: meio-dia na sombra]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Na caatinga, calangos, cobras e lagartixas são mais ativos de manhã e no fim da tarde. Cabras, ovelhas e gado sofrem com o calor do meio-dia: sombra, água fresca e horários de pastejo mais frescos melhoram o bem-estar e a produção dos animais.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que há tantos répteis em desertos quentes, e quase nenhum nas regiões polares?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Ectotérmicos dependem do calor do ambiente e regulam pelo comportamento.</li><li>Endotérmicos (aves e mamíferos) mantêm temperatura constante pelo metabolismo.</li><li>Endotermia permite atividade constante, mas custa muita energia.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a regulação da temperatura nos animais, adaptações a ambientes quentes e secos e o gasto energético. Os vestibulares pedem a comparação entre os grupos de vertebrados.</p>`);
+
+LV('tipo-sanguineo',`<h3>Quem pode doar para quem?</h3>
+<p>Na campanha de doação de sangue no povoado, a primeira pergunta é sobre o tipo sanguíneo. Uma transfusão errada pode fazer o sangue do receptor atacar as hemácias recebidas, com consequências graves. Os grupos sanguíneos são um exemplo importante de herança genética e de reação do <b>sistema imunológico</b>.</p>
+[[fig:|Doador O⁺ para receptor AB⁺: transfusão compatível.]]
+<h3>O sistema ABO</h3>
+<p>Na superfície das hemácias podem existir moléculas chamadas <b>aglutinogênios</b> (antígenos) A e B. No plasma existem <b>aglutininas</b> (anticorpos) contra os antígenos que a pessoa <b>não</b> tem:</p>
+<ul><li>Tipo A: antígeno A, anticorpo anti-B.</li><li>Tipo B: antígeno B, anticorpo anti-A.</li><li>Tipo AB: antígenos A e B, nenhum anticorpo (receptor universal no ABO).</li><li>Tipo O: nenhum antígeno, anticorpos anti-A e anti-B (doador universal no ABO).</li></ul>
+<p>A transfusão é incompatível quando o receptor tem anticorpos contra os antígenos das hemácias doadas: elas são <b>aglutinadas</b> e destruídas.</p>
+<h3>O fator Rh</h3>
+<p>Quem tem o antígeno Rh é Rh⁺; quem não tem é Rh⁻. Uma pessoa Rh⁻ pode produzir anticorpos anti-Rh se receber sangue Rh⁺. Por isso Rh⁻ deve receber só de Rh⁻.</p>
+[[fig:d=2,r=0|Doador A⁺ para receptor O⁻: incompatível, pelo antígeno A e pelo fator Rh.]]
+<p>[[exp:d=0,r=4|O⁻ para AB⁺]] [[exp:d=3,r=2|B⁺ para A⁺]] [[exp:d=5,r=2|A⁻ para A⁺]]</p>
+<h3>A herança dos grupos ABO</h3>
+<p>O ABO é um caso de <b>alelos múltiplos</b>: há três alelos, Iᴬ, Iᴮ e i. Iᴬ e Iᴮ são <b>codominantes</b> (os dois se expressam juntos no AB), e ambos dominam sobre i.</p>
+<div class="lveq">A: IᴬIᴬ ou Iᴬi &nbsp;·&nbsp; B: IᴮIᴮ ou Iᴮi &nbsp;·&nbsp; AB: IᴬIᴮ &nbsp;·&nbsp; O: ii</div>
+<div class="lva"><b>⚠ Atenção.</b> O que importa na transfusão são os antígenos das hemácias do <b>doador</b> e os anticorpos do <b>receptor</b>. E "doador universal" vale para emergências; sempre que possível, usa-se sangue do mesmo tipo.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um homem A heterozigoto (Iᴬi) e uma mulher B heterozigota (Iᴮi) terão um filho. Quais são os tipos possíveis? Uma pessoa A⁺ pode receber sangue de quem?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Filhos: IᴬIᴮ (AB), Iᴬi (A), Iᴮi (B) e ii (O), cada um com probabilidade <b>1/4</b>.</li><li>A pessoa A⁺ tem anti-B e não forma anti-Rh: pode receber de <b>A⁺, A⁻, O⁺ e O⁻</b>.</li></ul>
+<p>[[exp:d=1,r=2|Conferir: O⁺ para A⁺]] [[exp:d=3,r=2|Conferir: B⁺ para A⁺]]</p>
+<h3>No dia a dia</h3>
+<p>Saber o próprio tipo sanguíneo é útil em emergências. Os hemocentros, como o Hemoce, no Ceará, precisam de doadores de todos os tipos, especialmente O⁻. No pré-natal, o exame do tipo sanguíneo da gestante detecta o risco de incompatibilidade Rh com o bebê.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Um casal tem filhos dos tipos A, B, AB e O. Que genótipos os pais devem ter?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>ABO: antígenos nas hemácias e anticorpos no plasma.</li><li>Rh⁻ só recebe de Rh⁻.</li><li>Alelos múltiplos: Iᴬ e Iᴮ codominantes, ambos dominantes sobre i.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra transfusões, compatibilidade sanguínea, eritroblastose fetal e herança do sistema ABO. Os vestibulares pedem cálculos de probabilidade e análise de heredogramas.</p>`);
+
+LV('feijao-diibrido',`<h3>Duas características ao mesmo tempo</h3>
+<p>O agricultor cruzou dois pés de feijão que eram heterozigotos para duas características: o formato da semente (lisa ou rugosa) e a cor da flor (roxa ou branca). Plantando muitas sementes desse cruzamento, apareceram quatro tipos de plantas, numa proporção que se repete sempre. É a <b>segunda lei de Mendel</b>.</p>
+[[fig:|160 sementes de LlRr × LlRr: os quatro tipos aparecem perto da proporção 9 : 3 : 3 : 1.]]
+<h3>A segregação independente</h3>
+<p>Mendel observou que, para genes localizados em cromossomos diferentes, a forma como um par de alelos se distribui nos gametas não interfere na do outro. Cada gameta recebe um alelo de cada par, em todas as combinações possíveis, com igual chance. Um indivíduo LlRr forma quatro tipos de gametas:</p>
+<div class="lveq">LlRr → LR, Lr, lR, lr &nbsp;(1/4 cada)</div>
+<h3>A proporção 9 : 3 : 3 : 1</h3>
+<p>No cruzamento LlRr × LlRr, as 16 combinações de gametas produzem, sendo L (lisa) e R (roxa) dominantes:</p>
+<ul><li>9/16 lisas e roxas (L_R_).</li><li>3/16 lisas e brancas (L_rr).</li><li>3/16 rugosas e roxas (llR_).</li><li>1/16 rugosas e brancas (llrr).</li></ul>
+<p>Na prática, é mais rápido calcular cada característica separadamente e multiplicar as probabilidades: P(lisa) = 3/4 e P(roxa) = 3/4, então P(lisa e roxa) = 9/16.</p>
+[[fig:n=800|Com 800 sementes, os números ficam ainda mais próximos do esperado: 450, 150, 150 e 50.]]
+<p>[[exp:n=16|Só 16 sementes]] [[exp:n=160|160 sementes]] [[exp:n=800|800 sementes]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A proporção 9 : 3 : 3 : 1 vale para dois genes em cromossomos diferentes, ambos com dominância completa e pais duplo-heterozigotos. Genes muito próximos no mesmo cromossomo (ligados) não seguem essa regra.</div>
+<h3>Exemplo resolvido</h3>
+<p>Foram plantadas 800 sementes do cruzamento LlRr × LlRr. Quantas plantas de cada tipo se esperam? Qual a chance de uma planta ser rugosa e roxa?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Lisa e roxa: 9/16 · 800 = <b>450</b>; lisa e branca: <b>150</b>; rugosa e roxa: <b>150</b>; rugosa e branca: 1/16 · 800 = <b>50</b>.</li><li>P(rugosa e roxa) = P(ll) · P(R_) = 1/4 · 3/4 = <b>3/16</b>.</li></ul>
+<p>[[exp:n=800|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Melhoristas de feijão-de-corda, milho e mandioca usam a genética mendeliana para combinar características (produtividade, resistência a doenças, ciclo curto, cor do grão) em novas variedades. Agricultores que guardam sementes também fazem seleção ao escolher as melhores plantas para a próxima safra.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que, com poucas sementes plantadas, os números podem ficar bem diferentes de 9 : 3 : 3 : 1?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>2ª lei de Mendel: pares de alelos de cromossomos diferentes segregam independentemente.</li><li>Duplo-heterozigoto forma 4 tipos de gametas.</li><li>LlRr × LlRr: 9 : 3 : 3 : 1; multiplique as probabilidades de cada característica.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a 2ª lei de Mendel em melhoramento genético e cálculos de probabilidade. Os vestibulares pedem cruzamentos di-híbridos, número de gametas e ligação gênica.</p>`);
+
+LV('camuflagem-selecao',`<h3>O calango da cor do chão</h3>
+<p>Num terreno de solo escuro, os calangos claros chamam a atenção dos gaviões e são comidos; os escuros passam despercebidos e sobrevivem. Geração após geração, a população de calangos vai ficando cada vez mais escura. A <b>camuflagem</b> não aparece por vontade do animal: é o resultado da <b>seleção natural</b> agindo sobre a variação que já existe.</p>
+[[fig:|Solo escuro, predadores comendo 30% dos claros: em 15 gerações, os escuros passam de 10% para quase 96% da população.]]
+<h3>Os ingredientes da seleção natural</h3>
+<ul><li><b>Variação</b>: os indivíduos de uma população são diferentes; alguns calangos são mais claros, outros mais escuros.</li><li><b>Herança</b>: a cor é transmitida dos pais aos filhos.</li><li><b>Sobrevivência diferencial</b>: no ambiente, alguns tipos sobrevivem e se reproduzem mais que outros.</li></ul>
+<p>Com isso, a frequência das características favoráveis aumenta na população ao longo das gerações:</p>
+<div class="lveq">variação + herança + seleção pelo ambiente → adaptação</div>
+<h3>O ambiente decide o que é vantagem</h3>
+<p>Ser escuro não é "melhor" em si: no solo escuro é vantagem, no lajedo claro é desvantagem. A mesma população, em ambientes diferentes, evolui em direções opostas:</p>
+[[fig:solo=0|No lajedo claro, com a mesma pressão de predadores, os escuros praticamente desaparecem em 15 gerações.]]
+<p>[[exp:solo=1,pr=0,g=40|Sem predadores]] [[exp:solo=1,pr=60,g=5|Predadores vorazes]] [[exp:solo=0,pr=10,g=40|Pressão fraca, muitas gerações]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O indivíduo não muda de cor para se adaptar: quem muda é a <b>população</b>, porque os mais bem camuflados deixam mais filhos. E sem predadores (sem seleção), a proporção fica igual.</div>
+<h3>Exemplo resolvido</h3>
+<p>Num solo escuro, 10% dos calangos são escuros. A cada geração, os predadores comem 30% dos claros e quase nenhum escuro. Como muda a proporção em uma geração?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Em 100 calangos: 10 escuros e 90 claros.</li><li>Sobrevivem: 10 escuros e 90 · 0,7 = 63 claros.</li><li>Escuros entre os sobreviventes: 10 ÷ 73 ≈ <b>13,7%</b>.</li></ul>
+<p><b>Interpretação:</b> a mudança por geração parece pequena, mas, repetida por muitas gerações, transforma a população.</p>
+<p>[[exp:solo=1,pr=30,g=1|Conferir: 1 geração]] [[exp:solo=1,pr=30,g=15|Ver 15 gerações]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Na caatinga, muitos animais têm cores que combinam com o ambiente: calangos cor de areia ou de pedra, o bacurau com plumagem cor de folha seca, a lagarta parecida com galho. Essas camuflagens são resultado de milhares de gerações de seleção pelos predadores.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Algumas cobras e sapos têm cores muito vivas, nada camufladas. Como a seleção natural explica essas cores de alerta?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Seleção natural: variação, herança e sobrevivência diferencial.</li><li>A população muda; o indivíduo não.</li><li>O ambiente determina qual característica é vantajosa.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra camuflagem, mimetismo, seleção natural e o caso clássico das mariposas da Revolução Industrial. Os vestibulares pedem a interpretação de gráficos de frequência e a comparação entre Darwin e Lamarck.</p>`);
