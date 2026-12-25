@@ -90,3 +90,92 @@ LV('imprensa-de-gutenberg',`<h3>Quando os livros deixaram de ser raros</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Gutenberg, c. 1450: prensa com tipos móveis de metal.</li><li>Livros mais baratos e numerosos; ideias circulando mais rápido.</li><li>Base para o Renascimento, a Reforma e a ciência moderna.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a imprensa como transformação tecnológica e cultural, ligada ao Renascimento e à Reforma, e comparações com as tecnologias de comunicação atuais. Os vestibulares pedem o contexto da Europa no século XV.</p>`);
+
+LV('grandes-navegacoes',`<h3>44 dias de mar até a Bahia</h3>
+<p>A esquadra de Pedro Álvares Cabral saiu de Lisboa em 9 de março de 1500 e avistou o litoral da Bahia em 22 de abril. Viagens como essa fizeram parte das <b>Grandes Navegações</b>, que ligaram a Europa, a África, a Ásia e as Américas e mudaram para sempre a história do mundo, com consequências terríveis para os povos indígenas e africanos.</p>
+[[fig:|Caravelas a 3,5 nós percorrendo 7 000 km: cerca de 45 dias de viagem, o mesmo tempo da esquadra de Cabral.]]
+<h3>Por que Portugal se lançou ao mar</h3>
+<ul><li>Busca de uma rota marítima para as <b>especiarias</b> do Oriente (pimenta, canela, cravo), sem depender dos comerciantes italianos e muçulmanos.</li><li>Busca de <b>ouro</b> e de novos mercados.</li><li>Estado centralizado cedo, com apoio da burguesia mercantil.</li><li>Posição geográfica voltada para o Atlântico e experiência de pesca e navegação.</li><li>Técnicas náuticas: <b>caravela</b>, bússola, astrolábio e cartas náuticas.</li></ul>
+<h3>Velocidade em nós</h3>
+<p>No mar, a velocidade é medida em <b>nós</b>: 1 nó é uma milha náutica por hora, cerca de 1,852 km/h. As caravelas andavam devagar e dependiam dos ventos e das correntes:</p>
+<div class="lveq">tempo = distância ÷ velocidade &nbsp;·&nbsp; 1 nó = 1,852 km/h</div>
+[[fig:v=6|A 6 nós, sem calmarias, a mesma viagem duraria cerca de 26 dias.]]
+<p>[[exp:v=2,d=7000|Calmarias (2 nós)]] [[exp:v=3.5,d=9000|Rota mais longa]] [[exp:v=8,d=5000|Ventos fortes e rota curta]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Falar em "descobrimento" do Brasil apaga quem já vivia aqui: milhões de indígenas de centenas de povos. Muitos historiadores preferem falar em <b>chegada dos portugueses</b> ou <b>início da colonização</b>.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma caravela percorre 7 000 km a uma velocidade média de 5 nós. Quantos dias de navegação são necessários?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Velocidade: 5 · 1,852 ≈ 9,26 km/h.</li><li>Tempo: 7 000 ÷ 9,26 ≈ 756 horas, ou cerca de <b>31,5 dias</b> de navegação contínua.</li><li>A esquadra de Cabral levou cerca de 44 dias, pois havia paradas, calmarias e um trajeto mais longo que a linha reta.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>As navegações trouxeram para o Brasil plantas, animais e pessoas que mudaram o campo: cana-de-açúcar, gado, galinhas e os africanos escravizados. Das Américas foram para o mundo o milho, a mandioca, o feijão, o caju, o amendoim e o tabaco. Essa troca é chamada de <b>intercâmbio colombiano</b>.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Quais alimentos da sua mesa são originários das Américas, e quais vieram de outros continentes com a colonização?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Portugal buscou uma rota marítima para as especiarias e novos mercados.</li><li>Caravela, bússola e astrolábio permitiram as longas viagens.</li><li>As navegações iniciaram a colonização, com grande violência contra indígenas e africanos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra as Grandes Navegações, o pioneirismo português, o encontro de culturas e os impactos da colonização. Os vestibulares pedem o Tratado de Tordesilhas e a expansão marítima espanhola e portuguesa.</p>`);
+
+LV('populacao-indigena',`<h3>Quantos eram, quantos são</h3>
+<p>Quando os portugueses chegaram, em 1500, viviam no território que hoje é o Brasil milhões de pessoas, de centenas de povos, com línguas, crenças e modos de vida muito diferentes. Em menos de cinco séculos, essa população foi reduzida a uma pequena fração. Desde meados do século XX, ela voltou a crescer. Os números contam uma história de violência e de resistência.</p>
+[[fig:|Censo de 2022: cerca de 1,7 milhão de pessoas indígenas no Brasil.]]
+<h3>A queda da população</h3>
+<p>Estima-se que, em 1500, viviam cerca de 3 milhões de indígenas no território brasileiro, em mais de mil povos. As principais causas da queda foram:</p>
+<ul><li><b>Epidemias</b>: doenças trazidas pelos europeus, como varíola, sarampo e gripe, para as quais os indígenas não tinham defesas.</li><li><b>Guerras</b> e massacres na conquista do território.</li><li><b>Escravização</b> e trabalho forçado.</li><li><b>Expulsão das terras</b> e destruição dos modos de vida.</li></ul>
+<h3>A recuperação</h3>
+<p>Por volta de 1957, segundo estimativa do antropólogo Darcy Ribeiro, restavam cerca de 70 mil indígenas. Desde então, a população voltou a crescer, graças à luta pela terra, à saúde indígena e ao aumento do número de pessoas que se reconhecem indígenas. A Constituição de 1988 garantiu o direito às terras tradicionalmente ocupadas e às suas culturas:</p>
+[[fig:a=1|Por volta de 1957: cerca de 70 mil pessoas, o menor número registrado, depois de séculos de epidemias, guerras e expulsões.]]
+<p>[[exp:a=0|1500 (estimativa)]] [[exp:a=2|1991]] [[exp:a=3|2010]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Os indígenas não são um povo único nem um grupo do passado: são centenas de povos diferentes, que vivem hoje em aldeias, cidades e terras indígenas, com direitos garantidos pela Constituição.</div>
+<h3>Exemplo resolvido</h3>
+<p>Estimativas indicam cerca de 3 milhões de indígenas em 1500, cerca de 70 mil por volta de 1957 e cerca de 1,7 milhão em 2022. Calcule a queda e a recuperação.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Queda de 1500 a 1957: de 3 000 000 para 70 000, redução de cerca de <b>97,7%</b>.</li><li>Recuperação de 1957 a 2022: 1 700 000 ÷ 70 000 ≈ <b>24 vezes</b> mais.</li><li>Ainda assim, a população atual é pouco mais da <b>metade</b> da estimada para 1500.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>No Ceará, povos indígenas que por muito tempo foram dados como "extintos" se reorganizaram e lutam pela demarcação de suas terras, como os Tapeba, em Caucaia, e os Tremembé, em Itarema e Acaraú. Escolas indígenas diferenciadas valorizam a língua e a cultura de cada povo. Muitas palavras do português do Nordeste vêm do tupi, como caatinga, carnaúba, jerimum e mandacaru.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que, durante muito tempo, se afirmou que não havia mais indígenas no Ceará? Quem ganhava com essa ideia?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Cerca de 3 milhões de indígenas em 1500, em mais de mil povos.</li><li>Queda causada por epidemias, guerras, escravização e expulsão.</li><li>Recuperação desde meados do século XX: cerca de 1,7 milhão em 2022.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a história e os direitos dos povos indígenas, a demarcação de terras e a diversidade cultural. Os vestibulares pedem a resistência indígena e a política indigenista no Brasil.</p>`);
+
+LV('ciclo-do-acucar',`<h3>Quem ficava com o lucro do açúcar?</h3>
+<p>Nos séculos XVI e XVII, o Nordeste foi o maior produtor de açúcar do mundo. Os engenhos de Pernambuco e da Bahia enriqueceram senhores de engenho, mas a maior parte do lucro ia para comerciantes portugueses e holandeses. A riqueza era produzida pelo trabalho de africanos escravizados. Esse sistema seguia a lógica do <b>pacto colonial</b>.</p>
+[[fig:|Pago a 600 réis a arroba na colônia e vendido a 2 000 na Europa: cerca de 70% do valor final fica com os comerciantes.]]
+<h3>O engenho</h3>
+<p>O engenho era uma grande unidade produtiva com canavial, moenda, casa das caldeiras e casa de purgar, além da casa-grande do senhor e da senzala dos escravizados. Produzia em grande escala, em <b>latifúndios</b>, com <b>monocultura</b> voltada à exportação e <b>trabalho escravizado</b>: é o modelo chamado de <b>plantation</b>.</p>
+<h3>O pacto colonial</h3>
+<p>Pelo <b>exclusivo metropolitano</b>, a colônia só podia vender para a metrópole (ou para comerciantes autorizados por ela) e só podia comprar dela. Assim, os comerciantes compravam barato na colônia e revendiam caro na Europa:</p>
+<div class="lveq">parte dos comerciantes = (preço na Europa − preço na colônia) ÷ preço na Europa</div>
+[[fig:pc=1200,pe=1500|Se o engenho recebesse 1 200 réis e o açúcar fosse vendido a 1 500 na Europa, os comerciantes ficariam com só 20%.]]
+<p>[[exp:q=10000,pc=600,pe=2000|Engenho grande]] [[exp:q=5000,pc=400,pe=3000|Preço europeu alto]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A riqueza do açúcar não foi criada pelos senhores de engenho nem pelos comerciantes: foi produzida pelo trabalho forçado de milhões de africanos escravizados, submetidos a jornadas exaustivas e violência.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um engenho produz 5 000 arrobas de açúcar por ano. Os comerciantes pagam 600 réis por arroba na colônia e revendem na Europa a 2 000 réis. Quanto fica na colônia e quanto ganham os intermediários?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Valor pago ao engenho: 5 000 · 600 = <b>3 000 000 réis</b>.</li><li>Valor de venda na Europa: 5 000 · 2 000 = <b>10 000 000 réis</b>.</li><li>Diferença (frete, impostos e lucro dos intermediários): <b>7 000 000 réis</b>, mais do dobro do que ficou na colônia.</li></ul>
+<p>[[exp:q=5000,pc=600,pe=2000|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Os engenhos de rapadura do Cariri e das serras são herdeiros, em menor escala, da tecnologia dos engenhos coloniais. Palavras como bagaço, garapa, melado e moenda vêm desse mundo. A cana continua importante na economia nordestina, hoje também para o etanol.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Que marcas do modelo da plantation (latifúndio, monocultura e exportação) ainda aparecem no campo brasileiro hoje?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Engenho: latifúndio, monocultura, exportação e trabalho escravizado.</li><li>Pacto colonial: a colônia vendia e comprava só da metrópole.</li><li>O maior lucro ficava com os comerciantes europeus.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a economia açucareira, a sociedade colonial, a casa-grande e a senzala e o pacto colonial. Os vestibulares pedem as invasões holandesas e a crise do açúcar.</p>`);
+
+LV('trafico-atlantico',`<h3>Milhões de vidas arrancadas da África</h3>
+<p>Entre os séculos XVI e XIX, milhões de africanos foram capturados, embarcados à força em navios e levados para as Américas para trabalhar como escravizados. O Brasil foi o lugar que mais recebeu essas pessoas e o último país das Américas a abolir a escravidão. O <b>tráfico atlântico</b> é uma das maiores tragédias da história humana.</p>
+[[fig:|Século XVIII (1701 a 1800): cerca de 2 milhões de africanos desembarcados no Brasil.]]
+<h3>Como funcionava o tráfico</h3>
+<p>Comerciantes europeus e brasileiros trocavam mercadorias como tecidos, armas, aguardente e tabaco por pessoas capturadas em guerras e razias na África. Nos <b>navios negreiros</b>, os cativos viajavam amontoados nos porões, em condições terríveis; muitos morriam na travessia. No Brasil, eram vendidos para engenhos, minas, fazendas de café e cidades.</p>
+<h3>Os números</h3>
+<p>Estimativas do banco de dados Slave Voyages indicam que, dos cerca de 12,5 milhões de africanos embarcados para as Américas, cerca de 10,7 milhões desembarcaram vivos, e quase 4,9 milhões no Brasil. O auge do tráfico para o Brasil foi no século XVIII, com a mineração, e na primeira metade do século XIX, com o café:</p>
+<div class="lveq">participação do Brasil ≈ 4,9 ÷ 10,7 ≈ 46% dos desembarcados nas Américas</div>
+[[fig:p=3|De 1801 a 1866: mais de 2 milhões de pessoas, mesmo depois da proibição do tráfico em 1831 e até sua repressão efetiva após 1850.]]
+<p>[[exp:p=0|Século XVI]] [[exp:p=1|Século XVII]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Por trás de cada número há pessoas com nome, família, língua e cultura. E os africanos escravizados resistiram de muitas formas: fugas, quilombos, revoltas, preservação de religiões, línguas e saberes.</div>
+<h3>Exemplo resolvido</h3>
+<p>Dos cerca de 12,5 milhões de africanos embarcados para as Américas, cerca de 10,7 milhões desembarcaram, e quase 4,9 milhões no Brasil. Calcule a mortalidade na travessia e a participação do Brasil.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Mortos na travessia: 12,5 − 10,7 = <b>1,8 milhão</b>, cerca de 14% dos embarcados.</li><li>Participação do Brasil: 4,9 ÷ 10,7 ≈ <b>46%</b>.</li><li>Quase metade dos africanos que chegaram vivos às Américas veio para o Brasil. Os números não incluem os mortos na captura e no caminho até os portos africanos.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>No Ceará e em todo o Nordeste, comunidades quilombolas mantêm tradições, festas e saberes de origem africana. Muitas palavras do português brasileiro, como cachimbo, quitanda, moleque, caçula e cafuné, vêm de línguas africanas. A Lei 10.639/2003 tornou obrigatório o ensino de história e cultura afro-brasileira nas escolas.</p>
+<div class="lvq"><b>💭 Para refletir.</b> De que forma as desigualdades raciais que existem hoje no Brasil se ligam aos mais de três séculos de escravidão?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>O Brasil recebeu quase 4,9 milhões de africanos escravizados, cerca de 46% do total das Américas.</li><li>O tráfico foi proibido em 1831, mas só reprimido de fato a partir de 1850.</li><li>Os africanos resistiram e deixaram uma herança cultural fundamental.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o tráfico atlântico, a escravidão, a resistência negra e a herança africana na cultura brasileira com muita frequência. Os vestibulares pedem as leis abolicionistas e as relações entre o Brasil e a África.</p>`);
