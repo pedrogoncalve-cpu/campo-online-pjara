@@ -438,3 +438,142 @@ LV('denotacao-conotacao',`<h3>A mesma palavra, sentidos diferentes</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Denotação: sentido literal, de dicionário.</li><li>Conotação: sentido figurado, que depende do contexto.</li><li>Textos técnicos preferem a denotação; literários e publicitários, a conotação.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a identificação do sentido conotativo em poemas, propagandas, charges e letras de música e o efeito de sentido produzido.</p>`);
+
+LV('virgula-muda-sentido',`<h3>"Vamos comer, gente!"</h3>
+<p>Sem a vírgula, a frase vira "Vamos comer gente!", e o convite para o almoço se transforma em ameaça. A <b>vírgula</b> não marca apenas pausas na leitura: ela organiza a sintaxe da frase e, por isso, pode mudar completamente o sentido.</p>
+[[fig:|"Vamos comer, gente!": a vírgula separa o vocativo, as pessoas chamadas.]]
+<h3>Quando usar a vírgula</h3>
+<ul><li>Para separar o <b>vocativo</b> (quem é chamado): "Maria, a professora chegou."</li><li>Para isolar o <b>aposto</b> (explicação de um termo): "Maria, a professora, chegou."</li><li>Para separar itens de uma <b>enumeração</b>: "feijão, milho, mandioca e jerimum".</li><li>Para isolar <b>adjuntos adverbiais deslocados</b>: "Na quadra chuvosa, o açude encheu."</li><li>Para isolar <b>orações adjetivas explicativas</b>: "Os alunos, que estudaram, passaram."</li><li>Antes de conjunções adversativas: "Choveu, mas o açude não encheu."</li></ul>
+<div class="lveq">nunca se separa com vírgula o sujeito do verbo, nem o verbo de seus complementos</div>
+[[fig:f=1,v=1|"Não quero mais feijão": sem vírgula, a pessoa recusa o feijão.]]
+<p>[[exp:f=1,v=0|Não, quero mais feijão]] [[exp:f=2,v=0|Vocativo]] [[exp:f=2,v=1|Aposto]] [[exp:f=0,v=1|Sem vírgula]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Um erro comum é colocar vírgula entre o sujeito e o verbo, só porque o sujeito é longo: "Os agricultores da comunidade do Riacho Verde, plantaram milho" está errado. O correto é sem vírgula.</div>
+<h3>Exemplo resolvido</h3>
+<p>Explique a diferença: (a) "Os alunos, que estudaram, passaram no Enem." (b) "Os alunos que estudaram passaram no Enem."</p>
+<p><b>Resolução:</b></p>
+<ul><li>Em (a), a oração "que estudaram" está entre vírgulas: é adjetiva <b>explicativa</b>. Sentido: todos os alunos estudaram e todos passaram.</li><li>Em (b), sem vírgulas, a oração é adjetiva <b>restritiva</b>: delimita um grupo. Sentido: apenas os alunos que estudaram passaram.</li><li>A vírgula muda quem está incluído na afirmação.</li></ul>
+<h3>No dia a dia</h3>
+<p>Em atas, requerimentos e contratos, uma vírgula mal colocada pode mudar o que foi decidido. "O tesoureiro, não o presidente, assinará o cheque" e "O tesoureiro não, o presidente assinará o cheque" indicam pessoas diferentes.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Crie duas frases iguais, diferentes só por uma vírgula, que tenham sentidos opostos.</div>
+<div class="lvr"><b>Em resumo</b><ul><li>A vírgula organiza a sintaxe e muda o sentido.</li><li>Usos: vocativo, aposto, enumeração, termos deslocados, explicativas.</li><li>Nunca entre sujeito e verbo.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o efeito de sentido da pontuação, e a vírgula é avaliada na Competência 1 da redação. Os vestibulares pedem a diferença entre orações explicativas e restritivas.</p>`);
+
+LV('textos-multimodais',`<h3>Ler palavra e imagem juntas</h3>
+<p>Uma charge, um meme, um infográfico, um cartaz de campanha: muitos textos do dia a dia combinam <b>linguagem verbal</b> (palavras) e <b>não verbal</b> (imagens, cores, ícones, disposição na página). São os <b>textos multimodais</b>. Neles, o sentido nasce da <b>relação</b> entre as linguagens.</p>
+[[fig:|Charge lida com texto e imagem juntos: compreensão completa. A crítica nasce do contraste entre a placa e a torneira seca.]]
+<h3>Gêneros multimodais</h3>
+<ul><li><b>Charge</b>: critica um fato atual com humor e exagero.</li><li><b>Infográfico</b>: informa dados de forma rápida e visual.</li><li><b>Meme</b>: faz humor ou crítica que circula nas redes, dependendo de referências compartilhadas.</li><li><b>Campanha publicitária</b>: busca convencer o público a mudar um comportamento.</li><li><b>Tirinha</b>: narra uma situação curta, geralmente com quebra de expectativa no último quadro.</li></ul>
+<div class="lveq">sentido do texto multimodal = relação entre o verbal e o não verbal</div>
+[[fig:m=0|Lendo só o texto verbal da charge, a compreensão fica em cerca de 40%: falta a imagem.]]
+<p>[[exp:g=1,m=2|Infográfico]] [[exp:g=2,m=1|Meme só com imagem]] [[exp:g=3,m=2|Campanha]] [[exp:g=4,m=2|Tirinha]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Os percentuais do experimento são ilustrativos. O ponto principal é que, em textos multimodais, ler só uma das linguagens costuma levar a uma interpretação incompleta ou errada.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma charge mostra um homem sorridente numa placa com os dizeres "Saneamento chegou!" enquanto, atrás dele, crianças brincam num córrego de esgoto. Qual é o efeito de sentido?</p>
+<p><b>Resolução:</b></p>
+<ul><li>O texto verbal anuncia uma conquista; a imagem mostra o problema ainda presente.</li><li>O contraste entre as duas linguagens produz <b>ironia</b>.</li><li>A charge critica a propaganda oficial que não corresponde à realidade, e a crítica só aparece quando texto e imagem são lidos juntos.</li></ul>
+<h3>No dia a dia</h3>
+<p>Cartazes de campanhas de vacinação, placas de obras, propagandas eleitorais e memes nos grupos da comunidade são textos multimodais. Ler a imagem com atenção ajuda a perceber a intenção de quem produziu o texto.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Escolha um meme que você viu recentemente. O que é preciso saber para entendê-lo? Ele faria sentido sem a imagem?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Textos multimodais combinam linguagem verbal e não verbal.</li><li>O sentido nasce da relação entre as linguagens.</li><li>Charge, infográfico, meme, campanha e tirinha.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>Textos multimodais estão entre os mais frequentes no Enem, em todas as áreas: charges, tirinhas, cartazes e infográficos aparecem em quase toda prova.</p>`);
+
+LV('generos-digitais',`<h3>Cada lugar pede uma linguagem</h3>
+<p>Ninguém escreve um e-mail para a coordenação da escola do mesmo jeito que manda um áudio para um amigo. Os <b>gêneros digitais</b>, como posts, fios, comentários, e-mails, podcasts e vídeos curtos, têm características próprias e pedem diferentes níveis de <b>formalidade</b>. Saber escolher o registro adequado é parte da competência comunicativa.</p>
+[[fig:|E-mail formal com formalidade de apenas 30%: linguagem informal demais para a situação.]]
+<h3>Os gêneros digitais</h3>
+<ul><li><b>Post</b>: texto curto, imagem ou vídeo, hashtags e emojis; registro geralmente informal.</li><li><b>Fio</b> (thread): sequência de postagens que desenvolve um assunto em etapas.</li><li><b>Comentário</b>: resposta curta a uma publicação, num diálogo público.</li><li><b>E-mail formal</b>: assunto, saudação, corpo, despedida e assinatura, na norma-padrão.</li><li><b>Podcast</b>: programa de áudio com roteiro e linguagem oral planejada.</li><li><b>Vídeo curto</b>: fala direta para a câmera, edição rápida e legendas.</li></ul>
+<div class="lveq">registro adequado = formalidade compatível com o gênero, o interlocutor e a situação</div>
+[[fig:f=85|E-mail formal com formalidade de 85%: registro adequado à situação.]]
+<p>[[exp:g=0,f=30|Post]] [[exp:g=1,f=40|Fio]] [[exp:g=4,f=45|Podcast]] [[exp:g=5,f=90|Vídeo curto formal demais]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Ser informal não é "errado": é adequado em muitos gêneros. O problema é usar um registro incompatível com a situação, tanto informal demais (num e-mail para uma instituição) quanto formal demais (num vídeo para amigos).</div>
+<h3>Exemplo resolvido</h3>
+<p>Um estudante quer pedir à coordenação a segunda via do histórico escolar por e-mail e escreve: "oi, manda aí meu histórico pfv". O que há de inadequado e como corrigir?</p>
+<p><b>Resolução:</b></p>
+<ul><li>O gênero (e-mail institucional) e o interlocutor (coordenação) pedem registro formal.</li><li>Faltam assunto, saudação, identificação, pedido claro e despedida; abreviações informais não combinam com a situação.</li><li>Exemplo adequado: "Prezada coordenação, sou aluno do 3º ano e solicito a segunda via do meu histórico escolar. Atenciosamente, [nome]."</li></ul>
+<h3>No dia a dia</h3>
+<p>Muitas associações, cooperativas e escolas do campo usam grupos de mensagens e redes sociais para se comunicar. Saber escrever uma convocação de assembleia, um aviso ou um pedido a um órgão público na linguagem certa faz a mensagem chegar e ser levada a sério.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Como seria a mesma notícia (a chegada das chuvas) num post, num fio e num e-mail para a Secretaria de Agricultura?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Cada gênero digital tem características e registro próprios.</li><li>A formalidade depende do gênero, do interlocutor e da situação.</li><li>Adequação, e não "certo ou errado".</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra gêneros digitais, a adequação da linguagem e os efeitos das redes sociais na comunicação. A BNCC dá grande destaque às práticas de linguagem digitais.</p>`);
+
+LV('poesia-modernista',`<h3>A Semana que sacudiu São Paulo</h3>
+<p>Em fevereiro de 1922, no Theatro Municipal de São Paulo, um grupo de artistas apresentou poemas, músicas e pinturas que escandalizaram o público. Era a <b>Semana de Arte Moderna</b>, marco do <b>Modernismo</b> brasileiro. Os modernistas queriam romper com a arte acadêmica e criar uma expressão artística verdadeiramente brasileira.</p>
+[[fig:|1922, 1ª fase: ruptura com o Parnasianismo, verso livre, linguagem coloquial, humor e poema-piada.]]
+<h3>As fases do Modernismo</h3>
+<ul><li><b>1ª fase (1922–1930)</b>: fase "heroica", de destruição das formas antigas. Verso livre, linguagem coloquial, humor e poema-piada. Mário de Andrade, Oswald de Andrade e Manuel Bandeira. O <b>Manifesto Antropófago</b> (1928) propõe "devorar" a cultura estrangeira e recriá-la.</li><li><b>2ª fase (1930–1945)</b>: poesia reflexiva e social de Drummond, Cecília Meireles e Vinicius; romance regionalista de Graciliano Ramos, Rachel de Queiroz, José Lins do Rego e Jorge Amado.</li><li><b>Geração de 45</b>: rigor formal de João Cabral, invenção de linguagem em Guimarães Rosa e prosa introspectiva em Clarice Lispector.</li><li><b>Concretismo</b> (a partir de 1956): o poema vira objeto visual, explorando o espaço da página, a forma e o som das palavras.</li></ul>
+[[fig:a=1930|1930, 2ª fase: poesia reflexiva e social e o romance regionalista nordestino.]]
+<p>[[exp:a=1928|Manifesto Antropófago]] [[exp:a=1945|Geração de 45]] [[exp:a=1956|Concretismo]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O Modernismo se opunha ao <b>Parnasianismo</b>, que valorizava a forma rígida, a rima rica e o vocabulário raro. Mas a 2ª fase já não é só ruptura: retoma formas tradicionais quando quer, com liberdade.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um poema tem versos de tamanhos diferentes, sem rima, com expressões do dia a dia e um tom de brincadeira sobre um tema banal. A que fase ele pode ser associado e por quê?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Versos de tamanhos variados e sem rima indicam <b>verso livre</b>.</li><li>A linguagem coloquial, o humor e o tema cotidiano são marcas da ruptura com o Parnasianismo.</li><li>Esses traços são típicos da <b>1ª fase do Modernismo</b> (1922–1930). [[exp:a=1925|Conferir]]</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>A 2ª fase colocou o Nordeste no centro da literatura brasileira, com a seca, o coronelismo e a migração. A cearense Rachel de Queiroz publicou <i>O Quinze</i> em 1930, abrindo essa geração do romance regionalista.</p>
+<div class="lvq"><b>💭 Para refletir.</b> O que seria hoje "devorar" a cultura estrangeira, como propunha o Manifesto Antropófago? Pense no piseiro ou no rap nordestino.</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Semana de Arte Moderna (1922): ruptura e busca de uma arte brasileira.</li><li>1ª fase: verso livre e humor; 2ª fase: reflexão social e regionalismo.</li><li>Geração de 45 e Concretismo.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Modernismo é um dos temas literários mais cobrados no Enem, com poemas de Bandeira, Drummond, Oswald e Cecília e a antropofagia. Os vestibulares pedem as características de cada fase.</p>`);
+
+LV('literatura-contemporanea',`<h3>Quem conta a história?</h3>
+<p>Durante muito tempo, mulheres negras, indígenas, moradores das favelas e do campo apareceram na literatura brasileira apenas como personagens, descritos por autores de fora da sua realidade. A <b>literatura contemporânea</b> é marcada por uma mudança: esses sujeitos passam a escrever e contar a própria história.</p>
+[[fig:|Conceição Evaristo criou o conceito de "escrevivência": a escrita que nasce da vivência das mulheres negras.]]
+<h3>Vozes da literatura brasileira atual</h3>
+<ul><li><b>Carolina Maria de Jesus</b>, <i>Quarto de despejo</i> (1960): diário de uma catadora de papel numa favela de São Paulo; a fome contada por quem a vive.</li><li><b>Conceição Evaristo</b>, <i>Ponciá Vicêncio</i> (2003) e <i>Olhos d'água</i> (2014): o conceito de <b>escrevivência</b>.</li><li><b>Itamar Vieira Junior</b>, <i>Torto arado</i> (2019): duas irmãs descendentes de escravizados numa fazenda da Bahia; a luta pela terra e a herança da escravidão.</li><li><b>Ailton Krenak</b>, <i>Ideias para adiar o fim do mundo</i> (2019): pensador indígena que critica a separação entre humanidade e natureza.</li><li><b>Literatura marginal</b>: escritores da periferia, como Ferréz, narram a própria realidade.</li><li><b>Slam</b>: batalhas de poesia falada sobre racismo, violência e desigualdade.</li></ul>
+<div class="lveq">lugar de fala + experiência vivida → nova literatura</div>
+[[fig:a=2|Torto arado (2019), de Itamar Vieira Junior: a luta pela terra e a herança da escravidão no campo baiano.]]
+<p>[[exp:a=0|Carolina Maria de Jesus]] [[exp:a=3|Ailton Krenak]] [[exp:a=4|Literatura marginal]] [[exp:a=5|Slam]]</p>
+<div class="lva"><b>⚠ Atenção.</b> <i>Torto arado</i> trata de temas muito próximos da educação do campo: o trabalho na terra, a posse da terra, as comunidades quilombolas e a religiosidade de matriz africana. É uma leitura muito indicada para estudantes do campo.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que se diz que <i>Quarto de despejo</i> inaugura uma perspectiva nova na literatura brasileira?</p>
+<p><b>Resolução:</b></p>
+<ul><li>A favela e a fome já tinham aparecido em livros, mas descritas por autores de fora daquela realidade.</li><li>Carolina narra a partir da própria experiência, como moradora e trabalhadora, com sua linguagem.</li><li>A mudança de ponto de vista transforma o sentido do relato e dá voz a sujeitos antes silenciados.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Os próprios estudantes do campo podem escrever a história de suas comunidades: os causos, as lutas pela terra e pela água, as festas e os saberes. Relatos, cordéis e poemas produzidos na escola também são literatura.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Que histórias da sua comunidade ainda não foram escritas? Quem deveria escrevê-las?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Literatura contemporânea: pluralidade de vozes.</li><li>Carolina Maria de Jesus, Conceição Evaristo, Itamar Vieira Junior, Ailton Krenak.</li><li>Escrevivência, literatura marginal e slam.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem tem cobrado cada vez mais autores negros, indígenas e periféricos, com trechos de Carolina Maria de Jesus e Conceição Evaristo. <i>Torto arado</i> aparece em listas de vestibulares.</p>`);
+
+LV('inferencia-e-pressupostos',`<h3>O que está nas entrelinhas</h3>
+<p>"O preço do feijão voltou a subir." A frase não diz, mas deixa claro que o preço já tinha subido antes. Muitas questões do Enem perguntam justamente o que o texto comunica <b>sem dizer diretamente</b>. Para isso, é preciso distinguir três camadas de sentido.</p>
+[[fig:|"O preço do feijão voltou a subir": o pressuposto, marcado por "voltou a", é que o preço já tinha subido antes.]]
+<h3>As três camadas</h3>
+<ul><li><b>Explícito</b>: o que está dito na frase.</li><li><b>Pressuposto</b>: uma informação implícita, mas <b>marcada</b> por palavras da própria frase, como "voltou a", "parou de", "ainda", "também", "até". O pressuposto não pode ser negado sem contradição.</li><li><b>Subentendido</b>: uma insinuação que depende do <b>contexto</b> e da interpretação do ouvinte. Quem fala pode negá-lo ("eu não quis dizer isso").</li></ul>
+<div class="lveq">explícito (dito) → pressuposto (marcado na frase) → subentendido (depende do contexto)</div>
+[[fig:f=4,n=2|"Está quente aqui, não está?": sem marcador; o subentendido pode ser um pedido para ligar o ventilador.]]
+<p>[[exp:f=1,n=1|Parou de fumar]] [[exp:f=2,n=1|Até a Maria]] [[exp:f=3,n=1|Ainda não chegou]] [[exp:f=5,n=2|Também prometeu]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A diferença principal é que o pressuposto está "preso" a uma palavra da frase, enquanto o subentendido é deduzido do contexto. Por isso, o pressuposto não pode ser negado, e o subentendido pode.</div>
+<h3>Exemplo resolvido</h3>
+<p>Na manchete "Prefeitura volta a prometer asfalto para a zona rural", identifique o pressuposto e um subentendido possível.</p>
+<p><b>Resolução:</b></p>
+<ul><li>O marcador "volta a" indica que a ação já ocorreu antes.</li><li><b>Pressuposto</b>: a prefeitura já tinha prometido asfalto anteriormente.</li><li><b>Subentendido possível</b>, que depende do contexto: a promessa anterior não foi cumprida, e o jornal sugere desconfiança.</li></ul>
+<h3>No dia a dia</h3>
+<p>Discursos de campanha estão cheios de pressupostos e subentendidos: "Vamos <b>finalmente</b> trazer água para a comunidade" pressupõe que a água ainda não veio e subentende que os outros governos falharam. Perceber isso é ler com senso crítico.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Qual é o pressuposto da pergunta "Você já parou de chegar atrasado?" Por que ela é uma armadilha?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Explícito: o que está dito.</li><li>Pressuposto: marcado na frase; não pode ser negado.</li><li>Subentendido: depende do contexto; pode ser negado.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra muito a inferência e a leitura de implícitos, em manchetes, propagandas, charges e tirinhas. Os vestibulares pedem a distinção entre pressuposto e subentendido.</p>`);
+
+LV('ironia-e-humor',`<h3>Quando o contexto faz rir</h3>
+<p>Chove forte e alguém diz: "Que dia lindo para estender roupa!". Lida ao pé da letra, a frase é um elogio. No contexto, é uma brincadeira. O <b>humor</b> e a <b>ironia</b> dependem do contexto: sem ele, a graça, ou a crítica, se perde.</p>
+[[fig:|"Que dia lindo para estender roupa!", dito na chuva: ironia verbal, percebida graças ao contexto.]]
+<h3>Recursos de humor</h3>
+<ul><li><b>Ironia verbal</b>: dizer o contrário do que se pensa; o contexto revela a intenção.</li><li><b>Ironia de situação</b>: o que acontece contraria o que se esperava ("o vendedor de guarda-chuvas fica sem guarda-chuva no temporal").</li><li><b>Ambiguidade</b>: uma frase com dois sentidos possíveis.</li><li><b>Quebra de expectativa</b>: o final contraria o que o leitor esperava, muito comum em tirinhas.</li><li><b>Sátira</b>: crítica a pessoas, instituições ou costumes por meio do humor e do exagero.</li><li><b>Hipérbole cômica</b>: exagero absurdo que provoca riso.</li></ul>
+<div class="lveq">humor = texto + contexto + quebra do esperado</div>
+[[fig:c=20|Com pouco contexto percebido, a mesma frase é lida ao pé da letra, e a intenção se perde.]]
+<p>[[exp:s=1|Ironia de situação]] [[exp:s=2|Ambiguidade]] [[exp:s=3|Quebra de expectativa]] [[exp:s=4|Sátira]] [[exp:s=5|Hipérbole cômica]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Humor não é neutro: pode criticar os poderosos (sátira política) ou reforçar preconceitos, como piadas sobre o sotaque nordestino. Ler o humor criticamente é perguntar de quem se ri e por quê.</div>
+<h3>Exemplo resolvido</h3>
+<p>Diante de uma estrada esburacada, alguém comenta: "Que asfalto impecável!". Explique o efeito.</p>
+<p><b>Resolução:</b></p>
+<ul><li>O sentido literal elogia a estrada.</li><li>O contexto (os buracos) mostra que a intenção é oposta: criticar o mau estado.</li><li>Trata-se de <b>ironia verbal</b>, que critica de forma indireta e produz humor.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>O humor sertanejo é famoso: os causos exagerados, as tiradas dos repentistas, João Grilo e Chicó no <i>Auto da Compadecida</i>. Rir das dificuldades, como a seca e a estrada ruim, também é uma forma de resistência e de crítica.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Pense num causo engraçado da sua comunidade. Que recurso de humor ele usa?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>O humor depende do contexto.</li><li>Ironia verbal e de situação, ambiguidade, quebra de expectativa, sátira, hipérbole.</li><li>O humor pode criticar ou reforçar preconceitos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra muito a ironia e o humor em tirinhas, charges e crônicas, pedindo o efeito de sentido e a crítica implícita.</p>`);
