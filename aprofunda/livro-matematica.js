@@ -390,3 +390,101 @@ LV('tesoura-do-telhado',`<h3>A altura da cumeeira</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>sen = oposto/hipotenusa; cos = adjacente/hipotenusa; tg = oposto/adjacente.</li><li>Altura da cumeeira: h = (vão/2)·tg α.</li><li>Inclinação (%) = tg α · 100.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra trigonometria em rampas, telhados, escadas e distâncias inacessíveis, com valores de seno, cosseno e tangente fornecidos. Os vestibulares pedem também a lei dos senos e dos cossenos.</p>`);
+
+LV('roda-dagua-seno',`<h3>O balde que sobe e desce</h3>
+<p>Na roda d'água do riacho, um balde preso à borda sobe, chega ao alto, desce, mergulha e volta a subir, sem parar. Se anotarmos a altura do balde ao longo do tempo, aparece uma curva em forma de onda que se repete. Fenômenos que se repetem em intervalos iguais são <b>periódicos</b>, e a função que os descreve é a <b>função seno</b>.</p>
+[[fig:|Roda de 2 m de raio com eixo a 2,5 m: o balde oscila entre 0,5 m e 4,5 m de altura, uma volta a cada 8 s.]]
+<h3>O seno no círculo</h3>
+<p>Quando um ponto gira num círculo de raio 1, a sua altura em relação ao centro é o <b>seno</b> do ângulo girado. O seno varia entre −1 e 1 e se repete a cada volta completa (2π radianos, ou 360°).</p>
+<h3>A função da altura do balde</h3>
+<p>Na roda d'água, o raio R estica o seno, a altura do eixo c o desloca para cima, e o tempo de uma volta T define o ritmo:</p>
+<div class="lveq">h(t) = c + R · sen(2π · t / T)<small>R = amplitude · c = linha média (altura do eixo) · T = período</small></div>
+<p>A altura máxima é c + R e a mínima é c − R. Se c − R for negativo, o balde passa abaixo do nível do rio e se enche de água:</p>
+[[fig:c=1.5|Com o eixo a 1,5 m, a altura mínima fica em −0,5 m: o balde mergulha no rio a cada volta.]]
+<p>[[exp:R=3,c=2.5,T=8|Roda maior]] [[exp:R=2,c=2.5,T=4|Girando mais rápido]] [[exp:R=2,c=2.5,T=20|Girando devagar]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O período é o tempo de <b>uma volta completa</b>, não de meia volta. E a amplitude é o raio, a distância da linha média até o ponto mais alto, e não a diferença entre o máximo e o mínimo (que é o dobro).</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma roda d'água tem raio de 1,5 m, eixo a 2 m de altura e dá uma volta a cada 8 s. Escreva a função da altura de um balde e determine as alturas máxima e mínima e quando o balde está no topo.</p>
+<p><b>Resolução:</b></p>
+<ul><li>h(t) = 2 + 1,5 · sen(2πt/8).</li><li>Máxima: 2 + 1,5 = <b>3,5 m</b>; mínima: 2 − 1,5 = <b>0,5 m</b>.</li><li>O seno vale 1 quando 2πt/8 = π/2, ou seja, <b>t = 2 s</b> (um quarto do período), e de novo a cada 8 s: 10 s, 18 s...</li></ul>
+<p>[[exp:R=1.5,c=2,T=8|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Rodas d'água movem moinhos e bombas em riachos; a roda-gigante da festa da cidade, as marés no litoral do Ceará e a temperatura que sobe e desce entre o dia e a noite seguem padrões periódicos parecidos. A energia elétrica de casa é alternada, com tensão que varia como um seno 60 vezes por segundo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> A temperatura do sertão varia ao longo do dia como uma função seno? Qual seria o período? E a amplitude, num dia de 22 °C de madrugada e 36 °C à tarde?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Fenômenos periódicos se repetem em intervalos iguais.</li><li>h(t) = c + R·sen(2πt/T): amplitude R, linha média c, período T.</li><li>Máximo c + R; mínimo c − R.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra funções trigonométricas em marés, rodas-gigantes, pressão arterial e temperatura, pedindo máximos, mínimos e períodos. Os vestibulares pedem gráficos e transformações de funções trigonométricas.</p>`);
+
+LV('matriz-da-feira',`<h3>A tabela de vendas da feira</h3>
+<p>No sábado, três barracas da associação venderam queijo, mel e rapadura. Para saber quanto cada uma faturou, é preciso multiplicar as quantidades pelos preços e somar, barraca por barraca. Organizando os números em tabelas retangulares, as <b>matrizes</b>, essa conta vira uma única operação: a <b>multiplicação de matrizes</b>.</p>
+[[fig:|Queijo a R$ 40, mel a R$ 50 e rapadura a R$ 6: as barracas faturaram R$ 590, R$ 572 e R$ 680, num total de R$ 1 842.]]
+<h3>Matrizes</h3>
+<p>Uma <b>matriz</b> m × n é uma tabela com m linhas e n colunas. Aqui, a matriz de <b>quantidades</b> Q tem uma linha por barraca e uma coluna por produto (3 × 3); a matriz de <b>preços</b> P tem uma linha por produto e uma única coluna (3 × 1).</p>
+<h3>Multiplicação de matrizes</h3>
+<p>Cada elemento do produto é a soma dos produtos de uma <b>linha</b> da primeira matriz pela <b>coluna</b> da segunda, termo a termo:</p>
+<div class="lveq">F = Q · P &nbsp;&nbsp;·&nbsp;&nbsp; F₁ = q₁₁·p₁ + q₁₂·p₂ + q₁₃·p₃<small>Q (3 × 3) · P (3 × 1) = F (3 × 1): o faturamento de cada barraca</small></div>
+<p>A multiplicação só é possível quando o número de <b>colunas</b> da primeira é igual ao número de <b>linhas</b> da segunda. Mudando um preço, todos os faturamentos se recalculam de uma vez:</p>
+[[fig:pm=80|Com o mel a R$ 80 o litro, a barraca 2, que vende mais mel, passa a faturar mais: R$ 752.]]
+<p>[[exp:pq=60,pm=50,pr=6|Queijo mais caro]] [[exp:pq=40,pm=50,pr=15|Rapadura mais cara]] [[exp:pq=20,pm=20,pr=2|Preços mínimos]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A multiplicação de matrizes <b>não</b> é feita elemento por elemento, e a ordem importa: Q·P pode existir e P·Q não, ou dar outro resultado.</div>
+<h3>Exemplo resolvido</h3>
+<p>No experimento, a barraca 1 vendeu 8 kg de queijo, 3 L de mel e 20 rapaduras; a barraca 2, 5 kg, 6 L e 12 rapaduras; a barraca 3, 10 kg, 2 L e 30 rapaduras. Com os preços de R$ 40/kg, R$ 50/L e R$ 6/rapadura, quanto cada uma faturou?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Barraca 1: 8·40 + 3·50 + 20·6 = 320 + 150 + 120 = <b>R$ 590</b>.</li><li>Barraca 2: 5·40 + 6·50 + 12·6 = 200 + 300 + 72 = <b>R$ 572</b>.</li><li>Barraca 3: 10·40 + 2·50 + 30·6 = 400 + 100 + 180 = <b>R$ 680</b>.</li><li>O produto é a matriz 3 × 1 (590, 572, 680); total de R$ 1 842.</li></ul>
+<p>[[exp:pq=40,pm=50,pr=6|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Cooperativas e associações usam tabelas (matrizes) para controlar vendas por feirante e por produto, calcular faturamento, dividir sobras e planejar a produção. Planilhas eletrônicas fazem exatamente essas operações com matrizes.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se a associação quisesse saber o total vendido de cada produto, somando as três barracas, que conta faria com a matriz de quantidades?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Matriz m × n: m linhas, n colunas.</li><li>Produto: linha da 1ª × coluna da 2ª, somando os produtos.</li><li>Só é possível se colunas da 1ª = linhas da 2ª.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra matrizes como tabelas de dados, com produto de matrizes em faturamentos, notas ponderadas e consumo. Os vestibulares pedem operações, determinantes e matriz inversa.</p>`);
+
+LV('galinhas-e-porcos',`<h3>Cabeças e pés no terreiro</h3>
+<p>O menino contou os bichos do terreiro, que só tem galinhas e porcos: deu 20 cabeças e 56 pés. Com esses dois números dá para descobrir quantas galinhas e quantos porcos há. São duas incógnitas e duas informações: um <b>sistema de equações lineares</b>.</p>
+[[fig:|20 cabeças e 56 pés: 12 galinhas e 8 porcos.]]
+<h3>Montando o sistema</h3>
+<p>Seja g o número de galinhas e p o de porcos. Cada bicho tem uma cabeça; galinhas têm 2 pés, e porcos, 4:</p>
+<div class="lveq">g + p = 20 &nbsp;(cabeças) &nbsp;&nbsp;·&nbsp;&nbsp; 2g + 4p = 56 &nbsp;(pés)</div>
+<h3>Resolvendo</h3>
+<p>Pelo <b>método da substituição</b>, isola-se uma incógnita numa equação e substitui-se na outra. Pelo <b>método da adição</b>, multiplica-se uma equação por um número e soma-se com a outra para eliminar uma incógnita. Há também um raciocínio rápido: se todos fossem galinhas, haveria 2 · 20 = 40 pés; os 16 pés a mais vêm dos porcos, que têm 2 pés a mais cada: 16 ÷ 2 = 8 porcos.</p>
+<h3>Classificação dos sistemas</h3>
+<p>Um sistema pode ter uma única solução (<b>possível e determinado</b>), infinitas soluções (<b>indeterminado</b>) ou nenhuma (<b>impossível</b>). Neste problema, a resposta também precisa ser formada por números inteiros e não negativos:</p>
+[[fig:P=90|20 cabeças e 90 pés: daria um número negativo de galinhas. Não existe resposta possível.]]
+<p>[[exp:C=20,P=40|Só galinhas]] [[exp:C=20,P=80|Só porcos]] [[exp:C=30,P=100|30 cabeças e 100 pés]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Sempre confira a solução nas <b>duas</b> equações originais. E uma solução matemática pode não fazer sentido no problema: meio porco ou galinhas negativas indicam que os dados estão errados.</div>
+<h3>Exemplo resolvido</h3>
+<p>No terreiro há 20 cabeças e 56 pés entre galinhas e porcos. Quantos são de cada?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Sistema: g + p = 20 e 2g + 4p = 56.</li><li>Da primeira: g = 20 − p. Substituindo: 2(20 − p) + 4p = 56 ⇒ 40 + 2p = 56 ⇒ <b>p = 8 porcos</b>; <b>g = 12 galinhas</b>.</li><li>Conferindo: 12 + 8 = 20 cabeças; 24 + 32 = 56 pés.</li></ul>
+<p>[[exp:C=20,P=56|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Problemas desse tipo aparecem na feira (quanto custa cada produto, sabendo o total de duas compras diferentes), na mistura de rações e adubos (quanto de cada ingrediente para atingir uma quantidade de proteína ou de nitrogênio) e na divisão de despesas da associação.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se o terreiro tivesse também patos, seria possível descobrir quantos são de cada só pelas cabeças e pés? Por quê?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Duas incógnitas pedem duas equações independentes.</li><li>Métodos: substituição e adição.</li><li>Sistemas podem ser determinados, indeterminados ou impossíveis.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra sistemas lineares em compras, misturas e divisões, muitas vezes de forma contextualizada, sem dizer "resolva o sistema". Os vestibulares pedem escalonamento e discussão de sistemas.</p>`);
+
+LV('consorcio-combinatoria',`<h3>De quantas maneiras montar o consórcio?</h3>
+<p>O agricultor tem sementes de 6 espécies e quer plantar 3 delas juntas, num consórcio. Quantos consórcios diferentes ele pode montar? E se as espécies forem plantadas em fileiras numeradas, com a ordem fazendo diferença? Para contar sem listar tudo, usa-se a <b>análise combinatória</b>.</p>
+[[fig:|6 espécies, escolhendo 3: 20 consórcios diferentes; se a ordem das fileiras importar, 120 arrumações.]]
+<h3>Princípio fundamental da contagem</h3>
+<p>Se uma escolha pode ser feita de m maneiras e, depois dela, outra de n maneiras, as duas juntas podem ser feitas de m · n maneiras. Para preencher 3 fileiras numeradas com 6 espécies diferentes: 6 opções para a 1ª, 5 para a 2ª e 4 para a 3ª, ou seja, 6 · 5 · 4 = 120.</p>
+<h3>Arranjo e combinação</h3>
+<p>A pergunta-chave é: <b>a ordem importa?</b></p>
+<ul><li><b>Arranjo</b>: a ordem importa (fileiras numeradas, pódio, senha).</li><li><b>Combinação</b>: a ordem não importa (grupo, consórcio, comissão).</li></ul>
+<div class="lveq">A(n, k) = n! / (n − k)! &nbsp;&nbsp;·&nbsp;&nbsp; C(n, k) = n! / [k! · (n − k)!]<small>n! = n · (n − 1) · ... · 2 · 1</small></div>
+<p>Cada grupo de k espécies pode ser arrumado de k! formas; por isso A = C · k!. Escolher todas as espécies dá um único grupo, mas muitas ordens:</p>
+[[fig:k=6|Escolhendo as 6 espécies: um único consórcio, mas 720 ordens possíveis de fileiras.]]
+<p>[[exp:n=12,k=3|12 espécies, 3 no consórcio]] [[exp:n=8,k=3|8 espécies]] [[exp:n=6,k=1|Uma espécie só]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Antes de calcular, pergunte se trocar a ordem dos elementos gera uma situação nova. Se não gera, é combinação; usar arranjo nesse caso conta cada grupo várias vezes.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um agricultor tem sementes de 6 espécies e quer montar um consórcio com 3 delas. Quantos consórcios são possíveis? E se ele plantar as 3 em fileiras numeradas?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Consórcio (a ordem não importa): C(6, 3) = 720 ÷ (6 · 6) = <b>20</b>.</li><li>Fileiras numeradas (a ordem importa): A(6, 3) = 6 · 5 · 4 = <b>120</b>.</li><li>Relação: cada consórcio pode ser arrumado de 3! = 6 formas: 20 · 6 = 120.</li></ul>
+<p>[[exp:n=6,k=3|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Consórcios como milho, feijão e abóbora, ou mandioca, feijão e gergelim, são práticas tradicionais da agricultura familiar e da agroecologia. A análise combinatória ajuda a planejar experimentos (quantas combinações testar), escalas de trabalho no mutirão e até senhas e placas.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Num mutirão com 10 pessoas, quantas duplas diferentes podem ser formadas para capinar? E quantas maneiras de escolher um coordenador e um vice?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Princípio fundamental: multiplica-se o número de opções de cada etapa.</li><li>Arranjo: a ordem importa; combinação: a ordem não importa.</li><li>A(n, k) = C(n, k)·k!.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra contagem, arranjos, combinações e permutações em senhas, placas, cardápios, equipes e anagramas. Os vestibulares pedem permutações com repetição e problemas de probabilidade com combinatória.</p>`);
