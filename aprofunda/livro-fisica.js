@@ -529,3 +529,105 @@ LV('parabolica-satelite',`<h3>Por que a antena parabólica nunca precisa se mexe
 <div class="lvr"><b>Em resumo</b><ul><li>Em órbita, a gravidade faz o papel de força centrípeta: v = √(GM/r).</li><li>Terceira lei de Kepler: T² é proporcional a r³.</li><li>O satélite geoestacionário fica a cerca de 35 800 km sobre o equador e tem período de 24 h.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra satélites geoestacionários, GPS, a Estação Espacial e a "ausência de peso" dos astronautas. Os vestibulares pedem velocidade orbital, período e a terceira lei de Kepler.</p>`);
+
+LV('irrigacao',`<h3>Por que a caixa d'água fica no alto?</h3>
+<p>Num sistema de irrigação por gotejamento sem bomba, a caixa d'água é colocada sobre uma torre. Não é por acaso: é o peso da própria água que empurra a água pela mangueira até cada gotejador do canteiro. Quanto mais alta a caixa, maior a <b>pressão</b> e mais água sai em cada gota. Para entender e projetar esse sistema, usamos a Hidrostática.</p>
+[[fig:|Caixa sobre uma torre de 5 m alimentando uma linha de gotejadores: a pressão da coluna de água faz a água chegar a todos eles.]]
+<h3>O que é pressão</h3>
+<p><b>Pressão</b> é a força distribuída sobre uma área: p = F/A, medida em pascal (Pa = N/m²). Dentro de um líquido em repouso, a pressão aumenta com a profundidade, porque cada camada sustenta o peso da água que está acima dela.</p>
+<h3>O teorema de Stevin</h3>
+<p>A diferença de pressão entre dois pontos de um líquido depende apenas da diferença de altura entre eles:</p>
+<div class="lveq">Δp = ρ · g · h<small>ρ = densidade da água (1 000 kg/m³) · g = 9,8 m/s² · h = desnível (m)</small></div>
+<p>Cada 10 metros de coluna d'água correspondem a cerca de 1 atmosfera de pressão (aproximadamente 100 kPa). Na irrigação, é comum medir a pressão diretamente em <b>metros de coluna d'água (mca)</b>: uma caixa 8 m acima do gotejador fornece cerca de 8 mca. Note que o formato da caixa e a quantidade de água não importam, apenas o desnível.</p>
+<h3>As perdas ao longo da mangueira</h3>
+<p>Na prática, a água perde pressão por atrito ao correr pela mangueira. Por isso, numa linha longa com muitos gotejadores, os últimos recebem menos pressão e gotejam menos que os primeiros. Compare uma linha curta com uma longa:</p>
+<p>[[exp:h=5,d=80,L=20,N=20|Linha curta]] [[exp:h=5,d=80,L=150,N=150|Linha longa com muitos gotejadores]]</p>
+<p>E sem água na caixa, não há coluna, não há pressão, e nada sai:</p>
+[[fig:d=0|Com a caixa vazia, não existe coluna d'água acima dos gotejadores: a pressão é nula e a irrigação para.]]
+<div class="lva"><b>⚠ Atenção.</b> A pressão no fundo depende da <b>altura</b> da coluna, não do volume nem do formato do recipiente. Uma mangueira fina e uma caixa larga, com o mesmo desnível, dão a mesma pressão.</div>
+<h3>Exemplo resolvido</h3>
+<p>A superfície da água de uma caixa está 8 m acima de um gotejador. Qual é a pressão da água no gotejador (manométrica e absoluta)? Use ρ = 1 000 kg/m³, g = 9,8 m/s² e pressão atmosférica de 100 kPa.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Pressão manométrica (a da coluna): p = 1 000 · 9,8 · 8 = 78 400 Pa ≈ <b>78 kPa</b>, ou 8 mca.</li><li>Pressão absoluta: 100 + 78 ≈ <b>178 kPa</b>.</li><li>Se a mangueira perder 1,5 mca por atrito, chegam só 6,5 mca ao gotejador.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Quem sobe a caixa d'água para ganhar pressão está aplicando o teorema de Stevin. O pedreiro que nivela a obra com uma mangueira transparente usa os vasos comunicantes: a água fica na mesma altura nas duas pontas. E a parede de um açude é mais grossa embaixo porque lá a pressão é maior.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o chuveiro do andar térreo de um prédio costuma ter mais pressão que o do último andar?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Pressão = força ÷ área.</li><li>Stevin: Δp = ρ·g·h; depende só do desnível.</li><li>10 m de coluna d'água ≈ 1 atm ≈ 100 kPa.</li><li>O atrito na mangueira reduz a pressão ao longo da linha.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o teorema de Stevin em caixas d'água, mergulho, barragens e vasos comunicantes. Os vestibulares pedem pressão absoluta e manométrica e o experimento de Torricelli.</p>`);
+
+LV('prensa-hidraulica',`<h3>Como o macaco hidráulico ergue uma caminhonete?</h3>
+<p>Na oficina, o mecânico ergue uma caminhonete de mais de uma tonelada com um macaco hidráulico, fazendo uma força pequena na alavanca. Parece mágica, mas é um princípio físico descoberto no século XVII pelo francês Blaise Pascal.</p>
+[[fig:F=150,A=20,m=1500|Força de 150 N num macaco com razão de áreas 20: chegam 3 000 N ao pistão grande, pouco para erguer 1 500 kg.]]
+<h3>O princípio de Pascal</h3>
+<p>Num líquido em equilíbrio, um aumento de pressão aplicado em um ponto é <b>transmitido integralmente</b> a todos os pontos do líquido. Como os líquidos são praticamente incompressíveis, o óleo do macaco "passa adiante" a pressão que recebe.</p>
+<h3>A multiplicação da força</h3>
+<p>No macaco, um pistão pequeno, de área A₁, empurra o óleo, e a pressão chega igual a um pistão grande, de área A₂. Como pressão é força dividida por área:</p>
+<div class="lveq">F₁ / A₁ = F₂ / A₂ &nbsp;&nbsp;⇒&nbsp;&nbsp; F₂ = F₁ · (A₂ / A₁)</div>
+<p>Se o pistão grande tem área 20 vezes maior, a força sai 20 vezes maior. Aumentando a razão das áreas ou a força aplicada, o veículo sobe:</p>
+[[fig:F=300,A=50,m=1500|Com força de 300 N e razão de áreas 50, o pistão grande recebe 15 000 N: o veículo sobe.]]
+<h3>O preço: o deslocamento</h3>
+<p>O volume de óleo que sai do pistão pequeno é o mesmo que entra no grande. Por isso, se a área é 20 vezes maior, o pistão grande sobe 20 vezes menos. O trabalho, força vezes deslocamento, é igual nos dois lados: o macaco multiplica a força, não a energia. É por isso que o mecânico precisa bombear muitas vezes.</p>
+<p>[[exp:F=150,A=10,m=1000|Razão de áreas 10]] [[exp:F=150,A=40,m=1000|Razão de áreas 40]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A razão entre as <b>áreas</b> é o quadrado da razão entre os <b>diâmetros</b>: um pistão com diâmetro 5 vezes maior tem área 25 vezes maior. E a prensa não cria energia: o que ganha em força, perde em deslocamento.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um macaco hidráulico tem pistões com diâmetros de 2 cm e 10 cm. Que força é preciso fazer para erguer um carro de 1 000 kg? Quanto o carro sobe se o pistão pequeno descer 25 cm? Use g = 10 m/s².</p>
+<p><b>Resolução:</b></p>
+<ul><li>Razão das áreas: (10 ÷ 2)² = 25.</li><li>Peso do carro: 1 000 · 10 = 10 000 N. Força necessária: 10 000 ÷ 25 = <b>400 N</b>.</li><li>Deslocamento do carro: 25 cm ÷ 25 = <b>1 cm</b>.</li><li>Trabalhos: 400 · 0,25 = 100 J e 10 000 · 0,01 = 100 J.</li></ul>
+<p>[[exp:F=400,A=25,m=1000|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>O freio do carro e do trator é hidráulico: o pé faz uma força pequena no pedal, o fluido transmite a pressão às rodas e as pastilhas apertam o disco com uma força muito maior. Ar na tubulação do freio é perigoso porque o ar se comprime e a pressão não se transmite direito. Elevadores hidráulicos, retroescavadeiras e o levante do trator usam o mesmo princípio.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o macaco hidráulico funcionaria mal se, no lugar do óleo, houvesse ar dentro dele?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Pascal: a pressão aplicada num líquido se transmite igualmente a todos os pontos.</li><li>F₂ = F₁·(A₂/A₁): a força é multiplicada pela razão das áreas.</li><li>O deslocamento é dividido pela mesma razão; o trabalho se conserva.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o princípio de Pascal em elevadores hidráulicos, freios e cadeiras de dentista, como na questão do elevador para cadeirantes. Os vestibulares pedem a relação entre forças, áreas e deslocamentos.</p>`);
+
+LV('canoa-no-acude',`<h3>Quanto peixe cabe na canoa sem afundar?</h3>
+<p>O pescador quer voltar do açude com a canoa cheia de peixe, mas sem afundá-la. Quanto mais carga, mais a canoa afunda na água, até o ponto em que a borda chega ao nível da água. Quem sustenta a canoa é uma força que a água exerce para cima: o <b>empuxo</b>.</p>
+[[fig:|Canoa com 200 kg de carga: cerca de 40% do seu volume fica dentro d'água e ela navega com folga.]]
+<h3>O princípio de Arquimedes</h3>
+<p>Todo corpo mergulhado, total ou parcialmente, num líquido recebe uma força vertical para cima igual ao <b>peso do líquido deslocado</b>:</p>
+<div class="lveq">E = ρ<sub>líquido</sub> · V<sub>submerso</sub> · g<small>ρ = densidade do líquido · V<sub>submerso</sub> = volume da parte que está dentro d'água</small></div>
+<p>A canoa afunda até que o empuxo se iguale ao seu peso total. Por isso, quanto mais carga, maior o volume submerso. O limite é quando todo o volume da canoa está submerso: aí o empuxo é máximo e qualquer carga a mais a faz afundar.</p>
+[[fig:ca=550|Com 550 kg de carga, a canoa fica quase toda dentro d'água: qualquer onda pode alagá-la.]]
+<h3>Por que um barco de ferro flutua?</h3>
+<p>O ferro é mais denso que a água, mas um barco de ferro é oco: seu formato faz com que ele desloque um grande volume de água. O que decide se um corpo flutua é sua <b>densidade média</b>, a massa total dividida pelo volume total, comparada com a do líquido.</p>
+<p>A água salgada é mais densa que a doce; por isso, no mar, a mesma canoa afunda um pouco menos:</p>
+<p>[[exp:V=.6,mc=40,ca=500,rho=1000|Água doce (açude)]] [[exp:V=.6,mc=40,ca=500,rho=1025|Água salgada (mar)]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O empuxo depende do volume <b>submerso</b> e da densidade do <b>líquido</b>, não da densidade do corpo. E um corpo que flutua em equilíbrio tem empuxo exatamente igual ao seu peso.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma canoa de 50 kg tem volume total de 0,6 m³. Na água doce (1 000 kg/m³), qual é a carga máxima? Que volume fica submerso com 250 kg de carga?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Empuxo máximo: corresponde a 1 000 · 0,6 = 600 kg de água deslocada.</li><li>Carga máxima: 600 − 50 = <b>550 kg</b>.</li><li>Com 250 kg de carga, a massa total é 300 kg. Flutuando, o empuxo iguala o peso: 1 000 · V<sub>sub</sub> = 300 ⇒ V<sub>sub</sub> = <b>0,3 m³</b>, metade da canoa.</li><li>No mar: 1 025 · 0,6 − 50 = 565 kg de carga máxima.</li></ul>
+<p>[[exp:V=.6,mc=50,ca=250,rho=1000|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Os pescadores dos açudes calculam "no olho" quanta gente e quanto peixe a canoa aguenta. O teste do ovo usa a mesma ideia: o ovo fresco afunda na água, e o velho, com mais ar dentro, flutua. Boias e coletes salva-vidas funcionam aumentando o volume sem aumentar muito a massa.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Um navio sai do rio e entra no mar. Ele afunda mais ou menos? Por quê?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Empuxo = peso do líquido deslocado: E = ρ·V<sub>sub</sub>·g.</li><li>O corpo flutua quando sua densidade média é menor que a do líquido.</li><li>Flutuando em equilíbrio, empuxo = peso.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra empuxo em navios, submarinos, balões, densímetros e no teste de ovos, além da questão clássica da escultura no fundo da piscina. Os vestibulares pedem o volume submerso e o peso aparente de corpos imersos.</p>`);
+
+LV('escalas-termometricas',`<h3>O bezerro está com febre?</h3>
+<p>O veterinário mediu a temperatura de um bezerro com um termômetro importado, que marcou 104. Isso é febre? Depende da escala: em graus Celsius seria impossível, mas o aparelho está em graus <b>Fahrenheit</b>. Para interpretar a medida, precisamos converter entre as escalas termométricas.</p>
+[[fig:|40 °C, a temperatura de um bezerro com febre, equivalem a 104 °F e 313 K.]]
+<h3>Temperatura e escalas</h3>
+<p>A <b>temperatura</b> mede o grau de agitação das partículas de um corpo. Para medi-la, cada escala escolhe dois pontos de referência fáceis de reproduzir, os <b>pontos fixos</b>, geralmente a fusão do gelo e a ebulição da água ao nível do mar:</p>
+<ul><li><b>Celsius:</b> gelo a 0 °C e água fervente a 100 °C, com 100 divisões.</li><li><b>Fahrenheit:</b> gelo a 32 °F e água fervente a 212 °F, com 180 divisões.</li><li><b>Kelvin:</b> escala absoluta, que começa no zero absoluto (−273 °C), a menor temperatura possível; o gelo funde a 273 K.</li></ul>
+<h3>Convertendo entre as escalas</h3>
+<p>Como as escalas são lineares, basta comparar as frações do intervalo entre os pontos fixos:</p>
+<div class="lveq">C / 5 = (F − 32) / 9 = (K − 273) / 5<small>ou, de forma prática: F = 1,8·C + 32 · K = C + 273</small></div>
+<p>Uma variação de 1 °C corresponde a 1,8 °F e a 1 K. Veja a água fervente nas três escalas:</p>
+[[fig:C=100|A água fervendo ao nível do mar: 100 °C, 212 °F e 373 K.]]
+<p>[[exp:C=0|Gelo fundindo (0 °C)]] [[exp:C=38.5|Temperatura normal do bezerro]] [[exp:C=-20|Freezer]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Na escala Kelvin <b>não se usa o símbolo de grau</b>: escreve-se 313 K. E não existem temperaturas negativas em kelvin, porque o zero da escala é o zero absoluto.</div>
+<h3>Exemplo resolvido</h3>
+<p>O termômetro importado marca 104 °F na axila de um bezerro. A temperatura normal dos bovinos vai de 38 a 39,5 °C. O bezerro está com febre? Quanto isso vale em kelvin?</p>
+<p><b>Resolução:</b></p>
+<ul><li>C/5 = (104 − 32)/9 = 72/9 = 8 ⇒ C = <b>40 °C</b>.</li><li>Em kelvin: 40 + 273 = <b>313 K</b>.</li><li>40 °C está acima da faixa normal: o bezerro <b>está com febre</b> e precisa de atenção.</li></ul>
+<p>[[exp:C=40|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Na lida com o gado, o termômetro é a forma mais rápida de detectar doença: a temperatura normal dos bovinos, perto de 38,5 °C, é mais alta que a humana. Manuais e equipamentos importados dos Estados Unidos costumam usar Fahrenheit, e é preciso converter.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Existe uma temperatura em que os termômetros Celsius e Fahrenheit marcam o mesmo número. Qual é?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Pontos fixos: gelo 0 °C = 32 °F = 273 K; água fervente 100 °C = 212 °F = 373 K.</li><li>C/5 = (F − 32)/9 = (K − 273)/5.</li><li>Kelvin é a escala absoluta: começa no zero absoluto.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra conversões em contextos de saúde, viagens ao exterior e equipamentos importados, além da criação de escalas novas a partir de pontos fixos. Os vestibulares pedem variações de temperatura em diferentes escalas.</p>`);
