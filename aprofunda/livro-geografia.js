@@ -183,3 +183,95 @@ LV('curvas-de-nivel',`<h3>O relevo do sítio desenhado no papel</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Curvas de nível ligam pontos de mesma altitude.</li><li>Curvas próximas: terreno íngreme; afastadas: plano.</li><li>Declividade = desnível ÷ distância horizontal × 100.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a leitura de curvas de nível, perfis topográficos e a relação entre relevo e uso do solo. Os vestibulares pedem cálculos de declividade e escalas.</p>`);
+
+LV('placas-tectonicas',`<h3>O Nordeste que se encaixa na África</h3>
+<p>Olhando o mapa, o contorno do Nordeste brasileiro parece se encaixar no golfo da Guiné, na África, como peças de um quebra-cabeça. Não é coincidência: há cerca de 130 milhões de anos, os dois continentes estavam unidos. Eles se separaram lentamente, e entre eles nasceu o oceano Atlântico. A explicação está na <b>tectônica de placas</b>.</p>
+[[fig:|Afastamento de 3 cm por ano durante 130 milhões de anos: um oceano de cerca de 3 900 km.]]
+<h3>A estrutura da Terra</h3>
+<p>A Terra tem camadas: a <b>crosta</b>, fina e rígida; o <b>manto</b>, de rochas muito quentes que se deformam lentamente; e o <b>núcleo</b>. A crosta e a parte de cima do manto formam a <b>litosfera</b>, que é dividida em grandes blocos, as <b>placas tectônicas</b>. Elas "flutuam" sobre o manto e se movem alguns centímetros por ano, impulsionadas por correntes de convecção.</p>
+<h3>Os limites entre placas</h3>
+<ul><li><b>Divergentes</b>: as placas se afastam e o magma sobe, formando nova crosta, como na dorsal no meio do Atlântico.</li><li><b>Convergentes</b>: as placas se chocam; uma afunda sob a outra ou ambas se dobram, formando cordilheiras como os Andes, com vulcões e terremotos.</li><li><b>Transformantes</b>: as placas deslizam lado a lado, como na falha de San Andreas, na Califórnia.</li></ul>
+<h3>Movimentos lentos, efeitos enormes</h3>
+<p>Alguns centímetros por ano parecem nada numa vida humana, mas em milhões de anos formam oceanos inteiros:</p>
+<div class="lveq">distância = velocidade × tempo</div>
+[[fig:t=20|Depois de "só" 20 milhões de anos, haveria um mar estreito de cerca de 600 km, como o Mar Vermelho hoje.]]
+<p>[[exp:v=1,t=130|Afastamento lento]] [[exp:v=6,t=130|Afastamento rápido]] [[exp:v=3,t=0|O início: um vale de rifte]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Os continentes não se movem "sobre o oceano": é a placa inteira, com continente e fundo oceânico, que se desloca. E o Brasil fica no meio da placa Sul-Americana, longe das bordas onde ocorrem os grandes terremotos.</div>
+<h3>Exemplo resolvido</h3>
+<p>América do Sul e África se separaram há cerca de 130 milhões de anos. Se o Atlântico Sul se abriu a uma média de 3 cm por ano, qual seria sua largura?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Afastamento: 3 cm/ano · 1,3·10⁸ anos = 3,9·10⁸ cm.</li><li>Convertendo: 3,9·10⁸ cm = 3,9·10⁶ m = <b>3 900 km</b>.</li><li>É da mesma ordem que a largura real do Atlântico Sul, entre 3 000 e 5 000 km, o que reforça o modelo.</li></ul>
+<p>[[exp:v=3,t=130|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>No Ceará ocorrem tremores fracos, como os já registrados em Sobral e Cascavel, causados por falhas antigas dentro da placa e pelo acúmulo de tensões. Não há risco de grandes terremotos como nos Andes. Fósseis iguais encontrados no Brasil e na África, como os do Araripe e de bacias africanas, são uma das provas de que os continentes estiveram unidos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que há vulcões ativos e terremotos fortes no Chile e no Peru, mas não no Brasil?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>A litosfera é dividida em placas que se movem centímetros por ano.</li><li>Limites divergentes, convergentes e transformantes.</li><li>América do Sul e África se separaram, formando o Atlântico.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a tectônica de placas, a deriva continental, terremotos e vulcões e a estrutura geológica do Brasil. Os vestibulares pedem os tipos de limites e as provas da deriva continental.</p>`);
+
+LV('biomas-brasileiros',`<h3>Do sertão à floresta</h3>
+<p>Viajando pelo Brasil, a paisagem muda completamente: da caatinga cinzenta na seca à floresta densa da Amazônia, dos campos do Sul às planícies alagadas do Pantanal. Cada uma dessas grandes paisagens, com clima, vegetação, fauna e solos próprios, é um <b>bioma</b>.</p>
+[[fig:|Caatinga: cerca de 10% do território, aproximadamente 850 mil km², ameaçada pelo desmatamento e pela desertificação.]]
+<h3>O que define um bioma</h3>
+<p>Um <b>bioma</b> é um conjunto de ecossistemas com vegetação de aspecto semelhante, moldado principalmente pelo <b>clima</b> (chuva e temperatura) e pelo solo. O Brasil tem seis biomas continentais:</p>
+<ul><li><b>Amazônia</b>: floresta equatorial, quente e muito chuvosa, com enorme biodiversidade.</li><li><b>Cerrado</b>: savana de árvores tortas e raízes profundas; berço de grandes rios.</li><li><b>Mata Atlântica</b>: floresta úmida do litoral, a mais devastada.</li><li><b>Caatinga</b>: vegetação adaptada à seca; o único bioma exclusivamente brasileiro.</li><li><b>Pampa</b>: campos de gramíneas do Sul.</li><li><b>Pantanal</b>: a maior planície alagável do mundo.</li></ul>
+[[fig:b=0|Amazônia: quase metade do território brasileiro, ameaçada pelo desmatamento para pasto, soja e garimpo.]]
+<h3>As adaptações da Caatinga</h3>
+<p>As plantas da caatinga têm características que reduzem a perda de água, chamadas de <b>xeromorfismo</b>: folhas pequenas que caem na seca, espinhos, cutícula grossa, caules que armazenam água e raízes extensas.</p>
+<p>[[exp:b=1|Cerrado]] [[exp:b=2|Mata Atlântica]] [[exp:b=5|Pantanal]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A caatinga não é um "deserto" nem uma vegetação pobre: tem grande biodiversidade, com muitas espécies que só existem nela. Na seca, ela parece morta, mas reverdece em poucos dias com a chuva.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma planta tem folhas pequenas que caem na seca, espinhos, caule que armazena água e raízes extensas. Em que bioma ela vive, e o que cada característica significa?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Folhas pequenas e queda na seca (caducifolia): reduzem a perda de água por transpiração.</li><li>Espinhos: folhas modificadas que perdem pouca água e protegem contra herbívoros.</li><li>Caule que armazena água (mandacaru, barriguda): reserva para os meses secos.</li><li>São adaptações à seca: a planta é típica da <b>Caatinga</b>.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>A caatinga ao redor de Jaguaretama fica cinza no período seco e reverdece com a chuva. Plantas como o juazeiro, a catingueira, o mandacaru e a jurema alimentam o gado e dão lenha, frutos e remédios. O manejo sustentável e a recaatingação (replantio de espécies nativas) ajudam a evitar a desertificação.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o desmatamento no Cerrado pode afetar a água de rios que passam pelo Nordeste, como o São Francisco?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Bioma: grande conjunto de ecossistemas moldado pelo clima.</li><li>Brasil: Amazônia, Cerrado, Mata Atlântica, Caatinga, Pampa e Pantanal.</li><li>Caatinga: exclusiva do Brasil, com plantas adaptadas à seca.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a identificação dos biomas por suas características, os impactos ambientais e a conservação. Os vestibulares pedem a relação entre clima, solo e vegetação e as unidades de conservação.</p>`);
+
+LV('climas-do-brasil',`<h3>"Inverno" no sertão é tempo de chuva</h3>
+<p>No sertão, "inverno" quer dizer o período chuvoso, e "verão", o seco, mesmo que a temperatura quase não mude. No Sul, o inverno é de frio de verdade, com geadas. O Brasil é tão grande que reúne climas muito diferentes, definidos pela <b>latitude</b>, pela <b>altitude</b>, pela distância do mar e pelas <b>massas de ar</b>.</p>
+[[fig:|Clima semiárido: cerca de 700 mm de chuva por ano, com 7 meses secos.]]
+<h3>Os fatores do clima</h3>
+<ul><li><b>Latitude</b>: perto do Equador, o Sol é mais forte o ano inteiro e as temperaturas são altas e constantes; mais ao sul, as estações ficam marcadas.</li><li><b>Altitude</b>: a temperatura cai cerca de 0,6 °C a cada 100 m de subida.</li><li><b>Massas de ar</b>: grandes porções de ar com temperatura e umidade próprias. A massa polar traz frio ao Sul; a equatorial continental traz chuvas à Amazônia.</li><li><b>Maritimidade e continentalidade</b>: perto do mar, as temperaturas variam menos.</li></ul>
+<h3>Os climas brasileiros</h3>
+<ul><li><b>Equatorial</b>: quente e chuvoso o ano todo (Amazônia).</li><li><b>Tropical</b>: verão chuvoso e inverno seco (Brasil central).</li><li><b>Semiárido</b>: quente, com pouca chuva, mal distribuída (sertão nordestino).</li><li><b>Tropical litorâneo</b>: quente e úmido, com chuvas de outono-inverno no litoral leste do Nordeste.</li><li><b>Tropical de altitude</b>: mais ameno pela altitude (Sudeste).</li><li><b>Subtropical</b>: chuvas bem distribuídas e invernos frios (Sul).</li></ul>
+[[fig:k=0|Clima equatorial: cerca de 2 500 mm de chuva por ano e nenhum mês seco.]]
+<p>[[exp:k=1|Tropical]] [[exp:k=3|Tropical litorâneo]] [[exp:k=5|Subtropical]]</p>
+<div class="lva"><b>⚠ Atenção.</b> No sertão, "inverno" e "verão" são termos populares para as estações de chuva e de seca, e não as estações astronômicas. Nas questões, fique atento ao sentido usado.</div>
+<h3>Exemplo resolvido</h3>
+<p>Compare Belém (equatorial) e Curitiba (subtropical, a cerca de 930 m de altitude) quanto à temperatura e explique os fatores.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Belém: perto do Equador e de baixa altitude; médias de 26 a 27 °C, com amplitude térmica de cerca de 1 °C.</li><li>Curitiba: latitude de cerca de 25° S e chegada de massas polares no inverno; médias bem mais baixas e estações marcadas.</li><li>A altitude de 930 m reduz a temperatura em cerca de 930 ÷ 100 · 0,6 ≈ <b>5,6 °C</b> em relação ao nível do mar.</li><li>Latitude, altitude e massas de ar se somam: Curitiba é bem mais fria.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>No sertão, o calor é constante e o que muda é a chuva. No Sul, o inverno é de fato frio, com geadas que podem destruir lavouras. Conhecer o clima de cada região explica por que se planta café nas serras, soja no Centro-Oeste, uva no Sul e caju no litoral e no sertão do Nordeste.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que as serras do Ceará, como Guaramiranga, têm temperaturas mais amenas que o sertão em volta, mesmo na mesma latitude?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Fatores do clima: latitude, altitude, massas de ar, maritimidade.</li><li>Brasil: equatorial, tropical, semiárido, tropical litorâneo, de altitude e subtropical.</li><li>A temperatura cai cerca de 0,6 °C a cada 100 m de altitude.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a identificação dos climas brasileiros em climogramas e a relação com a produção agrícola. Os vestibulares pedem as massas de ar e os fatores climáticos.</p>`);
+
+LV('piramide-etaria',`<h3>Menos crianças, mais idosos</h3>
+<p>Na comunidade, a escola tem menos alunos do que antes, e há cada vez mais aposentados. Essa mudança acontece no Brasil inteiro e aparece claramente num gráfico chamado <b>pirâmide etária</b>, que mostra como a população se distribui por idade e sexo.</p>
+[[fig:|Brasil, Censo de 2022: cerca de 11% da população com 65 anos ou mais.]]
+<h3>Como ler a pirâmide</h3>
+<p>Cada barra horizontal representa uma faixa de idade; os homens ficam de um lado e as mulheres do outro. A <b>base</b> mostra os jovens; o <b>topo</b>, os idosos. Uma base larga indica muitos nascimentos; um topo largo, muitos idosos e maior expectativa de vida.</p>
+<h3>Grupos de idade e dependência</h3>
+<p>A população se divide em <b>jovens</b> (0 a 14 anos), <b>adultos</b> em idade ativa (15 a 64) e <b>idosos</b> (65 ou mais). A <b>razão de dependência</b> compara quem, em geral, depende economicamente com quem está em idade de trabalhar:</p>
+<div class="lveq">razão de dependência = (jovens + idosos) ÷ adultos × 100</div>
+<h3>A pirâmide do Brasil mudou de forma</h3>
+<p>Em 1980, o Brasil tinha muitos jovens e poucos idosos: uma pirâmide de base larga. Com a queda dos nascimentos e o aumento da expectativa de vida, a base estreitou e o topo alargou: a pirâmide virou um "barril", e a tendência é de envelhecimento crescente:</p>
+[[fig:a=1980|Brasil em 1980: base larga, com 38% de jovens e só 4% de idosos.]]
+<p>[[exp:a=2000|Brasil em 2000]] [[exp:a=2050|Projeção para 2050]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Envelhecimento da população não significa só "mais velhos": significa que a <b>proporção</b> de idosos aumenta. E a razão de dependência pode cair num primeiro momento, com menos crianças, e subir depois, com mais idosos.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um município tem 2 000 jovens (0 a 14 anos), 6 000 adultos (15 a 64) e 1 000 idosos (65 ou mais). Calcule a razão de dependência total e a dos idosos.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Dependentes: 2 000 + 1 000 = 3 000.</li><li>Razão total: 3 000 ÷ 6 000 · 100 = <b>50</b> (50 dependentes para cada 100 pessoas em idade ativa).</li><li>Razão dos idosos: 1 000 ÷ 6 000 · 100 ≈ <b>16,7</b>.</li><li>Com o envelhecimento, a parte dos idosos cresce, aumentando a demanda por aposentadorias e saúde.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>No interior do Ceará, o envelhecimento é ainda mais visível, porque muitos jovens migram para as cidades maiores. A aposentadoria rural dos idosos é hoje uma das principais rendas de muitas famílias e movimenta o comércio dos pequenos municípios.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Que mudanças nas escolas, nos postos de saúde e no transporte um município precisa fazer quando sua população envelhece?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Pirâmide etária: distribuição da população por idade e sexo.</li><li>Razão de dependência = (jovens + idosos) ÷ adultos × 100.</li><li>O Brasil envelhece: base mais estreita e topo mais largo.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a leitura de pirâmides etárias, o envelhecimento da população e seus impactos na previdência e na saúde. Os vestibulares pedem a transição demográfica e a comparação entre países.</p>`);
