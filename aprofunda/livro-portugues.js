@@ -105,3 +105,112 @@ LV('generos-textuais',`<h3>Reconhecer o texto pela função</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Gêneros: práticas sociais concretas, numerosas e variáveis.</li><li>Tipos: narrativo, descritivo, expositivo, argumentativo e injuntivo.</li><li>Um gênero combina vários tipos, com um predominante.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra sempre o reconhecimento de gêneros pela função social e pelas características, de cartazes a crônicas. Os vestibulares pedem a distinção entre gênero e tipo textual.</p>`);
+
+LV('figuras-de-linguagem',`<h3>Quando a palavra diz mais do que diz</h3>
+<p>"O açude é o coração do sertão." Ninguém acha que o açude bate ou bombeia sangue. Mas a frase diz algo que a linguagem literal não diria tão bem: o açude é o que mantém a vida da região. Usar as palavras em <b>sentido figurado</b> para criar efeitos de sentido é o que chamamos de <b>figuras de linguagem</b>.</p>
+[[fig:|"O açude é o coração do sertão": metáfora, uma comparação implícita, sem conectivo.]]
+<h3>As figuras mais cobradas</h3>
+<ul><li><b>Metáfora</b>: comparação implícita, sem conectivo. "O açude é o coração do sertão."</li><li><b>Comparação</b> (símile): comparação explícita, com conectivo ("como", "feito", "tal qual"). "Forte como um touro."</li><li><b>Metonímia</b>: troca de um termo por outro com o qual tem relação de proximidade: o autor pela obra, a parte pelo todo. "Li Patativa do Assaré."</li><li><b>Hipérbole</b>: exagero intencional. "Chorei um rio inteiro."</li><li><b>Ironia</b>: dizer o contrário do que se pensa, para criticar ou fazer humor.</li><li><b>Prosopopeia</b> (personificação): dar características humanas a seres não humanos. "O vento chora na caatinga."</li><li><b>Antítese</b>: aproximar ideias opostas. "A vida nasce da morte das folhas secas."</li></ul>
+<div class="lveq">sentido denotativo (literal) × sentido conotativo (figurado)</div>
+[[fig:f=5|"A seca castiga o sertão e o vento chora na caatinga": prosopopeia, ações humanas dadas a seres não humanos.]]
+<p>[[exp:f=1|Comparação]] [[exp:f=2|Metonímia]] [[exp:f=3|Hipérbole]] [[exp:f=4|Ironia]] [[exp:f=6|Antítese]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A diferença entre metáfora e comparação é o <b>conectivo</b>: "o vaqueiro é um touro" é metáfora; "o vaqueiro é forte como um touro" é comparação. E a ironia depende do contexto: a mesma frase pode ser sincera ou irônica.</div>
+<h3>Exemplo resolvido</h3>
+<p>Identifique as figuras e seus efeitos: (a) "O sol do sertão é um carrasco"; (b) "Choveu tanto que o açude quase foi parar no céu"; (c) "O mandacaru resiste, de braços abertos para o céu".</p>
+<p><b>Resolução:</b></p>
+<ul><li>(a) <b>Metáfora</b>: o sol é identificado com um carrasco, sem conectivo; sugere a dureza do calor.</li><li>(b) <b>Hipérbole</b>: exagero que enfatiza a quantidade de chuva e a alegria de um bom inverno.</li><li>(c) <b>Prosopopeia</b>: o mandacaru ganha ações humanas; cria uma imagem de força e esperança.</li><li>Em todos os casos, a figura não é enfeite: constrói sentidos que a linguagem literal não alcançaria.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>A fala sertaneja é cheia de figuras: "o tempo fechou" (metáfora), "estou morto de cansaço" (hipérbole), "a terra está pedindo água" (prosopopeia), "seco feito um graveto" (comparação). Elas mostram a criatividade da linguagem popular.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Escolha uma expressão que se usa na sua comunidade e descubra qual figura de linguagem ela contém.</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Figuras usam o sentido conotativo para criar efeitos.</li><li>Metáfora (sem conectivo) × comparação (com conectivo).</li><li>Metonímia, hipérbole, ironia, prosopopeia e antítese.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem pede o efeito de sentido de figuras em poemas, letras de música, charges e propagandas, mais do que o nome delas. Os vestibulares cobram também a classificação.</p>`);
+
+LV('uso-da-crase',`<h3>"Vou à feira" ou "vou a feira"?</h3>
+<p>O acento grave que aparece em "à" indica a <b>crase</b>: a fusão de duas vogais "a". Na maioria dos casos, é a junção da <b>preposição "a"</b>, exigida por um verbo ou nome, com o <b>artigo feminino "a"</b>, que acompanha a palavra seguinte.</p>
+[[fig:|"Vou à feira de sábado": ir a + a feira = à. Há crase.]]
+<h3>A regra básica</h3>
+<div class="lveq">à = a (preposição) + a (artigo feminino)</div>
+<p>Para haver crase, são necessárias as duas coisas: um termo que exija a preposição "a" (quem vai, vai <b>a</b> algum lugar; quem se refere, refere-se <b>a</b> algo) e uma palavra feminina que aceite o artigo "a".</p>
+<h3>Dois testes práticos</h3>
+<ul><li><b>Troca pelo masculino</b>: troque a palavra feminina por uma masculina. Se aparecer "ao", há crase. "Vou à feira" → "vou ao mercado".</li><li><b>Teste do "volto de/da"</b> para lugares: "volto da Bahia" → "vou à Bahia"; "volto de Jaguaretama" → "vou a Jaguaretama".</li></ul>
+<h3>Quando não há crase</h3>
+<p>Antes de palavras masculinas ("a pé"), de verbos ("começou a chover"), de pronomes pessoais ("entreguei a ela") e da maioria dos pronomes de tratamento, e antes de nomes de cidades que não aceitam artigo.</p>
+[[fig:f=1,o=0|"Vou a Jaguaretama": nome de cidade sem artigo ("volto de Jaguaretama"), então não há crase.]]
+<p>[[exp:f=2,o=0|A pé]] [[exp:f=3,o=1|Às horas]] [[exp:f=4,o=0|A ela]] [[exp:f=5,o=1|Refiro-me à]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Nas indicações de <b>horas exatas</b>, há crase: "à uma hora", "às duas horas". E nas locuções femininas como "às vezes", "à noite", "à vontade", "às pressas".</div>
+<h3>Exemplo resolvido</h3>
+<p>Decida se há crase: (a) "Vou ___ feira de sábado"; (b) "Vou ___ Jaguaretama"; (c) "Fomos ___ pé até o açude"; (d) "O ônibus chega ___ uma hora".</p>
+<p><b>Resolução:</b></p>
+<ul><li>(a) "Vou ao mercado" → há artigo: "Vou <b>à</b> feira". [[exp:f=0,o=1|Conferir]]</li><li>(b) "Volto de Jaguaretama" (não "da") → "Vou <b>a</b> Jaguaretama". [[exp:f=1,o=0|Conferir]]</li><li>(c) "pé" é masculino → "<b>a</b> pé".</li><li>(d) Hora exata → "<b>à</b> uma hora". [[exp:f=3,o=1|Conferir]]</li></ul>
+<h3>No dia a dia</h3>
+<p>Em requerimentos, ofícios e projetos para associações e bancos, o uso correto da crase dá credibilidade ao texto: "Solicitamos à Prefeitura...", "Encaminhamos à Secretaria de Agricultura...", "entrega às segundas-feiras".</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que "Vou à escola" tem crase e "Vou a uma escola" não tem? Pense no artigo.</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Crase: preposição "a" + artigo "a".</li><li>Testes: troca pelo masculino ("ao") e "volto da".</li><li>Não há crase antes de masculino, verbo e pronome pessoal.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>A crase é cobrada nos vestibulares e concursos e é avaliada na Competência 1 da redação do Enem (domínio da norma-padrão).</p>`);
+
+LV('concordancia-verbal',`<h3>Singular ou plural?</h3>
+<p>"Fazem dois anos" ou "faz dois anos"? "Vende-se casas" ou "vendem-se casas"? A <b>concordância verbal</b> é a regra de que o verbo deve concordar em número (singular ou plural) e pessoa com o seu <b>sujeito</b>. A regra geral é simples; as dúvidas aparecem nos casos especiais.</p>
+[[fig:|"Faz dois anos que não chove assim": o verbo fazer indicando tempo é impessoal e fica no singular.]]
+<h3>A regra geral</h3>
+<div class="lveq">o verbo concorda com o sujeito: "O agricultor planta" · "Os agricultores plantam"</div>
+<h3>Os casos que mais confundem</h3>
+<ul><li><b>Verbos impessoais</b> (sem sujeito) ficam no singular: <b>haver</b> no sentido de existir ("Havia muitas pessoas") e <b>fazer</b> indicando tempo ("Faz dois anos").</li><li><b>Voz passiva sintética</b> (verbo + "se"): o verbo concorda com o sujeito paciente. "Vendem-se casas" = casas são vendidas.</li><li><b>Sujeito indeterminado</b> (verbo transitivo indireto + "se"): o verbo fica no singular. "Precisa-se de diaristas."</li><li><b>Expressões partitivas</b> ("a maioria de", "parte de") + plural: aceitam singular ou plural.</li></ul>
+[[fig:f=3,o=1|"Vendem-se casas no centro": voz passiva sintética, o verbo concorda com "casas".]]
+<p>[[exp:f=1,o=0|Havia]] [[exp:f=2,o=1|A maioria dos agricultores]] [[exp:f=4,o=0|Os Sertões]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O verbo "haver" é impessoal também nas locuções: "<b>Deve haver</b> muitas pessoas" (e não "devem haver"). Já o verbo "existir" é pessoal e concorda: "Existem muitas pessoas".</div>
+<h3>Exemplo resolvido</h3>
+<p>Corrija se necessário: (a) "Haviam muitas pessoas na feira"; (b) "Fazem dois anos que não chove assim"; (c) "Vende-se terrenos"; (d) "Precisam-se de diaristas".</p>
+<p><b>Resolução:</b></p>
+<ul><li>(a) "Haver" = existir é impessoal: "<b>Havia</b> muitas pessoas". [[exp:f=1,o=0|Conferir]]</li><li>(b) "Fazer" indicando tempo é impessoal: "<b>Faz</b> dois anos". [[exp:f=0,o=0|Conferir]]</li><li>(c) Passiva sintética, sujeito plural: "<b>Vendem-se</b> terrenos".</li><li>(d) "Precisar de" é transitivo indireto; "se" indetermina o sujeito: "<b>Precisa-se</b> de diaristas".</li></ul>
+<h3>No dia a dia</h3>
+<p>Placas e anúncios no interior são ótimos para treinar: "Vende-se ovos caipiras" (o correto é "Vendem-se ovos caipiras"), "Aluga-se casas" ("Alugam-se casas"). Em atas e ofícios da associação, a concordância correta dá credibilidade ao documento.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Na fala do dia a dia, "nós vai" e "eles vai" são comuns. Por que a escola deve ensinar a norma-padrão sem desvalorizar essa fala?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Regra geral: o verbo concorda com o sujeito.</li><li>Haver (existir) e fazer (tempo) são impessoais: singular.</li><li>Passiva sintética concorda; sujeito indeterminado fica no singular.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>A concordância é avaliada na Competência 1 da redação do Enem e cobrada em vestibulares e concursos. O Enem também a relaciona à variação linguística.</p>`);
+
+LV('conectivos-e-coesao',`<h3>A cola do texto</h3>
+<p>"Choveu pouco este ano, ___ o açude encheu com a água da transposição." Que palavra completa melhor? "Mas" ou "portanto"? A escolha muda todo o sentido. Os <b>conectivos</b> (conjunções, preposições e expressões) ligam as partes do texto e indicam a <b>relação de sentido</b> entre elas. Eles são um dos principais recursos de <b>coesão</b>.</p>
+[[fig:|Com "portanto", a frase indica conclusão: o sentido quebra, porque a relação entre as ideias é de oposição.]]
+<h3>Relações e conectivos</h3>
+<ul><li><b>Oposição</b> (adversidade): mas, porém, contudo, entretanto, no entanto, todavia.</li><li><b>Concessão</b>: embora, ainda que, mesmo que, apesar de.</li><li><b>Causa</b>: porque, pois, já que, visto que.</li><li><b>Consequência</b>: tão… que, de modo que.</li><li><b>Conclusão</b>: portanto, logo, por isso, assim.</li><li><b>Condição</b>: se, caso, desde que.</li><li><b>Adição</b>: e, além disso, também, ainda.</li></ul>
+<div class="lveq">escolha o conectivo pela relação de sentido entre as orações</div>
+[[fig:c=0|Com "mas", a frase opõe "choveu pouco" e "o açude encheu": faz sentido.]]
+<p>[[exp:c=1|Porém]] [[exp:c=3|Porque]] [[exp:c=4|Se]] [[exp:c=5|Além disso]]</p>
+<h3>Coesão e coerência</h3>
+<p><b>Coesão</b> é a ligação entre as partes do texto, feita por conectivos e por retomadas (pronomes, sinônimos). <b>Coerência</b> é a lógica do sentido. Um conectivo mal escolhido pode deixar o texto coeso na forma, mas incoerente no sentido.</p>
+<div class="lva"><b>⚠ Atenção.</b> Na redação do Enem, a <b>Competência 4</b> avalia o uso de recursos coesivos. Repetir sempre o mesmo conectivo ("e", "também") empobrece o texto; variar com precisão aumenta a nota.</div>
+<h3>Exemplo resolvido</h3>
+<p>Complete: "A cooperativa paga um preço melhor pelo mel; ___, muitos apicultores ainda vendem ao atravessador, ___ precisam do dinheiro na hora."</p>
+<p><b>Resolução:</b></p>
+<ul><li>1ª lacuna: a segunda ideia contraria a expectativa criada pela primeira. Relação de <b>oposição</b>: "no entanto", "porém", "contudo".</li><li>2ª lacuna: a terceira ideia explica o motivo. Relação de <b>causa</b>: "porque", "pois", "já que".</li><li>Frase final: "...pelo mel; no entanto, muitos apicultores ainda vendem ao atravessador, porque precisam do dinheiro na hora."</li><li>Trocar "no entanto" por "portanto" criaria uma conclusão ilógica.</li></ul>
+<h3>No dia a dia</h3>
+<p>Num requerimento à prefeitura, os conectivos organizam os argumentos: "A estrada está intransitável; <b>por isso</b>, os alunos não chegam à escola. <b>Além disso</b>, os produtores não conseguem escoar a produção. <b>Portanto</b>, solicitamos...".</p>
+<div class="lvq"><b>💭 Para refletir.</b> Qual é a diferença de sentido entre "Choveu, mas o açude não encheu" e "Embora tenha chovido, o açude não encheu"?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Conectivos indicam relações de sentido entre as ideias.</li><li>Oposição, concessão, causa, consequência, conclusão, condição, adição.</li><li>Coesão (ligação) e coerência (lógica) caminham juntas.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra muito o valor semântico dos conectivos e a substituição por equivalentes, além de avaliá-los na Competência 4 da redação.</p>`);
+
+LV('nota-da-redacao',`<h3>Mil pontos em cinco partes</h3>
+<p>A redação do Enem vale até <b>1 000 pontos</b>, divididos em <b>cinco competências</b> de até 200 pontos cada. Cada competência recebe uma nota em níveis de 40 pontos (0, 40, 80, 120, 160 ou 200). Saber o que cada uma avalia ajuda a escrever melhor e a descobrir onde ganhar mais pontos.</p>
+[[fig:|C1 a C4 com 120 e C5 com 80: 560 pontos. A competência mais fraca é a C5.]]
+<h3>As cinco competências</h3>
+<ul><li><b>C1</b>: domínio da norma-padrão da língua escrita (ortografia, concordância, regência, pontuação).</li><li><b>C2</b>: compreender a proposta, desenvolver o tema no tipo dissertativo-argumentativo e usar <b>repertório</b> sociocultural pertinente.</li><li><b>C3</b>: selecionar, organizar e interpretar informações e argumentos em defesa de um ponto de vista.</li><li><b>C4</b>: usar os mecanismos linguísticos de <b>coesão</b> (conectivos, retomadas).</li><li><b>C5</b>: elaborar uma <b>proposta de intervenção</b> para o problema, respeitando os direitos humanos.</li></ul>
+<div class="lveq">nota = C1 + C2 + C3 + C4 + C5 (cada uma de 0 a 200, em níveis de 40)</div>
+[[fig:c1=200,c2=200,c3=200,c4=200,c5=200|Nota máxima: 1 000 pontos, com 200 em todas as competências.]]
+<p>[[exp:c5=200|Proposta completa]] [[exp:c1=160,c2=120,c3=120,c4=160,c5=80|Exemplo do corretor 1]]</p>
+<h3>Dois corretores</h3>
+<p>Cada redação é corrigida por <b>dois corretores</b>, e a nota final é a média. Se a diferença entre eles passar de 100 pontos no total ou de 80 pontos em alguma competência, um terceiro corretor é chamado.</p>
+<div class="lva"><b>⚠ Atenção.</b> Algumas situações zeram a redação: fuga total ao tema, não obedecer ao tipo dissertativo-argumentativo, texto com até 7 linhas, cópia dos textos motivadores, partes desconectadas do tema e folha em branco, entre outras.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um corretor deu: C1 = 160, C2 = 120, C3 = 120, C4 = 160, C5 = 80. Outro deu: C1 = 160, C2 = 160, C3 = 120, C4 = 160, C5 = 80. Qual a nota final? Onde o estudante deve melhorar?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Corretor 1: 160 + 120 + 120 + 160 + 80 = <b>640</b>. [[exp:c1=160,c2=120,c3=120,c4=160,c5=80|Conferir]]</li><li>Corretor 2: 160 + 160 + 120 + 160 + 80 = <b>680</b>. [[exp:c1=160,c2=160,c3=120,c4=160,c5=80|Conferir]]</li><li>Diferença: 40 no total e 40 na C2, abaixo dos limites: não há terceiro corretor. Nota final: (640 + 680) ÷ 2 = <b>660</b>.</li><li>As notas mais baixas estão na C5 e na C3. Completar os cinco elementos da proposta pode render até 120 pontos a mais por corretor.</li></ul>
+<h3>No dia a dia</h3>
+<p>Os temas da redação do Enem muitas vezes tocam a realidade do campo e do Nordeste, como o trabalho de cuidado das mulheres, os povos tradicionais e a desigualdade. Usar exemplos da própria comunidade, ligados a dados e leis, é um bom repertório quando é pertinente ao tema.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Em qual competência você acha que perderia mais pontos hoje? Que atitude de estudo ajudaria a melhorar nela?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Cinco competências de 0 a 200, em níveis de 40.</li><li>Dois corretores; terceiro se a diferença for grande.</li><li>C5 exige uma proposta de intervenção completa.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>Conhecer a matriz de correção da redação é essencial para o Enem. A cartilha do participante, publicada pelo Inep todo ano, traz as competências e exemplos de redações nota 1 000.</p>`);
