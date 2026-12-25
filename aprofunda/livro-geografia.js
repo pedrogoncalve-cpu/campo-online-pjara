@@ -546,3 +546,90 @@ LV('desmatamento-amazonia',`<h3>Os rios que voam sobre o Brasil</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Rios voadores levam umidade da Amazônia para outras regiões.</li><li>Principais causas do desmatamento: pecuária, grãos, madeira ilegal e garimpo.</li><li>Risco de ponto de não retorno com 20% a 25% de floresta perdida.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra desmatamento, arco do desmatamento, rios voadores, povos da floresta e conflitos de terra na Amazônia. Os vestibulares pedem as frentes de expansão agropecuária e as políticas ambientais.</p>`);
+
+LV('desertificacao',`<h3>Quando a terra deixa de segurar a água</h3>
+<p>Em Irauçuba, no Ceará, há áreas onde o solo ficou exposto, duro e esbranquiçado, e quase nada nasce, mesmo no inverno. Não é que tenha deixado de chover: a terra perdeu a capacidade de segurar a água e de produzir. Esse processo, que avança em várias partes do semiárido, é a <b>desertificação</b>.</p>
+[[fig:|6 animais por hectare, só 30% de vegetação nativa e queimada todo ano: índice de degradação de 69%, risco de desertificação.]]
+<h3>O que é desertificação</h3>
+<p>Segundo a ONU, desertificação é a <b>degradação da terra</b> em regiões áridas, semiáridas e subúmidas secas, causada pela combinação de <b>variações climáticas</b> e <b>atividades humanas</b>. Não é o avanço de dunas de areia, mas a perda de solo, de vegetação, de água e de produtividade.</p>
+<h3>As causas humanas</h3>
+<ul><li><b>Desmatamento</b> da caatinga para lenha, carvão e roçados.</li><li><b>Sobrepastoreio</b>: animais demais comem a vegetação mais rápido do que ela rebrota, e o pisoteio compacta o solo.</li><li><b>Queimadas</b>: destroem a matéria orgânica e deixam o solo descoberto.</li><li><b>Manejo inadequado</b> da irrigação, que saliniza o solo.</li></ul>
+<div class="lveq">solo descoberto → erosão e compactação → menos infiltração → menos vegetação → mais degradação</div>
+<p>É um ciclo que se realimenta. Mas também pode ser invertido:</p>
+[[fig:g=2,m=80,q=0|Poucos animais, 80% da vegetação mantida e sem fogo: o solo fica protegido e se recupera.]]
+<p>[[exp:g=6,m=30,q=0|Sem queimadas]] [[exp:g=10,m=0,q=1|Pior cenário]] [[exp:g=3,m=60,q=0|Manejo equilibrado]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A seca sozinha não causa desertificação: a caatinga evoluiu com secas. O que transforma a seca em degradação permanente é o uso inadequado da terra.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que o sobrepastoreio contribui para a desertificação?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Com animais demais, a vegetação é comida mais rápido do que consegue rebrotar, e o pisoteio compacta o solo.</li><li>O solo fica descoberto e compactado: a água da chuva infiltra menos e escorre, levando a camada fértil (erosão).</li><li>Sem cobertura e sem matéria orgânica, o solo se aquece, resseca e perde fertilidade: a terra se degrada.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Irauçuba, Gilbués (PI), o Seridó (RN/PB) e Cabrobó (PE) são núcleos de desertificação conhecidos. Experiências com cercas de descanso, replantio de espécies nativas (recaatingação), barramentos de pedra e manejo do rebanho mostram que a caatinga pode se recuperar quando a pressão diminui.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Na sua região, que práticas antigas ajudavam a conservar o solo? E quais práticas atuais podem estar degradando a terra?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Desertificação: degradação da terra em regiões secas.</li><li>Causas humanas: desmatamento, sobrepastoreio, queimadas, irrigação mal manejada.</li><li>Recuperação: descanso da terra, recaatingação e manejo do rebanho.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra desertificação no semiárido, núcleos de desertificação, causas e práticas de recuperação. Os vestibulares pedem a diferença entre desertificação e desertos naturais.</p>`);
+
+LV('industrializacao-brasileira',`<h3>Por que as fábricas ficaram em São Paulo?</h3>
+<p>Por boa parte do século XX, quem queria emprego em fábrica precisava ir para São Paulo. Hoje, há fábricas de calçados em Sobral, Horizonte e Itapajé, no Ceará. A localização da indústria mudou ao longo do tempo, acompanhando as políticas do Estado, os custos e a infraestrutura. Essa é a história da <b>industrialização brasileira</b>.</p>
+[[fig:|Desde 2000, a participação do Sudeste na indústria caiu para cerca de 58%: a indústria se desconcentra.]]
+<h3>As fases da industrialização</h3>
+<ul><li><b>1930 a 1955 – substituição de importações</b>: com a crise de 1929 e as guerras, ficou difícil importar. O Estado criou indústrias de base, como a Companhia Siderúrgica Nacional e a Petrobras.</li><li><b>1956 a 1961 – Plano de Metas (JK)</b>: chegam as montadoras estrangeiras ao ABC paulista, no tripé Estado, capital nacional e capital estrangeiro.</li><li><b>1968 a 1973 – "milagre econômico"</b>: crescimento acelerado, com endividamento externo e concentração de renda.</li><li><b>Anos 1990 – abertura econômica</b>: redução de tarifas, privatizações e concorrência dos importados.</li><li><b>Desde 2000 – desconcentração</b>: indústrias vão para o Nordeste, o Sul e o interior.</li></ul>
+<h3>Concentração e desconcentração</h3>
+<p>A indústria se concentrou no Sudeste, sobretudo em São Paulo, por causa do capital acumulado com o café, da infraestrutura, do mercado consumidor e da mão de obra, incluindo milhões de migrantes nordestinos. Desde os anos 1990, a <b>guerra fiscal</b> entre os estados, com incentivos e isenções, atraiu fábricas para outras regiões:</p>
+[[fig:p=1|Plano de Metas (1956 a 1961): cerca de 80% da indústria concentrada no Sudeste.]]
+<p>[[exp:p=0|Substituição de importações]] [[exp:p=2|Milagre econômico]] [[exp:p=3|Abertura dos anos 1990]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Desconcentração industrial não significa que o Sudeste perdeu importância: ele continua concentrando a maior parte da indústria, sobretudo a de alta tecnologia, e as sedes das empresas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que uma fábrica de calçados de São Paulo poderia se mudar para o interior do Ceará nos anos 1990?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Os estados nordestinos ofereciam <b>incentivos fiscais</b>, como redução do ICMS, terrenos e infraestrutura.</li><li>Os <b>salários</b> eram mais baixos e os sindicatos, menos organizados, o que reduzia os custos.</li><li>Com a <b>abertura econômica</b>, as empresas precisavam cortar custos para enfrentar a concorrência dos importados.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Cidades do interior cearense receberam fábricas de calçados nas últimas décadas, gerando empregos, mas também debates sobre salários, condições de trabalho e o que acontece quando os incentivos acabam e as empresas vão embora.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Quais são as vantagens e os riscos, para um município do interior, de atrair uma grande fábrica com isenção de impostos?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Industrialização tardia, impulsionada pelo Estado a partir de 1930.</li><li>Concentração no Sudeste, sobretudo em São Paulo.</li><li>Desde os anos 1990: desconcentração e guerra fiscal.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra as fases da industrialização, a concentração e a desconcentração industrial e a guerra fiscal. Os vestibulares pedem o papel do Estado e do capital estrangeiro na economia brasileira.</p>`);
+
+LV('transportes-e-logistica',`<h3>Caminhão, trem ou navio?</h3>
+<p>A soja do Mato Grosso precisa chegar a um porto, a mais de mil quilômetros. No Brasil, a maior parte das cargas viaja de caminhão, mesmo em longas distâncias. Isso encarece os produtos, gasta mais combustível e polui mais. A escolha do <b>modal de transporte</b> é uma questão de geografia, economia e meio ambiente.</p>
+[[fig:|1 000 toneladas por 1 200 km de caminhão: frete de cerca de R$ 180 mil e quase 30 caminhões.]]
+<h3>Os modais de transporte</h3>
+<ul><li><b>Rodoviário</b> (caminhões): flexível, vai de porta a porta, bom para curtas distâncias; caro e poluente em longas.</li><li><b>Ferroviário</b> (trens): grandes volumes a longas distâncias, mais barato e menos poluente; a malha brasileira é pequena.</li><li><b>Hidroviário</b> (barcaças e navios): o mais barato para cargas pesadas; depende de rios navegáveis e portos.</li><li><b>Dutoviário</b> (dutos): petróleo, gás e minérios; instalação cara, operação barata.</li><li><b>Aéreo</b>: rápido, mas muito caro; para cargas leves e valiosas.</li></ul>
+<h3>Por que o Brasil depende das rodovias</h3>
+<p>A partir dos anos 1950, a política de transportes priorizou as rodovias, ligadas à indústria automobilística. As ferrovias foram abandonadas em grande parte. Hoje, a maior parte das cargas do país viaja por estradas, o que aumenta o <b>custo Brasil</b>:</p>
+<div class="lveq">custo do frete = carga × distância × custo por tonelada-quilômetro</div>
+[[fig:m=1|A mesma carga de trem: frete de cerca de R$ 60 mil, um terço do caminhão.]]
+<p>[[exp:m=2,q=1000,d=1200|Hidrovia]] [[exp:m=3,q=1000,d=1200|Duto]] [[exp:m=0,q=10,d=100|Pouca carga, perto]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Nenhum modal é melhor em tudo: o ideal é a <b>intermodalidade</b>, combinando caminhão para levar até o terminal e trem ou navio para as longas distâncias.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que transportar soja de Mato Grosso até um porto por rodovia encarece o produto?</p>
+<p><b>Resolução:</b></p>
+<ul><li>A distância é grande, e o caminhão leva pouca carga por viagem, com alto consumo de diesel por tonelada.</li><li>São necessários milhares de caminhões, com custos de pedágio, manutenção e desgaste das estradas.</li><li>Ferrovias ou hidrovias levariam muito mais carga por viagem, reduzindo o custo por tonelada e as emissões.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>A produção da comunidade chega à cidade de caminhonete ou de caminhão, e os produtos do mercado também. Estradas vicinais ruins e fretes caros reduzem o lucro do agricultor e aumentam o preço para quem compra. No Ceará, a Ferrovia Transnordestina e o Porto do Pecém fazem parte da logística do estado.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que países de grande território, como os Estados Unidos, a Rússia e a China, investem tanto em ferrovias?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Modais: rodoviário, ferroviário, hidroviário, dutoviário e aéreo.</li><li>O Brasil depende muito das rodovias, mesmo em longas distâncias.</li><li>Intermodalidade reduz custos e emissões.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a matriz de transportes, o custo Brasil, a logística do agronegócio e os impactos ambientais. Os vestibulares pedem a comparação entre modais.</p>`);
+
+LV('migracoes-e-refugiados',`<h3>Quem vai e quem chega</h3>
+<p>Quase toda família do sertão tem alguém que foi para São Paulo, o Rio ou Brasília. Muitos voltaram. Ao mesmo tempo, o Brasil recebe venezuelanos, haitianos, sírios e outros povos. As pessoas se deslocam por muitas razões, e entender essas razões é o estudo das <b>migrações</b>.</p>
+[[fig:|Êxodo rural e migração nordestina para o Sudeste (1950 a 1980): seca, falta de terra e de emprego de um lado; indústria e construção civil do outro.]]
+<h3>Fatores de expulsão e de atração</h3>
+<p>Toda migração combina <b>fatores de expulsão</b>, que empurram as pessoas para fora do lugar de origem (seca, desemprego, violência, guerra, perseguição), e <b>fatores de atração</b>, que as puxam para o destino (emprego, salários, segurança, redes de parentes e conhecidos).</p>
+<h3>Tipos de migração</h3>
+<ul><li><b>Interna</b>: dentro do país, como o êxodo rural e a migração Nordeste–Sudeste.</li><li><b>Internacional</b>: entre países.</li><li><b>De retorno</b>: volta ao lugar de origem.</li><li><b>Refúgio</b>: deslocamento forçado de quem foge de guerras, perseguições ou graves violações de direitos humanos; essas pessoas têm direito a proteção internacional e não podem ser devolvidas ao perigo.</li></ul>
+[[fig:f=2|Venezuelanos para o Brasil (desde 2015): crise econômica e política na origem; acolhimento e interiorização no destino.]]
+<p>[[exp:f=1,n=200|Migração de retorno]] [[exp:f=3,n=50|Haitianos]] [[exp:f=4,n=50|Sírios]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Refugiado não é o mesmo que migrante econômico: o refugiado foi forçado a sair para salvar a vida ou a liberdade, e tem proteção garantida em leis nacionais e tratados internacionais. Migrar é um direito humano; xenofobia é crime.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma família deixou o sertão do Ceará em 1970 e foi para São Paulo. Em 2010, voltou para o Ceará. Explique os dois movimentos.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Em 1970, os fatores de expulsão eram a seca, a falta de terra e de emprego; os de atração, a indústria e a construção civil em São Paulo.</li><li>Em 2010, o desemprego e o custo de vida nas metrópoles, junto com o crescimento econômico, os programas sociais e novos empregos no Nordeste, favoreceram o retorno.</li><li>O segundo movimento é a <b>migração de retorno</b>.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>A saudade, as remessas de dinheiro e as visitas nas festas de fim de ano fazem parte da cultura das migrações nordestinas, presente em músicas como "Asa Branca" e "Triste Partida". Conhecer a história da própria família é uma forma de entender a história do país.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Os nordestinos que foram para o Sudeste muitas vezes sofreram preconceito. Que paralelos existem com o tratamento dado hoje a imigrantes e refugiados no Brasil?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Migração: combinação de fatores de expulsão e de atração.</li><li>Interna, internacional, de retorno e refúgio.</li><li>Refugiados têm direito a proteção internacional.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra êxodo rural, migrações nordestinas, refugiados, xenofobia e fluxos internacionais. Os vestibulares pedem as causas e consequências das migrações e a legislação sobre refúgio.</p>`);
