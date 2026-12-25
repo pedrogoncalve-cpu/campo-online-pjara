@@ -1021,3 +1021,98 @@ LV('balanco',`<h3>O ritmo certo para empurrar o balanço</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Pêndulo simples: T = 2π√(L/g), independente da massa.</li><li>Cada sistema tem uma frequência natural de oscilação.</li><li>Ressonância: impulsos na frequência natural aumentam a amplitude.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a ressonância em pontes, taças, micro-ondas e na sintonia do rádio, e o período do pêndulo. Os vestibulares pedem cálculos com T = 2π√(L/g) e comparações entre planetas.</p>`);
+
+LV('ondas-no-acude',`<h3>Círculos na água do açude</h3>
+<p>Bata o pé na beira do açude e pequenas ondas saem em círculos, afastando-se. A água não vai junto com a onda: uma folha boiando apenas sobe e desce no mesmo lugar. O que viaja é a <b>energia</b>. Esse é o conceito central de <b>onda</b>: uma perturbação que se propaga transportando energia, sem transportar matéria.</p>
+[[fig:|Batidas de 1,5 Hz em água de 40 cm: as ondas andam a cerca de 2 m/s e ficam separadas por 1,32 m.]]
+<h3>As grandezas de uma onda</h3>
+<p>A distância entre duas cristas vizinhas é o <b>comprimento de onda</b> λ. O número de ondas produzidas por segundo é a <b>frequência</b> f, medida em hertz (Hz), e o tempo entre duas ondas é o <b>período</b> T = 1/f. Em um período, a onda avança exatamente um comprimento de onda; daí a equação fundamental:</p>
+<div class="lveq">v = λ · f</div>
+<p>A frequência é definida pela <b>fonte</b>, o pé que bate; a velocidade é definida pelo <b>meio</b>. Em água rasa, as ondas andam mais rápido onde a água é mais funda:</p>
+<div class="lveq">v ≈ √(g · h)<small>ondas em água rasa · h = profundidade</small></div>
+[[fig:h=.1|Mesma batida em água de 10 cm: a onda fica mais lenta e as cristas ficam mais próximas.]]
+<p>[[exp:f=.5,h=.4|Batidas lentas]] [[exp:f=4,h=.4|Batidas rápidas]] [[exp:f=1.5,h=1.5|Água funda]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Quando a onda passa para outro meio (água mais rasa, por exemplo), a <b>frequência não muda</b>; mudam a velocidade e o comprimento de onda. E bater mais rápido não deixa a onda mais veloz: só a deixa mais curta.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um menino bate na água 2 vezes por segundo, num trecho de 0,4 m de profundidade. Qual é o comprimento de onda? E num trecho de 0,1 m? (g = 9,8 m/s²)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Trecho de 0,4 m: v = √(9,8 · 0,4) ≈ 1,98 m/s; λ = 1,98 ÷ 2 ≈ <b>0,99 m</b>.</li><li>Trecho de 0,1 m: v = √(9,8 · 0,1) ≈ 0,99 m/s; a frequência continua 2 Hz; λ ≈ <b>0,49 m</b>.</li></ul>
+<p><b>Interpretação:</b> ao chegar na parte rasa, as ondas ficam mais lentas e mais curtas.</p>
+<p>[[exp:f=2,h=.4|Conferir: 0,4 m]] [[exp:f=2,h=.1|Conferir: 0,1 m]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Ao jogar uma pedra no açude, os círculos se afastam e ficam mais fracos, porque a energia se espalha por um anel cada vez maior. Na beira, a água rasa freia as ondas e as faz "se empilhar". O balanço da canoa ancorada permite medir a frequência: basta contar quantas vezes ela sobe e desce num certo tempo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> O som e a luz também são ondas. Qual delas precisa de um meio material para se propagar?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Onda transporta energia, não matéria.</li><li>v = λ·f; período T = 1/f.</li><li>A fonte define a frequência; o meio define a velocidade.</li><li>Ao mudar de meio, f se mantém e λ muda.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a equação v = λf em ondas na água, no som, no rádio e no celular, e a distinção entre ondas mecânicas e eletromagnéticas. Os vestibulares pedem a refração de ondas e os gráficos de ondas.</p>`);
+
+LV('trovao',`<h3>Contar os segundos até o trovão</h3>
+<p>Na quadra chuvosa, o sertanejo vê o clarão do relâmpago e começa a contar: "um, dois, três..." até ouvir o trovão. Quanto maior a conta, mais longe caiu o raio. A regra funciona porque o relâmpago e o trovão nascem juntos, mas a <b>luz</b> chega quase instantaneamente, e o <b>som</b> chega bem depois.</p>
+[[fig:|Trovão 6 s depois do clarão, com o ar a 30 °C: o raio caiu a cerca de 2,1 km.]]
+<h3>A velocidade do som</h3>
+<p>O som é uma onda mecânica: precisa de um meio material, como o ar, para se propagar. No ar, ele anda cerca de 340 m/s, e um pouco mais rápido no ar quente. Uma boa aproximação é:</p>
+<div class="lveq">v<sub>som</sub> ≈ 331 + 0,6 · T &nbsp;&nbsp;(m/s, T em °C)</div>
+<p>A luz anda a 300 000 km/s, quase um milhão de vezes mais rápido que o som. Para distâncias de alguns quilômetros, o tempo da luz é desprezível, e a distância do raio é:</p>
+<div class="lveq">d = v<sub>som</sub> · Δt<small>regra prática: d (km) ≈ segundos ÷ 3</small></div>
+[[fig:dt=15|Trovão 15 s depois: o raio está a uns 5 km, mas a tempestade pode chegar em poucos minutos.]]
+<p>[[exp:dt=3,T=30|3 segundos]] [[exp:dt=20,T=30|20 segundos]] [[exp:dt=6,T=10|Ar frio]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O som não se propaga no vácuo; a luz sim. E o trovão não é "o barulho do raio batendo no chão": é o ar aquecido de repente pelo raio, que se expande violentamente e gera a onda sonora.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um agricultor vê o relâmpago e conta 12 segundos até ouvir o trovão. O ar está a 25 °C. A que distância caiu o raio?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Velocidade do som: v ≈ 331 + 0,6 · 25 = 346 m/s.</li><li>Distância: d = 346 · 12 ≈ <b>4 150 m</b>, cerca de 4,2 km.</li><li>Pela regra prática (12 ÷ 3): 4 km, um valor bem próximo.</li></ul>
+<p>[[exp:dt=12,T=25|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Se o intervalo entre o clarão e o trovão diminui, a tempestade está chegando. A regra de segurança 30-30 diz: com menos de 30 segundos entre clarão e trovão, procure abrigo; e espere 30 minutos depois do último trovão para sair. Nunca se abrigue embaixo de árvore isolada nem fique no meio do campo aberto ou dentro do açude.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que, num jogo de futebol visto de longe, a gente vê o chute antes de ouvir o barulho da bola?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>O som é uma onda mecânica: precisa de meio.</li><li>No ar, v ≈ 331 + 0,6·T (cerca de 340 m/s).</li><li>Distância do raio: d = v·Δt, ou segundos ÷ 3 em km.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a diferença entre as velocidades da luz e do som, a segurança em tempestades e o cálculo de distâncias. Os vestibulares pedem a velocidade do som em meios diferentes.</p>`);
+
+LV('eco-na-serra',`<h3>A voz que volta da serra</h3>
+<p>Grite de frente para a serra ou para o paredão do açude e, um instante depois, a voz volta: é o <b>eco</b>. Ele acontece porque o som, como qualquer onda, se <b>reflete</b> ao encontrar um obstáculo. Medindo o tempo que o eco demora, dá até para calcular a distância até a serra.</p>
+[[fig:|Serra a 170 m, ar a 30 °C: o eco volta em quase 1 segundo, bem separado da voz.]]
+<h3>A reflexão do som</h3>
+<p>O som se propaga no ar a cerca de 340 m/s e, ao bater numa superfície grande e dura, como uma rocha ou uma parede, volta para trás. O tempo do eco corresponde ao caminho de <b>ida e volta</b>:</p>
+<div class="lveq">Δt = 2d / v &nbsp;&nbsp;⇔&nbsp;&nbsp; d = v · Δt / 2<small>v ≈ 331 + 0,6·T (m/s)</small></div>
+<h3>Eco ou reverberação?</h3>
+<p>O ouvido humano só distingue dois sons como separados se houver um intervalo de pelo menos <b>0,1 segundo</b> entre eles. Se o obstáculo está a menos de uns 17 metros, o som refletido volta antes disso e se mistura com a voz, prolongando-a: é a <b>reverberação</b>, comum em salas vazias e igrejas.</p>
+[[fig:d=15|Parede a 15 m: o som volta em menos de 0,1 s e vira reverberação, e não eco.]]
+<p>[[exp:d=50,T=30|Paredão a 50 m]] [[exp:d=600,T=30|Serra a 600 m]] [[exp:d=17,T=20|O limite do eco]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O tempo do eco é de ida <b>e volta</b>: para achar a distância, divida o caminho total por 2. Esquecer isso é o erro mais comum nessas questões.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um vaqueiro grita perto de um paredão e ouve o eco 2,5 s depois. O ar está a 25 °C. A que distância está o paredão?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Velocidade do som: v ≈ 331 + 0,6 · 25 = 346 m/s.</li><li>Caminho total: 346 · 2,5 = 865 m.</li><li>Distância: 865 ÷ 2 ≈ <b>433 m</b>.</li></ul>
+<p>[[exp:d=435,T=25|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Nas serras do Ceará, gritar e ouvir o eco é brincadeira antiga. Pescadores usam o sonar (ecobatímetro) para achar cardumes e medir a profundidade do açude, e morcegos caçam insetos pela ecolocalização. O ultrassom dos exames médicos e veterinários também é uma aplicação do eco.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Uma sala de aula com paredes nuas e piso de cerâmica tem muita reverberação. O que você mudaria nela para melhorar a acústica?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Eco é a reflexão do som num obstáculo.</li><li>Δt = 2d/v: o tempo é de ida e volta.</li><li>Abaixo de 0,1 s (cerca de 17 m), ocorre reverberação.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra sonar, ultrassom, ecolocalização de morcegos e golfinhos e a acústica de ambientes. Os vestibulares pedem o cálculo de distâncias pelo tempo do eco.</p>`);
+
+LV('barulho-do-trator',`<h3>O barulho que cansa o ouvido</h3>
+<p>O trator, a motosserra e a roçadeira fazem um barulho tão forte que, depois de anos de trabalho sem proteção, muitos agricultores perdem parte da audição. Essa perda é lenta, indolor e irreversível. Para entender o risco, é preciso conhecer a escala que mede a "força" do som: o <b>decibel</b>.</p>
+[[fig:|Trator a 2 m de distância, sem protetor: cerca de 94 dB, o que permite pouco mais de 2 horas de exposição por dia.]]
+<h3>Intensidade sonora e decibéis</h3>
+<p>O som transporta energia. A <b>intensidade sonora</b> é a potência que atravessa cada metro quadrado. O ouvido percebe intensidades de valores muito diferentes, por isso se usa uma escala logarítmica, o <b>nível sonoro</b> em decibéis (dB):</p>
+<div class="lveq">β = 10 · log (I / I₀)<small>I₀ = 10⁻¹² W/m² (limiar da audição) · +10 dB = intensidade 10 vezes maior</small></div>
+<p>Ao se afastar da fonte, o som se espalha por uma área maior. Cada vez que a distância <b>dobra</b>, a intensidade cai para um quarto, e o nível cai cerca de <b>6 dB</b>.</p>
+<h3>O limite seguro</h3>
+<p>A norma de segurança no trabalho brasileira (NR-15) permite 85 dB por 8 horas diárias; a cada 5 dB a mais, o tempo permitido cai pela metade. O protetor auricular reduz o nível em cerca de 20 dB:</p>
+[[fig:p=20|O mesmo trator com protetor: cerca de 74 dB no ouvido, seguro para a jornada inteira.]]
+<p>[[exp:fo=110,r=2,p=0|Motosserra]] [[exp:fo=100,r=10,p=0|Trator a 10 m]] [[exp:fo=110,r=2,p=20|Motosserra com protetor]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Decibéis não se somam de forma simples: 90 dB não é "um pouco mais" que 80 dB, é uma intensidade <b>10 vezes maior</b>. E a perda auditiva por ruído não tem cura.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um trator produz 100 dB a 1 m. O motorista fica a 2 m do motor. Qual o nível no seu ouvido? Quanto tempo pode trabalhar por dia? E com protetor de −20 dB?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Dobrando a distância: 100 − 6 = <b>94 dB</b>.</li><li>Pela NR-15: 90 dB → 4 h; 95 dB → 2 h. Em 94 dB, cerca de <b>2,3 h</b>.</li><li>Com protetor: 94 − 20 = <b>74 dB</b>, abaixo do limite de 85 dB.</li></ul>
+<p><b>Interpretação:</b> sem protetor, um dia inteiro no trator ultrapassa o limite; com protetor, a jornada fica segura.</p>
+<p>[[exp:fo=100,r=2,p=0|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Motosserra (cerca de 110 dB), roçadeira (cerca de 105 dB) e trator sem cabine estão entre os ruídos mais fortes do trabalho rural. Muitos trabalhadores mais velhos têm perda auditiva por nunca terem usado protetor. Paredões de som em festas, com mais de 110 dB perto das caixas, também causam danos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Duas motosserras iguais funcionando juntas produzem o dobro de decibéis de uma só? Quantos dB a mais?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Nível sonoro: β = 10·log(I/I₀), em dB.</li><li>+10 dB: intensidade 10 vezes maior; dobrar a distância: cerca de −6 dB.</li><li>Limite: 85 dB por 8 h; o protetor reduz cerca de 20 dB.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a escala de decibéis, a poluição sonora e a saúde auditiva, muitas vezes com tabelas de níveis sonoros. Os vestibulares pedem cálculos com logaritmos e a relação entre intensidade e distância.</p>`);
