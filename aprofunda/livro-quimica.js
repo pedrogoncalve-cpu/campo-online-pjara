@@ -593,3 +593,103 @@ LV('moleculas-do-campo',`<h3>A química do carbono no sítio</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>O carbono faz 4 ligações e forma cadeias variadas.</li><li>Grupos funcionais definem as funções orgânicas.</li><li>Álcool + ácido carboxílico → éster + água (esterificação).</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra o reconhecimento de funções orgânicas em moléculas de remédios, alimentos, combustíveis e agrotóxicos. Os vestibulares pedem nomenclatura, fórmulas e isomeria.</p>`);
+
+LV('fermentacao-da-garapa',`<h3>Do caldo doce ao álcool</h3>
+<p>Nos engenhos e nas usinas, a garapa de cana é colocada em dornas com fermento. Em um ou dois dias, o caldo doce começa a borbulhar e fica alcoólico. Quem faz esse trabalho são as <b>leveduras</b>, fungos microscópicos que transformam o açúcar em etanol e gás carbônico. É a <b>fermentação alcoólica</b>, base da cachaça e do álcool combustível.</p>
+[[fig:|180 kg de açúcar com rendimento de 90%: cerca de 83 kg, ou 105 L, de etanol.]]
+<h3>A equação da fermentação</h3>
+<p>Na ausência de oxigênio, as leveduras quebram a glicose para obter energia, liberando etanol e CO₂:</p>
+<div class="lveq">C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂<small>glicose = 180 g/mol · etanol = 46 g/mol · CO₂ = 44 g/mol</small></div>
+<p>Pela equação, 180 g de glicose formam 2 · 46 = 92 g de etanol e 2 · 44 = 88 g de CO₂. A soma, 180 g, mostra a conservação da massa.</p>
+<h3>Rendimento</h3>
+<p>Na prática, nem todo o açúcar vira etanol: parte é usada pelas próprias leveduras para crescer, e contaminações por bactérias desviam açúcar para outros produtos. O <b>rendimento</b> compara a quantidade real com a teórica:</p>
+<div class="lveq">rendimento = quantidade real / quantidade teórica · 100%</div>
+[[fig:r=60|Com rendimento de 60%, por contaminação ou temperatura ruim, a mesma garapa dá só 70 L de etanol.]]
+<p>[[exp:m=500,r=90|500 kg de açúcar]] [[exp:m=180,r=100|Rendimento ideal]] [[exp:m=50,r=85|Alambique pequeno]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A proporção 1 : 2 da equação é em <b>mols</b>. Em massa, 180 kg de glicose dão no máximo 92 kg de etanol, e não 360 kg. Para obter o volume, use a densidade do etanol (cerca de 0,79 kg/L).</div>
+<h3>Exemplo resolvido</h3>
+<p>Quanto etanol se obtém de 180 kg de glicose, com rendimento de 90%? Que volume isso dá? (densidade do etanol = 0,79 kg/L)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Teórico: 180 kg de glicose → 92 kg de etanol.</li><li>Real: 92 · 0,90 = <b>82,8 kg</b> de etanol.</li><li>Volume: 82,8 ÷ 0,79 ≈ <b>105 L</b>.</li></ul>
+<p><b>Interpretação:</b> o CO₂ formado, cerca de 79 kg nesse rendimento, escapa como gás durante a fermentação.</p>
+<p>[[exp:m=180,r=90|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Nos engenhos e alambiques do Cariri e das serras, a garapa fermenta em dornas antes da destilação. A higiene das dornas e o controle da temperatura evitam que bactérias transformem o álcool em ácido acético: o vinho "azeda" e vira vinagre. O CO₂ da fermentação se acumula em locais fechados e pode causar asfixia, por isso as dornas ficam em ambientes ventilados.</p>
+<div class="lvq"><b>💭 Para refletir.</b> O pão cresce graças ao mesmo fermento. Para onde vai o álcool produzido na massa do pão?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Fermentação alcoólica: C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂.</li><li>Em massa: 180 g de glicose → 92 g de etanol + 88 g de CO₂.</li><li>Rendimento = real ÷ teórico.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a produção de etanol, biocombustíveis, fermentação e estequiometria com rendimento. Os vestibulares pedem cálculos de rendimento e pureza.</p>`);
+
+LV('plastico-no-rocado',`<h3>O lixo que não vai embora</h3>
+<p>Saco de adubo, garrafa PET, sacola de supermercado: o plástico se acumula nas cercas, nos roçados e nos riachos. A casca de fruta some em poucas semanas, mas a sacola comum dura séculos. A diferença está na estrutura química desses materiais: os plásticos são <b>polímeros</b> que quase nenhum ser vivo consegue decompor.</p>
+[[fig:|60 sacolas por mês, 20% recicladas: quase 580 por ano ficam no ambiente, e elas duram cerca de 400 anos.]]
+<h3>Polímeros</h3>
+<p>Um <b>polímero</b> é uma molécula gigante formada pela repetição de unidades pequenas, os <b>monômeros</b>, numa reação de <b>polimerização</b>. O polietileno das sacolas é formado por milhares de unidades de eteno, (–CH₂–CH₂–)ₙ; o PET das garrafas, por unidades de um éster. Existem polímeros naturais, como a celulose, o amido e as proteínas, e sintéticos, como os plásticos derivados do petróleo.</p>
+<h3>Biodegradação</h3>
+<p>Fungos e bactérias produzem enzimas que quebram polímeros naturais, como a celulose do papel e o amido. Os plásticos comuns têm ligações carbono-carbono muito estáveis e uma estrutura que essas enzimas não reconhecem; por isso permanecem no ambiente por centenas de anos, apenas se fragmentando em <b>microplásticos</b>.</p>
+[[fig:mat=1.5|Sacola biodegradável de amido: decompõe-se em cerca de um ano e meio.]]
+<p>[[exp:mat=450,q=60,rec=0|Garrafa PET sem reciclar]] [[exp:mat=400,q=60,rec=80|Reciclando 80%]] [[exp:mat=.25,q=60,rec=0|Casca de fruta]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Queimar o plástico não resolve: a queima incompleta libera gases tóxicos e fuligem. E "biodegradável" só funciona nas condições certas, com umidade, calor e microrganismos.</div>
+<h3>Os 3 Rs</h3>
+<p>A ordem de prioridade é <b>reduzir</b> (evitar gerar o resíduo), <b>reutilizar</b> e, por último, <b>reciclar</b>. Reduzir o consumo de sacolas evita o problema na origem.</p>
+<h3>Exemplo resolvido</h3>
+<p>Uma propriedade gera 60 sacolas plásticas e 20 garrafas PET por mês. Se passar a usar sacolas de pano (reduzindo as sacolas em 90%) e reciclar metade das garrafas, quantos itens deixam de ir para o ambiente por ano?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Sacolas evitadas: 0,9 · 60 = 54 por mês; garrafas recicladas: 0,5 · 20 = 10 por mês.</li><li>Total: 64 por mês, ou <b>768 itens por ano</b>.</li></ul>
+<p><b>Interpretação:</b> reduzir as sacolas teve mais efeito que reciclar: é por isso que "reduzir" vem primeiro na lista dos 3 Rs.</p>
+<h3>No dia a dia do campo</h3>
+<p>Sacolas e lonas velhas se acumulam nas cercas e nos roçados, entopem riachos e matam animais que as comem, como bois e cabras. Mutirões de coleta, pontos de entrega para reciclagem e a devolução das embalagens de agrotóxicos nas centrais de recebimento, obrigatória por lei, ajudam a resolver o problema.</p>
+<div class="lvq"><b>💭 Para refletir.</b> A palha do milho e a sacola plástica são ambas polímeros. Por que uma vira adubo no roçado e a outra não?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Polímeros: moléculas gigantes formadas por monômeros repetidos.</li><li>Plásticos comuns não são biodegradados e duram séculos.</li><li>Prioridade: reduzir, reutilizar, reciclar.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra polímeros, reciclagem, microplásticos e bioplásticos, com foco nos impactos ambientais. Os vestibulares pedem reações de polimerização e a identificação de monômeros.</p>`);
+
+LV('agrotoxico-na-agua',`<h3>Uma quantidade minúscula, um poço inteiro</h3>
+<p>Depois de lavar o pulverizador perto do poço, um pouco de agrotóxico chegou à água. Foram só alguns miligramas, invisíveis, sem cheiro. Mesmo assim, a água pode ficar imprópria para beber. Para avaliar o risco, é preciso medir concentrações muito pequenas, em unidades como <b>μg/L</b>, <b>ppm</b> e <b>ppb</b>.</p>
+[[fig:|40 mg de agrotóxico em 10 mil litros de água: 4 μg/L, abaixo do limite de 30 μg/L desse produto.]]
+<h3>Unidades para concentrações muito baixas</h3>
+<p>Para substâncias tóxicas, a concentração costuma ser expressa em microgramas por litro (1 μg = 0,001 mg = 0,000001 g), ou em partes por milhão e partes por bilhão:</p>
+<div class="lveq">1 mg/L ≈ 1 ppm &nbsp;&nbsp;·&nbsp;&nbsp; 1 μg/L ≈ 1 ppb<small>para soluções aquosas diluídas, em que 1 L de água tem cerca de 1 kg</small></div>
+<p>1 ppm significa 1 parte do contaminante em 1 milhão de partes de água: 1 grama numa tonelada.</p>
+<h3>Limites legais</h3>
+<p>O Ministério da Saúde define o <b>valor máximo permitido</b> de cada agrotóxico na água para consumo humano. Para os mais tóxicos, o limite é de poucos μg/L. A comparação com o limite define se a água pode ser bebida:</p>
+<div class="lveq">C = m / V &nbsp;&nbsp;·&nbsp;&nbsp; risco quando C &gt; limite</div>
+[[fig:mg=400|Dez vezes mais produto (400 mg) no mesmo poço: 40 μg/L, acima do limite.]]
+<p>[[exp:mg=40,V=10,lim=2|Produto muito tóxico]] [[exp:mg=40,V=50,lim=30|Poço grande]] [[exp:mg=500,V=1,lim=100|Muito produto, pouca água]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Ferver a água <b>não elimina</b> agrotóxicos e pode até concentrá-los, porque parte da água evapora. E filtros de barro comuns também não retiram esses compostos.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma embalagem lavada perto do poço levou 50 mg de um agrotóxico para 10 000 L de água. O limite legal desse produto é 2 μg/L. A água está própria para beber?</p>
+<p><b>Resolução:</b></p>
+<ul><li>C = 50 mg ÷ 10 000 L = 0,005 mg/L = <b>5 μg/L</b> (cerca de 5 ppb).</li><li>5 μg/L é <b>2,5 vezes</b> o limite de 2 μg/L: a água está imprópria.</li></ul>
+<p>[[exp:mg=50,V=10,lim=2|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Lavar o pulverizador ou as embalagens no açude ou perto do poço, guardar agrotóxico dentro de casa e reaproveitar embalagens para água ou alimentos são práticas perigosas ainda comuns. As intoxicações de trabalhadores rurais são subnotificadas. A tríplice lavagem com devolução das embalagens, o uso de equipamento de proteção e a transição agroecológica reduzem os riscos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que um agrotóxico que se acumula na gordura pode ser perigoso mesmo em concentrações muito baixas na água?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Concentrações muito baixas: μg/L, ppm e ppb.</li><li>1 mg/L ≈ 1 ppm; 1 μg/L ≈ 1 ppb.</li><li>A água é imprópria quando a concentração supera o limite legal.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra concentrações em ppm e ppb em contextos de poluição, agrotóxicos, metais pesados e potabilidade da água. Os vestibulares pedem conversões entre unidades de concentração.</p>`);
+
+LV('forcas-intermoleculares',`<h3>Por que a água ferve tão "tarde"?</h3>
+<p>O gás do botijão (propano) evapora a −42 °C, e o metano a −162 °C. A água, uma molécula ainda menor que o propano, só ferve a 100 °C. O que mantém as moléculas de água tão presas umas às outras? As <b>forças intermoleculares</b>, atrações entre moléculas vizinhas.</p>
+[[fig:|Água a 30 °C: líquida, porque suas moléculas se atraem por ligações de hidrogênio e só se separam a 100 °C.]]
+<h3>Polaridade</h3>
+<p>Numa ligação covalente entre átomos de eletronegatividades diferentes, os elétrons ficam mais perto do átomo mais eletronegativo, que fica com carga parcial negativa (δ−). Se a molécula tem essas cargas distribuídas de forma assimétrica, ela é <b>polar</b>, como a água. Moléculas simétricas ou formadas só por C e H, como o metano e a gasolina, são <b>apolares</b>.</p>
+<h3>Os tipos de força intermolecular</h3>
+<ul><li><b>Dipolo induzido (London)</b>: fracas, presentes em todas as moléculas; são as únicas nas apolares. Aumentam com o tamanho da molécula.</li><li><b>Dipolo-dipolo</b>: entre moléculas polares, como a acetona.</li><li><b>Ligações de hidrogênio</b>: as mais fortes, quando o H está ligado a F, O ou N, como na água e no etanol.</li></ul>
+<div class="lveq">forças intermoleculares mais fortes → ponto de ebulição mais alto</div>
+<p>Para ferver, é preciso fornecer energia para separar as moléculas. Quanto mais fortes as atrações, mais energia, e maior o ponto de ebulição:</p>
+[[fig:s=1|Propano a 30 °C: gás, porque suas moléculas apolares se atraem só por forças fracas.]]
+<p>[[exp:s=0,T=30|Metano]] [[exp:s=3,T=30|Etanol]] [[exp:s=5,T=30|Octano (gasolina)]] [[exp:s=6,T=30|Óleo de cozinha]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Ao ferver a água, as moléculas se <b>separam</b> umas das outras, mas não se quebram: não se formam H₂ e O₂. São as forças <b>entre</b> as moléculas que se rompem, e não as ligações dentro delas.</div>
+<h3>Semelhante dissolve semelhante</h3>
+<p>Substâncias polares se dissolvem em solventes polares, e apolares em apolares. Por isso o sal e o açúcar se dissolvem na água, mas o óleo e a gasolina não se misturam com ela.</p>
+<h3>Exemplo resolvido</h3>
+<p>Ordene, do menor para o maior ponto de ebulição: metano (CH₄), água (H₂O) e octano (C₈H₁₈).</p>
+<p><b>Resolução:</b></p>
+<ul><li>Metano: apolar e pequeno, só forças de London fracas: −162 °C.</li><li>Octano: também apolar, mas muito maior, com mais superfície de contato: 126 °C.</li><li>Água: pequena, mas com ligações de hidrogênio: 100 °C.</li><li>Ordem: <b>metano &lt; água &lt; octano</b>. O tamanho do octano compensa a falta de ligações de hidrogênio.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>O pote de barro resfria a água porque ela evapora pelos poros e, para isso, precisa romper ligações de hidrogênio, retirando calor do pote. Já a gasolina, de moléculas apolares, evapora fácil e não se mistura com a água: por isso a água no tanque do trator fica embaixo do combustível.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o sabão consegue tirar a gordura da panela, se a água sozinha não consegue?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Moléculas polares têm cargas parciais; apolares não.</li><li>Forças: London &lt; dipolo-dipolo &lt; ligações de hidrogênio.</li><li>Forças mais fortes: maior ponto de ebulição; semelhante dissolve semelhante.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra polaridade, solubilidade e pontos de ebulição em contextos como combustíveis, detergentes e vazamentos de petróleo. Os vestibulares pedem a comparação de pontos de ebulição e a geometria molecular.</p>`);
