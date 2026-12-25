@@ -316,3 +316,125 @@ LV('tipos-de-discurso',`<h3>Como o narrador mostra a fala</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Direto: a fala como foi dita, com travessão.</li><li>Indireto: o narrador conta a fala, com "que".</li><li>Indireto livre: vozes do narrador e do personagem misturadas.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem pede a identificação dos tipos de discurso e seus efeitos em trechos literários, sobretudo o indireto livre. Os vestibulares cobram a transposição do direto para o indireto.</p>`);
+
+LV('acentuacao-grafica',`<h3>Por que café tem acento e caju não?</h3>
+<p>As duas palavras são pronunciadas com força na última sílaba, mas só uma leva acento. A acentuação gráfica do português segue <b>regras</b>, que dependem de duas coisas: a posição da <b>sílaba tônica</b> e a <b>terminação</b> da palavra.</p>
+[[fig:|"Café": oxítona terminada em e, por isso acentuada.]]
+<h3>1º passo: achar a sílaba tônica</h3>
+<ul><li><b>Oxítona</b>: tônica na última sílaba (ca-FÉ, ca-JU).</li><li><b>Paroxítona</b>: tônica na penúltima (cis-TER-na, a-ÇÚ-car).</li><li><b>Proparoxítona</b>: tônica na antepenúltima (LÂM-pa-da, SÁ-ba-do).</li></ul>
+<h3>2º passo: aplicar a regra</h3>
+<ul><li><b>Proparoxítonas</b>: todas são acentuadas.</li><li><b>Oxítonas</b>: acentuadas quando terminam em a, e, o (com ou sem s), em e ens (sofá, café, avô, também). Terminadas em i e u não levam acento (caju, mandacaru), salvo em hiato.</li><li><b>Paroxítonas</b>: acentuadas quando terminam em r, l, n, x, ps, ã(s), ão(s), i(s), u(s), um, uns e ditongo (açúcar, fácil, hífen, tórax). As terminadas em a, e, o, em, ens não levam acento (cisterna, jovem).</li><li><b>Hiatos</b>: o i ou u tônico, sozinho na sílaba, recebe acento (ba-Ú, sa-Í-da).</li></ul>
+<div class="lveq">1º ache a sílaba tônica → 2º veja a terminação → 3º aplique a regra</div>
+[[fig:w=3|"Açúcar": paroxítona terminada em r, por isso acentuada.]]
+<p>[[exp:w=1|Caju]] [[exp:w=4|Cisterna]] [[exp:w=6|Lâmpada]] [[exp:w=8|Baú]]</p>
+<div class="lva"><b>⚠ Atenção.</b> As regras de oxítonas e paroxítonas são "opostas": oxítonas terminadas em a, e, o levam acento; paroxítonas terminadas em a, e, o não levam. Por isso "sofá" tem acento e "cisterna" não.</div>
+<h3>Exemplo resolvido</h3>
+<p>Explique a acentuação de: café, caju, açúcar, cisterna, lâmpada, baú.</p>
+<p><b>Resolução:</b></p>
+<ul><li><b>café</b>: oxítona terminada em e: acentuada. <b>caju</b>: oxítona terminada em u: sem acento.</li><li><b>açúcar</b>: paroxítona terminada em r: acentuada. <b>cisterna</b>: paroxítona terminada em a: sem acento.</li><li><b>lâmpada</b>: proparoxítona: sempre acentuada.</li><li><b>baú</b>: u tônico formando hiato (ba-ú): acentuado.</li></ul>
+<h3>No dia a dia</h3>
+<p>Placas e cardápios no interior são bons exercícios: "Vende-se açúcar, café e feijão", "Caju e mandacaru" (sem acento), "Saúde da família". A acentuação correta também é cobrada em requerimentos, atas e na redação do Enem (Competência 1).</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que "Jaguaretama" não tem acento, mas "Quixadá" tem? Descubra a sílaba tônica de cada uma.</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Oxítona, paroxítona e proparoxítona, conforme a sílaba tônica.</li><li>Proparoxítonas: sempre acentuadas.</li><li>Oxítonas e paroxítonas: depende da terminação.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>A acentuação é avaliada na Competência 1 da redação do Enem e cobrada em vestibulares e concursos, inclusive as mudanças do Acordo Ortográfico.</p>`);
+
+LV('tipos-de-argumento',`<h3>Como convencer o leitor</h3>
+<p>Numa redação dissertativo-argumentativa, a <b>tese</b> é a ideia que o autor defende. Para convencer o leitor, ela precisa de <b>argumentos</b> fortes. Existem várias estratégias de argumentação, e um bom texto combina mais de uma.</p>
+[[fig:|"Segundo a Funceme, 2012 a 2017 foi um dos períodos mais secos da história do Ceará": argumento de autoridade.]]
+<h3>Os principais tipos de argumento</h3>
+<ul><li><b>Autoridade</b>: usa uma instituição ou especialista reconhecido (Funceme, IBGE, a Constituição, um pesquisador).</li><li><b>Dados estatísticos</b>: usa números de pesquisas confiáveis.</li><li><b>Exemplo</b>: usa um caso concreto que ilustra a tese.</li><li><b>Causa e consequência</b>: mostra que um fato provoca outro.</li><li><b>Analogia</b>: compara situações semelhantes.</li><li><b>Contra-argumentação</b>: apresenta uma ideia contrária e a refuta.</li></ul>
+<div class="lveq">tese + argumentos + conclusão (com proposta, na redação do Enem)</div>
+[[fig:a=3|"Sem transporte escolar, os estudantes do campo faltam e acabam abandonando a escola": causa e consequência.]]
+<p>[[exp:a=1|Dados estatísticos]] [[exp:a=2|Exemplo]] [[exp:a=4|Analogia]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Argumento de autoridade só é forte quando a autoridade é especialista no tema e a fonte é confiável. Dados devem ter fonte; um número inventado ou sem origem enfraquece o texto e pode ser falso.</div>
+<h3>Exemplo resolvido</h3>
+<p>Tese: "A escola do campo é essencial para que os jovens permaneçam no meio rural." Construa um argumento de cada tipo.</p>
+<p><b>Resolução:</b></p>
+<ul><li><b>Dados</b>: segundo o Censo Escolar, milhares de escolas rurais foram fechadas nas últimas décadas, obrigando estudantes a longas viagens.</li><li><b>Autoridade</b>: Paulo Freire defendia uma educação que parta da realidade do educando, como propõe a educação do campo.</li><li><b>Causa e consequência</b>: sem escola próxima e com currículo distante da vida rural, os jovens migram e o campo envelhece.</li><li><b>Contra-argumentação</b>: alguns defendem que é mais barato concentrar os alunos nas cidades; no entanto, o custo do transporte e a evasão tornam essa economia ilusória.</li></ul>
+<h3>No dia a dia</h3>
+<p>Numa assembleia da associação ou numa audiência pública na Câmara, os mesmos tipos de argumento ajudam a defender uma reivindicação: dados (quantas famílias), exemplos (o que aconteceu na última seca), autoridade (a lei, um técnico), contra-argumento (responder a quem é contra).</p>
+<div class="lvq"><b>💭 Para refletir.</b> Qual tipo de argumento você acha mais convincente? Ele seria o mesmo para convencer um vereador e para convencer um vizinho?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Tese é a ideia defendida; argumentos a sustentam.</li><li>Autoridade, dados, exemplo, causa e consequência, analogia, contra-argumentação.</li><li>Bons argumentos têm fontes confiáveis.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem pede a identificação de estratégias argumentativas em artigos e propagandas, e avalia a argumentação na Competência 3 da redação.</p>`);
+
+LV('checagem-de-noticias',`<h3>"URGENTE! Compartilhe!"</h3>
+<p>Chegou no grupo da família: "URGENTE! Governo vai cortar a aposentadoria rural amanhã! Compartilhe!". Antes de repassar, é preciso <b>checar</b>. A <b>desinformação</b>, com notícias falsas e boatos, espalha medo, prejudica famílias e pode até influenciar eleições.</p>
+[[fig:|Sem fonte, sem data, sem confirmação e com título sensacionalista: confiabilidade 0 de 100. Não compartilhe.]]
+<h3>Os sinais de alerta</h3>
+<ul><li><b>Fonte</b>: quem publicou? Um jornal, um órgão oficial, ou ninguém?</li><li><b>Data</b>: a notícia é recente ou é antiga e voltou a circular?</li><li><b>Confirmação</b>: outros veículos confiáveis noticiam o mesmo?</li><li><b>Linguagem</b>: títulos em maiúsculas, exclamações, tom de urgência e pedidos de "compartilhe antes que apaguem" são típicos de boatos.</li></ul>
+<div class="lveq">confiabilidade = fonte (30) + data (15) + confirmação (40) + linguagem equilibrada (15)</div>
+[[fig:f=1,d=1,o=1,s=0|Com fonte, data, confirmação e linguagem equilibrada: confiabilidade 100. Provavelmente confiável.]]
+<p>[[exp:f=1,d=0,o=0,s=1|Só a fonte]] [[exp:f=1,d=1,o=0,s=0|Sem confirmação]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Uma mensagem pode citar um órgão real e mesmo assim ser falsa. Por isso, a confirmação em outros veículos e no site oficial é o critério mais importante. Agências de checagem publicam verificações de boatos que circulam.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma mensagem diz: "URGENTE!!! A partir de amanhã o governo vai cortar o Bolsa Família de quem tem galinha em casa! COMPARTILHE ANTES QUE APAGUEM!" Avalie.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Título em maiúsculas, várias exclamações e tom de urgência: sinal de alerta.</li><li>Não há fonte (qual órgão? qual lei?) nem data precisa.</li><li>O pedido "compartilhe antes que apaguem" busca uma reação imediata, sem verificação.</li><li>Checagem: procurar no site oficial do programa e em veículos de jornalismo. Sem confirmação, <b>não compartilhar</b>. [[exp:f=0,d=0,o=0,s=1|Conferir no experimento]]</li></ul>
+<h3>No dia a dia</h3>
+<p>Nos grupos de mensagens da comunidade, circulam boatos sobre programas sociais, remédios milagrosos, previsões de seca e golpes com falsos benefícios. Conferir em fontes oficiais (sites do governo, rádio local, agentes de saúde, sindicato) protege as famílias.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que as notícias falsas se espalham mais depressa que as verdadeiras? Que emoções elas provocam?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Checar fonte, data, confirmação e linguagem antes de compartilhar.</li><li>Sensacionalismo e urgência são sinais de alerta.</li><li>Na dúvida, não compartilhe.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a leitura crítica da mídia, a desinformação e os gêneros digitais; o tema "manipulação do comportamento do usuário pelo controle de dados na internet" foi a redação de 2018.</p>`);
+
+LV('intertextualidade',`<h3>Textos que conversam</h3>
+<p>"Minha terra tem palmeiras, onde canta o sabiá", da <i>Canção do Exílio</i> de Gonçalves Dias (1843), é um dos versos mais retomados da literatura brasileira. Poetas como Oswald de Andrade, Murilo Mendes e Carlos Drummond de Andrade fizeram suas versões. Quando um texto retoma outro, ocorre a <b>intertextualidade</b>.</p>
+[[fig:|"Minha terra tem cisternas, onde bebe o sabiá": paródia, que retoma o verso mudando o sentido.]]
+<h3>Tipos de intertextualidade</h3>
+<ul><li><b>Paródia</b>: retoma um texto para <b>mudar o sentido</b>, com humor, ironia ou crítica.</li><li><b>Paráfrase</b>: reescreve as ideias de outro texto com outras palavras, <b>mantendo o sentido</b>.</li><li><b>Citação</b>: reproduz as palavras de outro autor entre aspas, indicando a fonte. Quando aparece no início do texto, chama-se <b>epígrafe</b>.</li><li><b>Alusão</b>: faz referência indireta a outra obra, sem citá-la diretamente.</li></ul>
+<div class="lveq">paródia: muda o sentido · paráfrase: mantém o sentido · citação: reproduz com fonte · alusão: referência indireta</div>
+[[fig:i=3|"Esse menino é um verdadeiro João Grilo": alusão ao Auto da Compadecida.]]
+<p>[[exp:i=1|Paráfrase]] [[exp:i=2|Citação]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Para perceber a intertextualidade, o leitor precisa conhecer o texto original. Por isso, o repertório de leitura é tão importante: quanto mais se lê, mais sentidos se percebem.</div>
+<h3>Exemplo resolvido</h3>
+<p>Compare: (1) "Minha terra tem palmeiras, / Onde canta o Sabiá" (Gonçalves Dias); (2) "Minha terra tem palmeiras / onde cantam os sabiás, / no meu sertão tem carnaúba / e o assum-preto canta mais"; (3) "Minha terra tem açudes / secos como o coração / de quem nunca fez cisterna / pro povo do meu sertão".</p>
+<p><b>Resolução:</b></p>
+<ul><li>O texto 1 é o texto-fonte, de tom saudoso e nacionalista.</li><li>O texto 2 retoma a forma e o sentido de exaltação da terra, adaptando-os ao sertão: aproxima-se da <b>paráfrase</b>.</li><li>O texto 3 retoma a estrutura, mas muda o sentido para uma crítica social à falta de políticas para o sertão: é uma <b>paródia</b>.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Os repentistas e cordelistas fazem intertextualidade o tempo todo: retomam histórias tradicionais, provérbios, passagens da Bíblia e notícias. Muitas músicas de forró e paródias feitas em escolas retomam canções conhecidas para tratar de temas da comunidade.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Faça uma paródia dos dois primeiros versos da <i>Canção do Exílio</i> sobre a sua comunidade. Que sentido você escolheu dar?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Intertextualidade: diálogo entre textos.</li><li>Paródia muda o sentido; paráfrase mantém.</li><li>Citação, epígrafe e alusão.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra muito a intertextualidade, especialmente paródias de poemas clássicos, propagandas e charges que retomam obras de arte.</p>`);
+
+LV('classes-de-palavras',`<h3>Cada palavra tem uma função</h3>
+<p>"O agricultor cuidadoso plantou feijão rapidamente na roça." Cada palavra dessa frase cumpre um papel: dá nome, caracteriza, indica ação, mostra circunstância, liga termos. A gramática agrupa as palavras em <b>dez classes</b>, conforme sua forma e sua função.</p>
+[[fig:|"Cuidadoso" é adjetivo: caracteriza o substantivo "agricultor".]]
+<h3>As dez classes de palavras</h3>
+<ul><li><b>Substantivo</b>: dá nome a seres, coisas, lugares e ideias (agricultor, feijão, roça, saudade).</li><li><b>Artigo</b>: acompanha o substantivo, definindo-o (o, a) ou não (um, uma).</li><li><b>Adjetivo</b>: caracteriza o substantivo (cuidadoso, seco, verde).</li><li><b>Numeral</b>: indica quantidade ou ordem (dois, terceiro).</li><li><b>Pronome</b>: substitui ou acompanha o substantivo (ele, meu, este).</li><li><b>Verbo</b>: indica ação, estado ou fenômeno, variando em tempo e pessoa (plantou, está, choveu).</li><li><b>Advérbio</b>: modifica o verbo, o adjetivo ou outro advérbio, indicando circunstância (rapidamente, ontem, muito).</li><li><b>Preposição</b>: liga palavras (de, em, para, com).</li><li><b>Conjunção</b>: liga orações ou termos (e, mas, porque).</li><li><b>Interjeição</b>: exprime emoção (oxente!, vixe!, ai!).</li></ul>
+<div class="lveq">a classe é definida pelo uso da palavra na frase</div>
+[[fig:w=5|"Rapidamente" é advérbio de modo: modifica o verbo "plantou".]]
+<p>[[exp:w=0|O]] [[exp:w=3|Plantou]] [[exp:w=6|Na]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A mesma palavra pode mudar de classe conforme o uso: "O <b>jantar</b> está pronto" (substantivo) e "Vamos <b>jantar</b>" (verbo); "Ele fala <b>alto</b>" (advérbio) e "Um homem <b>alto</b>" (adjetivo).</div>
+<h3>Exemplo resolvido</h3>
+<p>Classifique as palavras de: "O agricultor cuidadoso plantou feijão rapidamente na roça."</p>
+<p><b>Resolução:</b></p>
+<ul><li><b>O</b>: artigo definido. <b>agricultor</b>: substantivo. <b>cuidadoso</b>: adjetivo.</li><li><b>plantou</b>: verbo, no pretérito perfeito. <b>feijão</b>: substantivo.</li><li><b>rapidamente</b>: advérbio de modo.</li><li><b>na</b>: contração da preposição "em" com o artigo "a". <b>roça</b>: substantivo.</li></ul>
+<h3>No dia a dia</h3>
+<p>Nos rótulos de produtos da agricultura familiar, os adjetivos vendem: "mel puro", "queijo artesanal", "feijão orgânico". Nos causos, os verbos de ação dão ritmo à história, e as interjeições ("oxente!", "vixe!") dão cor regional à fala.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Escreva um anúncio para um produto da sua comunidade. Quais adjetivos você usaria para convencer o comprador?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Dez classes de palavras.</li><li>Substantivo nomeia, adjetivo caracteriza, verbo indica ação, advérbio indica circunstância.</li><li>A classe depende do uso na frase.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o papel das classes de palavras na construção de sentidos, como o efeito de adjetivos em propagandas. Os vestibulares e concursos cobram a classificação.</p>`);
+
+LV('denotacao-conotacao',`<h3>A mesma palavra, sentidos diferentes</h3>
+<p>"O açude secou" e "o coração dele secou" usam o mesmo verbo, mas com sentidos muito diferentes. No primeiro caso, a água acabou. No segundo, a pessoa ficou sem sentimentos. A diferença está entre o sentido <b>denotativo</b> e o sentido <b>conotativo</b>.</p>
+[[fig:|"Depois da perda, o coração dele secou": conotação, sentido figurado.]]
+<h3>Denotação e conotação</h3>
+<ul><li><b>Denotação</b>: o sentido literal, objetivo, de dicionário. Predomina em textos informativos, científicos e técnicos.</li><li><b>Conotação</b>: o sentido figurado, que depende do contexto e da cultura. Predomina em textos literários, publicitários e na fala do dia a dia.</li></ul>
+<div class="lveq">denotação: literal · conotação: figurado, depende do contexto</div>
+[[fig:f=0|"O açude secou no mês de outubro": denotação, sentido literal.]]
+<p>[[exp:f=2|Cabeça quente]] [[exp:f=3|Panela quente]] [[exp:f=4|Flor de pessoa]]</p>
+<div class="lva"><b>⚠ Atenção.</b> As figuras de linguagem, como a metáfora, usam o sentido conotativo. As <b>expressões idiomáticas</b> ("cabeça quente", "pisar na bola") também são conotativas e muitas vezes não podem ser traduzidas palavra por palavra para outras línguas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Classifique e explique: (a) "A panela de barro ficou quente no fogo de lenha." (b) "O vaqueiro ficou de cabeça quente com o boi fugido." (c) "Esse menino é uma flor de pessoa."</p>
+<p><b>Resolução:</b></p>
+<ul><li>(a) "Quente": temperatura elevada, sentido literal: <b>denotação</b>. [[exp:f=3|Conferir]]</li><li>(b) "Cabeça quente": irritado, nervoso; expressão idiomática: <b>conotação</b>. [[exp:f=2|Conferir]]</li><li>(c) "Flor de pessoa": pessoa boa, gentil: <b>conotação</b> (metáfora). [[exp:f=4|Conferir]]</li><li>Nos casos b e c, o leitor precisa do contexto e da cultura para entender o sentido.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>A fala do sertão é rica em conotações: "o tempo fechou" (o céu escureceu, ou a briga começou), "está pegando fogo" (algo agitado), "botar boneco" (fazer bagunça). Entender esses sentidos faz parte da competência linguística de quem vive na região.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que uma bula de remédio deve usar a denotação, enquanto uma propaganda costuma usar a conotação?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Denotação: sentido literal, de dicionário.</li><li>Conotação: sentido figurado, que depende do contexto.</li><li>Textos técnicos preferem a denotação; literários e publicitários, a conotação.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a identificação do sentido conotativo em poemas, propagandas, charges e letras de música e o efeito de sentido produzido.</p>`);
