@@ -1601,3 +1601,126 @@ LV('transformador-do-poste',`<h3>Dos 13 800 V da linha aos 220 V da tomada</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Transformador: duas bobinas num núcleo de ferro, funciona por indução.</li><li>U<sub>s</sub>/U<sub>p</sub> = N<sub>s</sub>/N<sub>p</sub>.</li><li>Potência se conserva: U<sub>p</sub>·i<sub>p</sub> = U<sub>s</sub>·i<sub>s</sub>.</li><li>Só funciona com corrente alternada.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a transmissão de energia em alta tensão, os transformadores e por que a rede usa corrente alternada. Os vestibulares pedem a relação de espiras, tensões e correntes.</p>`);
+
+LV('canoa-no-rio',`<h3>Para onde apontar a canoa?</h3>
+<p>No inverno, o rio enche e a correnteza fica forte. O canoeiro quer atravessar até a outra margem, bem em frente ao ponto de saída. Se apontar a canoa reto, a correnteza o arrasta rio abaixo. Para chegar em frente, ele precisa apontar um pouco contra a correnteza. O problema é de <b>composição de velocidades</b>.</p>
+[[fig:|Canoa a 3 m/s apontando reto num rio de 60 m com correnteza de 2 m/s: atravessa em 20 s, mas chega 40 m rio abaixo.]]
+<h3>Velocidade relativa</h3>
+<p>A canoa se move <b>em relação à água</b> com a velocidade do remo, e a água se move <b>em relação à margem</b> com a velocidade da correnteza. Para quem está na margem, a velocidade da canoa é a <b>soma vetorial</b> das duas:</p>
+<div class="lveq">v⃗<sub>resultante</sub> = v⃗<sub>canoa</sub> + v⃗<sub>correnteza</sub></div>
+<h3>Apontando reto</h3>
+<p>Se a canoa aponta perpendicular à margem, as duas velocidades são perpendiculares. A travessia depende só da velocidade da canoa (t = L/v<sub>canoa</sub>), e enquanto isso a correnteza a desloca rio abaixo (deriva = v<sub>correnteza</sub> · t). A velocidade resultante, pelo teorema de Pitágoras, é √(v<sub>canoa</sub>² + v<sub>correnteza</sub>²).</p>
+<h3>Corrigindo para chegar em frente</h3>
+<p>Para não derivar, a canoa aponta inclinada contra a correnteza, de modo que a componente rio acima anule a correnteza. A velocidade útil de travessia fica menor, e a travessia demora mais:</p>
+<div class="lveq">v<sub>travessia</sub> = √(v<sub>canoa</sub>² − v<sub>correnteza</sub>²) &nbsp;&nbsp;·&nbsp;&nbsp; sen α = v<sub>correnteza</sub> / v<sub>canoa</sub></div>
+[[fig:mo=1|Corrigindo a direção: a canoa aponta cerca de 42° contra a correnteza, chega em frente, mas leva quase 27 s.]]
+<p>[[exp:vb=3,vc=0,L=60,mo=0|Rio parado]] [[exp:vb=3,vc=4,L=60,mo=1|Correnteza mais forte que a canoa]] [[exp:vb=5,vc=2,L=200,mo=0|Rio largo]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Apontando reto, a correnteza <b>não muda o tempo</b> de travessia, só a deriva: os movimentos perpendiculares são independentes. E se a correnteza for mais rápida que a canoa, é impossível chegar exatamente em frente.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um barco desenvolve 5 m/s na água parada e quer atravessar um rio de 120 m cuja correnteza é de 3 m/s. Calcule o tempo e a deriva apontando reto, e o tempo para chegar em frente.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Apontando reto: t = 120 ÷ 5 = <b>24 s</b>; deriva = 3 · 24 = <b>72 m</b> rio abaixo.</li><li>Para chegar em frente: v = √(25 − 9) = 4 m/s; t = 120 ÷ 4 = <b>30 s</b>.</li><li>Ângulo contra a correnteza: sen α = 3/5, logo α ≈ <b>37°</b>.</li></ul>
+<p>[[exp:vb=5,vc=3,L=120,mo=0|Conferir: reto]] [[exp:vb=5,vc=3,L=120,mo=1|Conferir: corrigindo]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Quem atravessa um açude de canoa num dia de vento forte faz esse cálculo de olho: aponta a proa um pouco contra o vento para não ser arrastado. Aviões fazem o mesmo com o vento lateral, e pássaros que migram também corrigem a direção do voo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Num barco a motor descendo o rio a favor da correnteza e depois subindo contra ela, a viagem de ida e volta demora mais ou menos que num lago parado?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Velocidades se somam como vetores.</li><li>Apontando reto: t = L/v<sub>canoa</sub>, com deriva v<sub>correnteza</sub>·t.</li><li>Para chegar em frente: v = √(v<sub>c</sub>² − v<sub>r</sub>²) e sen α = v<sub>r</sub>/v<sub>c</sub>.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a composição de movimentos em barcos, aviões, chuva vista de um carro e esteiras. Os vestibulares pedem a travessia de rios e o cálculo de velocidades relativas.</p>`);
+
+LV('luz-arrancando-eletrons',`<h3>A luz fraca que vence a luz forte</h3>
+<p>Ilumine uma placa de sódio com uma luz vermelha fortíssima: nada acontece. Troque por uma luz violeta fraquinha: elétrons saltam da placa na hora. Pela física clássica, a luz forte, que carrega mais energia, deveria arrancar elétrons mais facilmente. Esse enigma, o <b>efeito fotoelétrico</b>, foi explicado por Albert Einstein em 1905 e lhe rendeu o Prêmio Nobel.</p>
+[[fig:|Luz azul de 450 nm sobre sódio: cada fóton tem 2,76 eV, mais que os 2,3 eV necessários, e os elétrons saem com até 0,46 eV.]]
+<h3>A luz em pacotes</h3>
+<p>Einstein propôs que a luz é formada por pacotes de energia, os <b>fótons</b>. Cada fóton carrega uma energia que depende só da frequência (ou da cor) da luz, e não da intensidade:</p>
+<div class="lveq">E = h · f = h · c / λ<small>h = 6,63·10⁻³⁴ J·s · em elétron-volts: E (eV) ≈ 1 240 / λ (nm)</small></div>
+<p>Uma luz mais intensa tem <b>mais fótons</b>, cada um com a mesma energia.</p>
+<h3>A explicação de Einstein</h3>
+<p>Cada elétron absorve um único fóton. Para escapar do metal, ele precisa de uma energia mínima, a <b>função trabalho</b> W, característica do metal. Se o fóton tem energia menor que W, nenhum elétron sai, por mais fótons que cheguem. Se tem mais, o excesso vira energia cinética:</p>
+<div class="lveq">E<sub>c,máx</sub> = h·f − W</div>
+[[fig:l=650|Luz vermelha de 650 nm: cada fóton tem só 1,91 eV, menos que 2,3 eV, e nenhum elétron sai.]]
+<p>[[exp:l=650,I=100,W=2.3|Vermelha no máximo]] [[exp:l=300,I=10,W=2.3|UV fraquinho]] [[exp:l=250,I=50,W=4.7|UV sobre cobre]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A intensidade da luz muda a <b>quantidade</b> de elétrons arrancados, mas não a energia de cada um. Quem decide se o elétron sai e com que energia é a <b>frequência</b> da luz.</div>
+<h3>Exemplo resolvido</h3>
+<p>Luz violeta de 400 nm incide em sódio (W = 2,3 eV). Saem elétrons? Com que energia máxima? E com luz vermelha de 700 nm?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Violeta: E = 1 240 ÷ 400 = 3,1 eV &gt; 2,3 eV: saem elétrons com E<sub>c,máx</sub> = 3,1 − 2,3 = <b>0,8 eV</b>.</li><li>Vermelha: E = 1 240 ÷ 700 ≈ 1,77 eV &lt; 2,3 eV: <b>nenhum elétron sai</b>, mesmo com luz muito intensa.</li></ul>
+<p>[[exp:l=400,I=50,W=2.3|Conferir: violeta]] [[exp:l=700,I=100,W=2.3|Conferir: vermelha]]</p>
+<h3>No dia a dia do campo</h3>
+<p>O sensor que acende sozinho a lâmpada do poste ao anoitecer, as portas automáticas e os alarmes de feixe de luz usam efeitos fotoelétricos. As placas solares dos sítios e das bombas solares usam um efeito parecido, o fotovoltaico, em que os fótons liberam elétrons dentro de um semicondutor e criam corrente.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a luz infravermelha de um ferro quente nunca produz efeito fotoelétrico, mas uma lâmpada de luz negra (UV) produz?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>A luz é formada por fótons de energia E = hf.</li><li>Elétron só sai se hf &gt; W (função trabalho).</li><li>E<sub>c,máx</sub> = hf − W; a intensidade só muda a quantidade de elétrons.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o efeito fotoelétrico em células solares, sensores e na dualidade onda-partícula. Os vestibulares pedem a equação de Einstein e gráficos de energia × frequência.</p>`);
+
+LV('fogos-de-sao-joao',`<h3>De onde vêm as cores dos fogos?</h3>
+<p>Nas festas de São João, os fogos pintam o céu de vermelho, amarelo, verde e azul. Cada cor vem de um elemento químico diferente: estrôncio dá vermelho, sódio dá amarelo, bário dá verde, cobre dá azul. Por que cada elemento tem a sua cor? A resposta está dentro do átomo, nos <b>saltos dos elétrons</b> entre níveis de energia.</p>
+[[fig:|Elétron do hidrogênio saltando do nível 3 para o 2: emite um fóton de 656 nm, luz vermelha.]]
+<h3>Os níveis de energia</h3>
+<p>Em 1913, Niels Bohr propôs que os elétrons só podem ocupar certas órbitas, com energias bem definidas: os <b>níveis de energia</b>. No átomo de hidrogênio, a energia do nível n é:</p>
+<div class="lveq">E<sub>n</sub> = −13,6 / n² &nbsp;(eV)</div>
+<p>Ao receber energia (do calor da explosão, por exemplo), o elétron salta para um nível mais alto. Ao voltar, emite um <b>fóton</b> com energia exatamente igual à diferença entre os níveis:</p>
+<div class="lveq">E<sub>fóton</sub> = E<sub>inicial</sub> − E<sub>final</sub> &nbsp;&nbsp;·&nbsp;&nbsp; λ (nm) ≈ 1 240 / E (eV)</div>
+<p>Como os níveis de cada elemento são diferentes, cada um emite um conjunto próprio de cores, como uma impressão digital: o <b>espectro de linhas</b>. Saltos que terminam no nível 1 liberam muita energia e emitem ultravioleta, invisível:</p>
+[[fig:ni=2,nf=1|Salto do nível 2 para o 1: fóton de 10,2 eV e cerca de 122 nm, ultravioleta invisível.]]
+<p>[[exp:ni=4,nf=2|Do 4 para o 2]] [[exp:ni=6,nf=2|Do 6 para o 2]] [[exp:ni=5,nf=3|Do 5 para o 3]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O elétron só <b>emite</b> luz quando desce de nível; para subir, ele absorve energia. E só existem saltos entre níveis permitidos, por isso o espectro é de linhas, e não contínuo.</div>
+<h3>Exemplo resolvido</h3>
+<p>No hidrogênio, um elétron passa do nível 3 para o nível 2. Qual é a energia do fóton emitido e qual a sua cor?</p>
+<p><b>Resolução:</b></p>
+<ul><li>E₃ = −13,6 ÷ 9 ≈ −1,51 eV; E₂ = −13,6 ÷ 4 = −3,40 eV.</li><li>Fóton: E ≈ −1,51 − (−3,40) = <b>1,89 eV</b>.</li><li>λ ≈ 1 240 ÷ 1,89 ≈ <b>656 nm</b>: luz vermelha.</li></ul>
+<p>[[exp:ni=3,nf=2|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>A chama do fogão fica amarela quando cai sal (sódio) nela. As lâmpadas amarelas de vapor de sódio dos postes e os letreiros de néon também emitem as linhas características de cada gás. Os astrônomos descobrem do que são feitas as estrelas analisando as linhas da sua luz.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se cada elemento tem um espectro próprio, como você usaria a luz de uma chama para descobrir se uma amostra de água tem sódio?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Os elétrons ocupam níveis de energia definidos: E<sub>n</sub> = −13,6/n² eV no hidrogênio.</li><li>Ao descer de nível, o elétron emite um fóton com a diferença de energia.</li><li>Cada elemento tem um espectro de linhas próprio.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o teste de chama, fogos de artifício, lâmpadas e o modelo de Bohr. Os vestibulares pedem o cálculo de energias e comprimentos de onda nas transições.</p>`);
+
+LV('gemeos-viajantes',`<h3>Quem volta mais velho?</h3>
+<p>João fica no sítio, e sua irmã gêmea Maria viaja numa nave muito rápida até uma estrela e volta. Quando ela retorna, João está com cabelos brancos e Maria ainda parece jovem. Isso não é ficção: é uma previsão da <b>teoria da relatividade restrita</b> de Einstein, confirmada por muitos experimentos. O tempo não passa igual para todos.</p>
+[[fig:|Nave a 0,8c, viagem de 20 anos para quem ficou: para Maria passam só 12 anos.]]
+<h3>Os postulados de Einstein</h3>
+<p>Em 1905, Einstein partiu de duas ideias: as leis da Física são as mesmas para todos os observadores em movimento uniforme; e a velocidade da luz no vácuo, c ≈ 300 000 km/s, é a mesma para todos, qualquer que seja o movimento da fonte ou do observador. Daí decorrem consequências surpreendentes.</p>
+<h3>A dilatação do tempo</h3>
+<p>Um relógio em movimento anda mais devagar, visto por quem está parado. O tempo medido por quem viaja, Δt₀ (tempo próprio), relaciona-se com o tempo medido por quem fica, Δt, pelo <b>fator de Lorentz</b> γ:</p>
+<div class="lveq">Δt = γ · Δt₀ &nbsp;&nbsp;·&nbsp;&nbsp; γ = 1 / √(1 − v²/c²)</div>
+<p>Para velocidades do dia a dia, γ é praticamente 1, e o efeito é imperceptível. Perto da velocidade da luz, ele é enorme:</p>
+[[fig:v=.99|A 0,99c, γ ≈ 7,1: em 20 anos no sítio, passam menos de 3 anos para Maria.]]
+<p>[[exp:v=.1,T=20|A 10% da luz]] [[exp:v=.5,T=20|A 50% da luz]] [[exp:v=.95,T=40|A 95% da luz, 40 anos]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O tempo próprio Δt₀, o mais curto, é o de quem está junto com o relógio que viaja. E nada com massa pode atingir a velocidade da luz: γ cresceria sem limite.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um gêmeo viaja numa nave a 0,8c e volta. Para o irmão que ficou no sítio, a viagem durou 10 anos. Quanto tempo passou para o viajante?</p>
+<p><b>Resolução:</b></p>
+<ul><li>γ = 1 ÷ √(1 − 0,64) = 1 ÷ 0,6 ≈ 1,67.</li><li>Tempo do viajante: Δt₀ = 10 ÷ 1,67 = <b>6 anos</b>.</li><li>Ao reencontrar o irmão, o viajante está <b>4 anos mais jovem</b>.</li></ul>
+<p>[[exp:v=.8,T=10|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>Não percebemos a relatividade no dia a dia: num avião a 900 km/h, γ difere de 1 só na 13ª casa decimal. Mas o GPS do celular, que mostra a localização da propriedade no mapa, só funciona porque os relógios dos satélites são corrigidos pela relatividade; sem isso, o erro seria de quilômetros por dia.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Para Maria, dentro da nave, é o relógio de João que parece andar devagar. Por que, então, é ela quem volta mais jovem?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>A velocidade da luz é a mesma para todos os observadores.</li><li>Dilatação do tempo: Δt = γ·Δt₀, com γ = 1/√(1 − v²/c²).</li><li>O efeito só é grande perto da velocidade da luz.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a relatividade em contextos como o GPS, os múons que chegam à superfície da Terra e o paradoxo dos gêmeos. Os vestibulares pedem o fator de Lorentz e a dilatação do tempo.</p>`);
+
+LV('usina-nuclear',`<h3>Como o urânio vira eletricidade?</h3>
+<p>As usinas de Angra 1 e Angra 2, no Rio de Janeiro, geram eletricidade a partir de alguns quilos de urânio por dia. Dentro do reator, núcleos de urânio se partem e liberam uma quantidade enorme de energia, que esquenta água, gera vapor e move turbinas. O segredo é controlar uma <b>reação em cadeia</b>.</p>
+[[fig:|Barras de controle a 50%: fator k = 1,00, reação estável; 3 kg de U-235 por dia geram cerca de 2 800 MW térmicos.]]
+<h3>A fissão nuclear</h3>
+<p>Quando um nêutron atinge um núcleo de urânio-235, o núcleo se torna instável e se parte em dois núcleos menores: é a <b>fissão nuclear</b>. Nesse processo, são liberados de 2 a 3 nêutrons e muita energia. Parte da massa desaparece e se transforma em energia, segundo a famosa equação de Einstein:</p>
+<div class="lveq">E = Δm · c²<small>c = 3·10⁸ m/s · uma pequena perda de massa libera uma energia enorme</small></div>
+<h3>A reação em cadeia</h3>
+<p>Os nêutrons liberados podem provocar novas fissões. O <b>fator de multiplicação</b> k é o número médio de nêutrons de cada fissão que causam outra fissão. Com k = 1, a reação é estável (crítica); com k &gt; 1, ela acelera (supercrítica); com k &lt; 1, ela se apaga. As <b>barras de controle</b>, de materiais que absorvem nêutrons, são inseridas ou retiradas para manter k = 1:</p>
+[[fig:c=20|Barras quase retiradas (20%): k = 1,06, supercrítico; a potência dispara e as barras precisam descer.]]
+<p>[[exp:c=80,g=3000|Barras bem inseridas]] [[exp:c=50,g=500|Pouco urânio por dia]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A usina nuclear não "explode como uma bomba": o urânio do reator é pouco enriquecido, e o sistema de controle mantém k = 1. E a usina nuclear também é uma <b>máquina térmica</b>: transforma calor em trabalho e precisa rejeitar parte desse calor.</div>
+<h3>Exemplo resolvido</h3>
+<p>Num reator, são fissionados 2 kg de U-235 por dia. Sabendo que cada grama libera cerca de 8,2·10¹⁰ J, estime a potência térmica média.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Energia por dia: 2 000 · 8,2·10¹⁰ = 1,64·10¹⁴ J.</li><li>Potência: 1,64·10¹⁴ ÷ 86 400 s ≈ 1,9·10⁹ W ≈ <b>1 900 MW térmicos</b>.</li><li>Com rendimento de cerca de 33%, a usina gera uns <b>630 MW elétricos</b>.</li></ul>
+<p><b>Interpretação:</b> pela equação de Einstein, essa energia corresponde a menos de 2 g de massa transformada por dia.</p>
+<p>[[exp:c=50,g=2000|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>A eletricidade do Nordeste vem principalmente de hidrelétricas (como as do rio São Francisco), parques eólicos e solares. A energia nuclear não emite gases do efeito estufa, mas produz rejeitos radioativos que precisam ser guardados com segurança por milhares de anos, e acidentes como os de Chernobyl e Fukushima mostram os riscos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Quais são as vantagens e as desvantagens da energia nuclear em comparação com a energia solar e eólica, tão abundantes no Ceará?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Fissão: núcleo de U-235 atingido por nêutron se divide e libera energia.</li><li>E = Δm·c²: pequena perda de massa, energia enorme.</li><li>Reação em cadeia controlada pelo fator k e pelas barras de controle.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra fissão, fusão, radioatividade, rejeitos e a comparação entre fontes de energia, com debate sobre impactos ambientais. Os vestibulares pedem E = mc² e reações nucleares.</p>`);
