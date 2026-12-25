@@ -98,3 +98,96 @@ LV('piramide-energia',`<h3>Por que há tão poucos carcarás?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Produtores → consumidores primários → secundários → terciários.</li><li>Só cerca de 10% da energia passa de um nível ao seguinte.</li><li>A energia flui num sentido; a matéria é reciclada.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra cadeias e teias alimentares, pirâmides ecológicas e o fluxo de energia, muitas vezes ligando-os à produção de alimentos. Os vestibulares pedem a interpretação de pirâmides de energia, biomassa e números.</p>`);
+
+LV('resistencia',`<h3>O veneno que deixou de funcionar</h3>
+<p>Na primeira safra, o inseticida mata quase todas as lagartas do milho. Algumas safras depois, com o mesmo produto, a lavoura é tomada de novo. O veneno não "estragou": a população de lagartas mudou. O que aconteceu é um exemplo vivo de <b>seleção natural</b>, o mecanismo central da evolução proposto por Charles Darwin.</p>
+[[fig:|3 aplicações por safra, sem refúgio, com 1% de resistentes no começo: em 3 gerações a maioria já é resistente.]]
+<h3>Variação e seleção</h3>
+<p>Numa população, os indivíduos não são todos iguais. Por <b>mutações</b> aleatórias no DNA, umas poucas lagartas já nascem com uma característica que as faz resistir ao veneno, antes mesmo de qualquer aplicação. Quando o veneno é usado, as sensíveis morrem e as resistentes sobrevivem e se reproduzem, passando o gene da resistência aos filhos. A cada geração, a proporção de resistentes aumenta.</p>
+<div class="lveq">variação + ambiente que seleciona + herança → evolução da população</div>
+<h3>O veneno não cria a resistência</h3>
+<p>O inseticida não provoca a mutação; ele apenas <b>seleciona</b> os indivíduos que já eram resistentes. Quanto mais aplicações, mais forte a seleção. As áreas de <b>refúgio</b>, sem veneno, mantêm lagartas sensíveis que cruzam com as resistentes e diluem o gene da resistência:</p>
+[[fig:rf=30|Com 30% de área de refúgio, a resistência demora mais a dominar a população.]]
+<p>[[exp:ap=0,rf=0,r0=1|Sem veneno]] [[exp:ap=6,rf=0,r0=1|6 aplicações por safra]] [[exp:ap=1,rf=20,r0=1|Pouco veneno e refúgio]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Não é a lagarta que "se acostuma" com o veneno ao longo da vida: essa ideia lamarckista está errada. É a <b>população</b> que muda, porque as resistentes deixam mais descendentes.</div>
+<h3>Exemplo resolvido</h3>
+<p>Numa lavoura, 1% das lagartas são resistentes. Uma aplicação mata 95% das sensíveis e nenhuma resistente. Qual a porcentagem de resistentes entre as sobreviventes?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Em 1 000 lagartas: 10 resistentes e 990 sensíveis.</li><li>Sobrevivem as 10 resistentes e 5% das sensíveis: cerca de 50.</li><li>Resistentes entre as sobreviventes: 10 ÷ 60 ≈ <b>17%</b>.</li></ul>
+<p><b>Interpretação:</b> numa só aplicação, a proporção subiu de 1% para 17%. Em poucas gerações, pode chegar perto de 100%.</p>
+<h3>No dia a dia do campo</h3>
+<p>A lagarta-do-cartucho do milho ficou resistente a vários inseticidas e até a variedades de milho Bt em várias regiões do Brasil, em parte porque os refúgios não foram plantados. Alternar produtos, respeitar o refúgio e preservar os inimigos naturais mantém o controle por mais tempo. O mesmo processo explica as bactérias resistentes a antibióticos e os carrapatos resistentes a carrapaticidas.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que usar o carrapaticida na dose errada, ou só "um pouquinho", acelera o aparecimento de carrapatos resistentes no rebanho?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Mutações geram variação; algumas tornam o indivíduo resistente.</li><li>O veneno seleciona os resistentes, que deixam mais descendentes.</li><li>Refúgio e rotação de produtos retardam a resistência.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra seleção natural em pragas, bactérias resistentes e na comparação entre Darwin e Lamarck com muita frequência. Os vestibulares pedem a interpretação de gráficos de frequência e a teoria sintética da evolução.</p>`);
+
+LV('dengue',`<h3>O mosquito que nasce no quintal</h3>
+<p>Pneu velho, vaso de planta, lata e cisterna destampada: qualquer recipiente com água parada pode virar berçário do <i>Aedes aegypti</i>, o mosquito que transmite dengue, zika e chikungunya. O combate depende menos de veneno e mais de entender o <b>ciclo de vida</b> do mosquito e quebrá-lo no ponto mais fraco.</p>
+[[fig:|8 recipientes com água parada e a cisterna destampada: em 8 semanas, mais de 200 mosquitos no quintal.]]
+<h3>O ciclo de vida do Aedes</h3>
+<p>O mosquito passa por quatro fases: <b>ovo</b>, <b>larva</b>, <b>pupa</b> e <b>adulto</b>. A fêmea põe os ovos nas paredes dos recipientes, logo acima da linha da água. Quando a água sobe, os ovos eclodem, e as larvas vivem na água por cerca de uma semana até virarem adultos. Os ovos resistem secos por meses.</p>
+<h3>Como a doença é transmitida</h3>
+<p>Só a fêmea pica, porque precisa de sangue para produzir os ovos. Ao picar uma pessoa doente, ela adquire o vírus; depois de alguns dias, passa a transmiti-lo a cada nova picada. A dengue é uma <b>arbovirose</b>: o agente é um vírus e o mosquito é o <b>vetor</b>.</p>
+<div class="lveq">pessoa infectada → mosquito (vetor) → pessoa sadia</div>
+<h3>Quebrando o ciclo</h3>
+<p>Eliminar os criadouros impede que novas gerações de mosquitos nasçam. Tampar a cisterna e fazer uma faxina semanal no quintal, antes que as larvas completem o desenvolvimento, derruba a população:</p>
+[[fig:tp=1,lp=1|Cisterna tampada e faxina semanal: a população cai para cerca de 11 mosquitos, risco baixo.]]
+<p>[[exp:rc=0,tp=1,lp=0|Nenhum recipiente]] [[exp:rc=30,tp=0,lp=0|Quintal abandonado]] [[exp:rc=8,tp=0,lp=1|Faxina sem tampar a cisterna]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Esvaziar o recipiente não basta: os ovos ficam grudados nas paredes e eclodem quando ele volta a ter água. É preciso esfregar as paredes e guardar o recipiente emborcado ou tampado.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma família encontra larvas num balde destampado na segunda-feira. Se elas viram adultos em cerca de 8 dias, até quando é preciso agir? Por que esvaziar o balde não basta?</p>
+<p><b>Resolução:</b></p>
+<ul><li>É preciso eliminar a água antes que as larvas virem mosquitos, de preferência <b>imediatamente</b>.</li><li>Mesmo vazio, o balde tem ovos nas paredes, que resistem secos por meses.</li><li>Solução: esvaziar, esfregar com escova, guardar emborcado ou tampado e repetir a vistoria <b>toda semana</b>.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>No sertão, as cisternas de placa são essenciais para guardar água da chuva, mas precisam ficar bem tampadas e com a calha e o balde de retirada limpos. Os agentes de endemias visitam as casas para identificar criadouros. Na quadra chuvosa, os casos de dengue e chikungunya costumam aumentar.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que as campanhas contra a dengue insistem tanto em eliminar criadouros, e não só em passar o "fumacê"?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Ciclo do Aedes: ovo, larva, pupa e adulto; larvas vivem em água parada.</li><li>A fêmea é o vetor do vírus da dengue, zika e chikungunya.</li><li>Eliminar criadouros toda semana quebra o ciclo.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a prevenção da dengue, o ciclo do mosquito, viroses e saúde pública quase todo ano. Os vestibulares pedem a distinção entre agente causador, vetor e hospedeiro.</p>`);
+
+LV('galinha-andaluza',`<h3>A galinha azul que não "fixa" na criação</h3>
+<p>Na galinha andaluza, o cruzamento de uma ave preta com uma branca produz pintinhos de plumagem azulada, uma cor intermediária. Mas, quando se cruzam duas azuladas, nascem pretos, azulados e brancos. Esse padrão é diferente do que acontece no gado mocho: aqui não há um alelo dominante. É a <b>dominância incompleta</b>.</p>
+[[fig:|Galo azulado (BW) com galinha azulada (BW): cerca de 1/4 de pretos, 1/2 de azulados e 1/4 de brancos.]]
+<h3>Dominância incompleta</h3>
+<p>Na dominância completa, o heterozigoto tem o mesmo fenótipo do homozigoto dominante. Na <b>dominância incompleta</b>, nenhum alelo domina: o heterozigoto tem um fenótipo <b>intermediário</b>. Na galinha andaluza:</p>
+<ul><li>BB: plumagem preta.</li><li>BW: plumagem azulada (intermediária).</li><li>WW: plumagem branca.</li></ul>
+<p>A vantagem para quem estuda é que o fenótipo revela o genótipo: cada cor corresponde a um genótipo diferente.</p>
+<h3>As proporções</h3>
+<p>Os alelos se separam nos gametas como em qualquer caso mendeliano, mas as proporções de fenótipos ficam iguais às de genótipos:</p>
+<div class="lveq">BW × BW → 1 BB : 2 BW : 1 WW &nbsp;&nbsp;⇒&nbsp;&nbsp; 1 preto : 2 azulados : 1 branco</div>
+[[fig:go=0,ga=2|Galo preto (BB) com galinha branca (WW): todos os pintinhos são azulados.]]
+<p>[[exp:go=1,ga=2,n=40|Azulado com branca]] [[exp:go=1,ga=0,n=40|Azulado com preta]] [[exp:go=0,ga=0,n=40|Preto com preta]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Na dominância incompleta, a proporção de fenótipos é <b>1 : 2 : 1</b>, e não 3 : 1. E o azulado não é uma "mistura" que se perde: os alelos B e W continuam separados e voltam a aparecer nos netos.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um galo azulado (BW) cruza com uma galinha branca (WW). Que proporção de pintinhos se espera? E com uma galinha preta (BB)?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Com a branca: gametas B ou W do galo, só W da galinha → <b>1/2 azulados</b> (BW) e <b>1/2 brancos</b> (WW).</li><li>Com a preta: só B da galinha → <b>1/2 pretos</b> (BB) e <b>1/2 azulados</b> (BW).</li><li>Para ter 100% de azulados, cruza-se uma ave preta com uma branca.</li></ul>
+<p>[[exp:go=1,ga=2,n=100|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Criadores de galinhas de raça usam esse conhecimento para produzir aves azuladas: como o azulado é heterozigoto, ele não "fixa" na criação, e cruzando azuladas entre si sempre nascem pretas e brancas também. A flor boca-de-leão (vermelha, rosa e branca) segue o mesmo padrão.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Um criador quer só pintinhos azulados todos os anos. Que aves ele deve manter no galinheiro para isso?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Dominância incompleta: o heterozigoto tem fenótipo intermediário.</li><li>Cada fenótipo corresponde a um genótipo.</li><li>BW × BW: 1 : 2 : 1.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra variações da herança mendeliana, como dominância incompleta, codominância e alelos letais. Os vestibulares pedem a distinção entre os tipos de dominância e as proporções esperadas.</p>`);
+
+LV('compostagem',`<h3>Lixo que vira adubo</h3>
+<p>Restos de comida, esterco de cabra e palha de milho, empilhados num monte e revirados de vez em quando, viram em alguns meses um adubo escuro e cheiroso de terra. Quem faz esse trabalho são bilhões de microrganismos que se alimentam da matéria orgânica. A <b>compostagem</b> é a decomposição controlada, e o agricultor controla as condições para que ela seja rápida e sem mau cheiro.</p>
+[[fig:|Umidade de 55%, mistura equilibrada e uma revirada por semana: o monte chega a cerca de 58 °C e o composto fica pronto em uns 72 dias.]]
+<h3>Os decompositores</h3>
+<p>Bactérias, fungos, minhocas e outros pequenos animais quebram a matéria orgânica em substâncias mais simples, liberando nutrientes como nitrogênio, fósforo e potássio. Eles fecham o <b>ciclo da matéria</b>: o que a planta tirou do solo volta para ele. Na compostagem bem feita, a respiração intensa dos microrganismos aquece o monte a 50–65 °C, o que elimina sementes de mato e organismos causadores de doenças.</p>
+<h3>As condições que importam</h3>
+<ul><li><b>Oxigênio</b>: os decompositores da compostagem são aeróbios. Revirar o monte leva ar ao interior.</li><li><b>Umidade</b>: como uma esponja espremida. Seco demais, os microrganismos param; molhado demais, falta ar.</li><li><b>Relação carbono/nitrogênio</b>: materiais "marrons" e secos (palha, folhas) fornecem carbono; os "verdes" e o esterco fornecem nitrogênio. A mistura equilibrada fica por volta de 30 : 1.</li></ul>
+[[fig:U=80,rv=0|Monte encharcado e nunca revirado: falta ar, a decomposição fica anaeróbia, lenta e com mau cheiro.]]
+<p>[[exp:U=55,rv=2,cn=30|Revirando 2 vezes por semana]] [[exp:U=55,rv=1,cn=10|Muito esterco]] [[exp:U=30,rv=1,cn=30|Monte seco]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Mau cheiro não é parte normal da compostagem: é sinal de falta de oxigênio. E não se deve colocar carne, gordura ou fezes de cães e gatos no composto da horta.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um monte de composto está com cheiro de ovo podre e frio por dentro. O que está acontecendo e como corrigir?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Cheiro de ovo podre (gás sulfídrico) indica <b>decomposição anaeróbia</b>: falta oxigênio.</li><li>Causas prováveis: excesso de água e material compactado, ou muito esterco e pouca palha.</li><li>Correção: <b>revirar</b> o monte e acrescentar material seco e rico em carbono (palha, folhas secas). Em poucos dias o monte volta a aquecer.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Na agricultura familiar, o composto feito com esterco de cabra e de vaca, palha de milho e folhas aduba hortas e quintais produtivos, substituindo adubos comprados. O minhocário produz húmus de minhoca. Compostar os restos da cozinha também diminui o lixo que vai para o lixão.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o monte de composto esquenta tanto por dentro, se ninguém acende fogo nele?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Decompositores reciclam a matéria orgânica e liberam nutrientes.</li><li>Compostagem precisa de ar, umidade certa e relação C/N equilibrada.</li><li>O calor do monte vem da respiração dos microrganismos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra compostagem, decomposição, ciclos biogeoquímicos e destinação do lixo orgânico. Os vestibulares pedem o papel dos decompositores e a diferença entre processos aeróbios e anaeróbios.</p>`);
