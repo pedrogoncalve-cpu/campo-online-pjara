@@ -105,3 +105,108 @@ LV('acao-social-weber',`<h3>Compreender o sentido</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Ação social: orientada pelo comportamento dos outros.</li><li>Tipos: fins, valores, afetiva e tradicional.</li><li>Sociologia compreensiva: entender o sentido das ações.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem pede a classificação de ações do cotidiano segundo Weber e a comparação com Durkheim. Os vestibulares cobram a racionalização e o "desencantamento do mundo".</p>`);
+
+LV('solidariedade-durkheim',`<h3>O que mantém a sociedade unida?</h3>
+<p>Numa pequena comunidade rural antiga, quase todas as famílias plantavam, criavam animais, faziam farinha e construíam as próprias casas. Numa cidade grande, cada pessoa faz uma parte: há médicos, pedreiros, motoristas e programadores. O que une pessoas tão diferentes? <b>Émile Durkheim</b> respondeu com o conceito de <b>solidariedade social</b>, em seu livro <i>Da divisão do trabalho social</i> (1893).</p>
+[[fig:|Com apenas 4 profissões, as pessoas são parecidas e compartilham crenças: solidariedade mecânica.]]
+<h3>Solidariedade mecânica</h3>
+<p>Típica de sociedades pequenas, com pouca <b>divisão do trabalho</b>. As pessoas fazem tarefas semelhantes e compartilham crenças e valores fortes, a <b>consciência coletiva</b>. A coesão vem da <b>semelhança</b>. Quem desrespeita as regras do grupo sofre punições duras, porque ofende a consciência de todos.</p>
+<h3>Solidariedade orgânica</h3>
+<p>Típica das sociedades modernas, com grande divisão do trabalho. Cada pessoa tem uma função especializada e depende das outras, como os órgãos de um corpo. A coesão vem da <b>interdependência</b>. A individualidade cresce, e o direito busca mais reparar danos do que punir.</p>
+<div class="lveq">mais divisão do trabalho → mais interdependência → solidariedade orgânica</div>
+[[fig:d=20|Com 20 profissões diferentes, cada um depende dos outros: solidariedade orgânica.]]
+<p>[[exp:d=1|Todos fazem tudo]] [[exp:d=10|O ponto de virada no experimento]] [[exp:d=30|Cidade grande]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Os nomes podem confundir: "mecânica" não tem relação com máquinas, e "orgânica" não tem relação com a agricultura orgânica. "Orgânica" vem da comparação com os órgãos de um organismo, que têm funções diferentes e dependem uns dos outros.</div>
+<h3>Exemplo resolvido</h3>
+<p>Compare uma comunidade rural antiga, em que quase todas as famílias plantavam, criavam, faziam farinha e construíam as próprias casas, com uma cidade onde há médicos, pedreiros, motoristas, programadores e comerciantes.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Na comunidade antiga, tarefas semelhantes e crenças fortes compartilhadas: predomínio da <b>solidariedade mecânica</b>.</li><li>Na cidade, cada um tem uma função especializada e precisa dos outros: <b>solidariedade orgânica</b>.</li><li>A coesão da comunidade vem da semelhança; a da cidade, da interdependência. A individualidade cresce, mas a sociedade continua unida.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Os mutirões para construir casas, as farinhadas e as rezas comunitárias no sertão lembram a solidariedade mecânica. Hoje, mesmo no campo, as famílias dependem do mecânico, do técnico agrícola, do agente de saúde e do comércio da cidade: a solidariedade orgânica também chegou.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Durkheim chamou de <b>anomia</b> a situação em que as regras sociais perdem força. Em que situações da vida moderna isso pode acontecer?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Mecânica: coesão pela semelhança e pela consciência coletiva.</li><li>Orgânica: coesão pela interdependência de funções diferentes.</li><li>A divisão do trabalho faz uma passar para a outra.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra os tipos de solidariedade aplicados a comunidades tradicionais e cidades. Os vestibulares pedem os conceitos de consciência coletiva e anomia.</p>`);
+
+LV('etnocentrismo',`<h3>O meu jeito é o certo?</h3>
+<p>Comer tanajura, falar com o sotaque do sertão, rezar num terreiro de umbanda: diante de costumes diferentes, muita gente reage com estranheza ou desprezo. A Antropologia chama de <b>etnocentrismo</b> a atitude de julgar outras culturas a partir dos valores da própria, como se ela fosse o padrão ou a melhor.</p>
+[[fig:|Achar que comer tanajura é "coisa de gente atrasada" é etnocentrismo.]]
+<h3>Etnocentrismo</h3>
+<p>O etnocentrismo é muito comum: crescemos numa cultura e tendemos a vê-la como natural. O problema surge quando ele vira <b>hierarquia</b>, com culturas "superiores" e "inferiores". No século XIX, o <b>evolucionismo cultural</b> colocava a Europa no topo e chamava os outros povos de "primitivos". Essa visão foi usada para justificar a colonização e a escravidão.</p>
+<h3>Relativismo cultural e alteridade</h3>
+<p>Antropólogos como Franz Boas e Claude Lévi-Strauss criticaram essa visão. O <b>relativismo cultural</b> propõe compreender cada prática a partir dos valores e da história da cultura que a criou. A <b>alteridade</b> é a capacidade de se colocar no lugar do outro e reconhecê-lo como diferente, sem hierarquizar.</p>
+[[fig:a=3|Visitar um terreiro de umbanda para conhecer a religião antes de opinar: relativismo cultural.]]
+<p>[[exp:a=1|A caça dividida na aldeia]] [[exp:a=2|O sotaque "errado"]] [[exp:a=4|Costumes "primitivos"]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Relativismo cultural não significa aceitar qualquer prática. Violações de direitos humanos, como a violência contra mulheres e crianças, podem e devem ser criticadas. O relativismo é um método para compreender, não um "vale-tudo".</div>
+<h3>Exemplo resolvido</h3>
+<p>Um turista da capital visita uma comunidade do sertão e diz: "Aqui o povo fala errado, come comida esquisita e é atrasado". Analise.</p>
+<p><b>Resolução:</b></p>
+<ul><li>O turista julga o modo de falar e de comer da comunidade a partir dos seus próprios padrões, tomados como "certos": isso é <b>etnocentrismo</b>.</li><li>Pelo <b>relativismo</b>, o falar sertanejo é uma variedade linguística legítima, e a culinária (baião de dois, buchada, rapadura) tem história e sentido próprios.</li><li>Uma atitude de <b>alteridade</b> seria buscar compreender esses costumes, em vez de hierarquizá-los.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>O preconceito contra o sotaque nordestino, contra o "matuto" e contra as tradições do campo é uma forma de etnocentrismo. Valorizar a cultura local, como o reisado, o cordel, a culinária e os saberes sobre plantas, é uma forma de afirmar a identidade e combater esse preconceito.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Você já sentiu o seu jeito de falar ou os costumes da sua comunidade serem tratados como inferiores? Como reagiu?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Etnocentrismo: julgar o outro pelos valores da própria cultura.</li><li>Relativismo: compreender cada cultura em seus próprios termos.</li><li>Alteridade: reconhecer o outro como diferente, sem hierarquizar.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra muito o etnocentrismo, o preconceito linguístico e a diversidade cultural, com textos sobre povos indígenas e religiões de matriz africana. Os vestibulares pedem a crítica ao evolucionismo cultural.</p>`);
+
+LV('estratificacao-social',`<h3>Quem nasce pobre pode ficar rico?</h3>
+<p>Toda sociedade conhecida tem alguma forma de <b>estratificação social</b>: a divisão das pessoas em camadas desiguais de riqueza, poder e prestígio. Mas a chance de mudar de camada, a <b>mobilidade social</b>, depende muito do tipo de sociedade.</p>
+[[fig:|Numa sociedade de classes, em 3 gerações, o modelo dá cerca de 58% de chance de mudar de camada.]]
+<h3>Três tipos de estratificação</h3>
+<ul><li><b>Castas</b> (como na Índia tradicional): a posição é definida pelo nascimento e pela religião; o casamento ocorre dentro da casta. A mobilidade é quase nula.</li><li><b>Estamentos</b> (como na Europa feudal): nobreza, clero e servos, com posição herdada e garantida pela lei e pelo costume. A mobilidade é muito pequena.</li><li><b>Classes sociais</b> (sociedade capitalista): a posição depende da renda e da propriedade. A lei diz que todos são iguais, e a mobilidade é possível, mas limitada pela origem.</li></ul>
+<div class="lveq">chance de mudar em g gerações = 1 − (1 − p)<sup>g</sup></div>
+[[fig:e=0,g=5|Numa sociedade de castas, mesmo em 5 gerações, a chance de mudar de camada fica em torno de 10%.]]
+<p>[[exp:e=1,g=3|Europa feudal, 3 gerações]] [[exp:e=2,g=1|Classes, 1 geração]]</p>
+<h3>Tipos de mobilidade</h3>
+<p>A mobilidade pode ser <b>ascendente</b> (subir) ou <b>descendente</b> (descer); <b>intrageracional</b> (ao longo da vida de uma pessoa) ou <b>intergeracional</b> (entre pais e filhos).</p>
+<div class="lva"><b>⚠ Atenção.</b> Na sociedade de classes, a igualdade perante a lei não garante igualdade de oportunidades. Escolaridade dos pais, renda, cor e local de nascimento continuam pesando muito na trajetória das pessoas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um avô era trabalhador rural sem terra; o filho tornou-se pedreiro na cidade; a neta formou-se em enfermagem numa universidade pública. Analise a mobilidade social.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Do avô ao filho: mudança de ocupação e de lugar, com alguma melhora de renda: mobilidade intergeracional ascendente, ainda nas camadas populares.</li><li>Do filho à neta: o diploma superior representa uma ascensão maior.</li><li>Essa trajetória é possível numa sociedade de classes, mas não em castas ou estamentos. Políticas como a expansão das universidades públicas e as cotas aumentam essas chances.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Muitas famílias do sertão vivem a mobilidade em três gerações: avós agricultores, pais com ensino fundamental e filhos que chegam ao ensino superior pelos institutos federais, pela UECE ou pelo Enem. Mas muitos outros jovens continuam sem oportunidades, o que mostra os limites da mobilidade.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Na sua família, houve mobilidade social entre as gerações? O que a tornou possível ou a impediu?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Castas e estamentos: posição herdada, quase sem mobilidade.</li><li>Classes: mobilidade possível, mas limitada pela origem.</li><li>Mobilidade ascendente ou descendente, intra ou intergeracional.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra os tipos de estratificação, a mobilidade social e o papel da educação e das políticas públicas. Os vestibulares pedem a visão de Marx e de Weber sobre as classes.</p>`);
+
+LV('trabalho-domestico-genero',`<h3>Trabalho que não aparece</h3>
+<p>Quem cozinha, lava, cuida das crianças e dos idosos? Segundo o IBGE, as mulheres brasileiras dedicam quase o dobro de horas que os homens aos afazeres domésticos e ao cuidado. Somado ao trabalho pago ou na roça, isso forma a <b>dupla jornada</b>: um trabalho essencial, mas muitas vezes invisível e não remunerado.</p>
+[[fig:|Com 40 h de trabalho pago e 21 h de cuidado, a mulher trabalha 61 h por semana; o homem, 55 h: 6 h a mais para ela.]]
+<h3>A divisão sexual do trabalho</h3>
+<p>A <b>divisão sexual do trabalho</b> é a forma como a sociedade distribui tarefas entre homens e mulheres. Historicamente, o trabalho "produtivo" e pago foi associado aos homens, e o trabalho "reprodutivo", de cuidar da casa e das pessoas, às mulheres. Essa divisão não é natural: é uma construção social, que muda conforme a época e o lugar. Para a Sociologia, <b>gênero</b> designa justamente esses papéis construídos socialmente.</p>
+<div class="lveq">jornada total = trabalho pago (ou na roça) + trabalho doméstico e de cuidado</div>
+[[fig:pm=40,dm=15,ph=40,dh=15|Com o trabalho doméstico dividido igualmente, as jornadas totais ficam iguais.]]
+<p>[[exp:pm=0,dm=40,ph=44,dh=4|Mulher só em casa]] [[exp:pm=30,dm=25,ph=40,dh=8|Agricultora e agricultor]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Quando só o trabalho pago é contado como "trabalho", a mulher parece trabalhar menos. Por isso, pesquisas de uso do tempo são importantes para tornar visível o trabalho de cuidado, sem o qual a sociedade não funcionaria.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma agricultora trabalha 30 h por semana na roça e na horta e 25 h em casa e cuidando dos filhos. O marido trabalha 40 h na roça e 8 h em casa. Compare as jornadas.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Jornada total da mulher: 30 + 25 = <b>55 h</b> por semana.</li><li>Jornada total do homem: 40 + 8 = <b>48 h</b> por semana.</li><li>Ela trabalha 7 h a mais por semana: cerca de 7 × 52 = 364 h por ano, o equivalente a uns 45 dias de 8 horas. [[exp:pm=30,dm=25,ph=40,dh=8|Conferir no experimento]]</li><li>Contando só a roça, ela parece trabalhar menos (30 contra 40 h): a dupla jornada fica invisível.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>No sertão, é comum a mulher acordar antes de todos, preparar a comida, cuidar dos filhos, buscar água, trabalhar no quintal e ainda "ajudar" na roça. Reconhecer esse trabalho é importante para a renda, como no acesso ao Pronaf Mulher, e para a divisão justa das tarefas.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que se diz que a mulher "ajuda" na roça, enquanto o homem "trabalha"? O que essa forma de falar revela?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Divisão sexual do trabalho: construção social, não natural.</li><li>Dupla jornada: trabalho pago mais trabalho doméstico e de cuidado.</li><li>O trabalho de cuidado é essencial e muitas vezes invisível.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra com frequência a desigualdade de gênero, a dupla jornada e dados do IBGE sobre uso do tempo; foi tema da redação de 2023. Os vestibulares pedem o conceito de gênero como construção social.</p>`);
+
+LV('uberizacao',`<h3>Patrão de si mesmo?</h3>
+<p>O primo largou a roça e virou entregador de aplicativo na cidade. Ele diz que é "patrão de si mesmo" e faz o próprio horário. Mas, depois de pagar combustível, manutenção e celular, quanto sobra por hora? A Sociologia do trabalho chama de <b>uberização</b> essa forma de trabalho mediada por plataformas digitais.</p>
+[[fig:|60 h por semana, R$ 900 brutos e R$ 250 de custos: sobram cerca de R$ 10,83 por hora, sem direitos trabalhistas.]]
+<h3>O que é uberização</h3>
+<p>Na uberização, o trabalhador é tratado como <b>autônomo</b> ou "parceiro", e não como empregado. Ele fornece os próprios meios de trabalho (moto, carro, celular), assume os custos e os riscos e é controlado por um <b>algoritmo</b>, que define preços, distribui pedidos e avalia o desempenho. Faz parte de um processo mais amplo de <b>flexibilização</b> e <b>precarização</b> do trabalho.</p>
+<div class="lveq">ganho líquido por hora = (ganho bruto − custos) ÷ horas trabalhadas</div>
+[[fig:h=40,b=1400,c=200|40 h por semana com R$ 1 400 brutos e R$ 200 de custos: R$ 30 por hora, bem acima do mínimo.]]
+<p>[[exp:h=80,b=1200,c=400|Jornada exaustiva]] [[exp:h=44,b=900,c=250|Jornada da CLT]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Para comparar com um emprego formal, é preciso lembrar o que o trabalhador de aplicativo não tem: férias remuneradas, 13º salário, FGTS, contribuição do empregador ao INSS, limite de jornada e descanso semanal pago.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um entregador trabalha 60 h por semana, recebe R$ 1 100 brutos e gasta R$ 380 com combustível, manutenção e plano de celular. Calcule o ganho líquido por hora.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Ganho líquido semanal: 1 100 − 380 = R$ 720.</li><li>Por hora: 720 ÷ 60 = <b>R$ 12,00</b>. [[exp:h=60,b=1100,c=380|Conferir no experimento]]</li><li>Desse valor, ele ainda precisaria reservar dinheiro para o INSS, para os dias sem trabalho (doença, chuva, moto quebrada) e para a troca da moto.</li><li>A jornada de 60 h é muito maior que o limite de 44 h da CLT.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Muitos jovens do interior trabalham como mototaxistas ou entregadores, sem carteira assinada. Calcular o ganho real, contribuir para o INSS como microempreendedor individual e se organizar em associações ou cooperativas são formas de se proteger.</p>
+<div class="lvq"><b>💭 Para refletir.</b> A liberdade de "fazer o próprio horário" compensa a falta de direitos? Quem ganha mais com esse modelo: o trabalhador ou a plataforma?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Uberização: trabalho por plataformas, sem vínculo empregatício.</li><li>O trabalhador assume custos e riscos e é controlado por algoritmos.</li><li>É preciso calcular o ganho líquido por hora e considerar os direitos ausentes.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a precarização, a flexibilização e as novas formas de trabalho, muitas vezes com charges e dados. Os vestibulares pedem a relação com o neoliberalismo e a reforma trabalhista.</p>`);
