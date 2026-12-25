@@ -686,3 +686,99 @@ LV('juros-simples-compostos',`<h3>2% ao mês é o mesmo que 24% ao ano?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Simples: M = C(1 + it); compostos: M = C(1 + i)ᵗ.</li><li>Taxas equivalentes: (1 + i<sub>a</sub>) = (1 + i<sub>m</sub>)¹².</li><li>Nos compostos, a taxa anual é maior que 12 vezes a mensal.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra juros compostos, taxas equivalentes e comparação de financiamentos, às vezes com tabelas de potências. Os vestibulares pedem também sistemas de amortização.</p>`);
+
+LV('doce-de-leite-lucro',`<h3>Quantos potes para começar a lucrar?</h3>
+<p>A cooperativa vai fabricar doce de leite. Todo mês, há custos que não mudam, vendendo muito ou pouco: gás, energia, aluguel do espaço. E há custos que crescem com a produção: leite, açúcar, pote. Se vender pouco, o dinheiro não cobre os custos fixos; a partir de certo número de potes, começa o lucro. Esse número é o <b>ponto de equilíbrio</b>.</p>
+[[fig:|Custo fixo de R$ 1 200, R$ 7 por pote e venda a R$ 15: o equilíbrio é de 150 potes; vendendo 200, o lucro é de R$ 400.]]
+<h3>Custo, receita e lucro</h3>
+<p>Se x é o número de potes vendidos no mês:</p>
+<div class="lveq">C(x) = F + c·x &nbsp;·&nbsp; R(x) = p·x &nbsp;·&nbsp; L(x) = R(x) − C(x) = (p − c)·x − F<small>F = custo fixo · c = custo por pote · p = preço de venda</small></div>
+<p>As três são <b>funções afins</b>. A diferença p − c é a <b>margem de contribuição</b>: quanto cada pote vendido contribui para pagar o custo fixo e, depois, gerar lucro.</p>
+<h3>O ponto de equilíbrio</h3>
+<p>No ponto de equilíbrio, a receita iguala o custo e o lucro é zero. Graficamente, é onde as retas da receita e do custo se cruzam:</p>
+<div class="lveq">(p − c)·x = F &nbsp;⇒&nbsp; x<sub>equilíbrio</sub> = F / (p − c)</div>
+[[fig:x=100|Vendendo só 100 potes no mês, a cooperativa tem prejuízo de R$ 400.]]
+<p>[[exp:F=1200,cv=7,p=20,x=200|Preço de R$ 20]] [[exp:F=3000,cv=7,p=15,x=200|Custo fixo mais alto]] [[exp:F=1200,cv=15,p=15,x=500|Preço igual ao custo do pote]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Se o preço for menor ou igual ao custo de cada pote, não há ponto de equilíbrio: quanto mais se vende, mais se perde. E faturamento não é lucro: é preciso descontar os custos.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma fábrica de doce de leite tem custo fixo de R$ 1 200 por mês e custo de R$ 6 por pote; vende cada pote a R$ 14. Quantos potes precisa vender para não ter prejuízo? Qual o lucro vendendo 300?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Margem por pote: 14 − 6 = R$ 8.</li><li>Equilíbrio: 1 200 ÷ 8 = <b>150 potes</b> por mês.</li><li>Com 300 potes: L = 8 · 300 − 1 200 = <b>R$ 1 200</b>; com 100 potes: L = 800 − 1 200 = <b>−R$ 400</b>.</li></ul>
+<p>[[exp:F=1200,cv=6,p=14,x=300|Conferir: 300 potes]] [[exp:F=1200,cv=6,p=14,x=100|Conferir: 100 potes]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Agroindústrias familiares de doce, queijo, polpa de fruta e mel precisam saber quanto vender para cobrir os custos. Programas como o PNAE (merenda escolar) e o PAA garantem compras e ajudam a passar do ponto de equilíbrio. Anotar custos fixos e variáveis é o primeiro passo da gestão.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se a cooperativa comprar um tacho maior, o custo fixo aumenta, mas o custo por pote cai. Como isso muda o ponto de equilíbrio?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Custo: C = F + cx; receita: R = px; lucro: L = R − C.</li><li>Margem de contribuição: p − c.</li><li>Ponto de equilíbrio: x = F/(p − c).</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra funções de custo, receita e lucro, ponto de equilíbrio e leitura de gráficos com retas que se cruzam. Os vestibulares pedem inequações e problemas de otimização.</p>`);
+
+LV('regra-de-tres-colheita',`<h3>Quantos dias para colher o feijão?</h3>
+<p>No mutirão da colheita do feijão, a pergunta é sempre a mesma: com tanta gente, trabalhando tantas horas, em quantos dias termina? Mais gente termina mais rápido; mais área demora mais; jornadas mais longas encurtam o prazo. Quando várias grandezas interferem ao mesmo tempo, usa-se a <b>regra de três composta</b>.</p>
+[[fig:|6 pessoas, 6 horas por dia, 3 hectares: a colheita leva 5 dias.]]
+<h3>Grandezas diretamente e inversamente proporcionais</h3>
+<ul><li><b>Diretamente proporcionais</b>: quando uma dobra, a outra também dobra. Área e dias: o dobro de área, o dobro de dias.</li><li><b>Inversamente proporcionais</b>: quando uma dobra, a outra cai pela metade. Trabalhadores e dias: o dobro de pessoas, metade dos dias.</li></ul>
+<h3>Pensando em "horas de trabalho"</h3>
+<p>Um jeito seguro de resolver é medir o serviço em <b>horas de trabalho por pessoa</b>. Se colher 1 ha exige 60 horas de trabalho, 3 ha exigem 180. Com 6 pessoas trabalhando 6 h por dia, o grupo faz 36 horas de trabalho por dia:</p>
+<div class="lveq">dias = (área · horas por ha) ÷ (pessoas · horas por dia)</div>
+[[fig:w=12|Com o dobro de gente (12 pessoas), a mesma colheita termina em 2,5 dias.]]
+<p>[[exp:w=6,h=10,A=3|Jornada de 10 horas]] [[exp:w=2,h=6,A=3|Só 2 pessoas]] [[exp:w=6,h=6,A=10|Roçado de 10 ha]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Antes de montar a conta, classifique cada grandeza em relação à incógnita (dias): direta ou inversa. Tratar trabalhadores como diretamente proporcionais aos dias é o erro mais comum.</div>
+<h3>Exemplo resolvido</h3>
+<p>No experimento, 6 pessoas, trabalhando 6 h por dia, colhem 3 ha em 5 dias. Quantos dias levariam 12 pessoas para a mesma área? E 6 pessoas trabalhando 8 h por dia para colher 2 ha?</p>
+<p><b>Resolução:</b></p>
+<ul><li>12 pessoas (o dobro, inversa): 5 ÷ 2 = <b>2,5 dias</b>.</li><li>6 pessoas, 8 h/dia, 2 ha: dias = 5 · (2/3) · (6/8) = 5 · 0,667 · 0,75 = <b>2,5 dias</b>.</li><li>Pelas horas de trabalho: 2 ha · 60 h = 120 h; o grupo faz 48 h por dia; 120 ÷ 48 = 2,5 dias.</li></ul>
+<p>[[exp:w=12,h=6,A=3|Conferir: 12 pessoas]] [[exp:w=6,h=8,A=2|Conferir: 8 h e 2 ha]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Mutirões de colheita, de construção de cisternas e de limpeza de açudes são tradição no interior. Planejar quantas pessoas chamar e quantos dias reservar é um problema de regra de três composta. O mesmo raciocínio serve para ração do rebanho (animais × dias) e combustível (hectares × horas de trator).</p>
+<div class="lvq"><b>💭 Para refletir.</b> Na prática, dobrar o número de pessoas no mutirão sempre divide o tempo pela metade? O que pode atrapalhar?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Direta: crescem juntas; inversa: uma cresce, a outra diminui.</li><li>Regra de três composta: classifique cada grandeza em relação à incógnita.</li><li>Pensar em "horas de trabalho" simplifica a conta.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra regra de três simples e composta em obras, produção, consumo e mutirões. Os vestibulares pedem divisão proporcional e grandezas proporcionais.</p>`);
+
+LV('leitura-de-graficos',`<h3>O que o gráfico da chuva está dizendo?</h3>
+<p>O jornal da rádio mostrou a chuva de cada mês do ano num gráfico. Saber ler gráficos é uma das habilidades mais cobradas no Enem e no dia a dia: compreender o que cada eixo representa, comparar valores, calcular variações e desconfiar de gráficos que enganam.</p>
+[[fig:|Gráfico de barras: em fevereiro choveram 88 mm e em maio 72 mm, uma redução de cerca de 18%.]]
+<h3>Tipos de gráfico</h3>
+<ul><li><b>Barras ou colunas</b>: comparam valores de categorias, como a chuva de cada mês.</li><li><b>Linhas</b>: mostram a evolução de uma grandeza ao longo do tempo.</li><li><b>Setores</b> ("pizza"): mostram a participação de cada parte no total, em porcentagem.</li></ul>
+<h3>Variação absoluta e percentual</h3>
+<p>A <b>variação absoluta</b> é a diferença entre os valores; a <b>variação percentual</b> compara essa diferença com o valor <b>inicial</b>:</p>
+<div class="lveq">variação % = (valor final − valor inicial) / valor inicial · 100</div>
+<h3>Gráficos que enganam</h3>
+<p>Se o eixo vertical não começa em zero, as diferenças entre as barras parecem muito maiores do que são. Sempre confira a escala do eixo antes de tirar conclusões:</p>
+[[fig:z=60|O mesmo gráfico com o eixo começando em 60 mm: a diferença entre fevereiro e maio parece enorme.]]
+<p>[[exp:g=1,a=3,b=4|Linhas: de março para abril]] [[exp:g=2,a=3,b=3|Setores: parte de março no total]] [[exp:g=0,a=1,b=3|De janeiro para março]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Um aumento de 30% seguido de uma queda de 30% <b>não</b> volta ao valor inicial: as porcentagens são calculadas sobre bases diferentes. E pontos percentuais não são o mesmo que porcentagem: de 10% para 15% são 5 pontos percentuais, mas um aumento de 50%.</div>
+<h3>Exemplo resolvido</h3>
+<p>Num gráfico, a produção de mel de uma associação foi de 400 kg em 2023 e de 520 kg em 2024. Qual a variação percentual? E se em 2025 voltar a 400 kg?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Variação absoluta: 520 − 400 = 120 kg.</li><li>Variação percentual: 120 ÷ 400 = 0,30: aumento de <b>30%</b>.</li><li>Voltando a 400 kg em 2025: queda de 120 ÷ 520 ≈ <b>23%</b>, e não de 30%.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>A Funceme divulga gráficos de chuva por município, e o IBGE publica gráficos de população e produção agrícola. Saber ler esses gráficos ajuda a comunidade a planejar o plantio e a cobrar políticas públicas.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Num gráfico de setores, a chuva de março aparece como uma fatia de quase 28%. Que conta foi feita para chegar a esse número?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Barras comparam; linhas mostram evolução; setores mostram partes do todo.</li><li>Variação % = diferença ÷ valor inicial × 100.</li><li>Confira sempre a escala dos eixos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra leitura e interpretação de gráficos e tabelas em praticamente todas as áreas da prova, com variações percentuais e médias. Os vestibulares pedem a construção de gráficos e a análise crítica de dados.</p>`);
+
+LV('vistas-e-planificacoes',`<h3>A casa no papel</h3>
+<p>Antes de construir, o pedreiro lê a planta da casa, que é a vista de cima, e a fachada, que é a vista de frente. Um objeto de três dimensões precisa ser representado no papel, que tem só duas. Para isso, usam-se as <b>vistas ortogonais</b> e as <b>planificações</b>.</p>
+[[fig:|Pirâmide de base quadrada vista de cima: um quadrado com as diagonais, que mostram as arestas laterais.]]
+<h3>Vistas ortogonais</h3>
+<p>Uma <b>vista</b> é a projeção do sólido sobre um plano, olhando perpendicularmente a ele, como a sombra que o sólido faria com luz chegando de frente. As três vistas principais são:</p>
+<ul><li><b>Frontal</b>: olhando de frente (a fachada).</li><li><b>Superior</b>: olhando de cima (a planta baixa).</li><li><b>Lateral</b>: olhando de lado.</li></ul>
+<p>Sólidos diferentes podem ter uma vista igual; por isso, para identificar o sólido, é preciso combinar as vistas:</p>
+[[fig:s=4|Cone: vistas frontal e lateral triangulares e vista superior circular.]]
+<h3>Planificações</h3>
+<p>A <b>planificação</b> é o sólido "desmontado" e aberto sobre o plano, mostrando todas as suas faces. O cubo se planifica em 6 quadrados; o cilindro, em 2 círculos e 1 retângulo; o cone, em 1 círculo e 1 setor circular. A área total do sólido é a soma das áreas das peças da planificação.</p>
+<p>[[exp:s=0,vi=0|Cubo de frente]] [[exp:s=3,vi=1|Cilindro de cima]] [[exp:s=5,vi=0|Fachada da casinha]] [[exp:s=1,vi=2|Prisma triangular de lado]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Na vista, só aparece o que é visto daquela direção: uma pirâmide de frente parece um triângulo, mesmo tendo base quadrada. E nem todo arranjo de 6 quadrados fecha um cubo; é preciso testar a dobra.</div>
+<h3>Exemplo resolvido</h3>
+<p>Qual sólido tem vista frontal triangular, vista lateral triangular e vista superior circular?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Vista superior circular: a base é um círculo (cilindro, cone ou esfera).</li><li>Vistas frontal e lateral triangulares: o sólido afina até um ponto.</li><li>É um <b>cone</b>. Uma pirâmide quadrada teria vista superior quadrada.</li></ul>
+<p>[[exp:s=4,vi=1|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Construir uma cisterna de placas, uma casa ou um galinheiro começa com o desenho da planta (vista de cima) e das fachadas. A planificação aparece quando se corta e dobra uma caixa de papelão ou se faz um molde de funil com folha de flandres.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Como seria a planificação de um silo cilíndrico com telhado em cone? Que peças o funileiro precisaria cortar?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Vistas: projeções frontal, superior e lateral.</li><li>Combine as vistas para identificar o sólido.</li><li>Planificação: o sólido aberto no plano; área total = soma das faces.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra vistas e planificações com frequência, em embalagens, construções e objetos do cotidiano. Os vestibulares pedem também a relação de Euler e áreas de superfície.</p>`);
