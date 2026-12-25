@@ -341,3 +341,149 @@ LV('cooperativismo',`<h3>Juntos para vender melhor</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Cooperativa: propriedade coletiva e gestão democrática (uma pessoa, um voto).</li><li>Vender direto aumenta a renda quando a diferença de preço supera os custos.</li><li>Faz parte da economia solidária.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra o cooperativismo e a economia solidária como alternativas de organização do trabalho, sobretudo na agricultura familiar. Os vestibulares pedem a comparação com a empresa capitalista.</p>`);
+
+LV('consumo-obsolescencia',`<h3>Feito para durar pouco</h3>
+<p>Os celulares da família estragam, ficam lentos ou deixam de receber atualizações cada vez mais cedo. Isso não é só azar: muitos produtos são projetados para ter vida curta ou para parecerem ultrapassados rapidamente. Chama-se <b>obsolescência programada</b>, e ela está no centro da <b>sociedade de consumo</b>.</p>
+[[fig:|4 pessoas trocando de celular a cada 2 anos: 40 aparelhos em 20 anos, cerca de 8 kg de lixo eletrônico e R$ 48 000 gastos.]]
+<h3>Sociedade de consumo</h3>
+<p>Na sociedade de consumo, comprar deixa de ser apenas satisfazer necessidades e passa a ser uma forma de ter <b>status</b> e de construir a identidade. A publicidade cria desejos e associa produtos a felicidade, sucesso e pertencimento. O sistema econômico depende de que as pessoas comprem sempre mais.</p>
+<h3>Tipos de obsolescência</h3>
+<ul><li><b>Programada (funcional)</b>: o produto é feito para durar pouco, com peças frágeis, baterias que não se trocam ou atualizações que tornam o aparelho lento.</li><li><b>Perceptiva (de desejo)</b>: o produto ainda funciona, mas parece "velho" diante do novo modelo lançado pela propaganda.</li></ul>
+<div class="lveq">aparelhos em 20 anos = pessoas × 20 ÷ anos de duração de cada aparelho</div>
+[[fig:a=5|Se cada celular durasse 5 anos, a mesma família compraria 16 aparelhos em 20 anos: menos da metade.]]
+<p>[[exp:a=1,p=8|Família grande, troca anual]] [[exp:a=6,p=2|Uso prolongado]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O lixo eletrônico contém metais pesados, como chumbo, mercúrio e cádmio, que contaminam o solo e a água. Grande parte dele é exportada para países pobres, onde é desmontado em condições perigosas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma família de 5 pessoas troca de celular a cada 2 anos. Se os aparelhos durassem 4 anos, quantos celulares a menos seriam descartados em 20 anos? Considere 200 g por aparelho.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Trocando a cada 2 anos: 5 × 20 ÷ 2 = 50 aparelhos. [[exp:a=2,p=5|Conferir]]</li><li>Trocando a cada 4 anos: 5 × 20 ÷ 4 = 25 aparelhos. [[exp:a=4,p=5|Conferir]]</li><li>Diferença: 25 celulares a menos, ou 25 × 0,2 kg = <b>5 kg</b> de lixo eletrônico a menos, além da economia de dinheiro e de recursos naturais. Multiplicado por milhões de famílias, o impacto é enorme.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>No interior, as oficinas de conserto de celular, rádio, bicicleta e eletrodomésticos são uma tradição que reduz o consumo e o lixo. Pilhas, baterias e aparelhos velhos não devem ir para o lixo comum nem para o mato: devem ser levados a pontos de coleta.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Você já trocou um objeto que ainda funcionava só porque saiu um modelo novo? O que levou a essa decisão?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Sociedade de consumo: comprar como forma de status e identidade.</li><li>Obsolescência programada e perceptiva encurtam a vida dos produtos.</li><li>Consequências: gasto, lixo eletrônico e esgotamento de recursos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o consumismo, a obsolescência programada e os impactos ambientais, muitas vezes com charges e propagandas. Os vestibulares pedem a relação com a indústria cultural e o fetichismo da mercadoria.</p>`);
+
+LV('racismo-estrutural',`<h3>Uma desigualdade que não é acaso</h3>
+<p>Mais da metade dos brasileiros se declara preta ou parda. Mesmo assim, as desigualdades por cor aparecem em quase todos os indicadores: renda, emprego, escolaridade, violência e representação política. Como explicar isso num país onde quase ninguém se diz racista? A Sociologia responde com o conceito de <b>racismo estrutural</b>.</p>
+[[fig:|Renda do trabalho: pretos e pardos recebem, em média, cerca de 40% menos que brancos, mesmo com escolaridade semelhante.]]
+<h3>O mito da democracia racial</h3>
+<p>Durante muito tempo, difundiu-se a ideia de que o Brasil seria uma <b>democracia racial</b>, onde as raças conviveriam em harmonia, graças à mestiçagem. Essa ideia foi associada à obra de Gilberto Freyre. O sociólogo <b>Florestan Fernandes</b> mostrou que se tratava de um <b>mito</b>: após a abolição (1888), os libertos foram deixados sem terra, educação ou trabalho digno, e o racismo persistiu.</p>
+<h3>Racismo individual, institucional e estrutural</h3>
+<ul><li><b>Individual</b>: atitudes e ofensas de pessoas contra outras.</li><li><b>Institucional</b>: práticas de instituições, como empresas, escolas e a polícia, que tratam grupos de forma desigual.</li><li><b>Estrutural</b>: a desigualdade racial está na própria organização da sociedade, na economia, na política e na história, e se reproduz mesmo sem intenção individual, como explica o jurista Silvio Almeida.</li></ul>
+[[fig:i=1|Vítimas de homicídio: cerca de três em cada quatro são negras.]]
+<p>[[exp:i=2|Ensino superior]] [[exp:i=3|Cargos de chefia]] [[exp:i=4|Trabalho informal]]</p>
+<div class="lva"><b>⚠ Atenção.</b> No Brasil, o racismo é crime inafiançável e imprescritível (Constituição de 1988), e a injúria racial foi equiparada ao racismo em 2023. As políticas de ação afirmativa, como as cotas, buscam corrigir desigualdades estruturais.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que se diz que o racismo no Brasil é "estrutural", mesmo quando ninguém se declara racista?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Porque as desigualdades raciais aparecem de forma <b>sistemática</b> em renda, escolaridade, emprego, violência e representação política.</li><li>Elas resultam da história (escravidão, abolição sem reparação) e de práticas institucionais que se reproduzem.</li><li>Assim, o racismo opera pelas estruturas sociais, independentemente da intenção individual; por isso exige políticas públicas, e não só mudanças de atitude pessoal.</li></ul>
+<h3>No dia a dia do Ceará</h3>
+<p>O Ceará tem comunidades quilombolas e uma história de abolição pioneira (1884), mas também desigualdades raciais. Falar sobre racismo na escola, valorizar a cultura afro-brasileira e conhecer as leis ajuda a enfrentá-lo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Olhe para as pessoas que aparecem como médicos, juízes e apresentadores na TV, e para as que aparecem em trabalhos mal pagos. Que padrão você percebe?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Democracia racial: um mito criticado por Florestan Fernandes.</li><li>Racismo estrutural: desigualdade reproduzida pela organização da sociedade.</li><li>Enfrentamento: leis, ações afirmativas e educação antirracista.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra com frequência o racismo, a democracia racial, as cotas e dados de desigualdade por cor. Os vestibulares pedem a obra de Florestan Fernandes e a Lei 10.639/2003.</p>`);
+
+LV('movimentos-sociais',`<h3>Direitos não caem do céu</h3>
+<p>O voto das mulheres, a Lei Maria da Penha, as cotas, as escolas do campo: muitos direitos que temos hoje não foram simplesmente dados pelos governos. Foram conquistados pela <b>ação coletiva</b> de pessoas organizadas em <b>movimentos sociais</b>.</p>
+[[fig:|MST, organizado desde 1984: luta pela reforma agrária e pela produção agroecológica.]]
+<h3>O que é um movimento social</h3>
+<p>Um movimento social é uma ação coletiva organizada, com certa continuidade, que busca mudar (ou impedir mudanças em) algum aspecto da sociedade. Ele tem uma <b>identidade</b> (quem somos), um <b>adversário</b> ou problema (contra o que lutamos) e um <b>projeto</b> (o que queremos). Usa manifestações, ocupações, abaixo-assinados, campanhas e pressão sobre o Legislativo e a Justiça.</p>
+<div class="lveq">demanda → organização → mobilização → pressão → lei ou política pública</div>
+<h3>Antigos e novos movimentos</h3>
+<p>Os movimentos ligados ao trabalho, como sindicatos, centravam-se na luta de classes. A partir dos anos 1960 e 1970, ganharam força os chamados <b>novos movimentos sociais</b>, ligados a identidades e temas como gênero, raça, meio ambiente e sexualidade. No Brasil, a redemocratização dos anos 1980 foi marcada pela força desses movimentos, que influenciaram a Constituição de 1988.</p>
+[[fig:m=2|Movimento feminista: voto feminino (1932), Lei Maria da Penha (2006), Lei do Feminicídio (2015).]]
+<p>[[exp:m=1|Movimento negro]] [[exp:m=3|Movimento indígena]] [[exp:m=5|Movimento estudantil]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Movimentos sociais não são partidos políticos: não disputam eleições para governar, embora possam ter relações com partidos. E nem todo movimento defende ampliar direitos: também existem movimentos conservadores.</div>
+<h3>Exemplo resolvido</h3>
+<p>Explique a relação entre movimentos sociais e cidadania, com um exemplo.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Cidadania é o conjunto de direitos civis, políticos e sociais; ela não é dada de uma vez, mas ampliada historicamente.</li><li>Movimentos sociais pressionam o Estado e a sociedade, transformando demandas em leis e políticas.</li><li>Exemplo: o movimento de mulheres lutou contra a violência doméstica, e o resultado foi a <b>Lei Maria da Penha</b> (2006).</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Associações de agricultores, sindicatos de trabalhadores rurais, pastorais, grupos de jovens e movimentos de mulheres do sertão já conquistaram cisternas, crédito, escolas e políticas para o campo. A Articulação Semiárido (ASA), por exemplo, levou cisternas a centenas de milhares de famílias.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Que problema da sua comunidade poderia ser enfrentado por uma ação coletiva organizada? Por onde começar?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Movimento social: ação coletiva organizada para mudar a sociedade.</li><li>Identidade, adversário e projeto.</li><li>Muitos direitos foram conquistados por movimentos sociais.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra muito os movimentos sociais (MST, feminista, negro, indígena) e sua relação com a cidadania e a Constituição de 1988. Os vestibulares pedem a diferença entre antigos e novos movimentos sociais.</p>`);
+
+LV('interpretes-do-brasil',`<h3>Que país é este?</h3>
+<p>No século XX, vários pensadores tentaram explicar a formação do Brasil: por que somos tão desiguais, como se misturaram os povos, por que o público e o privado se confundem. Eles são chamados de <b>intérpretes do Brasil</b>, e suas obras ainda ajudam a entender o país.</p>
+[[fig:|Sérgio Buarque de Holanda, em Raízes do Brasil (1936), criou o conceito de "homem cordial".]]
+<h3>Os principais intérpretes</h3>
+<ul><li><b>Gilberto Freyre</b>, <i>Casa-grande & senzala</i> (1933): valorizou a contribuição africana e a mestiçagem, mas foi associado à ideia de convivência harmoniosa entre as raças.</li><li><b>Sérgio Buarque de Holanda</b>, <i>Raízes do Brasil</i> (1936): o "homem cordial", que age pelo coração e pelo personalismo e tem dificuldade de separar o público do privado.</li><li><b>Caio Prado Júnior</b>, <i>Formação do Brasil contemporâneo</i> (1942): o "sentido da colonização" foi produzir para fora, para a Europa.</li><li><b>Florestan Fernandes</b>, <i>A integração do negro na sociedade de classes</i> (1964): criticou o mito da democracia racial.</li><li><b>Darcy Ribeiro</b>, <i>O povo brasileiro</i> (1995): um "povo novo", nascido do encontro violento de indígenas, africanos e europeus.</li></ul>
+[[fig:a=2|Caio Prado Júnior: uma economia colonial voltada para fora, fornecendo produtos à Europa.]]
+<p>[[exp:a=0|Gilberto Freyre]] [[exp:a=3|Florestan Fernandes]] [[exp:a=4|Darcy Ribeiro]]</p>
+<div class="lva"><b>⚠ Atenção.</b> "Homem cordial" não significa "pessoa gentil". Vem do latim <i>cor</i>, coração: agir pela emoção e pela intimidade, o que inclui tanto o afeto quanto a inimizade.</div>
+<h3>Exemplo resolvido</h3>
+<p>Explique o conceito de "homem cordial" e por que ele não significa simplesmente "pessoa gentil".</p>
+<p><b>Resolução:</b></p>
+<ul><li>"Cordial" vem de <i>cor</i>, coração: indica agir pelo coração, pela emoção e pela intimidade.</li><li>Isso pode significar tanto afeto quanto inimizade e dificulta relações impessoais regidas por regras iguais para todos.</li><li>O resultado é a confusão entre o público e o privado (o "jeitinho", o favorecimento de amigos e parentes), base do <b>patrimonialismo</b>.</li></ul>
+<h3>No dia a dia</h3>
+<p>Quando um cargo público é distribuído a parentes ou um serviço só funciona "com conhecido", vemos o que Sérgio Buarque e Raymundo Faoro analisaram: a dificuldade de separar o público do privado, inclusive na política municipal.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Qual desses intérpretes ajuda mais a explicar a realidade do sertão? Por quê?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Freyre: mestiçagem; Sérgio Buarque: homem cordial; Caio Prado: sentido da colonização.</li><li>Florestan: crítica à democracia racial; Darcy: o povo novo.</li><li>Temas comuns: colonização, escravidão, latifúndio e desigualdade.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem traz trechos desses autores, sobretudo Sérgio Buarque, Freyre e Darcy Ribeiro, e pede sua interpretação. Os vestibulares cobram o homem cordial, o patrimonialismo e a democracia racial.</p>`);
+
+LV('modernidade-liquida',`<h3>Tudo que é sólido derrete</h3>
+<p>Empregos que duram pouco, amizades que se desfazem com um clique, objetos e até identidades descartáveis. O sociólogo polonês <b>Zygmunt Bauman</b> (1925–2017) chamou nosso tempo de <b>modernidade líquida</b>: uma época em que as formas sociais, como os líquidos, não mantêm a forma por muito tempo.</p>
+[[fig:|No trabalho, com liquidez de 70%: empregos instáveis, contratos curtos e mudanças constantes.]]
+<h3>Do sólido ao líquido</h3>
+<p>Na <b>modernidade sólida</b>, típica do século XX, as pessoas tinham empregos estáveis por décadas, casamentos duradouros, comunidades fixas e identidades mais definidas. Na <b>modernidade líquida</b>, tudo muda rápido: o trabalho é flexível e inseguro, os vínculos são frágeis, e a identidade é construída e trocada, muitas vezes por meio do consumo.</p>
+<div class="lveq">mais liquidez → mais liberdade e flexibilidade, mas também mais insegurança</div>
+[[fig:d=1,l=90|Nas relações, com liquidez alta: "conexões" que se desfazem com facilidade, como nas redes sociais.]]
+<p>[[exp:d=2,l=80|Consumo]] [[exp:d=4,l=20|Comunidade sólida]] [[exp:d=3,l=100|Medo e insegurança]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Bauman não diz que o passado "sólido" era melhor em tudo: ele tinha pouca liberdade e muita rigidez. Sua crítica é que a liquidez atual transfere aos indivíduos riscos que antes eram enfrentados coletivamente.</div>
+<h3>Exemplo resolvido</h3>
+<p>Use o conceito de modernidade líquida para analisar as relações nas redes sociais.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Nas redes, os vínculos são "conexões": fáceis de criar e de desfazer com um clique.</li><li>A identidade é exibida e reconstruída constantemente, muitas vezes por meio de produtos e imagens de consumo.</li><li>Isso pode gerar sensação de liberdade, mas também insegurança, solidão e ansiedade, como Bauman descreve.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Os avós viviam décadas no mesmo lugar, com os mesmos vizinhos e o mesmo trabalho. Hoje, muitos jovens do sertão mudam de cidade e de emprego com frequência e mantêm laços pelo celular: um exemplo da passagem do sólido ao líquido.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Quantos "amigos" você tem nas redes sociais e quantos estariam presentes num momento difícil? O que isso diz sobre os vínculos líquidos?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Modernidade líquida: formas sociais instáveis e passageiras.</li><li>Trabalho flexível, vínculos frágeis, identidade pelo consumo.</li><li>Mais liberdade, mas mais insegurança individual.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra Bauman em questões sobre redes sociais, consumo, relações afetivas e trabalho. Os vestibulares pedem a comparação com outros autores da pós-modernidade.</p>`);
+
+LV('identidade-cultural',`<h3>Do forró ao piseiro</h3>
+<p>O jovem do sertão ouve piseiro, assiste a séries estrangeiras, usa palavras em inglês e continua dançando quadrilha no São João. A globalização apaga as culturas locais ou cria algo novo? O sociólogo jamaicano-britânico <b>Stuart Hall</b> (1932–2014) estudou como as <b>identidades culturais</b> se transformam no mundo globalizado.</p>
+[[fig:|Piseiro, com influência global de 50%: o forró se mistura às batidas eletrônicas. Hibridismo cultural.]]
+<h3>Identidade em transformação</h3>
+<p>Para Hall, a identidade não é uma essência fixa: é construída ao longo da vida, em relação com os outros, e pode ser múltipla. A globalização intensifica os contatos entre culturas e produz três tendências:</p>
+<ul><li><b>Homogeneização</b>: culturas locais perdem espaço para padrões globais, sobretudo os difundidos pelas grandes empresas de mídia.</li><li><b>Reforço das identidades locais</b>: em reação, grupos valorizam suas tradições e raízes.</li><li><b>Hibridismo</b>: elementos locais e globais se misturam e criam algo novo.</li></ul>
+[[fig:e=3,g=20|Festas juninas com pouca influência global: a tradição local predomina.]]
+<p>[[exp:e=1,g=60|Funk e rap nas periferias]] [[exp:e=2,g=90|Comida muito globalizada]] [[exp:e=4,g=50|Língua]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Hibridismo não é "perda" de identidade. As culturas sempre se misturaram: o próprio forró nasceu da mistura de influências europeias, africanas e indígenas. O que muda é a velocidade dessas misturas.</div>
+<h3>Exemplo resolvido</h3>
+<p>O piseiro, que mistura o forró com batidas eletrônicas e se espalhou pelas plataformas digitais, é exemplo de qual tendência apontada por Stuart Hall?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Não é uma simples cópia da música estrangeira (homogeneização).</li><li>Também não é a preservação intacta do forró tradicional (reforço da identidade local).</li><li>É uma mistura de elementos locais e globais que cria algo novo: <b>hibridismo cultural</b>.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Na comunidade, convivem a quadrilha junina, o forró pé de serra, o piseiro, as séries estrangeiras e os vídeos de humor regional. A identidade sertaneja de hoje é feita dessas misturas.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Que elementos da sua identidade vêm da sua comunidade e quais vêm de fora? Você sente conflito entre eles?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Identidade: construída, múltipla e em transformação.</li><li>Globalização: homogeneização, reforço local e hibridismo.</li><li>Hibridismo: mistura que cria algo novo.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a identidade cultural, a globalização e o hibridismo, com exemplos da música e da culinária. Os vestibulares pedem Stuart Hall e o conceito de identidade pós-moderna.</p>`);
+
+LV('violencia-e-direitos',`<h3>A violência tem endereço</h3>
+<p>A violência não atinge todos da mesma forma. Os dados mostram que mulheres, jovens negros, trabalhadores do campo, crianças e pessoas LGBTQIA+ são vítimas com muito mais frequência. Por isso, a Sociologia estuda a violência como um <b>fenômeno social</b>, ligado às desigualdades, e não apenas como um conjunto de atos individuais.</p>
+[[fig:|Violência contra a mulher: a maioria das agressões ocorre dentro de casa, por companheiros ou ex-companheiros.]]
+<h3>Direitos humanos</h3>
+<p>Os <b>direitos humanos</b> são direitos que toda pessoa tem pelo simples fato de ser humana: vida, liberdade, igualdade, dignidade. A <b>Declaração Universal dos Direitos Humanos</b> (ONU, 1948) foi escrita após os horrores da Segunda Guerra Mundial. No Brasil, a Constituição de 1988 incorporou esses princípios, e leis específicas protegem os grupos mais vulneráveis.</p>
+<div class="lveq">direitos humanos = dignidade para todos + proteção especial aos mais vulneráveis</div>
+<h3>Leis e redes de proteção</h3>
+<ul><li><b>Mulheres</b>: Lei Maria da Penha (2006), Lei do Feminicídio (2015), Ligue 180.</li><li><b>Crianças e adolescentes</b>: Estatuto da Criança e do Adolescente (1990), conselhos tutelares, Disque 100.</li><li><b>Pessoas LGBTQIA+</b>: criminalização da LGBTfobia pelo STF (2019).</li><li><b>Campo</b>: os conflitos por terra e água são registrados pela Comissão Pastoral da Terra.</li></ul>
+[[fig:g=2|Violência no campo: conflitos por terra e água atingem trabalhadores rurais, indígenas e quilombolas.]]
+<p>[[exp:g=1|Jovens negros]] [[exp:g=3|Crianças e adolescentes]] [[exp:g=4|Pessoas LGBTQIA+]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Direitos humanos valem para todas as pessoas, inclusive para quem cometeu crimes, que deve ser julgado e punido segundo a lei, sem tortura ou execução. A frase "direitos humanos para humanos direitos" contraria esse princípio universal.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que a violência é tratada pela Sociologia como um fenômeno social, e não apenas individual?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Porque os dados mostram <b>padrões</b>: certos grupos são vítimas com muito mais frequência.</li><li>Esses padrões estão ligados a desigualdades históricas, à cultura (machismo, racismo) e à ausência ou à atuação do Estado.</li><li>Por isso, o enfrentamento exige políticas públicas, educação e redes de proteção, e não só punição individual.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Nas pequenas cidades, a violência doméstica muitas vezes fica escondida por vergonha ou medo. Conhecer a Lei Maria da Penha, o conselho tutelar, o CRAS e os canais de denúncia ajuda a proteger quem precisa.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que, em comunidades pequenas, pode ser mais difícil denunciar a violência doméstica? Como a escola pode ajudar?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>A violência atinge mais alguns grupos: é um fenômeno social.</li><li>Direitos humanos são universais (Declaração de 1948).</li><li>Leis e redes de proteção: Maria da Penha, ECA, Disque 100, Ligue 180.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra muito a violência contra a mulher, os direitos humanos e o ECA; vários desses temas já foram redação. Os vestibulares pedem a relação entre violência, desigualdade e Estado.</p>`);
