@@ -1303,3 +1303,105 @@ LV('espectro-sol',`<h3>O que vem junto com a luz do sol?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Espectro solar: UV (&lt; 400 nm), visível (400–700 nm) e infravermelho (&gt; 700 nm).</li><li>Energia do fóton: E = hc/λ.</li><li>O UV tem fótons energéticos que danificam o DNA.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra o espectro eletromagnético, os efeitos do UV, filtros solares e a energia dos fótons. Os vestibulares pedem cálculos com E = hf e a ordem das faixas do espectro.</p>`);
+
+LV('oculos-polarizados',`<h3>Como os óculos do pescador apagam o reflexo?</h3>
+<p>Ao meio-dia, o reflexo do sol na água do açude é tão forte que esconde os peixes. Com óculos polarizados, o brilho some e o fundo raso aparece. Esses óculos não são simplesmente escuros: eles deixam passar só a luz que vibra numa certa direção. Isso só é possível porque a luz é uma <b>onda transversal</b>.</p>
+[[fig:|Dois filtros a 30° entre si, sob luz de 800 W/m²: passam 300 W/m², pouco mais de um terço da luz.]]
+<h3>Polarização da luz</h3>
+<p>Na luz do sol, o campo elétrico vibra em todas as direções perpendiculares ao raio: é a <b>luz natural</b>, não polarizada. Um <b>polarizador</b> é um filtro que só deixa passar a vibração numa direção, o seu eixo. A luz que sai dele é <b>polarizada</b>, e tem metade da intensidade da luz natural.</p>
+<h3>A lei de Malus</h3>
+<p>Se a luz polarizada passa por um segundo filtro, a parte que atravessa depende do ângulo θ entre os eixos dos dois:</p>
+<div class="lveq">I₁ = I₀ / 2 &nbsp;&nbsp;·&nbsp;&nbsp; I₂ = I₁ · cos²θ<small>lei de Malus · θ = ângulo entre os eixos dos filtros</small></div>
+<p>Com os filtros alinhados, passa toda a luz polarizada. Girando o segundo, a luz diminui, até ser bloqueada com os eixos cruzados (90°):</p>
+[[fig:th=80|Filtros a 80°: quase cruzados, passam só cerca de 12 W/m².]]
+<p>[[exp:th=0|Alinhados]] [[exp:th=60|A 60°]] [[exp:th=90|Cruzados]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Só ondas transversais podem ser polarizadas: o som, que é uma onda longitudinal, não pode. E na lei de Malus o cosseno vai <b>ao quadrado</b>.</div>
+<h3>Por que o reflexo some?</h3>
+<p>A luz refletida numa superfície horizontal, como a água ou o asfalto, fica em boa parte polarizada na horizontal. As lentes dos óculos polarizados têm eixo vertical e bloqueiam essa luz refletida, deixando passar a luz que vem de dentro d'água.</p>
+<h3>Exemplo resolvido</h3>
+<p>Luz natural de 600 W/m² atravessa dois polarizadores com eixos a 45°. Qual é a intensidade final?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Primeiro filtro: I₁ = 600 ÷ 2 = 300 W/m².</li><li>cos²45° = 0,5.</li><li>Intensidade final: I₂ = 300 · 0,5 = <b>150 W/m²</b>, um quarto da luz original.</li></ul>
+<p>[[exp:th=45,I0=600|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Pescadores e motoristas usam óculos polarizados para reduzir o brilho do sol refletido na água do açude ou no asfalto. As telas de celular e de calculadora também usam polarizadores: por isso às vezes ficam escuras quando vistas com óculos polarizados de certo ângulo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Como você testaria, numa loja, se uns óculos escuros são realmente polarizados ou apenas escuros?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>A luz é onda transversal e pode ser polarizada.</li><li>O primeiro polarizador deixa passar metade da luz natural.</li><li>Lei de Malus: I₂ = I₁·cos²θ.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a polarização em óculos de sol, telas de LCD e cinema 3D, e a distinção entre ondas transversais e longitudinais. Os vestibulares pedem a lei de Malus.</p>`);
+
+LV('cano-e-la',`<h3>O cano que atrai papel</h3>
+<p>Esfregue um cano de PVC na lã do carneiro e aproxime-o de pedacinhos de papel: eles pulam e grudam no cano. O atrito transferiu <b>cargas elétricas</b> de um material para o outro, e corpos carregados exercem forças uns sobre os outros. É a <b>eletrostática</b>, a parte da Física que estuda as cargas em repouso.</p>
+[[fig:|Bolinhas de +2 μC e −3 μC a 20 cm: sinais opostos se atraem com força de 1,35 N.]]
+<h3>Carga elétrica e eletrização</h3>
+<p>Toda matéria tem prótons (carga positiva) e elétrons (carga negativa). Normalmente, as quantidades são iguais e o corpo é <b>neutro</b>. No atrito, elétrons passam de um corpo para o outro: quem ganha elétrons fica negativo; quem perde fica positivo. A carga total se conserva. A unidade de carga é o <b>coulomb</b> (C); cargas do dia a dia são de microcoulombs (μC = 10⁻⁶ C).</p>
+<h3>A lei de Coulomb</h3>
+<p>Cargas de <b>mesmo sinal se repelem</b> e de <b>sinais opostos se atraem</b>. A intensidade da força é dada pela lei de Coulomb:</p>
+<div class="lveq">F = k · |q₁ · q₂| / d²<small>k = 9·10⁹ N·m²/C² · d em metros · q em coulombs</small></div>
+<p>A força diminui com o quadrado da distância: afastando as cargas para o dobro da distância, a força cai para um quarto.</p>
+[[fig:q2=3|Com as duas cargas positivas, a força tem o mesmo valor, mas agora é de repulsão.]]
+<p>[[exp:q1=2,q2=-3,d=40|Dobro da distância]] [[exp:q1=-4,q2=-4,d=20|Duas negativas]] [[exp:q1=5,q2=0,d=20|Uma bolinha neutra]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Converta μC para C (×10⁻⁶) e cm para m antes de calcular. E a distância entra <b>ao quadrado</b>: metade da distância dá quatro vezes a força.</div>
+<h3>Exemplo resolvido</h3>
+<p>Duas bolinhas com cargas de 2 μC e −3 μC estão a 30 cm. Qual é a força entre elas? E se a distância cair para 15 cm? (k = 9·10⁹ N·m²/C²)</p>
+<p><b>Resolução:</b></p>
+<ul><li>F = 9·10⁹ · 2·10⁻⁶ · 3·10⁻⁶ ÷ 0,3² = 0,054 ÷ 0,09 = <b>0,6 N</b>, de atração.</li><li>Com 15 cm (metade): F = 4 · 0,6 = <b>2,4 N</b>.</li></ul>
+<p>[[exp:q1=2,q2=-3,d=30|Conferir: 30 cm]] [[exp:q1=2,q2=-3,d=15|Conferir: 15 cm]]</p>
+<h3>No dia a dia do campo</h3>
+<p>No tempo seco do sertão, é comum levar choque ao encostar no carro, na maçaneta ou em outra pessoa: o corpo acumula carga pelo atrito com roupas e bancos, e no ar seco ela não escapa. Tanques de combustível são aterrados durante o abastecimento para evitar faíscas. Os raios são descargas gigantes entre nuvens carregadas e o solo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Os pedacinhos de papel são neutros. Por que, então, são atraídos pelo cano carregado?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>No atrito, elétrons passam de um corpo para outro; a carga se conserva.</li><li>Sinais iguais se repelem; opostos se atraem.</li><li>Coulomb: F = k·|q₁q₂|/d².</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra os processos de eletrização, para-raios, choques em tempo seco e aterramento. Os vestibulares pedem a lei de Coulomb e a análise de forças entre várias cargas.</p>`);
+
+LV('choque-na-bomba',`<h3>Por que o mesmo choque pode ser leve ou fatal?</h3>
+<p>A bomba do poço está com um fio desencapado encostando na carcaça. Uma pessoa de bota de borracha encosta nela e sente só um formigamento; outra, molhada e descalça no barro, pode morrer. A tensão é a mesma, 220 V. O que muda é a <b>resistência</b> do corpo e, com ela, a <b>corrente elétrica</b> que o atravessa. E é a corrente que machuca.</p>
+<div class="lva"><b>⚠ Segurança.</b> Este experimento é só para estudo. Nunca teste choque elétrico na vida real.</div>
+[[fig:|Pele seca e chinelo, em 220 V: cerca de 11 mA pelo corpo, o suficiente para os músculos se contraírem e a pessoa não conseguir soltar.]]
+<h3>Corrente, tensão e resistência</h3>
+<p>A <b>tensão</b> (ou diferença de potencial, em volts) é o "empurrão" que faz as cargas se moverem. A <b>corrente</b> (em ampères) é a quantidade de carga que passa por segundo. A <b>resistência</b> (em ohms, Ω) mede a dificuldade que um corpo oferece à passagem da corrente. A relação entre as três é a <b>lei de Ohm</b>:</p>
+<div class="lveq">U = R · i &nbsp;&nbsp;⇔&nbsp;&nbsp; i = U / R<small>1 mA = 0,001 A</small></div>
+<h3>O corpo humano no circuito</h3>
+<p>A pele seca tem resistência alta; a pele molhada ou suada, muito menor. Bota de borracha isola a pessoa do chão; pé descalço no barro faz o contrário. Correntes acima de cerca de 30 mA podem paralisar a respiração, e acima de 50 mA podem causar <b>fibrilação</b> do coração:</p>
+[[fig:Rp=800|Molhado e descalço no barro: cerca de 275 mA, muito acima do limite de fibrilação.]]
+<p>[[exp:Rp=100000,U=220,dr=0|Bota de borracha]] [[exp:Rp=3000,U=127,dr=0|Mão suada, 127 V]] [[exp:Rp=800,U=220,dr=1|Molhado, com DR]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Não é a tensão sozinha que mata, mas a corrente que passa pelo corpo. O disjuntor comum protege a fiação, não as pessoas; quem protege as pessoas é o <b>DR</b> (diferencial residual), que desliga o circuito ao detectar uma fuga de 30 mA.</div>
+<h3>Exemplo resolvido</h3>
+<p>Com a mão na carcaça energizada de uma bomba em 220 V, qual é a corrente pelo corpo de alguém com pele seca e bota de borracha (100 000 Ω)? E de alguém molhado e descalço no barro (800 Ω)?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Bota de borracha: i = 220 ÷ 100 000 = 0,0022 A = <b>2,2 mA</b>: formigamento.</li><li>Molhado e descalço: i = 220 ÷ 800 ≈ 0,275 A = <b>275 mA</b>: risco sério de fibrilação e morte.</li></ul>
+<p><b>Interpretação:</b> um DR de 30 mA desligaria o circuito no segundo caso em poucos milissegundos.</p>
+<p>[[exp:Rp=100000,U=220,dr=0|Conferir: bota]] [[exp:Rp=800,U=220,dr=0|Conferir: molhado]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Mexer na bomba do poço, no motor da forrageira ou na cerca elétrica com o pé no chão molhado é uma das causas de morte por choque no campo. Desligar o disjuntor antes de qualquer reparo, usar bota de borracha, aterrar as carcaças metálicas e instalar DR salvam vidas. Ao ver alguém preso a um fio, nunca puxe a pessoa com as mãos: desligue a energia ou afaste o fio com madeira seca.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que um passarinho pousado num fio de alta tensão não leva choque, mas morreria se encostasse em dois fios ao mesmo tempo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Lei de Ohm: U = R·i.</li><li>O perigo é a corrente; pele molhada e pé no chão diminuem a resistência.</li><li>Acima de 30 mA há risco grave; o DR protege as pessoas.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a lei de Ohm, os efeitos da corrente no corpo, o aterramento e o funcionamento de disjuntores e DR. Os vestibulares pedem cálculos de corrente e resistência.</p>`);
+
+LV('extensao-do-curral',`<h3>Por que a forrageira fica fraca no fim da extensão?</h3>
+<p>Para ligar a forrageira no curral, o vaqueiro puxa uma extensão comprida da casa. O motor fica fraco, demora a pegar velocidade, e o fio esquenta. O problema é que o próprio fio tem <b>resistência elétrica</b>: parte da tensão e da energia fica no caminho, antes de chegar à máquina.</p>
+[[fig:|Extensão de 80 m com fio de 1,5 mm² e máquina de 2 200 W: a queda de tensão é de cerca de 8%, e o fio dissipa uns 180 W.]]
+<h3>A resistência de um fio</h3>
+<p>A resistência de um fio depende do material (pela <b>resistividade</b> ρ), aumenta com o comprimento e diminui com a área da seção, a "bitola". É a <b>segunda lei de Ohm</b>:</p>
+<div class="lveq">R = ρ · L / A<small>cobre: ρ ≈ 0,017 Ω·mm²/m · L = comprimento total (ida e volta) · A = bitola em mm²</small></div>
+<p>Numa extensão, a corrente vai por um fio e volta pelo outro: o comprimento total é o <b>dobro</b> do comprimento da extensão.</p>
+<h3>Queda de tensão e perda por efeito Joule</h3>
+<p>A corrente que a máquina puxa é i = P/U. Ao atravessar o fio, ela provoca uma queda de tensão ΔU = R·i, e a máquina recebe menos do que os 220 V da tomada. Além disso, o fio transforma energia em calor, pelo <b>efeito Joule</b>:</p>
+<div class="lveq">ΔU = R · i &nbsp;&nbsp;·&nbsp;&nbsp; P<sub>perdida</sub> = R · i²</div>
+<p>A recomendação técnica é manter a queda de tensão abaixo de 4%. Um fio mais grosso resolve:</p>
+[[fig:A=6|A mesma extensão com fio de 6 mm²: a queda cai para cerca de 2%, e a perda, para uns 46 W.]]
+<p>[[exp:L=20,A=1.5,P=2200|Extensão curta]] [[exp:L=200,A=1.5,P=2200|200 m de fio fino]] [[exp:L=80,A=2.5,P=4000|Máquina de 4 000 W]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Esquecer que o fio vai e volta é o erro mais comum: o comprimento na fórmula é o dobro da extensão. E a perda cresce com o <b>quadrado</b> da corrente: máquinas potentes exigem fios mais grossos.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma extensão de 50 m, com fio de cobre de 1,5 mm², alimenta uma máquina de 2 200 W em 220 V. Qual é a resistência do fio, a queda de tensão e a potência perdida? (ρ = 0,0172 Ω·mm²/m)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Comprimento total: 2 · 50 = 100 m; R = 0,0172 · 100 ÷ 1,5 ≈ <b>1,15 Ω</b>.</li><li>Corrente: i = 2 200 ÷ 220 = 10 A; queda: 1,15 · 10 ≈ <b>11,5 V</b> (5,2%); a máquina recebe cerca de 208 V.</li><li>Perda: 1,15 · 10² ≈ <b>115 W</b> virando calor no fio.</li></ul>
+<p><b>Interpretação:</b> com fio de 4 mm², a perda cairia para cerca de 43 W, e a queda, para 2%.</p>
+<p>[[exp:L=50,A=1.5,P=2200|Conferir: 1,5 mm²]] [[exp:L=50,A=4,P=2200|Conferir: 4 mm²]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Puxar energia da casa até o curral, a bomba ou a máquina de ração com uma extensão comprida e fina é comum no campo. Motor que "não tem força" no fim da linha e fio quente são sinais de bitola insuficiente, que podem causar incêndio. A regra é usar fio mais grosso quanto maior a distância e a potência.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que as linhas de transmissão que trazem energia das usinas usam tensões altíssimas, de centenas de milhares de volts?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Segunda lei de Ohm: R = ρL/A.</li><li>Na extensão, o comprimento do fio é o dobro.</li><li>Queda de tensão ΔU = R·i; perda P = R·i².</li><li>Fio mais grosso: menos resistência, menos perda.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a escolha da bitola de fios, o efeito Joule em chuveiros e extensões e as perdas na transmissão. Os vestibulares pedem a segunda lei de Ohm e a potência dissipada.</p>`);
