@@ -294,3 +294,102 @@ LV('agua-barrenta-moringa',`<h3>Água clara a partir da água barrenta</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Argila em suspensão forma coloides que não assentam sozinhos.</li><li>Coagulantes (moringa, sulfato de alumínio) juntam as partículas em flocos que decantam.</li><li>Tratamento completo: coagulação, decantação, filtração e desinfecção.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra as etapas do tratamento de água, coagulantes naturais e o uso do cloro, muitas vezes com contexto do semiárido. Os vestibulares pedem a separação de misturas e cálculos de concentração.</p>`);
+
+LV('soro-caseiro',`<h3>A receita que salva vidas</h3>
+<p>Para a criança com diarreia, o agente de saúde ensina o soro caseiro: um litro de água, uma pitada medida de sal e um pouco de açúcar. Parece simples, mas a quantidade importa: sal demais pode piorar a desidratação, e de menos o soro não funciona. Preparar o soro é, na verdade, preparar uma <b>solução</b> com <b>concentração</b> certa.</p>
+[[fig:|3,5 g de sal e 20 g de açúcar em 1 L de água: soro na medida certa.]]
+<h3>Soluções</h3>
+<p>Uma <b>solução</b> é uma mistura homogênea. No soro, o <b>solvente</b> é a água, e os <b>solutos</b> são o sal (NaCl) e o açúcar (sacarose). A <b>concentração</b> diz quanto soluto há em certo volume de solução, e pode ser expressa de duas formas principais:</p>
+<div class="lveq">C = m / V &nbsp;(g/L) &nbsp;&nbsp;·&nbsp;&nbsp; M = n / V = m / (MM · V) &nbsp;(mol/L)<small>MM = massa molar · NaCl = 58,5 g/mol · sacarose = 342 g/mol</small></div>
+<p>A concentração comum (g/L) é a mais prática na cozinha; a <b>concentração em quantidade de matéria</b> (mol/L) mostra quantas partículas há, o que importa para o organismo.</p>
+<h3>Por que a medida importa</h3>
+<p>O intestino absorve sódio junto com glicose, e a água vai atrás por osmose. O soro na concentração certa repõe água e sais perdidos. Com sal demais, a solução fica mais concentrada que os líquidos do corpo e pode puxar água para dentro do intestino, piorando a desidratação:</p>
+[[fig:sal=8|Com 8 g de sal por litro: salgado demais, perigoso para a criança.]]
+<p>[[exp:sal=3.5,acu=20,V=2|Mesma receita em 2 L]] [[exp:sal=1,acu=20,V=1|Pouco sal]] [[exp:sal=3.5,acu=45,V=1|Açúcar demais]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Mudar o volume de água sem mudar as quantidades de sal e açúcar muda a concentração. Para fazer meio litro, use metade de cada ingrediente. Use sempre água fervida ou tratada.</div>
+<h3>Exemplo resolvido</h3>
+<p>Calcule a concentração comum e a concentração em mol/L do sal e do açúcar no soro caseiro (3,5 g de NaCl e 20 g de sacarose em 1 L).</p>
+<p><b>Resolução:</b></p>
+<ul><li>Sal: C = <b>3,5 g/L</b>; M = 3,5 ÷ 58,5 ≈ <b>0,060 mol/L</b>.</li><li>Açúcar: C = <b>20 g/L</b>; M = 20 ÷ 342 ≈ <b>0,058 mol/L</b>.</li></ul>
+<p><b>Interpretação:</b> as quantidades em mols de sal e de açúcar são quase iguais, como recomendam os protocolos de reidratação. Para 500 mL, usam-se 1,75 g de sal e 10 g de açúcar.</p>
+<p>[[exp:sal=3.5,acu=20,V=1|Conferir: 1 L]] [[exp:sal=2,acu=10,V=.5|Conferir: meio litro]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Na zona rural, longe de postos de saúde, saber preparar o soro caseiro salva vidas, principalmente de crianças. A colher-medida distribuída pelos agentes de saúde evita erros de dose. Em caso de vômitos persistentes, sangue nas fezes ou sinais de desidratação grave, a criança deve ser levada ao serviço de saúde.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se você deixar um copo de soro caseiro destampado ao sol por algumas horas, a concentração aumenta, diminui ou fica igual? Por quê?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Solução = solvente + soluto(s).</li><li>Concentração comum C = m/V; em mol/L, M = n/V.</li><li>A medida certa do soro garante a reidratação.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o soro caseiro, rótulos de soluções, concentração e diluição. Os vestibulares pedem conversões entre g/L, mol/L e porcentagem.</p>`);
+
+LV('ureia-no-milho',`<h3>Quantos sacos de adubo comprar?</h3>
+<p>O técnico recomendou 90 kg de nitrogênio por hectare para o milho. Mas no comércio não se vende "nitrogênio puro": vende-se ureia, sulfato de amônio, nitrato de amônio, cada um com uma porcentagem diferente de nitrogênio. Para saber quanto comprar, é preciso entender a <b>composição</b> de cada adubo e fazer contas de <b>proporção</b>.</p>
+[[fig:|90 kg de N por hectare em 2 ha, usando ureia: cerca de 391 kg de adubo, ou 8 sacos de 50 kg.]]
+<h3>Fórmula e porcentagem em massa</h3>
+<p>A ureia tem fórmula CO(NH₂)₂. Sua massa molar é 12 + 16 + 2·(14 + 2) = 60 g/mol, dos quais 2·14 = 28 g são de nitrogênio. Logo, a porcentagem de nitrogênio é:</p>
+<div class="lveq">%N = 28 / 60 ≈ 46,7%<small>no adubo comercial, garantia de 46% de N</small></div>
+<h3>Quanto adubo para a dose recomendada</h3>
+<p>A massa de adubo necessária é a massa de nitrogênio dividida pela fração de nitrogênio do adubo:</p>
+<div class="lveq">m<sub>adubo</sub> = m<sub>N</sub> / %N &nbsp;&nbsp;·&nbsp;&nbsp; m<sub>N</sub> = dose · área</div>
+<p>Um adubo com menos nitrogênio exige mais massa para a mesma dose:</p>
+[[fig:f=.2|Com sulfato de amônio (20% de N): 900 kg de adubo, 18 sacos, para o mesmo nitrogênio.]]
+<p>[[exp:N=90,A=2,f=.33|Nitrato de amônio]] [[exp:N=150,A=2,f=.46|Dose maior]] [[exp:N=90,A=10,f=.46|Roçado de 10 ha]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A recomendação é em kg de <b>nitrogênio</b>, não em kg de adubo. E o preço deve ser comparado por quilo de nutriente: um saco mais barato pode sair mais caro por quilo de N.</div>
+<h3>Exemplo resolvido</h3>
+<p>A recomendação para o milho é 90 kg de N por hectare. Quantos kg de ureia (46% de N) e de sulfato de amônio (20% de N) seriam necessários para 2 ha?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Nitrogênio total: 90 · 2 = 180 kg de N.</li><li>Ureia: 180 ÷ 0,46 ≈ <b>391 kg</b> (8 sacos).</li><li>Sulfato de amônio: 180 ÷ 0,20 = <b>900 kg</b> (18 sacos).</li></ul>
+<p>[[exp:N=90,A=2,f=.46|Conferir: ureia]] [[exp:N=90,A=2,f=.2|Conferir: sulfato]]</p>
+<h3>No dia a dia do campo</h3>
+<p>O agrônomo ou técnico da Ematerce recomenda a dose de nitrogênio pela análise de solo e pela produtividade esperada. A ureia deve ser incorporada ao solo úmido, porque, na superfície seca, parte do nitrogênio escapa como amônia. Leguminosas como feijão de corda, guandu e mucuna fixam nitrogênio do ar e reduzem a necessidade de adubo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se um saco de ureia custa R$ 180 e um de sulfato de amônio custa R$ 100, qual sai mais barato por quilo de nitrogênio?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Porcentagem em massa: massa do elemento ÷ massa molar.</li><li>Ureia, CO(NH₂)₂: cerca de 46% de N.</li><li>m<sub>adubo</sub> = m<sub>N</sub> / %N.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra cálculos de adubação, porcentagem em massa e o ciclo do nitrogênio. Os vestibulares pedem massa molar, composição centesimal e estequiometria.</p>`);
+
+LV('botijao-e-co2',`<h3>Um botijão de 13 kg, quantos quilos de CO₂?</h3>
+<p>Um botijão de gás de 13 kg dura algumas semanas na cozinha. Quando todo esse gás queima, quanto gás carbônico vai para o ar? A resposta surpreende: mais de 39 kg, três vezes a massa do gás. Para entender como isso é possível, é preciso fazer o cálculo das quantidades numa reação química: a <b>estequiometria</b>.</p>
+[[fig:|13 kg de butano queimados: formam-se cerca de 39 kg de CO₂ e são consumidos uns 47 kg de oxigênio.]]
+<h3>A equação química balanceada</h3>
+<p>Numa reação, os átomos não são criados nem destruídos, só rearranjados (lei de Lavoisier). Por isso a equação precisa estar <b>balanceada</b>: o mesmo número de átomos de cada elemento dos dois lados. Para a combustão do butano:</p>
+<div class="lveq">2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O</div>
+<p>Os coeficientes indicam a proporção em <b>mols</b>: 2 mol de butano produzem 8 mol de CO₂, ou seja, cada mol de butano forma 4 mol de CO₂.</p>
+<h3>De massa para mol e de mol para massa</h3>
+<p>O caminho do cálculo é sempre o mesmo: converter a massa dada em mols (n = m/MM), usar a proporção da equação e converter de volta para massa. O CO₂ pesa mais que o butano porque cada carbono do combustível se junta a dois átomos de oxigênio retirados do ar:</p>
+[[fig:f=2|13 kg de etanol: formam-se cerca de 25 kg de CO₂, menos que o butano, porque o etanol já contém oxigênio.]]
+<p>[[exp:m=13,f=1|Metano (biogás)]] [[exp:m=45,f=0|Botijão de 45 kg]] [[exp:m=1,f=0|1 kg de butano]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A proporção da equação é em <b>mols</b>, e não em gramas. E a massa se conserva: a soma das massas dos produtos é igual à soma das massas do combustível e do oxigênio consumido.</div>
+<h3>Exemplo resolvido</h3>
+<p>Quanto CO₂ se forma ao queimar todo o butano de um botijão de 13 kg? (C₄H₁₀ = 58 g/mol; CO₂ = 44 g/mol)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Mols de butano: 13 000 ÷ 58 ≈ 224 mol.</li><li>Proporção 1 : 4 ⇒ 224 · 4 ≈ 897 mol de CO₂.</li><li>Massa: 897 · 44 ≈ 39 500 g ≈ <b>39 kg de CO₂</b>.</li></ul>
+<p>[[exp:m=13,f=0|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>O gás de botijão (GLP) é uma mistura de propano e butano. Uma família que usa um botijão por mês emite cerca de 39 kg de CO₂ só cozinhando. O biogás e a lenha de manejo sustentável têm carbono de ciclo curto, retirado recentemente da atmosfera pelas plantas, enquanto o GLP é de origem fóssil.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se a massa se conserva, por que as cinzas da lenha pesam muito menos que a lenha queimada?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Equação balanceada: mesmos átomos dos dois lados.</li><li>Coeficientes = proporção em mols.</li><li>Roteiro: massa → mol → proporção → mol → massa.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra estequiometria em combustíveis, emissões de CO₂ e pegada de carbono quase todo ano. Os vestibulares pedem cálculos com reagente limitante, rendimento e pureza.</p>`);
+
+LV('ovo-que-boia',`<h3>O teste da avó</h3>
+<p>A avó coloca o ovo numa bacia d'água: se afunda, está fresco; se boia, está velho. E se ela colocar bastante sal na água, até o ovo fresco sobe. O teste funciona por causa de uma propriedade da matéria: a <b>densidade</b>.</p>
+[[fig:|Ovo de 5 dias na água pura: densidade de cerca de 1,07 g/mL, maior que a da água, e ele afunda.]]
+<h3>Densidade</h3>
+<p>A <b>densidade</b> é a relação entre a massa de um corpo e o volume que ele ocupa:</p>
+<div class="lveq">d = m / V<small>água pura ≈ 1,00 g/mL · salmoura com muito sal ≈ 1,10 g/mL</small></div>
+<p>Um corpo <b>afunda</b> num líquido se sua densidade é maior que a do líquido, e <b>boia</b> se é menor. Se as densidades são iguais, ele fica parado no meio.</p>
+<h3>Por que o ovo velho boia</h3>
+<p>A casca do ovo tem poros. Com o passar dos dias, a água de dentro evapora através deles e é substituída por ar, que forma uma bolsa (a câmara de ar) numa das pontas. A massa diminui, mas o volume continua o mesmo: a densidade cai, até ficar menor que a da água:</p>
+[[fig:dias=30|Ovo de 30 dias: a densidade caiu para cerca de 0,96 g/mL, e ele boia na água pura.]]
+<h3>O efeito do sal</h3>
+<p>Dissolver sal aumenta a massa da água muito mais do que o volume, e a densidade do líquido sobe. Por isso até um ovo fresco pode boiar numa salmoura bem concentrada.</p>
+<p>[[exp:dias=5,sal=150|Ovo fresco na salmoura]] [[exp:dias=5,sal=95|Fica no meio]] [[exp:dias=20,sal=0|Ovo de 20 dias]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Densidade não é o mesmo que peso: um objeto leve pode afundar (como uma pedrinha) e um pesado pode boiar (como um tronco). O que conta é a massa <b>por volume</b>, comparada com a do líquido.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um ovo tem massa de 60 g e volume de 55 cm³. Ele afunda na água? E numa salmoura de densidade 1,10 g/mL? Depois de 4 semanas, perdeu 6 g de água. E agora?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Densidade: 60 ÷ 55 ≈ 1,09 g/cm³.</li><li>Na água (1,00 g/mL): <b>afunda</b>. Na salmoura (1,10 g/mL): <b>boia</b>.</li><li>Depois de 4 semanas: 54 ÷ 55 ≈ 0,98 g/cm³: o ovo velho <b>boia</b> até na água pura.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Nas feiras e cozinhas do interior, o teste da água separa ovos frescos (deitados no fundo), mais velhos (em pé no fundo) e estragados (boiando). Na produção de queijo, o sal da salmoura é verificado pela densidade com densímetros, e nos postos de combustível, a densidade indica se o etanol foi adulterado com água.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que é mais fácil boiar na água do mar do que na água do açude?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Densidade: d = m/V.</li><li>Afunda se d<sub>corpo</sub> &gt; d<sub>líquido</sub>; boia se for menor.</li><li>Ovo velho perde água e boia; sal aumenta a densidade da água.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra densidade em contextos como adulteração de combustíveis, separação de lixo plástico e flutuação. Os vestibulares pedem cálculos de densidade e de misturas.</p>`);
