@@ -191,3 +191,106 @@ LV('compostagem',`<h3>Lixo que vira adubo</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Decompositores reciclam a matéria orgânica e liberam nutrientes.</li><li>Compostagem precisa de ar, umidade certa e relação C/N equilibrada.</li><li>O calor do monte vem da respiração dos microrganismos.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra compostagem, decomposição, ciclos biogeoquímicos e destinação do lixo orgânico. Os vestibulares pedem o papel dos decompositores e a diferença entre processos aeróbios e anaeróbios.</p>`);
+
+LV('microscopio-da-escola',`<h3>Um mundo invisível a olho nu</h3>
+<p>Quando o microscópio chegou à escola, a turma descobriu que a casca da cebola é feita de "tijolinhos", que o sangue tem bolinhas vermelhas e que o iogurte está cheio de seres vivos minúsculos. Todos os seres vivos são formados por <b>células</b>, e a maioria delas é pequena demais para ser vista sem aumento. O microscópio óptico foi o instrumento que revelou esse mundo.</p>
+[[fig:|Célula da casca da cebola (100 μm) com objetiva de 10×: aumento total de 100×, e ela aparece com cerca de 1 cm.]]
+<h3>A teoria celular</h3>
+<p>No século XIX, os cientistas concluíram que: todos os seres vivos são formados por células; a célula é a menor unidade com vida; e toda célula vem de outra célula. As células são de dois tipos: <b>procarióticas</b>, sem núcleo organizado, como as bactérias; e <b>eucarióticas</b>, com núcleo, como as de plantas, animais e fungos.</p>
+<h3>Tamanho das células</h3>
+<p>As células são medidas em micrômetros: 1 μm é a milésima parte de um milímetro. Uma bactéria tem cerca de 1 μm; uma hemácia, 7 μm; uma célula da casca de cebola, cerca de 100 μm.</p>
+<h3>O aumento do microscópio</h3>
+<p>O microscópio óptico tem duas lentes: a <b>ocular</b>, onde se coloca o olho (em geral 10×), e a <b>objetiva</b>, perto da lâmina. O aumento total é o produto dos dois:</p>
+<div class="lveq">aumento total = ocular × objetiva &nbsp;&nbsp;·&nbsp;&nbsp; tamanho aparente = tamanho real × aumento</div>
+[[fig:c=0,ob=100|Bactéria do iogurte (1 μm) com a objetiva de 100× de imersão: aumento de 1 000×, e ela aparece com cerca de 1 mm.]]
+<p>[[exp:c=1,ob=40|Hemácia a 400×]] [[exp:c=2,ob=40|Levedura do fermento]] [[exp:c=4,ob=10|Folha com cloroplastos]] [[exp:c=0,ob=4|Bactéria com pouco aumento]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Aumentar demais nem sempre ajuda: com aumento grande, o campo de visão fica pequeno e só cabe um pedaço da célula. E vírus, que são muito menores que as bactérias, não aparecem no microscópio óptico.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma hemácia de 7 μm é observada com ocular de 10× e objetiva de 40×. Qual é o aumento total e o tamanho aparente da imagem?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Aumento total: 10 · 40 = <b>400×</b>.</li><li>Tamanho aparente: 7 μm · 400 = 2 800 μm = <b>2,8 mm</b>.</li><li>Com a objetiva de 100× (1 000×), ela pareceria ter 7 mm.</li></ul>
+<p>[[exp:c=1,ob=40|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Com um microscópio simples, é possível observar a casca da cebola, as células da folha com cloroplastos, o fermento de pão e as bactérias do iogurte. Também dá para ver larvas e microrganismos da água do açude, o que ajuda a entender por que a água precisa ser tratada antes de beber.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que os cientistas só descobriram que as doenças podiam ser causadas por microrganismos depois da invenção do microscópio?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Todo ser vivo é formado por células; toda célula vem de outra célula.</li><li>Procariontes (sem núcleo) e eucariontes (com núcleo).</li><li>Aumento total = ocular × objetiva.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a teoria celular, a diferença entre células procarióticas e eucarióticas e cálculos de aumento e escala. Os vestibulares pedem as organelas e suas funções.</p>`);
+
+LV('celula-no-sal',`<h3>Por que a salada temperada murcha?</h3>
+<p>A alface temperada com sal muito antes de servir murcha no prato. A hemácia colocada em água pura incha e estoura. A planta murcha num solo salinizado, mesmo úmido. Em todos esses casos, a água está entrando ou saindo das células por <b>osmose</b>, um movimento que depende da diferença de concentração entre o interior da célula e o meio.</p>
+[[fig:|Hemácia em solução com 0,9% de sal (soro fisiológico): meio isotônico, ela mantém a forma.]]
+<h3>A membrana plasmática</h3>
+<p>Toda célula é envolvida pela <b>membrana plasmática</b>, que controla o que entra e sai. Ela é <b>semipermeável</b>: a água a atravessa com facilidade, mas muitos solutos, como o sal, não. As células vegetais têm ainda uma <b>parede celular</b> rígida de celulose por fora da membrana.</p>
+<h3>Osmose</h3>
+<p>Na <b>osmose</b>, a água atravessa a membrana do meio <b>menos concentrado</b> para o <b>mais concentrado</b> em solutos. Comparando o meio com o interior da célula:</p>
+<ul><li><b>Isotônico</b>: mesma concentração; entra e sai a mesma quantidade de água.</li><li><b>Hipotônico</b>: meio menos concentrado; a água entra na célula.</li><li><b>Hipertônico</b>: meio mais concentrado; a água sai da célula.</li></ul>
+<div class="lveq">a água vai para onde há mais soluto</div>
+<p>A hemácia, sem parede, incha e pode estourar em meio hipotônico (hemólise) e murcha em meio hipertônico. A célula vegetal, em meio hipotônico, fica firme (túrgida) porque a parede segura; em meio hipertônico, a membrana se descola da parede: é a <b>plasmólise</b>.</p>
+[[fig:C=3|Hemácia em água com 3% de sal: meio hipertônico, ela perde água e murcha.]]
+<p>[[exp:C=0,tp=1|Hemácia em água pura]] [[exp:C=0,tp=0|Folha em água pura]] [[exp:C=3,tp=0|Folha em água salgada]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Na osmose, quem se move é a <b>água</b>, e não o sal. E "hipertônico" e "hipotônico" são sempre comparações: um meio só é hipertônico em relação a outro.</div>
+<h3>Exemplo resolvido</h3>
+<p>O que acontece com hemácias e com células de folha de alface colocadas em água destilada, em soro 0,9% e em água com 3% de sal?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Água destilada (hipotônica): hemácias incham e estouram; células de alface ficam túrgidas, firmes.</li><li>Soro 0,9% (isotônico para hemácias): as hemácias mantêm a forma.</li><li>Água com 3% de sal (hipertônica): hemácias murcham; células de alface sofrem plasmólise.</li></ul>
+<p>[[exp:C=0,tp=1|Conferir: água destilada]] [[exp:C=3,tp=0|Conferir: alface na salmoura]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Salgar a carne de sol, fazer doce em calda e temperar a salada são situações de osmose. Irrigar com água salobra prejudica as plantas porque a solução do solo fica hipertônica e as raízes têm dificuldade de absorver água. No hospital, injetar água pura na veia seria perigoso; por isso se usa soro isotônico.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Peixes de água doce e de água salgada enfrentam problemas opostos com a osmose. Que problema cada um tem?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Membrana semipermeável: deixa passar a água, segura muitos solutos.</li><li>Osmose: água vai do meio menos para o mais concentrado.</li><li>Hipotônico: célula incha; hipertônico: murcha ou plasmolisa.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra osmose na conservação de alimentos, soro fisiológico, salinização e transporte pela membrana. Os vestibulares pedem a comparação entre transporte passivo e ativo.</p>`);
+
+LV('mitose-cicatrizacao',`<h3>Como o corte da enxada fecha sozinho?</h3>
+<p>Um corte no dedo durante a capina fecha em alguns dias. A pele perdida é reposta por células novas, produzidas pela divisão das células vizinhas. Esse tipo de divisão, que gera células idênticas à original, é a <b>mitose</b>. Ela também faz a criança crescer e a maniva de mandioca virar uma planta inteira.</p>
+[[fig:|Uma célula que se divide a cada 24 h: em 4 dias, gera 16 células.]]
+<h3>O ciclo celular</h3>
+<p>A vida de uma célula que se divide tem duas grandes etapas: a <b>interfase</b>, a mais longa, em que a célula cresce e <b>duplica seu DNA</b>; e a <b>divisão</b> propriamente dita, a mitose, em que as cópias se separam igualmente para duas células-filhas.</p>
+<h3>As fases da mitose</h3>
+<ul><li><b>Prófase</b>: os cromossomos se condensam e ficam visíveis.</li><li><b>Metáfase</b>: os cromossomos se alinham no meio da célula.</li><li><b>Anáfase</b>: as cópias de cada cromossomo se separam para polos opostos.</li><li><b>Telófase</b>: formam-se dois núcleos, e a célula se divide em duas.</li></ul>
+<p>Cada célula-filha recebe o <b>mesmo número de cromossomos</b> da célula-mãe: no ser humano, 46.</p>
+<h3>O crescimento exponencial</h3>
+<p>A cada ciclo, o número de células dobra. Depois de n ciclos, uma célula gerou:</p>
+<div class="lveq">N = 2ⁿ &nbsp;&nbsp;·&nbsp;&nbsp; n = tempo total / duração do ciclo</div>
+[[fig:T=8|Com ciclos de 8 h, em 4 dias são 12 divisões: mais de 4 000 células a partir de uma.]]
+<p>[[exp:T=48,d=4|Ciclo lento]] [[exp:T=24,d=10|10 dias]] [[exp:T=8,d=10|Ciclo rápido por 10 dias]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A mitose <b>não</b> reduz o número de cromossomos: as células-filhas são geneticamente iguais à célula-mãe. Quem reduz pela metade é a meiose.</div>
+<h3>Exemplo resolvido</h3>
+<p>Num corte, uma célula da pele se divide a cada 12 horas. Quantas células ela gera em 3 dias, se todas continuarem se dividindo? Quantos cromossomos tem cada uma?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Ciclos em 3 dias: 72 ÷ 12 = 6.</li><li>Células: N = 2⁶ = <b>64</b>.</li><li>Cada uma tem <b>46 cromossomos</b>, como a célula original.</li></ul>
+<p><b>Interpretação:</b> na cicatrização real, as células param de se dividir quando o espaço é preenchido (inibição por contato). No câncer, esse controle falha, e a divisão continua sem parar.</p>
+<p>[[exp:T=12,d=3|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Plantar mandioca por maniva, cana por tolete e palma por raquete é reprodução por mitose: as novas plantas são clones da planta-mãe. Isso mantém as características boas, mas deixa o roçado inteiro igualmente vulnerável a uma mesma doença.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o tratamento do câncer com quimioterapia costuma causar queda de cabelo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Mitose: uma célula forma duas células-filhas idênticas.</li><li>Fases: prófase, metáfase, anáfase e telófase.</li><li>Crescimento: N = 2ⁿ; o câncer é a divisão sem controle.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra mitose na cicatrização, no crescimento, no câncer e na clonagem de plantas. Os vestibulares pedem as fases da mitose e a comparação com a meiose.</p>`);
+
+LV('meiose-variabilidade',`<h3>Irmãos, mas diferentes</h3>
+<p>Na mesma barrigada, filhos do mesmo bode e da mesma cabra, os cabritos nascem com cores e tamanhos diferentes. Se os pais são os mesmos, de onde vem tanta diferença? A resposta está na <b>meiose</b>, o tipo de divisão que forma os gametas e que embaralha os genes a cada geração.</p>
+[[fig:|Com 30 pares de cromossomos, como na cabra, cada animal pode formar mais de 1 bilhão de tipos de gametas, sem contar o crossing-over.]]
+<h3>Células diploides e haploides</h3>
+<p>As células do corpo têm cromossomos aos <b>pares</b>: um de cada par veio do pai, e o outro, da mãe. São células <b>diploides</b> (2n). Os gametas têm só um cromossomo de cada par: são <b>haploides</b> (n). Na fecundação, dois gametas se unem e o número 2n é restabelecido. Na cabra, 2n = 60 e n = 30.</p>
+<h3>A meiose</h3>
+<p>A meiose tem <b>duas divisões</b> seguidas e produz quatro células haploides, geneticamente diferentes. Duas fontes de variação acontecem nela:</p>
+<ul><li><b>Segregação independente</b>: na primeira divisão, cada par de cromossomos se separa ao acaso, independentemente dos outros. Com n pares, são 2ⁿ combinações possíveis de gametas.</li><li><b>Crossing-over</b> (permutação): cromossomos do mesmo par trocam pedaços entre si, criando combinações novas de genes.</li></ul>
+<div class="lveq">tipos de gametas (só pela segregação) = 2ⁿ</div>
+<p>Somando a fecundação, que junta um gameta qualquer do pai com um qualquer da mãe, as combinações possíveis são astronômicas:</p>
+[[fig:n=3|Com só 3 pares de cromossomos: 8 tipos de gametas e 64 combinações na fecundação.]]
+<p>[[exp:n=1,co=0|Um par]] [[exp:n=23,co=1|Ser humano (23 pares)]] [[exp:n=30,co=0|Cabra, sem crossing-over]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A meiose <b>reduz</b> o número de cromossomos pela metade e gera células diferentes; a mitose mantém o número e gera células iguais. E a variabilidade vem da meiose e da fecundação, não de mutações a cada geração.</div>
+<h3>Exemplo resolvido</h3>
+<p>A cabra tem 2n = 60 cromossomos. Quantos cromossomos há em cada gameta? Quantas combinações de cromossomos inteiros um bode pode produzir só pela segregação independente?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Gametas: n = 60 ÷ 2 = <b>30 cromossomos</b>.</li><li>Combinações: 2³⁰ ≈ <b>1,07 bilhão</b> de tipos de gametas.</li></ul>
+<p><b>Interpretação:</b> com o crossing-over, o número real é ainda muito maior; por isso os cabritos de uma mesma cria são diferentes entre si.</p>
+<p>[[exp:n=30,co=1|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Na seleção de reprodutores, os criadores aproveitam essa variação para escolher os melhores animais. Já os roçados plantados só por clones (maniva, tolete, raquete) têm pouca variabilidade, e uma praga nova pode atingir todas as plantas da mesma forma.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a reprodução sexuada, que exige encontrar um parceiro, é tão comum na natureza, se a reprodução por clones é mais simples?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Meiose: duas divisões, quatro células haploides diferentes.</li><li>Variabilidade: segregação independente (2ⁿ) e crossing-over.</li><li>Fecundação restabelece o número diploide.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a importância da reprodução sexuada para a variabilidade genética e a comparação entre mitose e meiose. Os vestibulares pedem as fases da meiose e o cálculo de tipos de gametas.</p>`);
