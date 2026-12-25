@@ -693,3 +693,98 @@ LV('forcas-intermoleculares',`<h3>Por que a água ferve tão "tarde"?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Moléculas polares têm cargas parciais; apolares não.</li><li>Forças: London &lt; dipolo-dipolo &lt; ligações de hidrogênio.</li><li>Forças mais fortes: maior ponto de ebulição; semelhante dissolve semelhante.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra polaridade, solubilidade e pontos de ebulição em contextos como combustíveis, detergentes e vazamentos de petróleo. Os vestibulares pedem a comparação de pontos de ebulição e a geometria molecular.</p>`);
+
+LV('sabao-e-detergente',`<h3>Por que só água não tira a gordura?</h3>
+<p>Lave uma panela engordurada só com água e a gordura continua lá, em gotas brilhantes. Com um pouco de sabão, sai tudo. O sabão funciona como uma ponte entre duas substâncias que não se misturam: a água, polar, e a gordura, apolar. O segredo está na estrutura das suas moléculas.</p>
+[[fig:|5 g/L de sabão comum em água mole: formam-se micelas e cerca de 83% da gordura sai.]]
+<h3>A molécula de sabão</h3>
+<p>O sabão é um sal de ácido graxo, como o estearato de sódio. Sua molécula tem duas partes: uma <b>cauda</b> longa de carbono e hidrogênio, <b>apolar</b> (hidrofóbica), que interage com a gordura; e uma <b>cabeça</b> com carga, <b>polar</b> (hidrofílica), que interage com a água. Substâncias assim são chamadas <b>tensoativos</b> ou surfactantes.</p>
+<h3>As micelas</h3>
+<p>Na água, as moléculas de sabão envolvem as gotas de gordura com as caudas para dentro e as cabeças para fora, formando <b>micelas</b>. A gordura fica presa no interior, e a micela, com a superfície carregada, se dispersa na água e é levada no enxágue.</p>
+<div class="lveq">cauda apolar ↔ gordura &nbsp;&nbsp;·&nbsp;&nbsp; cabeça polar ↔ água</div>
+<h3>Sabão e água dura</h3>
+<p>A água de alguns poços, que passa por rochas calcárias, é <b>dura</b>: tem muitos íons Ca²⁺ e Mg²⁺. Esses íons reagem com o sabão comum e formam sais insolúveis, a "nata" que não faz espuma, e parte do sabão se perde. Os <b>detergentes sintéticos</b> não formam esses precipitados e funcionam também em água dura:</p>
+[[fig:a=1|Sabão comum em água dura: parte dele precipita com o cálcio, e só cerca de 33% da gordura sai.]]
+<p>[[exp:q=5,a=1,p=1|Detergente em água dura]] [[exp:q=1,a=0,p=0|Pouquíssimo sabão]] [[exp:q=10,a=1,p=0|Mais sabão na água dura]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Espuma não é sinal de limpeza: o que limpa são as micelas. E detergentes não biodegradáveis formam espuma nos rios e açudes, prejudicando a vida aquática.</div>
+<h3>Exemplo resolvido</h3>
+<p>Explique por que lavar louça engordurada só com água não funciona, mas com detergente sim.</p>
+<p><b>Resolução:</b></p>
+<ul><li>A gordura é apolar e a água é polar: as interações água-água são mais fortes que as água-gordura, e elas não se misturam.</li><li>O detergente tem uma parte apolar, que interage com a gordura, e uma parte polar ou iônica, que interage com a água.</li><li>Formam-se micelas com a gordura no interior; elas se dispersam na água e são levadas no enxágue.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Muitas famílias da roça fazem sabão com sebo de boi ou óleo usado e soda cáustica: é a reação de <b>saponificação</b>. A soda é corrosiva e deve ser manuseada com luvas e óculos, longe de crianças, sempre colocada na água, nunca o contrário, porque a dissolução libera muito calor. Reaproveitar o óleo de fritura no sabão evita que ele polua a água.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a roupa lavada com água de poço calcário fica áspera e o sabão rende menos?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Sabão: cauda apolar e cabeça polar (tensoativo).</li><li>Micelas prendem a gordura e se dispersam na água.</li><li>Água dura (Ca²⁺, Mg²⁺) precipita o sabão comum; detergentes sintéticos resistem.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a ação do sabão, micelas, saponificação, água dura e impacto ambiental de detergentes. Os vestibulares pedem a estrutura dos tensoativos e a reação de saponificação.</p>`);
+
+LV('chuva-acida',`<h3>Quando a chuva corrói a pedra</h3>
+<p>Em regiões com muitas fábricas, usinas a carvão e tráfego de caminhões, estátuas de mármore se desgastam, peixes morrem nos lagos e folhas de árvores ficam manchadas. A culpada é a <b>chuva ácida</b>, formada quando poluentes lançados no ar reagem com a água das nuvens.</p>
+[[fig:|Emissões de 40% na região: a chuva cai com pH 4,6, ácida, e o lago chega a pH 6,1.]]
+<h3>Toda chuva é um pouco ácida</h3>
+<p>Mesmo sem poluição, a chuva tem pH de cerca de 5,6, porque o CO₂ do ar se dissolve na água e forma ácido carbônico, um ácido fraco: CO₂ + H₂O ⇌ H₂CO₃. Fala-se em chuva ácida quando o pH fica abaixo desse valor.</p>
+<h3>Os óxidos ácidos</h3>
+<p>A queima de carvão e de diesel com enxofre libera <b>dióxido de enxofre</b> (SO₂); os motores, em alta temperatura, formam <b>óxidos de nitrogênio</b> (NOₓ). Esses <b>óxidos ácidos</b> reagem com a água e o oxigênio do ar e formam ácidos fortes:</p>
+<div class="lveq">2 SO₂ + O₂ → 2 SO₃ &nbsp;&nbsp;·&nbsp;&nbsp; SO₃ + H₂O → H₂SO₄</div>
+<div class="lveq">4 NO₂ + O₂ + 2 H₂O → 4 HNO₃</div>
+<p>Os ácidos sulfúrico e nítrico baixam bastante o pH da chuva:</p>
+[[fig:e=80|Com emissões de 80%: chuva com pH 3,6, dez vezes mais ácida, e lago com pH 5,2.]]
+<p>[[exp:e=0,c=0|Sem poluição]] [[exp:e=80,c=10|Calcário no lago]] [[exp:e=100,c=0|Poluição máxima]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Chuva ácida e efeito estufa são problemas diferentes: a primeira vem principalmente de SO₂ e NOₓ; o segundo, de CO₂ e metano. E como o pH é logarítmico, cair de 5,6 para 4,6 significa dez vezes mais H⁺.</div>
+<h3>Os efeitos</h3>
+<p>A chuva ácida dissolve o carbonato de cálcio de mármores e calcários, acidifica lagos e solos, libera alumínio tóxico para as raízes e danifica folhas. Nos lagos, a aplicação de calcário neutraliza parte da acidez, o mesmo princípio da calagem do solo.</p>
+<h3>Exemplo resolvido</h3>
+<p>Uma estátua de mármore (CaCO₃) se desgasta com a chuva ácida. Escreva a reação com ácido sulfúrico e explique por que a estátua perde massa.</p>
+<p><b>Resolução:</b></p>
+<ul><li>CaCO₃(s) + H₂SO₄(aq) → CaSO₄(s) + H₂O(l) + CO₂(g).</li><li>O carbonato vira sulfato de cálcio (gesso), mais solúvel, que se desfaz com a água.</li><li>O CO₂ escapa como gás: parte da massa da estátua vai para o ar.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>No sertão, a chuva vem limpa do mar e tem pH próximo do natural. Mas a fumaça de queimadas e dos motores a diesel lança poluentes. Medir o pH da água da cisterna com extrato de repolho roxo é um bom jeito de acompanhar a qualidade da chuva.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a chuva ácida pode cair a centenas de quilômetros da fábrica que lançou os poluentes?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Chuva natural: pH ≈ 5,6, por causa do CO₂.</li><li>SO₂ e NOₓ formam H₂SO₄ e HNO₃: chuva ácida.</li><li>Efeitos: corrosão de mármore, acidificação de lagos e solos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra chuva ácida, óxidos ácidos, combustíveis com enxofre e corrosão de monumentos com frequência. Os vestibulares pedem as reações de formação dos ácidos e a classificação de óxidos.</p>`);
+
+LV('isomeria',`<h3>Mesma fórmula, substâncias diferentes</h3>
+<p>O etanol do posto e o éter dimetílico têm exatamente a mesma fórmula molecular: C₂H₆O. Mas o etanol é um líquido que ferve a 78 °C, e o éter é um gás à temperatura ambiente. Como pode? Os átomos são os mesmos, mas estão <b>ligados de formas diferentes</b>. Esse fenômeno é a <b>isomeria</b>.</p>
+[[fig:|C₂H₆O: etanol e éter dimetílico, isômeros de função, com propriedades muito diferentes.]]
+<h3>O que são isômeros</h3>
+<p><b>Isômeros</b> são substâncias diferentes com a mesma fórmula molecular. Eles se dividem em dois grandes grupos:</p>
+<ul><li><b>Isomeria plana</b>: as fórmulas estruturais são diferentes. Pode ser de <b>função</b> (álcool e éter), de <b>cadeia</b> (normal e ramificada), de <b>posição</b> (o grupo funcional em outro carbono), entre outras.</li><li><b>Isomeria espacial</b>: a sequência de ligações é a mesma, mas o arranjo no espaço é diferente. Pode ser <b>geométrica</b> (cis e trans, em duplas ligações ou anéis) ou <b>óptica</b> (moléculas que são imagens no espelho uma da outra).</li></ul>
+<h3>Isomeria óptica e o carbono quiral</h3>
+<p>Um carbono ligado a <b>quatro grupos diferentes</b> é chamado <b>quiral</b> (ou assimétrico). Moléculas com carbono quiral existem em duas formas, os <b>enantiômeros</b>, que são como a mão direita e a esquerda: iguais, mas não sobreponíveis. Eles desviam a luz polarizada em sentidos opostos.</p>
+[[fig:f=3|Isomeria espacial: mesma sequência de ligações, mas arranjo diferente dos grupos em torno da ligação dupla.]]
+<p>[[exp:f=1,k=0|Isomeria de cadeia]] [[exp:f=2,k=0|Isomeria de posição]] [[exp:f=0,k=1|O outro isômero de C₂H₆O]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Isômeros não são a mesma substância escrita de jeitos diferentes: têm propriedades diferentes. E desenhar a mesma cadeia "virada" não cria um isômero; é preciso mudar as ligações ou o arranjo no espaço.</div>
+<h3>Exemplo resolvido</h3>
+<p>O ácido lático, CH₃–CH(OH)–COOH, apresenta isomeria óptica? Justifique.</p>
+<p><b>Resolução:</b></p>
+<ul><li>O carbono do meio está ligado a –CH₃, –OH, –COOH e –H: quatro grupos diferentes.</li><li>É um <b>carbono quiral</b>.</li><li>Logo, existem <b>dois enantiômeros</b> (D e L), imagens especulares que desviam a luz polarizada em sentidos opostos.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>A coalhada e o queijo azedam por causa do ácido lático produzido pelas bactérias. Os seres vivos produzem quase sempre só um dos enantiômeros, porque as enzimas também são quirais. Em remédios, um enantiômero pode curar e o outro ser inativo ou até perigoso, como aconteceu com a talidomida.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que uma luva da mão direita não serve na mão esquerda, se as duas são "iguais"? Que relação isso tem com os enantiômeros?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Isômeros: mesma fórmula molecular, substâncias diferentes.</li><li>Plana: função, cadeia, posição; espacial: geométrica e óptica.</li><li>Carbono quiral (4 grupos diferentes) gera enantiômeros.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra isomeria óptica em fármacos (como a talidomida), isomeria cis-trans em gorduras e a identificação de carbonos quirais. Os vestibulares pedem a classificação dos tipos de isomeria.</p>`);
+
+LV('reacoes-organicas',`<h3>A química que transforma o campo</h3>
+<p>O sabão de sebo feito em casa, o etanol da usina, a margarina, o aroma artificial de fruta e a combustão no motor do carro flex são <b>reações orgânicas</b>. Cada uma transforma um grupo de moléculas em outro, e todas obedecem às mesmas regras de proporção e de <b>rendimento</b>.</p>
+[[fig:|Saponificação de 500 g de sebo com rendimento de 85%: cerca de 440 g de sabão.]]
+<h3>Principais tipos de reação orgânica</h3>
+<ul><li><b>Esterificação</b>: ácido carboxílico + álcool ⇌ éster + água. Forma os aromas de frutas.</li><li><b>Saponificação</b>: gordura (triglicerídeo) + base forte → sabão + glicerol.</li><li><b>Adição</b>: uma molécula se soma a uma dupla ligação, como na hidrogenação de óleos para fazer margarina.</li><li><b>Fermentação</b>: glicose → etanol + CO₂, feita por leveduras.</li><li><b>Combustão</b>: combustível + O₂ → CO₂ + H₂O + energia.</li></ul>
+<h3>Cálculo da quantidade de produto</h3>
+<p>Em qualquer reação, o roteiro é o mesmo: converter a massa do reagente em mols, usar a proporção da equação, converter para a massa do produto e aplicar o rendimento:</p>
+<div class="lveq">m<sub>produto</sub> = (m<sub>reagente</sub> / M<sub>reagente</sub>) · proporção · M<sub>produto</sub> · rendimento</div>
+[[fig:r=3|Fermentação de 500 g de glicose com 85% de rendimento: cerca de 217 g de etanol.]]
+<p>[[exp:r=0,m=500,y=85|Esterificação]] [[exp:r=2,m=500,y=85|Hidrogenação]] [[exp:r=4,m=500,y=100|Combustão do etanol]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Na saponificação, cada molécula de gordura forma <b>três</b> de sabão; na fermentação, cada glicose forma <b>duas</b> de etanol. Ignorar os coeficientes é o erro mais comum nesses cálculos.</div>
+<h3>Exemplo resolvido</h3>
+<p>Quantos gramas de etanol podem ser obtidos pela fermentação de 900 g de glicose, com rendimento de 80%? (C₆H₁₂O₆ = 180 g/mol; C₂H₅OH = 46 g/mol)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Mols de glicose: 900 ÷ 180 = 5 mol.</li><li>1 glicose → 2 etanol: 10 mol de etanol (teórico) = 460 g.</li><li>Com 80%: 0,8 · 460 = <b>368 g</b> de etanol.</li></ul>
+<p>[[exp:r=3,m=900,y=80|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>O Nordeste produz etanol e açúcar em usinas de Alagoas, Pernambuco e Paraíba. No sítio, o sabão caseiro é uma saponificação, e o biodigestor faz outra fermentação, em que bactérias transformam esterco em metano. A hidrogenação parcial de óleos, usada em algumas margarinas, forma gorduras trans, prejudiciais à saúde.</p>
+<div class="lvq"><b>💭 Para refletir.</b> O biodiesel é feito reagindo óleo vegetal com álcool. A que tipo de reação ele se parece mais: à esterificação ou à saponificação?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Esterificação, saponificação, adição, fermentação e combustão.</li><li>Roteiro: massa → mol → proporção → massa → rendimento.</li><li>Atenção aos coeficientes da equação.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra reações orgânicas em biocombustíveis, sabões, alimentos e polímeros, quase sempre com cálculo de rendimento. Os vestibulares pedem a identificação dos produtos e os mecanismos de reação.</p>`);
