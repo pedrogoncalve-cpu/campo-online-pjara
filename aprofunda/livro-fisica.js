@@ -1405,3 +1405,104 @@ LV('extensao-do-curral',`<h3>Por que a forrageira fica fraca no fim da extensão
 <div class="lvr"><b>Em resumo</b><ul><li>Segunda lei de Ohm: R = ρL/A.</li><li>Na extensão, o comprimento do fio é o dobro.</li><li>Queda de tensão ΔU = R·i; perda P = R·i².</li><li>Fio mais grosso: menos resistência, menos perda.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a escolha da bitola de fios, o efeito Joule em chuveiros e extensões e as perdas na transmissão. Os vestibulares pedem a segunda lei de Ohm e a potência dissipada.</p>`);
+
+LV('lampadas-do-terreiro',`<h3>Série ou paralelo: como ligar as lâmpadas da festa?</h3>
+<p>Para a festa junina, a turma vai pendurar lâmpadas no terreiro. Ligadas de um jeito, ficam fracas e, se uma queimar, apagam todas. Ligadas de outro, cada uma brilha forte e funciona sozinha. A diferença está na forma de <b>associar</b> os resistores: em <b>série</b> ou em <b>paralelo</b>.</p>
+[[fig:|Quatro lâmpadas de 60 W em série na rede de 220 V: cada uma recebe só 55 V e brilha com menos de 4 W.]]
+<h3>A lâmpada como resistor</h3>
+<p>Uma lâmpada de 60 W – 220 V é feita para dissipar 60 W quando recebe 220 V. Sua resistência é:</p>
+<div class="lveq">P = U² / R &nbsp;⇒&nbsp; R = U² / P = 220² ÷ 60 ≈ 807 Ω</div>
+<h3>Associação em série</h3>
+<p>Em série, as lâmpadas ficam uma depois da outra, num único caminho. A <b>mesma corrente</b> passa por todas, e a tensão da rede se <b>divide</b> entre elas. A resistência equivalente é a soma: R<sub>eq</sub> = R₁ + R₂ + ... Se uma queima, o caminho se abre e todas se apagam.</p>
+<h3>Associação em paralelo</h3>
+<p>Em paralelo, cada lâmpada é ligada diretamente aos dois fios da rede. Todas recebem a <b>mesma tensão</b> (220 V) e brilham com a potência nominal. A corrente total é a soma das correntes de cada uma, e a resistência equivalente é menor que a menor delas:</p>
+<div class="lveq">1/R<sub>eq</sub> = 1/R₁ + 1/R₂ + ...</div>
+[[fig:lig=1|As mesmas quatro lâmpadas em paralelo: cada uma recebe 220 V e brilha com os 60 W de projeto.]]
+<p>[[exp:n=4,lig=0,qm=1|Série, uma queimada]] [[exp:n=4,lig=1,qm=1|Paralelo, uma queimada]] [[exp:n=8,lig=0,qm=0|Oito em série]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Em série, dividir a tensão por 4 não divide a potência por 4: como P = U²/R, ela cai para 1/16. E em paralelo, cada nova lâmpada <b>aumenta</b> a corrente total no fio principal.</div>
+<h3>Exemplo resolvido</h3>
+<p>Quatro lâmpadas de 60 W – 220 V iluminam o terreiro. Qual é a potência total ligadas em paralelo? E em série?</p>
+<p><b>Resolução:</b></p>
+<ul><li>R de cada uma ≈ 807 Ω.</li><li>Paralelo: cada uma dissipa 60 W; total <b>240 W</b>; corrente 240 ÷ 220 ≈ 1,1 A.</li><li>Série: cada uma recebe 220 ÷ 4 = 55 V e dissipa 55² ÷ 807 ≈ 3,75 W; total <b>15 W</b>. As lâmpadas ficam quase apagadas.</li></ul>
+<p>[[exp:n=4,lig=1,qm=0|Conferir: paralelo]] [[exp:n=4,lig=0,qm=0|Conferir: série]]</p>
+<h3>No dia a dia do campo</h3>
+<p>As gambiarras de lâmpadas no terreiro são ligadas em paralelo. Os antigos pisca-piscas de Natal eram em série: uma lampadinha queimada apagava o cordão inteiro. Em casa, todas as tomadas estão em paralelo; por isso ligar muitos aparelhos no mesmo benjamim aumenta a corrente no fio e pode esquentá-lo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que os interruptores ficam em série com as lâmpadas que controlam, e não em paralelo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Série: mesma corrente, tensão dividida, R<sub>eq</sub> = soma; uma queima, todas apagam.</li><li>Paralelo: mesma tensão, correntes somadas; cada uma funciona sozinha.</li><li>Potência: P = U·i = U²/R = R·i².</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra instalações residenciais, associação de lâmpadas e o brilho em circuitos, quase sempre com esquemas. Os vestibulares pedem resistência equivalente, correntes e potências.</p>`);
+
+LV('pilha-e-bateria',`<h3>A pilha que marca 3 V mas não acende a lanterna</h3>
+<p>Uma lanterna com pilhas velhas fica fraca. Medindo com o voltímetro, as pilhas fora da lanterna ainda marcam quase a tensão de nova. O problema aparece quando a corrente começa a passar: a pilha "cansada" perde boa parte da tensão dentro dela mesma. Isso se explica pela <b>resistência interna</b> do gerador.</p>
+[[fig:|Pilhas de 3 V com resistência interna de 0,5 Ω acendendo uma lâmpada de 6 Ω: a lâmpada recebe 2,77 V, com rendimento de 92%.]]
+<h3>Força eletromotriz e resistência interna</h3>
+<p>Um <b>gerador</b>, como uma pilha ou bateria, transforma outra forma de energia (química, no caso) em energia elétrica. A tensão que ele produziria sem perdas é a <b>força eletromotriz</b> ε. Mas todo gerador real tem uma <b>resistência interna</b> r, e parte da tensão fica dentro dele quando a corrente passa:</p>
+<div class="lveq">U = ε − r · i &nbsp;&nbsp;·&nbsp;&nbsp; i = ε / (R + r)<small>U = tensão útil nos terminais · R = resistência externa (a lâmpada)</small></div>
+<p>Com o circuito aberto (i = 0), o voltímetro marca U = ε, e a pilha parece boa. Com corrente, a tensão cai. Com o envelhecimento, a resistência interna aumenta muito:</p>
+[[fig:r=3|A mesma pilha envelhecida, com r = 3 Ω: a lâmpada recebe só 2 V e o rendimento cai para 67%.]]
+<p>[[exp:e=3,r=0,R=6|Gerador ideal]] [[exp:e=3,r=4,R=6|Pilha bem gasta]] [[exp:e=12,r=.5,R=1|Curto quase total]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A força eletromotriz não é uma força: é uma tensão, medida em volts. E medir a pilha sem carga engana: o teste correto é com o aparelho ligado.</div>
+<h3>Rendimento do gerador</h3>
+<p>O rendimento é a fração da tensão que chega ao circuito externo: η = U/ε. A potência perdida dentro do gerador, como calor, é r·i².</p>
+<h3>Exemplo resolvido</h3>
+<p>Uma bateria de ε = 12 V e r = 0,5 Ω alimenta um farol de 5,5 Ω. Calcule a corrente, a tensão no farol e o rendimento.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Corrente: i = 12 ÷ (5,5 + 0,5) = <b>2 A</b>.</li><li>Tensão no farol: U = 12 − 0,5 · 2 = <b>11 V</b>.</li><li>Rendimento: η = 11 ÷ 12 ≈ <b>92%</b>; a bateria perde 0,5 · 2² = 2 W como calor.</li></ul>
+<p>[[exp:e=12,r=.5,R=5.5|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>A bateria do trator ou da moto pode "marcar 12 volts" e mesmo assim não dar partida. O motor de arranque pede uma corrente enorme e, com a resistência interna alta de uma bateria velha, quase toda a tensão cai dentro dela. Pilhas e baterias usadas devem ser levadas a pontos de coleta, porque contêm metais tóxicos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a luz do farol da moto diminui por um instante quando se aperta o botão de partida?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Gerador real: U = ε − r·i.</li><li>Corrente: i = ε/(R + r).</li><li>Rendimento: η = U/ε; a perda interna é r·i².</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra pilhas, baterias, a associação de pilhas e o descarte correto. Os vestibulares pedem a equação do gerador, gráficos U × i e rendimento.</p>`);
+
+LV('chuveiro-eletrico',`<h3>A chave verão-inverno do chuveiro</h3>
+<p>Na serra, a água do banho chega fria. Na posição "inverno", o chuveiro esquenta mais, e a conta de luz sobe. Fechando um pouco o registro, a água fica ainda mais quente. Por trás disso está o <b>efeito Joule</b>: a corrente elétrica, ao atravessar um resistor, transforma energia elétrica em calor.</p>
+[[fig:|Chave inverno (11 Ω) em 220 V, vazão de 4 L/min: 4 400 W de potência, e a água sai a cerca de 34 °C.]]
+<h3>Potência elétrica</h3>
+<p>A potência dissipada num resistor pode ser calculada de três formas equivalentes:</p>
+<div class="lveq">P = U · i = U² / R = R · i²</div>
+<p>Com a tensão da casa fixa, a forma mais útil é P = U²/R: <b>menor resistência, maior potência</b>. Por isso a posição inverno usa uma resistência menor (ou um trecho menor do mesmo fio).</p>
+<h3>Quanto a água esquenta</h3>
+<p>O calor produzido por segundo aquece a água que passa. Se a vazão em massa é m/Δt, o aumento de temperatura é:</p>
+<div class="lveq">P = (m/Δt) · c · ΔT &nbsp;⇒&nbsp; ΔT = P / [(m/Δt) · c]<small>c = 4 186 J/(kg·°C) · 1 L de água ≈ 1 kg</small></div>
+<p>Com menos vazão, a mesma potência aquece menos água, e ela sai mais quente:</p>
+[[fig:R=22|Chave verão (22 Ω): a potência cai à metade, 2 200 W, e a água sai a cerca de 26 °C.]]
+<p>[[exp:R=11,U=220,q=2.5|Registro mais fechado]] [[exp:R=11,U=127,q=4|Chuveiro de 220 V em 127 V]] [[exp:R=11,U=220,q=8|Registro todo aberto]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Na posição inverno a resistência é <b>menor</b>, e não maior. E ligar um chuveiro de 220 V numa rede de 127 V reduz a potência para cerca de um terço, porque P depende de U².</div>
+<h3>Exemplo resolvido</h3>
+<p>Um chuveiro de 220 V tem 11 Ω na posição inverno. Qual é a potência e a corrente? Com vazão de 3 L/min e água entrando a 18 °C, a que temperatura ela sai?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Potência: P = 220² ÷ 11 = <b>4 400 W</b>; corrente: i = 220 ÷ 11 = <b>20 A</b> (exige disjuntor e fio adequados).</li><li>Vazão: 3 L/min = 0,05 kg/s.</li><li>ΔT = 4 400 ÷ (0,05 · 4 186) ≈ 21 °C: a água sai a cerca de <b>39 °C</b>.</li></ul>
+<p>[[exp:R=11,U=220,q=3|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>Nas serras de Guaramiranga, Ubajara e Viçosa do Ceará, onde faz frio à noite, o chuveiro no inverno é o maior consumo de energia da casa. Banhos curtos economizam. Aquecedores solares de água, que podem ser feitos com garrafas PET e caixas de leite, reduzem muito esse gasto.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Um banho de 10 minutos por dia no inverno, num chuveiro de 4 400 W, consome quantos kWh em um mês?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Efeito Joule: corrente em resistor gera calor.</li><li>P = U²/R: menor resistência, mais potência.</li><li>ΔT = P/[(m/Δt)·c]: menos vazão, água mais quente.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra chuveiros elétricos com muita frequência: chave verão-inverno, potência, disjuntores e consumo. Os vestibulares combinam efeito Joule e calorimetria.</p>`);
+
+LV('conta-de-luz',`<h3>De onde vem o valor da conta de luz?</h3>
+<p>No fim do mês, a conta de luz do sítio chega, e a dúvida é sempre a mesma: qual aparelho pesa mais? A resposta não depende só da potência de cada um, mas também de <b>quanto tempo</b> ele fica ligado. O que a distribuidora cobra é a <b>energia elétrica consumida</b>, medida em quilowatt-hora.</p>
+[[fig:|Bomba 1 h por dia, ventilador 8 h, TV 4 h e 6 lâmpadas LED: cerca de 103 kWh por mês (com a geladeira), uns R$ 88.]]
+<h3>Potência e energia</h3>
+<p>A <b>potência</b> (em watts) diz quanta energia o aparelho usa a cada segundo. A <b>energia</b> consumida é a potência vezes o tempo de uso:</p>
+<div class="lveq">E = P · Δt<small>E em kWh se P em kW e Δt em horas · 1 kWh = 3 600 000 J</small></div>
+<p>O quilowatt-hora é a energia de um aparelho de 1 000 W funcionando por 1 hora. O valor da conta é o consumo vezes a tarifa: custo = E · tarifa.</p>
+<h3>Quem pesa mais na conta</h3>
+<p>Um aparelho de potência alta usado pouco tempo pode gastar menos que um de potência baixa ligado o dia todo. A bomba d'água, de 750 W, ligada por mais tempo, rapidamente passa a ser o maior gasto:</p>
+[[fig:bo=4|Bomba ligada 4 h por dia: o consumo sobe para cerca de 171 kWh e a conta passa de R$ 145.]]
+<p>[[exp:bo=0,ve=24,tv=4,la=6|Ventilador o dia todo]] [[exp:bo=1,ve=8,tv=4,la=15|15 lâmpadas]] [[exp:bo=1,ve=8,tv=4,la=6,ta=1.2|Tarifa mais cara]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Watt (W) é unidade de potência; quilowatt-hora (kWh) é unidade de energia. Para obter kWh, converta a potência para kW (divida por 1 000) e o tempo para horas.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma casa no sítio tem bomba de 750 W ligada 2 h por dia e 8 lâmpadas LED de 9 W acesas 6 h por dia. Quanto esses aparelhos consomem em 30 dias, e quanto custam com tarifa de R$ 0,80/kWh?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Bomba: 0,75 kW · 2 h · 30 = <b>45 kWh</b>.</li><li>Lâmpadas: 8 · 0,009 kW · 6 h · 30 ≈ <b>13 kWh</b>.</li><li>Total: cerca de 58 kWh; custo: 58 · 0,80 ≈ <b>R$ 46</b>.</li></ul>
+<p><b>Interpretação:</b> a bomba, ligada só 2 h por dia, responde por quase 80% desse valor. O experimento soma ainda cerca de 40 kWh da geladeira.</p>
+<p>[[exp:bo=2,ve=0,tv=0,la=8,ta=.8|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>O selo Procel e a etiqueta do Inmetro informam o consumo mensal de cada aparelho. Trocar lâmpadas por LED, regular o chuveiro no "verão" e bombear água nos horários de tarifa mais barata são economias diretas. Para irrigação, a tarifa rural com desconto noturno existe justamente para isso.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Uma lâmpada incandescente de 60 W e uma LED de 9 W iluminam quase igual. Em um ano, acesas 6 h por dia, qual a diferença no consumo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Energia: E = P·Δt, em kWh.</li><li>A conta depende da potência e do tempo de uso.</li><li>Custo = consumo (kWh) × tarifa.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a leitura da conta de luz, tabelas de aparelhos e o cálculo do consumo e do custo, quase todo ano. Os vestibulares pedem conversões entre kWh e joules.</p>`);
