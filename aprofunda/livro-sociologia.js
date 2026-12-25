@@ -210,3 +210,134 @@ LV('uberizacao',`<h3>Patrão de si mesmo?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Uberização: trabalho por plataformas, sem vínculo empregatício.</li><li>O trabalhador assume custos e riscos e é controlado por algoritmos.</li><li>É preciso calcular o ganho líquido por hora e considerar os direitos ausentes.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a precarização, a flexibilização e as novas formas de trabalho, muitas vezes com charges e dados. Os vestibulares pedem a relação com o neoliberalismo e a reforma trabalhista.</p>`);
+
+LV('socializacao',`<h3>Ninguém nasce pronto</h3>
+<p>Ao nascer, um bebê não sabe falar, não conhece as regras de convivência nem os valores da sua comunidade. Tudo isso é aprendido ao longo da vida, num processo que a Sociologia chama de <b>socialização</b>: a forma como nos tornamos membros de uma sociedade, interiorizando sua língua, normas, valores e modos de agir.</p>
+[[fig:|3 h com a família, 5 h na escola, 1 h na comunidade e 5 h nas telas: a escola empata com as mídias, com cerca de 36% do tempo.]]
+<h3>Socialização primária e secundária</h3>
+<ul><li><b>Primária</b>: acontece na infância, sobretudo na <b>família</b>. É a mais profunda, porque vem carregada de afeto: aprendemos a língua, os primeiros valores e a noção de quem somos.</li><li><b>Secundária</b>: ocorre ao longo da vida, em outras instituições, como a <b>escola</b>, a <b>religião</b>, o grupo de amigos, o trabalho e as <b>mídias</b>.</li></ul>
+<p>Esses espaços são chamados de <b>agentes</b> ou <b>instituições socializadoras</b>. Eles nem sempre transmitem os mesmos valores, e o jovem aprende a negociar entre eles.</p>
+<div class="lveq">participação de cada agente = horas com o agente ÷ total de horas × 100%</div>
+[[fig:f=6,e=4,r=2,m=1|Com mais tempo em família e na comunidade, a família volta a ser o principal agente em tempo de contato.]]
+<p>[[exp:f=1,e=4,r=0,m=10|Muitas horas de tela]] [[exp:f=3,e=5,r=1,m=6|O caso do exemplo]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Mais tempo não significa necessariamente mais influência. A família tem a força afetiva da socialização primária. Ainda assim, o tempo nas telas ajuda a entender o peso crescente das mídias e dos algoritmos na formação dos jovens.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um estudante passa por dia: 3 h com a família, 5 h na escola, 1 h na igreja ou em atividades comunitárias e 6 h no celular. Calcule a porcentagem do tempo em cada agente e reflita.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Total: 3 + 5 + 1 + 6 = 15 h.</li><li>Família: 3/15 = 20%; escola: 5/15 ≈ 33%; religião e comunidade: 1/15 ≈ 7%; celular: 6/15 = <b>40%</b>. [[exp:f=3,e=5,r=1,m=6|Conferir no experimento]]</li><li>O celular é o agente com mais tempo de contato, mais que a família e a escola. Isso mostra por que é importante usar as mídias de forma crítica.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>No campo, a socialização acontece também no trabalho junto aos pais na roça, nas festas da comunidade, nas novenas e nos mutirões. Hoje, o celular e a internet levam outros valores e modos de vida às comunidades rurais, o que traz oportunidades e desafios.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Que valores você aprendeu na família que são diferentes dos que aparecem nas redes sociais? Como você lida com essa diferença?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Socialização: processo pelo qual nos tornamos membros da sociedade.</li><li>Primária (família) e secundária (escola, religião, amigos, trabalho, mídias).</li><li>Os agentes podem transmitir valores diferentes e até conflitantes.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra os agentes de socialização, o papel da escola e a influência das mídias digitais. Os vestibulares pedem a distinção entre socialização primária e secundária.</p>`);
+
+LV('cidadania-marshall',`<h3>O que é ser cidadão?</h3>
+<p>Ser cidadão é ter direitos e deveres numa comunidade política. O sociólogo inglês <b>T. H. Marshall</b> (1893–1981) dividiu os direitos de cidadania em três tipos e mostrou que, na Inglaterra, eles foram conquistados numa certa ordem. O historiador <b>José Murilo de Carvalho</b>, no livro <i>Cidadania no Brasil</i>, mostrou que aqui a ordem foi diferente, com consequências até hoje.</p>
+[[fig:|No Brasil, os primeiros direitos ampliados foram os sociais, na Era Vargas, durante uma ditadura.]]
+<h3>Os três tipos de direitos</h3>
+<ul><li><b>Civis</b>: liberdade de ir e vir, de expressão, de crença; direito à propriedade, à igualdade perante a lei e a não ser preso sem ordem judicial.</li><li><b>Políticos</b>: votar, ser votado, organizar partidos, participar das decisões.</li><li><b>Sociais</b>: educação, saúde, trabalho, salário mínimo, aposentadoria, assistência social.</li></ul>
+<h3>Duas sequências</h3>
+<p>Na Inglaterra, segundo Marshall, vieram primeiro os direitos civis (século XVIII), depois os políticos (XIX) e, por fim, os sociais (XX). No Brasil, os direitos sociais avançaram primeiro, nas leis trabalhistas da Era Vargas (1930–1945), num período sem liberdade política; os direitos políticos se ampliaram depois, sobretudo com a Constituição de 1988; e os direitos civis continuam incompletos para grande parte da população.</p>
+[[fig:p=0,e=1|Na Inglaterra, a sequência começou pelos direitos civis.]]
+<p>[[exp:p=1,e=2|Brasil: 2ª etapa]] [[exp:p=1,e=3|Brasil: 3ª etapa]] [[exp:p=0,e=3|Inglaterra: 3ª etapa]]</p>
+<div class="lva"><b>⚠ Atenção.</b> José Murilo de Carvalho argumenta que, quando os direitos sociais chegam como "concessão" de um governante, a população tende a ver o Estado como um pai a quem se pede favores, e não como algo que os cidadãos controlam. Ele chamou isso de <b>estadania</b>.</div>
+<h3>Exemplo resolvido</h3>
+<p>Classifique os direitos: (a) aposentadoria rural; (b) votar aos 16 anos; (c) não ser preso sem ordem judicial ou flagrante; (d) escola pública gratuita; (e) liberdade de criticar o prefeito nas redes sociais.</p>
+<p><b>Resolução:</b></p>
+<ul><li>(a) <b>Social</b>: garante proteção e bem-estar.</li><li>(b) <b>Político</b>: participação na escolha dos governantes.</li><li>(c) <b>Civil</b>: proteção da liberdade e da integridade.</li><li>(d) <b>Social</b> (educação); (e) <b>civil</b> (liberdade de expressão).</li><li>Os três tipos se completam: sem liberdade de expressão, o voto perde força; sem educação, a participação fica limitada.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>No sertão, muitas famílias conheceram primeiro os direitos sociais (aposentadoria rural, Bolsa Família, escola, posto de saúde) e só depois os direitos políticos plenos. A participação em associações, sindicatos e conselhos municipais é uma forma de exercer a cidadania ativamente, e não só esperar do governo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Que direitos civis ainda não são garantidos para todos no Brasil? Pense na segurança, na Justiça e na liberdade de expressão.</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Direitos civis, políticos e sociais.</li><li>Inglaterra: civis → políticos → sociais.</li><li>Brasil: sociais primeiro, políticos depois, civis ainda incompletos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra os tipos de direitos, a Constituição de 1988 e a cidadania no Brasil. Os vestibulares pedem a comparação entre Marshall e José Murilo de Carvalho.</p>`);
+
+LV('bolsa-familia',`<h3>Uma política de transferência de renda</h3>
+<p>O <b>Bolsa Família</b> é um programa de <b>transferência de renda</b> do governo federal para famílias em situação de pobreza. Criado em 2003 e reformulado em 2023, ele combina um benefício em dinheiro com <b>condicionalidades</b> nas áreas de educação e saúde. Entender o cálculo ajuda a entender como funcionam as políticas sociais.</p>
+[[fig:|Família de 5 pessoas com renda de R$ 400: recebe R$ 960 por mês (regras de 2023).]]
+<h3>Quem tem direito</h3>
+<p>Pelas regras de 2023, têm direito as famílias inscritas no Cadastro Único com <b>renda por pessoa de até R$ 218</b> por mês.</p>
+<div class="lveq">renda por pessoa = renda total da família ÷ número de pessoas</div>
+<h3>Como se calcula</h3>
+<ul><li><b>Benefício de Renda de Cidadania</b>: R$ 142 por pessoa.</li><li><b>Benefício Complementar</b>: garante que nenhuma família receba menos de R$ 600.</li><li><b>Benefício Primeira Infância</b>: R$ 150 por criança de 0 a 6 anos.</li><li><b>Benefício Variável Familiar</b>: R$ 50 por gestante, nutriz ou jovem de 7 a 18 anos.</li></ul>
+[[fig:n=4,r=1200|Família de 4 pessoas com renda de R$ 1 200: R$ 300 por pessoa, acima do limite; não tem direito.]]
+<p>[[exp:n=1,r=0,k=0,j=0|Pessoa sozinha sem renda]] [[exp:n=8,r=600,k=3,j=3|Família grande]]</p>
+<h3>As condicionalidades</h3>
+<p>Para continuar recebendo, a família deve manter a frequência escolar das crianças e jovens, acompanhar a vacinação e o crescimento das crianças e fazer o pré-natal das gestantes. A ideia é aliviar a pobreza agora e ampliar as oportunidades da próxima geração.</p>
+<div class="lva"><b>⚠ Atenção.</b> Os valores e regras mudam com o tempo; o experimento usa as regras de 2023. Pesquisas mostram que o programa reduziu a extrema pobreza e a desnutrição infantil e não diminuiu a disposição para trabalhar dos beneficiários.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma família de 4 pessoas (2 adultos, uma criança de 3 anos e outra de 10) tem renda de R$ 400 por mês. Ela tem direito? Quanto recebe?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Renda por pessoa: 400 ÷ 4 = R$ 100, abaixo de R$ 218: <b>tem direito</b>.</li><li>Renda de Cidadania: 4 × 142 = R$ 568; o complemento leva a R$ 600.</li><li>Primeira Infância: R$ 150; Variável Familiar (criança de 10 anos): R$ 50.</li><li>Total: 600 + 150 + 50 = <b>R$ 800</b>. A renda passa de R$ 400 para R$ 1 200 (R$ 300 por pessoa). [[exp:n=4,r=400,k=1,j=1|Conferir no experimento]]</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Em muitos municípios do sertão, o Bolsa Família e as aposentadorias rurais movimentam o comércio local e garantem a alimentação nos anos de seca. As condicionalidades ligam o programa à escola e ao posto de saúde da comunidade.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que muitos economistas dizem que o dinheiro do Bolsa Família "volta" para a economia do município? Pense em onde as famílias gastam.</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Transferência de renda para famílias com renda por pessoa de até R$ 218.</li><li>R$ 142 por pessoa, mínimo de R$ 600, mais adicionais por crianças, jovens e gestantes.</li><li>Condicionalidades em educação e saúde.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra as políticas de transferência de renda, seus efeitos sobre a pobreza e o debate sobre assistencialismo e direitos sociais. Os vestibulares pedem a relação com a cidadania e a desigualdade.</p>`);
+
+LV('meritocracia-largada',`<h3>A mesma corrida, largadas diferentes</h3>
+<p>Duas jovens disputam a mesma vaga na universidade. Uma estudou em escola com tudo, fez cursinho e nunca precisou trabalhar. A outra estuda no campo, trabalha na roça e pega duas horas de ônibus. Se a vaga for decidida apenas pela nota, é justo dizer que venceu "a que mais se esforçou"? Esse é o debate sobre a <b>meritocracia</b>.</p>
+[[fig:|Esforço 80 contra uma vantagem inicial de 40, sem cotas: a jovem do campo tem só cerca de 28% de chance.]]
+<h3>O que é meritocracia</h3>
+<p>Meritocracia é a ideia de que as posições sociais devem ser distribuídas pelo <b>mérito</b>, isto é, pelo talento e pelo esforço, e não pela origem. É um ideal importante contra os privilégios de nascimento. O problema aparece quando se supõe que todos partem do mesmo ponto.</p>
+<h3>Bourdieu e os capitais</h3>
+<p>O sociólogo francês <b>Pierre Bourdieu</b> (1930–2002) mostrou que as famílias transmitem aos filhos diferentes <b>capitais</b>:</p>
+<ul><li><b>Capital econômico</b>: dinheiro e bens, que pagam escola, livros e tempo livre para estudar.</li><li><b>Capital cultural</b>: hábitos de leitura, linguagem e conhecimentos valorizados pela escola.</li><li><b>Capital social</b>: rede de contatos e relações.</li></ul>
+<p>Quando a escola trata como "mérito" o que, em parte, é herança, ela pode <b>reproduzir</b> e legitimar as desigualdades.</p>
+[[fig:c=1|Com cotas para escola pública, que compensam parte da vantagem inicial, a chance sobe para cerca de 62%.]]
+<p>[[exp:v=0|Largada igual]] [[exp:e=100,v=60|Esforço máximo, vantagem máxima]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Criticar a meritocracia não é dizer que o esforço não importa. É reconhecer que o resultado mistura esforço e condições de partida, e que políticas como as <b>cotas</b> buscam tornar a disputa mais justa.</div>
+<h3>Exemplo resolvido</h3>
+<p>Duas jovens estudam para o Enem. A primeira trabalha na roça de manhã, estuda à noite e tem pouco acesso à internet; a segunda estuda em escola particular, faz cursinho e tem pais com ensino superior. Ambas se esforçam muito. Analise com os conceitos de Bourdieu.</p>
+<p><b>Resolução:</b></p>
+<ul><li>A segunda jovem tem mais <b>capital econômico</b>: pode pagar cursinho e não precisa trabalhar.</li><li>Tem também mais <b>capital cultural</b>: pais com ensino superior, hábito de leitura e familiaridade com o conhecimento cobrado na prova.</li><li>Com o mesmo esforço, ela tende a ter nota maior: o resultado mistura mérito e herança social. Se for visto só como mérito, a desigualdade de origem fica escondida e legitimada.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Estudantes de escolas do campo enfrentam desafios a mais: transporte, trabalho na roça, menos acesso à internet e a bibliotecas. Programas como as cotas, os institutos federais no interior e as licenciaturas em educação do campo ampliaram as oportunidades para a juventude rural.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Uma corrida em que um atleta larga 40 metros à frente pode ser chamada de justa, mesmo que todos sigam as mesmas regras?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Meritocracia: posições distribuídas pelo mérito.</li><li>Bourdieu: capitais econômico, cultural e social são herdados.</li><li>Ignorar a desigualdade de partida legitima a desigualdade de chegada.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o debate sobre meritocracia, as cotas e a reprodução das desigualdades pela escola. Os vestibulares pedem os conceitos de capital cultural e habitus de Bourdieu.</p>`);
+
+LV('industria-cultural',`<h3>Quem escolhe o que você ouve?</h3>
+<p>A música que toca no rádio, nos aplicativos e nos grandes shows não chega até nós por acaso: há empresas que investem milhões para divulgar alguns artistas. Os filósofos <b>Theodor Adorno</b> e <b>Max Horkheimer</b>, da Escola de Frankfurt, chamaram de <b>indústria cultural</b> a produção da cultura como mercadoria, feita em série para o lucro.</p>
+[[fig:|Com 70% de investimento das grandes gravadoras e 30% de espaço local, cerca de 60% das execuções ficam com os 10 maiores sucessos.]]
+<h3>As características da indústria cultural</h3>
+<ul><li><b>Produção em série</b>: fórmulas repetidas, que já deram certo antes.</li><li><b>Padronização</b>: as obras se parecem, e o gosto do público também se padroniza.</li><li><b>Lucro como objetivo</b>: a cultura é feita para vender e garantir audiência.</li><li><b>Entretenimento e passividade</b>: para Adorno e Horkheimer, ela distrai e reduz a reflexão crítica.</li></ul>
+<div class="lveq">mais investimento concentrado → menos diversidade → gosto padronizado</div>
+[[fig:i=20,l=80|Com pouco investimento concentrado e muito espaço para artistas locais, a diversidade musical aumenta.]]
+<p>[[exp:i=100,l=0|Só as grandes gravadoras]] [[exp:i=50,l=50|Equilíbrio]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Outros pensadores criticaram essa visão por considerar o público passivo demais. Estudos culturais mostram que as pessoas reinterpretam o que consomem e que a <b>cultura popular</b> também usa os meios de massa para se expressar. As plataformas digitais concentram audiência, mas também abrem espaço para artistas independentes.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma gravadora lança todos os anos músicas com a mesma batida, o mesmo tema e a mesma duração, testadas para viralizar nas redes. Ao mesmo tempo, um repentista do sertão publica seus improvisos num canal próprio e ganha público. Analise.</p>
+<p><b>Resolução:</b></p>
+<ul><li>O primeiro caso tem as marcas da indústria cultural: produção em série, fórmula repetida, busca de lucro e de audiência garantida. Para Adorno e Horkheimer, isso padroniza o gosto.</li><li>O segundo mostra que a cultura popular também usa os novos meios e encontra público, como apontam os críticos da visão frankfurtiana.</li><li>Os dois convivem: as plataformas concentram a audiência, mas também abrem espaço para expressões locais.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>O forró pé de serra, os repentistas, os cordelistas e os grupos de reisado do sertão convivem com o forró "de plástico" das grandes empresas de shows. Valorizar os artistas locais, nas festas e na internet, é uma forma de fortalecer a cultura popular.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Os algoritmos das plataformas de música e vídeo ampliam ou reduzem a diversidade do que você conhece? Como você poderia descobrir artistas fora do que eles recomendam?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Indústria cultural: cultura produzida como mercadoria, em série.</li><li>Padronização do gosto e passividade, segundo Adorno e Horkheimer.</li><li>A cultura popular resiste e se reinventa nos novos meios.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra muito a indústria cultural, a cultura de massa e a cultura popular, com textos de Adorno e exemplos atuais. Os vestibulares pedem a Escola de Frankfurt e a crítica ao consumo.</p>`);
+
+LV('cooperativismo',`<h3>Juntos para vender melhor</h3>
+<p>Os produtores de mel de uma comunidade vendem para o <b>atravessador</b>, que paga pouco e revende caro na cidade. Sozinha, cada família tem pouco poder de negociação. Juntas, numa <b>cooperativa</b>, podem embalar, certificar e vender direto, ficando com uma parte maior do valor que produzem.</p>
+[[fig:|2 000 kg de mel, atravessador a R$ 10 e cooperativa a R$ 25, com 12 famílias: cerca de R$ 1 833 a mais por família por ano.]]
+<h3>O que é uma cooperativa</h3>
+<p>Uma cooperativa é uma organização de pessoas que se unem voluntariamente para atender a necessidades econômicas comuns, com propriedade coletiva e gestão democrática. Seus princípios incluem <b>adesão livre</b>, <b>uma pessoa, um voto</b> (e não um voto por capital), participação econômica dos membros e educação cooperativista. As sobras (o "lucro") são divididas conforme o que cada um produziu ou movimentou.</p>
+<h3>As contas da cooperativa</h3>
+<p>No experimento, a cooperativa tem um custo de R$ 3 por quilo (embalagem, transporte) mais R$ 2 000 fixos por ano (certificação, administração).</p>
+<div class="lveq">ganho por família = (produção × preço da cooperativa − custos − produção × preço do atravessador) ÷ famílias</div>
+[[fig:pa=14,pc=16|Se a diferença de preço for pequena (R$ 14 contra R$ 16), os custos consomem o ganho, e a cooperativa não compensa.]]
+<p>[[exp:q=5000,pc=30,n=40|Cooperativa grande]] [[exp:q=500,n=5|Produção pequena]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Uma cooperativa só funciona com participação, transparência e boa gestão. Sem isso, pode ser capturada por poucos ou falir. Por outro lado, ela traz ganhos além do preço: poder de negociação, acesso a crédito, assistência técnica e novos mercados.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um grupo de 20 famílias produz 2 000 kg de mel por ano. O atravessador paga R$ 10 por kg. A cooperativa venderia a R$ 18 por kg, com custos de R$ 3 por kg mais R$ 2 000 fixos. Quanto cada família ganha a mais?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Venda ao atravessador: 2 000 × 10 = R$ 20 000.</li><li>Custos da cooperativa: 2 000 × 3 + 2 000 = R$ 8 000.</li><li>Venda pela cooperativa: 2 000 × 18 − 8 000 = R$ 28 000.</li><li>Ganho a mais: 28 000 − 20 000 = R$ 8 000; por família, 8 000 ÷ 20 = <b>R$ 400</b> por ano. [[exp:q=2000,pa=10,pc=18,n=20|Conferir no experimento]]</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>No sertão, cooperativas de apicultores, de produtores de leite, de castanha e de artesanato ajudam as famílias a vender melhor. Associações comunitárias acessam programas como o PNAE e o PAA, vendendo para escolas e para o governo sem passar pelo atravessador.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Que produto da sua comunidade poderia ser vendido de forma cooperativa? Quais seriam as dificuldades?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Cooperativa: propriedade coletiva e gestão democrática (uma pessoa, um voto).</li><li>Vender direto aumenta a renda quando a diferença de preço supera os custos.</li><li>Faz parte da economia solidária.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o cooperativismo e a economia solidária como alternativas de organização do trabalho, sobretudo na agricultura familiar. Os vestibulares pedem a comparação com a empresa capitalista.</p>`);
