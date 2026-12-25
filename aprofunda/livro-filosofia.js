@@ -220,3 +220,137 @@ LV('justa-medida',`<h3>A virtude está no meio</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>A felicidade é o fim da vida humana.</li><li>Virtude: meio-termo entre dois vícios, guiado pela prudência.</li><li>As virtudes se formam pelo hábito.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a ética aristotélica, a justa medida e a felicidade como fim. Os vestibulares pedem a comparação entre a ética das virtudes, Kant e o utilitarismo.</p>`);
+
+LV('aquiles-e-a-tartaruga',`<h3>Um paradoxo de 2 500 anos</h3>
+<p>O veloz Aquiles aposta corrida com uma tartaruga e lhe dá vantagem. Segundo <b>Zenão de Eleia</b> (século V a.C.), ele nunca a alcançaria: quando chega aonde ela estava, ela já andou um pouco mais; quando chega a esse novo ponto, ela andou mais um pouquinho, e assim infinitamente. Sabemos que Aquiles a alcança. Onde está o erro?</p>
+[[fig:|Tartaruga com 100 m de vantagem, Aquiles a 10 m/s e ela a 1 m/s: ele a alcança em cerca de 11,11 s, a 111,1 m da largada.]]
+<h3>Parmênides, Heráclito e Zenão</h3>
+<p>Zenão era discípulo de <b>Parmênides</b>, que dizia que o ser é uno e imutável, e que o movimento e a mudança são ilusões dos sentidos. Do outro lado estava <b>Heráclito</b>, para quem tudo flui e "ninguém se banha duas vezes no mesmo rio". Os <b>paradoxos</b> de Zenão tentavam mostrar que a ideia de movimento leva a contradições, defendendo Parmênides.</p>
+<h3>A solução matemática</h3>
+<p>O raciocínio de Zenão divide a corrida em <b>infinitas etapas</b>. Mas cada etapa dura cada vez menos tempo, e a soma de infinitos termos de uma progressão geométrica com razão menor que 1 é um número <b>finito</b>:</p>
+<div class="lveq">S = a<sub>1</sub> ÷ (1 − q) &nbsp;·&nbsp; ou, pela física: t = vantagem ÷ (v<sub>Aquiles</sub> − v<sub>tartaruga</sub>)</div>
+[[fig:d=10,va=5,vt=2|Vantagem de 10 m, Aquiles a 5 m/s e tartaruga a 2 m/s: encontro em cerca de 3,33 s.]]
+<p>[[exp:d=50,va=10,vt=0.5|Tartaruga lenta]] [[exp:d=100,va=5,vt=2|Aquiles cansado]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A solução com séries infinitas só foi formalizada muitos séculos depois, com o cálculo. O valor filosófico do paradoxo está em mostrar que nossas intuições sobre o infinito, o espaço e o tempo precisam ser examinadas com rigor.</div>
+<h3>Exemplo resolvido</h3>
+<p>A tartaruga tem 90 m de vantagem. Aquiles corre a 10 m/s e a tartaruga a 1 m/s. Quando Aquiles a alcança?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Pelo raciocínio de Zenão: 9 s para os 90 m (a tartaruga anda 9 m); 0,9 s para os 9 m (ela anda 0,9 m); depois 0,09 s, e assim por diante.</li><li>Tempo total: 9 + 0,9 + 0,09 + … , uma progressão geométrica de razão 0,1: S = 9 ÷ (1 − 0,1) = <b>10 s</b>.</li><li>Pela física: velocidade relativa de 10 − 1 = 9 m/s; 90 ÷ 9 = 10 s. Infinitas etapas, tempo finito. [[exp:d=90,va=10,vt=1|Conferir no experimento]]</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>A disputa entre Parmênides e Heráclito faz sentido no sertão: o riacho que corre cheio na quadra chuvosa vira um leito seco no verão, e a caatinga fica cinza e depois verde. O que permanece e o que muda? A paisagem mostra como tudo está em transformação.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se você anda até a porta percorrendo sempre a metade da distância que falta, chegará algum dia? Use a soma da progressão geométrica para responder.</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Zenão defendia Parmênides: o movimento seria ilusório.</li><li>Heráclito: tudo flui e muda.</li><li>Uma soma infinita pode ter resultado finito: Aquiles alcança a tartaruga.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o debate entre Heráclito e Parmênides sobre o ser e o devir. Os vestibulares pedem os paradoxos de Zenão e, em Matemática, a soma de PG infinita.</p>`);
+
+LV('maquiavel-o-principe',`<h3>Amado ou temido?</h3>
+<p>"É melhor ser amado ou temido?", pergunta <b>Nicolau Maquiavel</b> (1469–1527) em <i>O Príncipe</i> (1513). Sua resposta: o ideal seria ser as duas coisas, mas, como é difícil, é mais seguro ser temido do que amado, desde que o governante <b>não seja odiado</b>. Para isso, deve respeitar os bens e a família dos súditos.</p>
+[[fig:|Temido 60 e respeitando o povo 80: estabilidade do poder em torno de 76, sem ódio.]]
+<h3>A política como ela é</h3>
+<p>Maquiavel rompeu com a tradição que descrevia o governante ideal, virtuoso e cristão. Ele quis analisar a política <b>como ela realmente é</b>: a luta para conquistar e manter o poder. Por isso é considerado o fundador da <b>ciência política moderna</b> e separou a política da moral religiosa.</p>
+<h3>Virtù e fortuna</h3>
+<ul><li><b>Fortuna</b>: as circunstâncias imprevisíveis, a sorte, o acaso. Maquiavel a compara a um rio que transborda.</li><li><b>Virtù</b>: a habilidade do governante de prever, adaptar-se e agir no momento certo, como quem constrói diques antes da cheia.</li></ul>
+<div class="lveq">a fortuna governa metade das ações humanas; a virtù pode dominar a outra metade</div>
+[[fig:m=100,r=20|Temido ao máximo e desrespeitando o povo: o governante é odiado, e o poder fica instável.]]
+<p>[[exp:m=0,r=100|Só amado, sem impor ordem]] [[exp:m=70,r=100|Temido e respeitoso]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A frase "os fins justificam os meios" não aparece literalmente em <i>O Príncipe</i>. E "maquiavélico", no sentido de "cruel e traiçoeiro", simplifica um autor que também defendia, em outras obras, a república e a participação dos cidadãos.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um prefeito enfrenta uma enchente imprevista e, em vez de agir, espera para ver. Outro, antes da quadra chuvosa, limpa os bueiros e reforça as margens do rio. Analise com os conceitos de Maquiavel.</p>
+<p><b>Resolução:</b></p>
+<ul><li>A enchente imprevista representa a <b>fortuna</b>.</li><li>O primeiro prefeito fica à mercê dela: falta-lhe <b>virtù</b>.</li><li>O segundo age antes, "construindo diques" como na imagem de Maquiavel: demonstra virtù, a habilidade de prever e agir no momento certo.</li></ul>
+<h3>No dia a dia</h3>
+<p>Nas eleições municipais, é comum ver promessas não cumpridas e alianças entre adversários. Maquiavel ajuda a entender a lógica do poder, mas cabe aos cidadãos cobrar que a política também respeite a ética e o interesse público.</p>
+<div class="lvq"><b>💭 Para refletir.</b> A separação entre ética e política proposta por Maquiavel ajuda a entender a política real ou serve de desculpa para a corrupção?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Maquiavel analisa a política como ela é: conquistar e manter o poder.</li><li>Melhor ser temido do que amado, mas nunca odiado.</li><li>Virtù × fortuna.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra Maquiavel com trechos de <i>O Príncipe</i>, os conceitos de virtù e fortuna e a autonomia da política. Os vestibulares pedem a comparação com os contratualistas.</p>`);
+
+LV('paulo-freire-educacao',`<h3>Ler a palavra e ler o mundo</h3>
+<p>Em 1963, em Angicos, no Rio Grande do Norte, cerca de 300 trabalhadores rurais aprenderam a ler e escrever em cerca de 40 horas. O método partia de palavras da vida deles, como tijolo, enxada e salário, e de conversas sobre sua realidade. Seu criador, <b>Paulo Freire</b> (1921–1997), é o patrono da educação brasileira e um dos pensadores da educação mais lidos do mundo.</p>
+[[fig:|Pouco diálogo (30%) e pouca ligação com a realidade (30%): a aula é bancária, de decorar e repetir.]]
+<h3>Educação bancária</h3>
+<p>Em <i>Pedagogia do oprimido</i> (1968), Freire critica a <b>educação bancária</b>: o professor "deposita" conteúdos na cabeça dos alunos, que apenas recebem, memorizam e repetem, como se fossem recipientes vazios. Essa educação forma pessoas passivas, que se adaptam ao mundo sem questioná-lo.</p>
+<h3>Educação libertadora</h3>
+<p>Freire propõe a <b>educação problematizadora</b> ou libertadora, baseada no <b>diálogo</b>. Professor e alunos aprendem juntos, partindo de <b>temas geradores</b> da realidade da comunidade. O objetivo é a <b>conscientização</b>: compreender criticamente o mundo para transformá-lo. "Ninguém educa ninguém, ninguém educa a si mesmo: os homens se educam entre si, mediatizados pelo mundo."</p>
+<div class="lveq">diálogo + realidade da comunidade → leitura crítica do mundo</div>
+[[fig:d=90,r=90|Com muito diálogo e muita ligação com a realidade, a leitura crítica do mundo chega a 90: educação libertadora.]]
+<p>[[exp:d=90,r=10|Diálogo sem realidade]] [[exp:d=10,r=90|Realidade sem diálogo]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Educação libertadora não significa abandonar o conteúdo científico. Para Freire, o conhecimento sistematizado é essencial, mas deve ser construído em diálogo com a realidade dos educandos, e não imposto de cima para baixo.</div>
+<h3>Exemplo resolvido</h3>
+<p>Compare duas aulas sobre a água: (A) o professor dita a fórmula H₂O e as etapas do ciclo para os alunos copiarem; (B) a turma investiga de onde vem a água da comunidade, por que falta na seca e quem decide sua distribuição, e depois estuda o ciclo da água e a química.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Aula A: o professor transmite, os alunos memorizam; não há diálogo nem ligação com a vida: <b>educação bancária</b>.</li><li>Aula B: parte de um <b>tema gerador</b> real; os alunos dialogam, pesquisam e relacionam o conteúdo científico com a realidade: <b>educação problematizadora</b>.</li><li>O resultado é a conscientização: entender por que a água falta e como a comunidade pode agir, sem abrir mão do conteúdo científico.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>As escolas do campo, com o Tempo Escola e o Tempo Comunidade, o Inventário da Realidade e os temas geradores ligados à terra, à água e ao trabalho, são herdeiras diretas das ideias de Paulo Freire.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Qual seria um bom tema gerador para a sua comunidade? Que conteúdos de diferentes disciplinas ele permitiria estudar?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Educação bancária: depositar conteúdos em alunos passivos.</li><li>Educação libertadora: diálogo, temas geradores e conscientização.</li><li>Ler a palavra e ler o mundo para transformá-lo.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra Paulo Freire, a educação bancária e a educação libertadora, e o papel da educação na cidadania. Os vestibulares pedem a relação com a educação popular e a alfabetização de adultos.</p>`);
+
+LV('empirismo-racionalismo',`<h3>Razão ou sentidos?</h3>
+<p>Como sabemos que a jurema tem espinhos? Porque vimos e tocamos. E como sabemos que a soma dos ângulos de um triângulo é 180°? Não medimos todos os triângulos: chegamos a isso pela razão. Na filosofia moderna, essa diferença virou um grande debate sobre a <b>origem do conhecimento</b>.</p>
+[[fig:|John Locke, empirista: a mente nasce como uma "tábula rasa", e tudo vem da experiência.]]
+<h3>Racionalismo</h3>
+<p>Para os racionalistas, a principal fonte do conhecimento seguro é a <b>razão</b>. Os sentidos enganam; a certeza vem de ideias claras e distintas, como na matemática. <b>Descartes</b> defendia que temos <b>ideias inatas</b>, que não vêm da experiência. Antes dele, <b>Platão</b> dizia que conhecer é lembrar as Ideias que a alma já contemplou.</p>
+<h3>Empirismo</h3>
+<p>Para os empiristas, todo conhecimento vem da <b>experiência sensível</b>. <b>John Locke</b> comparou a mente ao nascer a uma <b>tábula rasa</b>, uma folha em branco. <b>David Hume</b> levou o empirismo ao ceticismo: não vemos a causa, apenas o hábito de ver um fato depois do outro.</p>
+<h3>A síntese de Kant</h3>
+<p><b>Immanuel Kant</b> procurou unir as duas correntes: o conhecimento <b>começa</b> com a experiência, mas a razão organiza o que percebemos com formas próprias, como o espaço, o tempo e a causalidade. É o <b>criticismo</b>.</p>
+<div class="lveq">"pensamentos sem conteúdo são vazios; intuições sem conceitos são cegas" (Kant)</div>
+[[fig:f=2|René Descartes, racionalista: "penso, logo existo"; as ideias claras e distintas da razão são a base do conhecimento.]]
+<p>[[exp:f=0|Platão]] [[exp:f=1|Aristóteles]] [[exp:f=4|Hume]] [[exp:f=5|Kant]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Aristóteles, embora antigo, já defendia que "nada está no intelecto que não tenha passado antes pelos sentidos", uma posição próxima do empirismo, ao contrário de seu mestre Platão.</div>
+<h3>Exemplo resolvido</h3>
+<p>Classifique: (1) "A soma dos ângulos de um triângulo é 180°, e sei disso sem medir triângulos"; (2) "Sei que a jurema tem espinhos porque vi e toquei"; (3) "Toda mudança tem uma causa, e essa ideia organiza minha experiência, mas sem experiência eu não conheceria nada".</p>
+<p><b>Resolução:</b></p>
+<ul><li>(1) Conhecimento pela razão, independente da experiência: <b>racionalismo</b>.</li><li>(2) Conhecimento pelos sentidos: <b>empirismo</b>.</li><li>(3) A causalidade é uma forma que a mente impõe à experiência, mas o conhecimento precisa dela: posição de <b>Kant</b>.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>O agricultor aprende muito pela experiência: observa o solo, o tempo e as plantas por anos. Mas usa também cálculos e raciocínios, como quanto plantar e quanta água cabe na cisterna. A ciência agrícola combina os dois caminhos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Uma criança que nunca viu fogo sabe que ele queima? E sabe que 2 + 2 = 4 sem nunca ter contado nada? O que isso diz sobre o debate?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Racionalismo: a razão é a fonte do conhecimento seguro (Descartes).</li><li>Empirismo: tudo vem da experiência (Locke, Hume).</li><li>Kant: o conhecimento começa na experiência, mas é organizado pela razão.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra muito a comparação entre racionalismo e empirismo, com trechos de Descartes, Locke e Hume. Os vestibulares pedem a síntese kantiana.</p>`);
+
+LV('duvida-metodica',`<h3>Uma verdade impossível de duvidar</h3>
+<p>No século XVII, o filósofo francês <b>René Descartes</b> (1596–1650) percebeu que muitas coisas que aprendera na juventude eram falsas. Decidiu, então, duvidar de tudo o que pudesse ser posto em dúvida, para encontrar ao menos uma verdade absolutamente certa e, a partir dela, reconstruir o conhecimento. Esse procedimento é a <b>dúvida metódica</b>.</p>
+[[fig:|Etapa 1, os sentidos: a vara dentro da água parece quebrada, e a estrada ao longe parece molhada. Os sentidos às vezes enganam.]]
+<h3>As etapas da dúvida</h3>
+<ol><li><b>Os sentidos</b>: às vezes nos enganam; não é prudente confiar totalmente em quem já nos enganou.</li><li><b>O sonho</b>: nos sonhos acreditamos estar acordados. Como ter certeza de que não estamos sonhando agora?</li><li><b>O gênio maligno</b>: e se um ser poderoso nos enganasse até quando fazemos 2 + 3 = 5? Até a matemática pode ser posta em dúvida.</li><li><b>O cogito</b>: posso duvidar de tudo, mas, enquanto duvido, estou pensando. E, se penso, existo.</li></ol>
+<div class="lveq">"Penso, logo existo" (cogito, ergo sum)</div>
+[[fig:e=3|Etapa 4, o cogito: enquanto duvido, penso; se penso, existo. É a primeira certeza.]]
+<p>[[exp:e=1|O sonho]] [[exp:e=2|O gênio maligno]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A dúvida de Descartes é <b>metódica</b>, não cética: ele duvida como método para chegar à certeza, e não para concluir que nada pode ser conhecido. A partir do cogito, ele reconstrói o conhecimento pela razão.</div>
+<h3>Exemplo resolvido</h3>
+<p>Siga as etapas da dúvida de Descartes e explique por que o cogito resiste a todas.</p>
+<p><b>Resolução:</b></p>
+<ul><li><b>Sentidos</b>: posso duvidar de que vejo a mesa, pois os sentidos às vezes enganam.</li><li><b>Sonho</b>: posso duvidar de que estou acordado, pois nos sonhos também vemos mesas.</li><li><b>Gênio maligno</b>: posso duvidar até de que 2 + 3 = 5.</li><li>Mas, se duvido, penso; e, se o gênio me engana, eu existo para ser enganado. Duvidar do pensamento já é pensar: o <b>cogito</b> é indubitável.</li></ul>
+<h3>No dia a dia</h3>
+<p>Quando um vendedor na feira garante que uma semente "dá o dobro", vale aplicar um pouco de dúvida metódica: não aceitar sem evidência, testar numa pequena área e só depois confiar. Duvidar com método é diferente de não acreditar em nada.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Como a dúvida metódica pode ajudar a lidar com as notícias falsas? E quando a dúvida em excesso, como negar tudo o que a ciência diz, vira um problema?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Dúvida metódica: duvidar de tudo para achar uma certeza.</li><li>Etapas: sentidos, sonho, gênio maligno.</li><li>Cogito: "penso, logo existo", a primeira certeza; base do racionalismo.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a dúvida metódica e o cogito com trechos das <i>Meditações</i> e do <i>Discurso do método</i>. Os vestibulares pedem a diferença entre dúvida metódica e ceticismo.</p>`);
+
+LV('etica-ambiental',`<h3>Lenha para hoje, mata para os netos</h3>
+<p>A comunidade tira lenha da caatinga todo ano para cozinhar, para a padaria e para a olaria. A mata se regenera, mas devagar. Até quanto se pode cortar sem acabar com ela? E temos o dever de deixar mata para quem ainda nem nasceu? Essas perguntas são da <b>ética ambiental</b>.</p>
+[[fig:|Cortando 8% da mata por ano com regeneração de 4%, a mata quase acaba em cerca de 19 anos.]]
+<h3>Responsabilidade com o futuro</h3>
+<p>O filósofo alemão <b>Hans Jonas</b> (1903–1993), em <i>O princípio responsabilidade</i> (1979), afirmou que a técnica moderna nos deu um poder inédito de destruir a natureza e afetar as próximas gerações. Por isso, propôs um novo imperativo: "Age de tal maneira que os efeitos da tua ação sejam compatíveis com a permanência de uma autêntica vida humana sobre a Terra".</p>
+<h3>Antropocentrismo e ecocentrismo</h3>
+<ul><li><b>Antropocentrismo</b>: a natureza tem valor porque serve aos seres humanos.</li><li><b>Ecocentrismo</b> ou biocentrismo: a natureza e os seres vivos têm valor em si mesmos, independentemente da utilidade humana.</li></ul>
+<h3>O limite do uso sustentável</h3>
+<p>No modelo do experimento, a mata rebrota mais depressa quando está pela metade, e a rebrota máxima por ano é igual à taxa de regeneração. Por isso, o corte só é sustentável se não ultrapassar essa taxa:</p>
+<div class="lveq">uso sustentável: corte anual ≤ capacidade de regeneração</div>
+[[fig:c=4|Cortando 4% por ano, igual à regeneração, a mata se mantém indefinidamente: uso sustentável.]]
+<p>[[exp:c=15,g=1|Corte intenso, regeneração lenta]] [[exp:c=4.5|Só um pouco acima do limite]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Passar só um pouco do limite já é grave: cortando 4,5% com regeneração de 4%, a mata dura cerca de 85 anos, não para sempre. O dano ambiental é muitas vezes lento e invisível no começo.</div>
+<h3>Exemplo resolvido</h3>
+<p>A regeneração da mata é de 4% ao ano. Compare o corte de 8%, 5% e 4% ao ano. Qual é sustentável?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Corte de 8%: a mata quase acaba em cerca de <b>19 anos</b>, uma geração. [[exp:c=8,g=4|Conferir]]</li><li>Corte de 5%: dura mais, cerca de <b>53 anos</b>, mas também acaba. [[exp:c=5,g=4|Conferir]]</li><li>Corte de 4%: igual à regeneração, a mata se mantém: <b>sustentável</b>. [[exp:c=4,g=4|Conferir]]</li><li>Pelo princípio de Jonas, só o terceiro respeita o direito das próximas gerações.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>A lenha da caatinga abastece casas, padarias, olarias e cerâmicas do sertão. O manejo florestal sustentável (cortar em talhões, respeitar o tempo de rebrota, usar fogões mais eficientes) e a recaatingação permitem usar a mata sem acabar com ela, pensando nos filhos e netos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Quem deve decidir quanto se corta da mata: cada dono de terra, a comunidade ou o governo? E quem defende os interesses de quem ainda não nasceu?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Hans Jonas: responsabilidade com as gerações futuras.</li><li>Antropocentrismo × ecocentrismo.</li><li>Uso sustentável: não retirar mais do que a natureza repõe.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a ética ambiental, o desenvolvimento sustentável e Hans Jonas, muitas vezes em questões interdisciplinares com Geografia e Biologia. Os vestibulares pedem a crítica ao antropocentrismo.</p>`);
