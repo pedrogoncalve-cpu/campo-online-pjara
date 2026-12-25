@@ -1116,3 +1116,95 @@ LV('barulho-do-trator',`<h3>O barulho que cansa o ouvido</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Nível sonoro: β = 10·log(I/I₀), em dB.</li><li>+10 dB: intensidade 10 vezes maior; dobrar a distância: cerca de −6 dB.</li><li>Limite: 85 dB por 8 h; o protetor reduz cerca de 20 dB.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a escala de decibéis, a poluição sonora e a saúde auditiva, muitas vezes com tabelas de níveis sonoros. Os vestibulares pedem cálculos com logaritmos e a relação entre intensidade e distância.</p>`);
+
+LV('viola',`<h3>Como a viola faz as notas?</h3>
+<p>O violeiro aperta a tarraxa e o som fica mais agudo. Aperta a corda contra o braço da viola, encurtando a parte que vibra, e o som também fica mais agudo. Cada nota é uma <b>frequência</b> de vibração da corda, e essa frequência depende de três coisas: o comprimento, a tensão e a "grossura" da corda.</p>
+[[fig:|Corda de 65 cm com tensão de 80 N vibrando no modo fundamental: cerca de 243 Hz.]]
+<h3>Ondas estacionárias na corda</h3>
+<p>Quando a corda é tocada, ondas correm até as pontas presas, refletem e voltam. A superposição das ondas que vão e voltam forma uma <b>onda estacionária</b>: pontos que não se movem (<b>nós</b>) e pontos que vibram ao máximo (<b>ventres</b>). As pontas presas são sempre nós. Por isso a corda só vibra em certos modos, os <b>harmônicos</b>, em que cabe um número inteiro de meios comprimentos de onda:</p>
+<div class="lveq">f<sub>n</sub> = n · v / (2L) &nbsp;&nbsp;·&nbsp;&nbsp; v = √(T/μ)<small>n = 1, 2, 3... · T = tensão · μ = massa por metro da corda</small></div>
+<p>Mais tensão deixa a onda mais rápida e o som mais agudo; corda mais curta também. Cordas mais grossas (μ maior) dão sons graves.</p>
+[[fig:n=3|A mesma corda no 3º harmônico: três ventres, quatro nós e frequência três vezes maior, cerca de 730 Hz.]]
+<p>[[exp:L=.65,T=150,n=1|Corda bem esticada]] [[exp:L=.33,T=80,n=1|Corda pela metade]] [[exp:L=.65,T=80,n=2|2º harmônico]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Encurtar a corda pela metade dobra a frequência (uma oitava acima). Mas, para dobrar a frequência só pela tensão, é preciso <b>quadruplicar</b> a tensão, por causa da raiz quadrada.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma corda de viola tem 0,5 m de comprimento vibrando, massa de 0,8 g por metro e tensão de 80 N. Qual é a frequência fundamental? E a do 3º harmônico?</p>
+<p><b>Resolução:</b></p>
+<ul><li>μ = 0,8 g/m = 0,0008 kg/m.</li><li>Velocidade: v = √(80 ÷ 0,0008) = √100 000 ≈ 316 m/s.</li><li>Fundamental: f₁ = 316 ÷ (2 · 0,5) ≈ <b>316 Hz</b>.</li><li>3º harmônico: f₃ = 3 · 316 ≈ <b>949 Hz</b>.</li></ul>
+<p>[[exp:L=.5,T=80,n=1|Conferir: fundamental]] [[exp:L=.5,T=80,n=3|Conferir: 3º harmônico]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Os violeiros e cantadores de repente afinam a viola de ouvido, ajustando a tensão das cordas. A rabeca, o violão, o cavaquinho e o berimbau usam o mesmo princípio. No berimbau, encostar a moeda na corda muda o comprimento que vibra e, com ele, a nota.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que as cordas mais graves do violão são mais grossas, se todas têm o mesmo comprimento?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>A corda presa forma ondas estacionárias, com nós nas pontas.</li><li>f<sub>n</sub> = n·v/(2L), com v = √(T/μ).</li><li>Mais tensão, corda mais curta ou mais fina: som mais agudo.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a relação entre altura do som e frequência, timbre e harmônicos em instrumentos musicais. Os vestibulares pedem cálculos com f = nv/2L e a fórmula de Taylor.</p>`);
+
+LV('pifano',`<h3>O som que sai de um tubo</h3>
+<p>O pífano das bandas cabaçais do Cariri, feito de taboca, e o berrante do vaqueiro não têm cordas: o som nasce do <b>ar vibrando dentro de um tubo</b>. Tubos mais compridos dão sons mais graves, e fechar uma das pontas muda completamente a nota. São os <b>tubos sonoros</b>.</p>
+[[fig:|Tubo aberto de 40 cm (como o pífano): frequência fundamental de 425 Hz.]]
+<h3>Ondas estacionárias no ar</h3>
+<p>Ao soprar, o ar dentro do tubo vibra e forma ondas estacionárias de som. Numa ponta <b>aberta</b>, o ar vibra livremente: ali fica um <b>ventre</b>. Numa ponta <b>fechada</b>, o ar não pode se mover: ali fica um <b>nó</b>. Esse detalhe muda quais frequências o tubo consegue produzir:</p>
+<div class="lveq">Tubo aberto: f<sub>n</sub> = n · v / (2L) &nbsp;&nbsp;(n = 1, 2, 3...)<small>v ≈ 340 m/s (velocidade do som no ar)</small></div>
+<div class="lveq">Tubo fechado: f<sub>n</sub> = n · v / (4L) &nbsp;&nbsp;(n = 1, 3, 5... só ímpares)</div>
+<p>Com o mesmo comprimento, o tubo fechado soa uma oitava abaixo do aberto, e só tem harmônicos ímpares:</p>
+[[fig:tp=4|O mesmo tubo de 40 cm fechado numa ponta: a fundamental cai para cerca de 213 Hz.]]
+<p>[[exp:L=.2,tp=2,k=1|Tubo curto]] [[exp:L=1.2,tp=2,k=1|Tubo longo (berrante)]] [[exp:L=.4,tp=4,k=2|Fechado, 2º modo (n = 3)]]</p>
+<div class="lva"><b>⚠ Atenção.</b> No tubo fechado, os harmônicos são só os ímpares (1, 3, 5...); o "segundo harmônico" de um tubo fechado não existe. Leia com cuidado se a questão fala em "segundo modo" ou "segundo harmônico".</div>
+<h3>Exemplo resolvido</h3>
+<p>Um pífano funciona como tubo aberto de 34 cm. Qual é sua nota fundamental e quais são os três primeiros harmônicos? E se fosse fechado numa ponta? (v = 340 m/s)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Aberto: f₁ = 340 ÷ (2 · 0,34) = <b>500 Hz</b>; harmônicos 500, 1 000 e 1 500 Hz.</li><li>Fechado: f₁ = 340 ÷ (4 · 0,34) = <b>250 Hz</b>; harmônicos 250, 750 e 1 250 Hz.</li></ul>
+<p>[[exp:L=.34,tp=2,k=1|Conferir: aberto]] [[exp:L=.34,tp=4,k=1|Conferir: fechado]]</p>
+<h3>No dia a dia do campo</h3>
+<p>As bandas cabaçais tocam pífanos com furos abertos a fogo na taboca: tapar e destapar os furos muda o comprimento efetivo do tubo e, com ele, a nota. O berrante, o apito e a garrafa em que se sopra na boca também são tubos sonoros. Encher uma garrafa na torneira produz um som cada vez mais agudo, porque a coluna de ar diminui.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Uma garrafa com água pela metade soa mais grave ou mais aguda quando você sopra na boca do que quando bate nela com uma colher? Por quê?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Ponta aberta: ventre; ponta fechada: nó.</li><li>Tubo aberto: f = nv/2L, todos os harmônicos.</li><li>Tubo fechado: f = nv/4L, só harmônicos ímpares.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra instrumentos de sopro, garrafas e a relação entre comprimento e nota. Os vestibulares pedem harmônicos de tubos abertos e fechados.</p>`);
+
+LV('batimento',`<h3>O "uá-uá-uá" de duas violas desafinadas</h3>
+<p>Quando duas violas tocam a mesma nota, mas uma está um pouquinho desafinada, o som fica "ondulando": forte, fraco, forte, fraco. Os violeiros usam esse efeito para afinar um instrumento pelo outro: quando a ondulação some, estão afinados. Esse fenômeno se chama <b>batimento</b>.</p>
+[[fig:|Violas a 440 Hz e 443 Hz: o som pulsa 3 vezes por segundo.]]
+<h3>A superposição de ondas</h3>
+<p>Quando duas ondas passam pelo mesmo lugar, elas se somam: é o <b>princípio da superposição</b>. Se as duas estão em fase (crista com crista), reforçam-se: <b>interferência construtiva</b>. Se estão em oposição (crista com vale), anulam-se: <b>interferência destrutiva</b>.</p>
+<h3>O batimento</h3>
+<p>Com frequências um pouco diferentes, as duas ondas ora estão em fase, ora em oposição, e alternam reforço e cancelamento. O ouvido percebe um som de frequência média cuja intensidade sobe e desce. O número de pulsos por segundo é a diferença entre as frequências:</p>
+<div class="lveq">f<sub>bat</sub> = |f₁ − f₂| &nbsp;&nbsp;·&nbsp;&nbsp; f<sub>som</sub> = (f₁ + f₂) / 2</div>
+<p>Quanto mais próximas as frequências, mais lento o batimento, até desaparecer na afinação:</p>
+[[fig:f2=441|Viola 2 a 441 Hz: um batimento por segundo, quase afinadas.]]
+<p>[[exp:f1=440,f2=448|Bem desafinadas]] [[exp:f1=440,f2=440.5|Quase afinadas]] [[exp:f1=440,f2=440|Afinadas]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A frequência do batimento mostra a <b>diferença</b> entre as frequências, mas não diz qual é a maior. Para saber, é preciso mudar uma delas e observar se o batimento acelera ou diminui.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma viola afinada toca 440 Hz, e outra produz, junto com ela, 3 batimentos por segundo. O violeiro aperta um pouco a segunda corda, e os batimentos passam a 5 por segundo. Qual era a frequência dela e o que ele deve fazer?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Antes: f₂ = 440 ± 3, ou seja, 437 Hz ou 443 Hz.</li><li>Apertar a corda aumenta a frequência. Se fosse 437 Hz, iria para perto de 440 Hz e os batimentos diminuiriam.</li><li>Como aumentaram, f₂ era <b>443 Hz</b> e passou para 445 Hz. Ele deve <b>afrouxar</b> a corda.</li></ul>
+<p>[[exp:f1=440,f2=443|Conferir: 443 Hz]] [[exp:f1=440,f2=445|Conferir: 445 Hz]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Nas cantorias e forrós pé de serra, os violeiros afinam um instrumento pelo outro ouvindo o "uá-uá-uá" das cordas. O ronco pulsante de dois motores parecidos funcionando juntos, como duas motos ou dois motores de bomba, também é batimento.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Num show, duas caixas de som tocam o mesmo tom puro. Andando pelo terreiro, você passa por pontos de som forte e de som fraco. Isso também é batimento? O que é diferente?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Ondas superpostas se somam: interferência construtiva ou destrutiva.</li><li>Batimento: f<sub>bat</sub> = |f₁ − f₂|.</li><li>Instrumentos afinados não produzem batimento.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra interferência de ondas em fones com cancelamento de ruído, bolhas de sabão e afinação de instrumentos. Os vestibulares pedem a frequência de batimento e a superposição de ondas.</p>`);
+
+LV('doppler',`<h3>Por que a voz do carro de som muda ao passar?</h3>
+<p>Quando o carro de som anunciando a feira passa pela estrada, a voz fica mais aguda enquanto ele se aproxima e mais grave quando ele vai embora. A buzina não mudou: mudou o som que chega ao ouvido de quem está parado. Esse é o <b>efeito Doppler</b>, que acontece com todo tipo de onda.</p>
+[[fig:|Carro a 60 km/h com buzina de 500 Hz: quem está parado ouve cerca de 526 Hz na chegada e 477 Hz na saída.]]
+<h3>As ondas se comprimem e se esticam</h3>
+<p>A fonte que se move emite cada onda de um ponto um pouco mais à frente que a anterior. À frente do carro, as cristas ficam mais juntas (comprimento de onda menor, frequência maior, som mais agudo). Atrás, ficam mais separadas (frequência menor, som mais grave). Para uma fonte em movimento e um ouvinte parado:</p>
+<div class="lveq">f' = f · v / (v ∓ v<sub>f</sub>)<small>v = 340 m/s (som) · v<sub>f</sub> = velocidade da fonte · sinal − na aproximação, + no afastamento</small></div>
+<p>Quanto mais rápido o carro, maior a diferença entre o som que chega e o que vai:</p>
+[[fig:vs=120|Carro a 120 km/h: o som sobe para cerca de 554 Hz na chegada e cai para 455 Hz na saída.]]
+<p>[[exp:vs=0,f0=500|Carro parado]] [[exp:vs=30,f0=500|Devagar]] [[exp:vs=100,f0=800|Rápido e agudo]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Converta a velocidade para <b>m/s</b> (divida km/h por 3,6). E lembre: a frequência emitida pela fonte não muda; o que muda é a frequência percebida.</div>
+<h3>Exemplo resolvido</h3>
+<p>O carro de som toca uma nota de 680 Hz e passa por você a 90 km/h. Que frequências você ouve na aproximação e no afastamento? (v = 340 m/s)</p>
+<p><b>Resolução:</b></p>
+<ul><li>90 km/h = 25 m/s.</li><li>Aproximação: f' = 680 · 340 ÷ (340 − 25) ≈ <b>734 Hz</b>.</li><li>Afastamento: f' = 680 · 340 ÷ (340 + 25) ≈ <b>633 Hz</b>.</li></ul>
+<p><b>Interpretação:</b> a diferença de cerca de 100 Hz é bem perceptível: a "nota cai" quando o carro passa.</p>
+<p>[[exp:vs=90,f0=680|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>O carro de som da festa, a moto na estrada e a sirene da ambulância mudam de tom ao passar. O radar de velocidade das estradas e o ultrassom Doppler, usado no pré-natal para ouvir o coração do bebê, usam o mesmo efeito. Os astrônomos usam o Doppler da luz para saber se as galáxias se aproximam ou se afastam.</p>
+<div class="lvq"><b>💭 Para refletir.</b> E se a fonte estiver parada e for você quem corre em direção a ela, de moto? O som também fica mais agudo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Fonte se aproximando: som mais agudo; se afastando: mais grave.</li><li>f' = f·v/(v ∓ v<sub>f</sub>).</li><li>A frequência emitida não muda; muda a percebida.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o efeito Doppler em sirenes, radares, ultrassom médico e na expansão do Universo. Os vestibulares pedem o cálculo da frequência percebida.</p>`);
