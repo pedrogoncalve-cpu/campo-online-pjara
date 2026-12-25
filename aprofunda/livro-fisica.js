@@ -827,3 +827,102 @@ LV('motor-do-trator',`<h3>Por que o motor do trator esquenta tanto?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Máquina térmica: Q<sub>q</sub> = τ + Q<sub>f</sub>; rendimento η = τ/Q<sub>q</sub>.</li><li>Nenhuma máquina converte todo o calor em trabalho (segunda lei).</li><li>Limite de Carnot: η<sub>máx</sub> = 1 − T<sub>f</sub>/T<sub>q</sub>, em kelvin.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a segunda lei da Termodinâmica em motores, usinas termelétricas e geladeiras, muitas vezes perguntando por que o rendimento é limitado. Os vestibulares pedem o ciclo de Carnot e o cálculo de rendimentos.</p>`);
+
+LV('camara-escura',`<h3>Uma imagem de cabeça para baixo numa lata</h3>
+<p>Faça um furinho de prego no fundo de uma lata de leite em pó, cubra a boca com papel manteiga e aponte para um pé de juazeiro. No papel aparece a imagem da árvore, pequena e <b>de cabeça para baixo</b>. Esse instrumento simples, a <b>câmara escura</b>, é o antepassado da máquina fotográfica e mostra uma propriedade fundamental da luz.</p>
+[[fig:|Juazeiro de 6 m a 20 m de uma lata de 20 cm: a imagem invertida no fundo tem 6 cm.]]
+<h3>A luz se propaga em linha reta</h3>
+<p>Num meio homogêneo, como o ar, a luz caminha em <b>linha reta</b>. Esse é o princípio da propagação retilínea. Cada ponto da árvore envia luz em todas as direções, mas só um raio fino de cada ponto passa pelo furinho. O raio que vem do topo da árvore chega à parte de baixo do papel, e o que vem do pé chega à parte de cima: por isso a imagem sai invertida.</p>
+<h3>Semelhança de triângulos</h3>
+<p>Os raios que passam pelo furo formam dois triângulos semelhantes, um do lado de fora (com a árvore) e outro dentro da lata (com a imagem). Daí sai a relação:</p>
+<div class="lveq">i / o = d / D<small>i = altura da imagem · o = altura do objeto · d = comprimento da lata · D = distância do objeto até o furo</small></div>
+<p>Afastando a lata da árvore, a imagem diminui; usando uma lata mais comprida, ela aumenta:</p>
+[[fig:D=60|Com a árvore a 60 m, a imagem cai para 2 cm: o triplo da distância dá um terço do tamanho.]]
+<p>[[exp:o=6,D=10,d=20|Árvore a 10 m]] [[exp:o=6,D=20,d=40|Lata de 40 cm]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Na fórmula, use as mesmas unidades dos dois lados da razão: metros com metros, centímetros com centímetros. Alargar o furo deixa a imagem mais clara, mas borrada, porque cada ponto do objeto vira uma mancha.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um juazeiro de 6 m está a 30 m de uma lata usada como câmara escura, com 20 cm de comprimento. Qual é o tamanho da imagem?</p>
+<p><b>Resolução:</b> i = o · d / D = 6 · 0,20 ÷ 30 = 0,04 m = <b>4 cm</b>, invertida.</p>
+<p>[[exp:o=6,D=30,d=20|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Sob uma árvore, em dia de sol, as manchas redondas de luz no chão são pequenas imagens do Sol formadas pelas frestas entre as folhas, que funcionam como furinhos de câmara escura. Durante um eclipse parcial, essas manchas ficam em forma de meia-lua. A sombra nítida de um mourão ao meio-dia também é prova de que a luz anda em linha reta.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Usando a sombra de uma vara de 1 m e a sombra de um poste, medidas na mesma hora, como você descobriria a altura do poste sem subir nele?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Num meio homogêneo, a luz se propaga em linha reta.</li><li>A câmara escura forma imagem invertida.</li><li>Semelhança de triângulos: i/o = d/D.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a propagação retilínea em câmaras escuras, sombras, penumbras e eclipses. Os vestibulares pedem cálculos com semelhança de triângulos e as fases da Lua.</p>`);
+
+LV('espelho-do-quarto',`<h3>Onde fica a imagem no espelho?</h3>
+<p>Diante do espelho do quarto, a menina vê uma imagem que parece estar "dentro" do espelho, atrás do vidro. Quando ela se afasta, a imagem também se afasta. E existe uma pergunta prática: qual é o menor espelho que permite ver o corpo inteiro? A resposta vem das leis da reflexão.</p>
+[[fig:|Menina de 1,50 m a 1,2 m do espelho: a imagem está 1,2 m atrás dele, a 2,4 m dela, e um espelho de 75 cm basta.]]
+<h3>As leis da reflexão</h3>
+<p>Quando a luz bate numa superfície lisa e volta, ocorre a <b>reflexão regular</b>. Ela obedece a duas leis: o raio incidente, o raio refletido e a reta normal (perpendicular ao espelho) estão no mesmo plano; e o <b>ângulo de incidência é igual ao ângulo de reflexão</b>.</p>
+<h3>A imagem no espelho plano</h3>
+<p>Os raios refletidos parecem vir de um ponto atrás do espelho. Ali o olho "vê" a imagem, que é <b>virtual</b> (não se forma de verdade atrás do vidro), <b>direita</b>, do <b>mesmo tamanho</b> do objeto e <b>simétrica</b> em relação ao espelho:</p>
+<div class="lveq">distância da imagem ao espelho = distância do objeto ao espelho<small>a imagem troca a direita pela esquerda (reversão)</small></div>
+<p>Como a imagem está tão atrás quanto a pessoa está na frente, quem se aproxima do espelho a 0,5 m/s vê a imagem também se aproximar a 0,5 m/s, e a distância entre as duas diminui a 1,0 m/s.</p>
+<h3>O espelho mínimo</h3>
+<p>Traçando os raios que saem dos pés e do alto da cabeça, refletem no espelho e chegam aos olhos, descobre-se que o espelho precisa ter apenas <b>metade da altura da pessoa</b>, qualquer que seja a distância:</p>
+[[fig:d=2.5|A 2,5 m do espelho, a imagem fica a 5 m dela, e o espelho mínimo continua com 75 cm.]]
+<p>[[exp:d=.5,H=1.5|Bem perto]] [[exp:d=3,H=1.5|Bem longe]] [[exp:d=1.2,H=1.9|Pessoa de 1,90 m]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Afastar-se do espelho não ajuda a se ver por inteiro: o tamanho mínimo do espelho não depende da distância. E a distância pedida pode ser até o espelho ou até a imagem; leia o enunciado com cuidado.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma menina de 1,60 m está a 1,5 m do espelho. A que distância está da sua imagem? Qual a altura mínima do espelho para ela se ver inteira?</p>
+<p><b>Resolução:</b></p>
+<ul><li>A imagem está 1,5 m atrás do espelho: distância menina–imagem = 1,5 + 1,5 = <b>3,0 m</b>.</li><li>Espelho mínimo: 1,60 ÷ 2 = <b>0,80 m</b>, com a borda de baixo na metade da altura entre os olhos e os pés.</li></ul>
+<p>[[exp:d=1.5,H=1.6|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>Espelhos em salões e lojas dão a impressão de ambientes maiores. O retrovisor interno do carro é plano; os externos e os de ônibus e esquinas perigosas são convexos, para ampliar o campo de visão. A palavra AMBULÂNCIA escrita ao contrário na frente da viatura aparece correta no retrovisor de quem vai à frente.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que dois espelhos planos formando um ângulo de 90° mostram três imagens de um objeto colocado entre eles?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Reflexão: ângulo de incidência = ângulo de reflexão.</li><li>Espelho plano: imagem virtual, direita, do mesmo tamanho e simétrica.</li><li>Espelho mínimo para se ver inteiro: metade da altura da pessoa.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a reversão da imagem (como na palavra AMBULÂNCIA), o campo visual e a associação de espelhos. Os vestibulares pedem distâncias, velocidades da imagem e o tamanho mínimo do espelho.</p>`);
+
+LV('fogao-solar',`<h3>Cozinhar só com a luz do sol</h3>
+<p>No semiárido, o sol é forte quase o ano inteiro. Um <b>fogão solar</b>, feito com uma antena parabólica velha forrada de papel alumínio, junta os raios de sol num ponto onde se coloca a panela. Com ele dá para ferver água e cozinhar feijão sem lenha nem gás. O segredo é a forma do refletor: um <b>espelho côncavo</b>.</p>
+[[fig:|Refletor de 1,2 m forrado com papel alumínio, sob 800 W/m²: cerca de 320 W chegam à panela, e 2 L de água fervem em uns 32 minutos.]]
+<h3>Espelhos esféricos e parabólicos</h3>
+<p>Um espelho curvo com a face espelhada voltada para dentro é <b>côncavo</b>. Os raios que chegam paralelos ao seu eixo, como os raios de sol, refletem e se cruzam num ponto chamado <b>foco</b>. No espelho em forma de parábola, todos os raios paralelos passam exatamente pelo foco; por isso a panela é colocada ali, onde a luz se concentra e o aquecimento é intenso.</p>
+<h3>Quanta energia chega à panela?</h3>
+<p>O sol entrega uma certa potência por metro quadrado, a <b>intensidade solar</b> I (cerca de 800 a 1 000 W/m² ao meio-dia). O refletor capta essa luz em toda a sua área e envia uma parte para a panela:</p>
+<div class="lveq">P = I · A · η &nbsp;&nbsp; com &nbsp;&nbsp; A = π·r²<small>η = fração da energia captada que realmente aquece a água · r = metade do diâmetro</small></div>
+<p>O tempo para aquecer vem do calor sensível: Q = m·c·ΔT e t = Q/P. Como a área cresce com o quadrado do raio, aumentar o refletor reduz muito o tempo:</p>
+[[fig:d=2|Refletor de 2 m: a área quase triplica e a água ferve em menos de 12 minutos.]]
+<p>[[exp:d=1.2,e=.35|Lata velha amassada]] [[exp:d=1.2,e=.7|Espelhinhos colados]] [[exp:I=400|Sol fraco]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Na área do círculo, use o <b>raio</b>, que é metade do diâmetro. Usar o diâmetro multiplica a área por 4. E nunca olhe para o foco do fogão: a luz concentrada pode queimar a vista.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um fogão solar de espelhinhos tem refletor de 1,2 m de diâmetro e aproveita, no total, 45,5% da luz que recebe (800 W/m²). Quanto tempo leva para aquecer 2 L de água de 25 °C a 100 °C? Use c = 4 186 J/(kg·°C).</p>
+<p><b>Resolução:</b></p>
+<ul><li>Área: A = 3,14 · 0,6² ≈ 1,13 m².</li><li>Potência útil: P = 800 · 1,13 · 0,455 ≈ 412 W.</li><li>Calor: Q = 2 · 4 186 · 75 ≈ 628 000 J.</li><li>Tempo: t ≈ 628 000 ÷ 412 ≈ 1 525 s, cerca de <b>25 minutos</b>.</li></ul>
+<p>[[exp:d=1.2,I=800,m=2,e=.7|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Fogões solares feitos de antena parabólica velha são usados em comunidades do semiárido para cozinhar e ferver água, economizando lenha e gás e reduzindo o desmatamento da caatinga. O espelho côncavo também está no farol da moto, na lanterna e no espelho de aumento de fazer barba.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a panela do fogão solar deve ser escura por fora, e não brilhante?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Espelho côncavo concentra raios paralelos no foco.</li><li>Potência captada: P = I·A·η, com A = πr².</li><li>Tempo de aquecimento: t = m·c·ΔT / P.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra fogões e aquecedores solares, a escolha de cores e materiais e os cálculos de potência e energia. Os vestibulares pedem a formação de imagens em espelhos esféricos e a equação de Gauss.</p>`);
+
+LV('pesca-de-zagaia',`<h3>Por que o pescador erra o peixe?</h3>
+<p>No açude raso, o pescador mira a zagaia direto no peixe e erra: a ponta passa por cima dele. O peixe não está onde parece. A luz que sai do peixe muda de direção ao passar da água para o ar, e o olho, acostumado a seguir linhas retas, "vê" o peixe num lugar mais raso. Esse fenômeno é a <b>refração</b>.</p>
+[[fig:|Peixe a 1 m de profundidade, visto a 35° da vertical: ele parece estar a apenas 68 cm.]]
+<h3>A refração e o índice de refração</h3>
+<p>A luz viaja mais devagar na água do que no ar. O <b>índice de refração</b> mede isso: n = c/v, em que c é a velocidade da luz no vácuo. Para a água, n ≈ 1,33. Quando a luz passa obliquamente de um meio para outro, ela muda de direção, seguindo a <b>lei de Snell</b>:</p>
+<div class="lveq">n₁ · sen θ₁ = n₂ · sen θ₂<small>θ = ângulo do raio com a normal (a perpendicular à superfície)</small></div>
+<p>Ao sair da água para o ar, o raio se afasta da normal. Prolongando esse raio para trás, em linha reta, chega-se a um ponto acima do peixe verdadeiro: a <b>imagem</b> que o pescador vê.</p>
+<h3>A profundidade aparente</h3>
+<p>Olhando quase de cima, a profundidade aparente é a profundidade real dividida pelo índice de refração. Olhando mais inclinado, o peixe parece ainda mais raso:</p>
+<div class="lveq">h' ≈ h / n &nbsp;&nbsp; (visão quase vertical)</div>
+[[fig:a=60|A 60° da vertical, o mesmo peixe parece estar a menos de 50 cm: quanto mais inclinada a visada, maior o engano.]]
+<p>[[exp:a=0,n=1.33|Olhando de cima]] [[exp:a=35,n=1.47|No óleo de cozinha]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Os ângulos da lei de Snell são medidos em relação à <b>normal</b>, e não à superfície. E o objeto parece mais raso, e não mais fundo, quando quem olha está no ar.</div>
+<h3>A reflexão total</h3>
+<p>Se um raio vindo de dentro da água chega à superfície muito inclinado, com ângulo maior que o <b>ângulo limite</b> L, ele não sai: é todo refletido de volta. Para a água: sen L = 1/1,33 ≈ 0,75, ou seja, L ≈ 49°. É a <b>reflexão total</b>, usada nas fibras ópticas.</p>
+<h3>Exemplo resolvido</h3>
+<p>Um peixe está a 1,2 m de profundidade, e o pescador olha quase de cima. A que profundidade ele parece estar? (n<sub>água</sub> = 1,33)</p>
+<p><b>Resolução:</b> h' = 1,2 ÷ 1,33 ≈ <b>0,90 m</b>. O peixe parece 30 cm mais raso: é preciso mirar abaixo de onde ele aparece.</p>
+<p>[[exp:h=1.2,a=0,n=1.33|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Pescadores de zagaia aprendem na prática a mirar abaixo do peixe. Pelo mesmo motivo, o açude parece mais raso do que é, e é perigoso pular achando que dá pé. A colher no copo d'água parece quebrada, e uma moeda no fundo de uma xícara "aparece" quando se coloca água.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Do ponto de vista do peixe, olhando para cima, o pescador parece mais alto ou mais baixo do que realmente está?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Refração: mudança de direção da luz ao trocar de meio.</li><li>Lei de Snell: n₁·sen θ₁ = n₂·sen θ₂.</li><li>Visto do ar, o objeto na água parece mais raso: h' ≈ h/n.</li><li>Acima do ângulo limite, ocorre reflexão total.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a profundidade aparente, a reflexão total em fibras ópticas e a dispersão da luz. Os vestibulares pedem a lei de Snell e o cálculo do ângulo limite.</p>`);
