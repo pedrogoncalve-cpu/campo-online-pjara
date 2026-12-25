@@ -788,3 +788,78 @@ LV('reacoes-organicas',`<h3>A química que transforma o campo</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Esterificação, saponificação, adição, fermentação e combustão.</li><li>Roteiro: massa → mol → proporção → massa → rendimento.</li><li>Atenção aos coeficientes da equação.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra reações orgânicas em biocombustíveis, sabões, alimentos e polímeros, quase sempre com cálculo de rendimento. Os vestibulares pedem a identificação dos produtos e os mecanismos de reação.</p>`);
+
+LV('diluicao-de-solucoes',`<h3>"Dilua conforme a bula"</h3>
+<p>A bula do defensivo e o rótulo da água sanitária dizem: "dilua até a concentração indicada". Usar o produto concentrado demais é desperdício e perigo para a saúde e para o ambiente; diluído demais, ele perde o efeito. Calcular a diluição certa é uma das contas de Química mais úteis no campo.</p>
+[[fig:|50 mL de produto a 100 g/L completados com 950 mL de água: 1 L de calda com 5 g/L, na medida certa.]]
+<h3>O que acontece na diluição</h3>
+<p><b>Diluir</b> é acrescentar solvente a uma solução. O volume aumenta, mas a quantidade de <b>soluto</b> continua a mesma: só fica espalhada num volume maior. Por isso a concentração diminui. Como a massa de soluto se conserva:</p>
+<div class="lveq">C₁ · V₁ = C₂ · V₂<small>1 = solução concentrada · 2 = solução diluída · V₂ = V₁ + V<sub>água</sub></small></div>
+<p>A mesma relação vale para concentrações em mol/L: M₁ · V₁ = M₂ · V₂.</p>
+<h3>Quanto de água acrescentar</h3>
+<p>Com a concentração recomendada C₂, calcula-se o volume final V₂ = C₁·V₁/C₂, e a água a acrescentar é a diferença V₂ − V₁. Pouca água deixa a calda concentrada demais:</p>
+[[fig:Va=450|Com só 450 mL de água, a calda fica com 10 g/L, o dobro do recomendado.]]
+<p>[[exp:C1=100,V1=50,Va=2000,Ca=5|Água demais]] [[exp:C1=200,V1=50,Va=1950,Ca=5|Produto mais concentrado]] [[exp:C1=100,V1=100,Va=1900,Ca=5|O dobro de produto]]</p>
+<div class="lva"><b>⚠ Atenção.</b> V₂ é o volume <b>final</b> da solução, e não o volume de água acrescentado. E as unidades de volume devem ser as mesmas dos dois lados da equação (mL com mL, L com L).</div>
+<h3>Exemplo resolvido</h3>
+<p>Um defensivo concentrado tem 200 g/L, e a recomendação é aplicar a 4 g/L. Quanto produto deve ser usado para encher um pulverizador de 20 L? E para um pulverizador pequeno, de 5 L?</p>
+<p><b>Resolução:</b></p>
+<ul><li>20 L: 200 · V₁ = 4 · 20 ⇒ V₁ = <b>0,4 L = 400 mL</b> de produto, completando com água até 20 L.</li><li>5 L: 200 · V₁ = 4 · 5 ⇒ V₁ = <b>0,1 L = 100 mL</b>, com 4 900 mL de água.</li></ul>
+<p>[[exp:C1=200,V1=100,Va=4900,Ca=4|Conferir: 5 L]]</p>
+<h3>No dia a dia do campo</h3>
+<p>O soro caseiro, o cloro para tratar a água da cisterna e a calda dos defensivos dependem de diluições corretas. Diluir de menos é perigoso para a saúde e para o ambiente; diluir demais faz o produto perder o efeito. Medir com copo graduado ou seringa, e não "no olho", evita erros.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se você evaporar metade da água de uma solução, o que acontece com a concentração? Que fórmula descreve isso?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Na diluição, a massa de soluto se conserva.</li><li>C₁·V₁ = C₂·V₂, com V₂ = volume final.</li><li>Água a acrescentar = V₂ − V₁.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra diluições em bulas, rótulos, soro, cloro e defensivos agrícolas. Os vestibulares pedem diluição e mistura de soluções, com concentração em g/L e mol/L.</p>`);
+
+LV('hidrolise-de-sais',`<h3>Por que o sal não muda o pH, mas o bicarbonato sim?</h3>
+<p>O sal de cozinha dissolvido em água continua neutro. O bicarbonato deixa a água levemente básica e alivia a azia. A cal virgem a deixa muito básica e corrige o solo ácido. Todas são substâncias iônicas dissolvidas em água, mas reagem com ela de formas diferentes. Essa reação dos íons com a água é a <b>hidrólise</b>.</p>
+[[fig:|Bicarbonato de sódio dissolvido: pH em torno de 8,3, levemente básico.]]
+<h3>Sais e sua origem</h3>
+<p>Todo sal pode ser pensado como o produto da neutralização de um ácido com uma base. Por exemplo, NaCl vem de HCl (ácido forte) e NaOH (base forte). A força do ácido e da base de origem indica como o sal se comporta na água.</p>
+<h3>A hidrólise salina</h3>
+<p>Íons que vêm de ácidos ou bases <b>fracos</b> reagem com a água. O que vem de base fraca libera H⁺ (H₃O⁺); o que vem de ácido fraco libera OH⁻:</p>
+<ul><li>Ácido forte + base forte (NaCl): não há hidrólise significativa; solução <b>neutra</b>.</li><li>Ácido forte + base fraca (NH₄Cl): NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺; solução <b>ácida</b>.</li><li>Ácido fraco + base forte (NaHCO₃, Na₂CO₃): HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻; solução <b>básica</b>.</li></ul>
+<div class="lveq">"o mais forte vence": o caráter da solução é o do componente forte</div>
+[[fig:s=1|Cloreto de amônio (NH₄Cl): o íon amônio sofre hidrólise e a solução fica ácida, pH em torno de 5.]]
+<h3>Óxidos ácidos e básicos</h3>
+<p>Alguns óxidos também mudam o pH da água. Os <b>óxidos básicos</b>, de metais, formam bases (CaO + H₂O → Ca(OH)₂). Os <b>óxidos ácidos</b>, de ametais, formam ácidos (SO₂ + H₂O → H₂SO₃), como na chuva ácida.</p>
+<p>[[exp:s=0|Sal de cozinha]] [[exp:s=3|Barrilha]] [[exp:s=5|Cal virgem]] [[exp:s=6|Dióxido de enxofre]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Um sal não é sempre neutro. E o nome "bicarbonato" não indica caráter ácido: sua solução é básica, por isso neutraliza o ácido do estômago.</div>
+<h3>Exemplo resolvido</h3>
+<p>Classifique a solução de carbonato de sódio (Na₂CO₃) e explique por que ela é usada para limpar gordura e corrigir a acidez da água de piscinas.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Na₂CO₃ vem de NaOH (base forte) e H₂CO₃ (ácido fraco).</li><li>O carbonato hidrolisa: CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻; a solução fica <b>básica</b> (pH ≈ 11).</li><li>A solução básica reage com ácidos, corrigindo o pH, e com gorduras, ajudando a saponificá-las.</li></ul>
+<p>[[exp:s=3|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>O agricultor aplica calcário ou cal para corrigir o solo ácido do sertão e liberar nutrientes para a planta. Adubos à base de amônio, ao contrário, tendem a acidificar o solo com o tempo. Na cozinha, o bicarbonato neutraliza o ácido do vinagre (a efervescência é o CO₂) e alivia a azia.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o uso contínuo de sulfato de amônio como adubo pode exigir mais calcário nos anos seguintes?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Hidrólise: íons de ácidos ou bases fracos reagem com a água.</li><li>Ácido forte + base fraca: ácido; ácido fraco + base forte: básico.</li><li>Óxidos básicos formam bases; óxidos ácidos formam ácidos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o caráter de soluções de sais em contextos como antiácidos, correção do solo, fermento e tratamento de água. Os vestibulares pedem equações de hidrólise e o cálculo de pH.</p>`);
+
+LV('refinaria-de-petroleo',`<h3>Do mesmo petróleo, o diesel, a gasolina e o gás</h3>
+<p>O diesel do trator, a gasolina do carro, o querosene do avião e o gás do botijão saem todos do mesmo petróleo. O petróleo é uma mistura de milhares de hidrocarbonetos, e a refinaria separa essa mistura em partes, as <b>frações</b>, numa torre gigante. O método é a <b>destilação fracionada</b>.</p>
+[[fig:|Diesel: moléculas de 14 a 20 carbonos, que condensam a cerca de 300 °C, na parte baixa da torre.]]
+<h3>A destilação fracionada</h3>
+<p>O petróleo é aquecido e vaporizado na base da torre. O vapor sobe e vai esfriando. Cada fração condensa numa altura diferente, conforme seu <b>ponto de ebulição</b>: as de ponto de ebulição alto condensam logo embaixo, e as de ponto de ebulição baixo sobem até o topo. Pratos em várias alturas recolhem cada fração.</p>
+<h3>Tamanho da molécula e ponto de ebulição</h3>
+<p>Os hidrocarbonetos são apolares e se atraem só por forças de London, que aumentam com o tamanho da molécula. Moléculas maiores, com mais carbonos, têm pontos de ebulição maiores e saem mais embaixo:</p>
+<div class="lveq">mais carbonos → forças de London mais fortes → maior ponto de ebulição</div>
+[[fig:f=1|Gasolina: moléculas de 5 a 10 carbonos, que só condensam perto do topo, a cerca de 100 °C.]]
+<p>[[exp:f=0,b=15|Gás (GLP)]] [[exp:f=2,b=15|Querosene]] [[exp:f=5,b=0|Asfalto]] [[exp:f=3,b=100|Biodiesel puro]]</p>
+<h3>Biocombustíveis</h3>
+<p>O diesel vendido no Brasil é misturado com <b>biodiesel</b>, feito de óleos vegetais ou gordura animal; a gasolina, com <b>etanol</b> da cana. Na queima, o carbono dos biocombustíveis volta à atmosfera, mas tinha sido retirado dela pouco antes pelas plantas: por isso eles reduzem o CO₂ fóssil emitido.</p>
+<div class="lva"><b>⚠ Atenção.</b> A destilação fracionada é uma <b>separação física</b>: não muda as moléculas, apenas separa as que já existem no petróleo. E biocombustível também emite CO₂ ao queimar; a vantagem é que esse carbono é de ciclo curto.</div>
+<h3>Exemplo resolvido</h3>
+<p>Explique por que a gasolina sai mais acima que o diesel na torre de destilação. Se a queima de 1 L de diesel fóssil emite cerca de 2,7 kg de CO₂ fóssil, quanto emite 1 L de mistura com 15% de biodiesel?</p>
+<p><b>Resolução:</b></p>
+<ul><li>A gasolina tem moléculas menores (5 a 10 carbonos) que o diesel (14 a 20): forças de London mais fracas, ponto de ebulição menor; ela continua gasosa até as regiões mais frias e altas da torre.</li><li>CO₂ fóssil da mistura: 2,7 · 0,85 ≈ <b>2,3 kg por litro</b>.</li></ul>
+<p>[[exp:f=3,b=15|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>O diesel move tratores, caminhões e motobombas de irrigação, e o gás de botijão chega a quase todas as casas do sertão. O biodiesel misturado ao diesel pode vir de óleo de soja, de algodão e até de mamona, cultura tradicional do semiárido.</p>
+<div class="lvq"><b>💭 Para refletir.</b> A cachaça do alambique também é obtida por destilação. Que diferença há entre a destilação do alambique e a da refinaria?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Petróleo: mistura de hidrocarbonetos separada por destilação fracionada.</li><li>Moléculas maiores: maior ponto de ebulição, saem mais embaixo.</li><li>Biocombustíveis reduzem o CO₂ fóssil emitido.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a destilação do petróleo, combustíveis fósseis e renováveis, biodiesel e etanol, com foco ambiental. Os vestibulares pedem a relação entre estrutura e ponto de ebulição e as reações de combustão.</p>`);
