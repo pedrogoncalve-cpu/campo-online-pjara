@@ -534,3 +534,93 @@ LV('guerra-do-paraguai',`<h3>A maior guerra da América do Sul</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Guerra do Paraguai (1864–1870): Tríplice Aliança contra o Paraguai.</li><li>Disputas pelo controle da bacia do Prata.</li><li>Paraguai devastado; Exército brasileiro fortalecido, o que contribuiu para a República.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a Guerra do Paraguai, suas interpretações e seus efeitos na crise do Império. Os vestibulares pedem a questão platina e a participação de negros e escravizados no conflito.</p>`);
+
+LV('mineracao-e-inconfidencia',`<h3>O ouro, o quinto e a derrama</h3>
+<p>No fim do século XVII, bandeirantes encontraram ouro no interior do Brasil, na região que viria a ser Minas Gerais. Começou uma corrida do ouro: milhares de pessoas, livres e escravizadas, foram para as minas. Portugal cobrava pesados impostos, e quando o ouro começou a diminuir, a ameaça de cobrança forçada ajudou a provocar a <b>Inconfidência Mineira</b>.</p>
+[[fig:|1750, auge da mineração: cerca de 15 toneladas de ouro por ano; com o quinto, a Coroa recebe cerca de 3 toneladas.]]
+<h3>A sociedade mineradora</h3>
+<p>A mineração deslocou o centro econômico da colônia do Nordeste açucareiro para o Centro-Sul; em 1763, a capital foi transferida de Salvador para o Rio de Janeiro. Nas minas surgiram vilas e cidades, como Vila Rica (Ouro Preto), com comércio, artesãos e a arte barroca de Aleijadinho. O trabalho pesado continuava a ser feito por africanos escravizados. A mineração também estimulou o mercado interno: gado do sertão nordestino e do Sul, alimentos e mulas abasteciam as minas.</p>
+<h3>Os impostos da Coroa</h3>
+<p>Portugal cobrava o <b>quinto</b>, 20% de todo o ouro extraído, recolhido nas Casas de Fundição. Em 1750, foi fixada uma cota mínima de 100 arrobas (cerca de 1,5 tonelada) por ano. Quando a cota não era atingida, a Coroa podia decretar a <b>derrama</b>: a cobrança forçada da diferença sobre toda a população da capitania.</p>
+<div class="lveq">imposto = produção × taxa &nbsp;·&nbsp; se imposto &lt; 1,5 t → ameaça de derrama</div>
+[[fig:a=1780|1780: a produção cai para cerca de 6 toneladas; o quinto não atinge a cota, e a derrama ameaça a população.]]
+<p>[[exp:a=1720,q=20|Início da mineração]] [[exp:a=1785,q=30|Imposto maior com pouco ouro]]</p>
+<h3>A Inconfidência Mineira</h3>
+<p>Em 1789, membros da elite mineira, como poetas, padres, militares e proprietários, planejaram uma revolta para quando a derrama fosse decretada. Inspirados no Iluminismo e na independência dos Estados Unidos, queriam uma república em Minas. Foram denunciados; o único executado foi o alferes Joaquim José da Silva Xavier, o <b>Tiradentes</b>, em 1792.</p>
+<div class="lva"><b>⚠ Atenção.</b> A Inconfidência não defendia a abolição da escravidão nem a independência de todo o Brasil. A Conjuração Baiana (1798), com participação popular, foi mais radical: defendia igualdade e o fim da escravidão.</div>
+<h3>Exemplo resolvido</h3>
+<p>Compare a Inconfidência Mineira (1789) e a Conjuração Baiana (1798).</p>
+<p><b>Resolução:</b></p>
+<ul><li>Ambas se inspiraram no Iluminismo e contestaram o domínio português.</li><li>A <b>Inconfidência</b> foi liderada pela elite mineira, não propunha abolir a escravidão e tinha como motivação imediata a derrama.</li><li>A <b>Conjuração Baiana</b> teve participação popular (alfaiates, soldados, negros) e defendia igualdade e abolição; seus líderes pobres foram executados.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>O sertão do Ceará vendia gado para as minas: boiadas atravessavam o interior até Minas Gerais. A pecuária sertaneja e a mineração estavam ligadas pelo mercado interno colonial, e muitas cidades do sertão nasceram nos caminhos do gado.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que Tiradentes foi transformado em herói nacional pela República, tanto tempo depois de sua morte?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Mineração no século XVIII: centro econômico se desloca para o Centro-Sul.</li><li>Quinto (20%) e derrama: impostos e cobrança forçada.</li><li>Inconfidência Mineira (1789), da elite; Conjuração Baiana (1798), popular.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a mineração, a sociedade mineira, o barroco, as revoltas coloniais e a construção do mito de Tiradentes. Os vestibulares pedem a comparação entre as conjurações.</p>`);
+
+LV('absolutismo-e-mercantilismo',`<h3>"O Estado sou eu"</h3>
+<p>A frase, atribuída a Luís XIV, rei da França entre 1643 e 1715, resume o <b>absolutismo</b>: todo o poder concentrado nas mãos do rei. Para sustentar a corte, o exército e as guerras, os reis precisavam de muito dinheiro. A política econômica que buscava enriquecer o reino a qualquer custo foi o <b>mercantilismo</b>.</p>
+[[fig:|Exportações de 60, importações de 40 e 20 vindos das colônias: o tesouro ganha 40 mil libras por ano.]]
+<h3>O absolutismo</h3>
+<p>Entre os séculos XVI e XVIII, em vários países da Europa, os reis concentraram poderes: faziam leis, julgavam, cobravam impostos e comandavam o exército, sem dividir o poder com assembleias. Pensadores justificaram esse poder: Jacques Bossuet, pelo <b>direito divino dos reis</b>; Thomas Hobbes, pela necessidade de um governo forte para evitar a "guerra de todos contra todos".</p>
+<h3>Os princípios do mercantilismo</h3>
+<ul><li><b>Metalismo</b>: a riqueza de um reino se mede pelo ouro e pela prata acumulados.</li><li><b>Balança comercial favorável</b>: exportar mais do que importar, para que o metal entre no reino.</li><li><b>Protecionismo</b>: taxar produtos importados para proteger a produção nacional.</li><li><b>Colonialismo</b>: as colônias fornecem produtos e riquezas e compram da metrópole, sob o <b>pacto colonial</b>.</li></ul>
+<div class="lveq">saldo do tesouro = exportações − importações + riquezas das colônias</div>
+[[fig:x=30,m=60|Exportando 30 e importando 60, a balança fica desfavorável: o metal sai do reino.]]
+<p>[[exp:x=100,m=20,c=50|Muito superávit]] [[exp:x=40,m=40,c=0|Comércio equilibrado, sem colônias]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O mercantilismo não foi uma teoria única, mas um conjunto de práticas que variaram conforme o país. E a riqueza acumulada pelos reis veio, em grande parte, da exploração das colônias e do trabalho escravizado.</div>
+<h3>Exemplo resolvido</h3>
+<p>Explique a relação entre o mercantilismo e a colonização portuguesa do Brasil.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Pelo metalismo e pela balança comercial favorável, Portugal precisava acumular riquezas.</li><li>As colônias forneciam produtos valiosos, como açúcar, ouro e tabaco, e eram mercado consumidor de produtos da metrópole.</li><li>O <b>pacto colonial</b> garantia a Portugal o monopólio desse comércio: a colônia existia para enriquecer a metrópole.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>O pacto colonial lembra situações atuais em que o agricultor vende a produção barata a um único comprador e compra insumos caros: quem controla o comércio fica com a maior parte do lucro. Cooperativas e vendas diretas são formas de reduzir essa dependência.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Ideias mercantilistas, como proteger a produção nacional taxando importações, ainda aparecem nas políticas dos países hoje? Que exemplos você conhece?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Absolutismo: poder concentrado no rei, justificado pelo direito divino ou pela ordem.</li><li>Mercantilismo: metalismo, balança favorável, protecionismo e colonialismo.</li><li>O pacto colonial fazia a colônia enriquecer a metrópole.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o absolutismo, o mercantilismo, os teóricos do poder e a relação com a colonização. Os vestibulares pedem a formação dos Estados nacionais e as críticas iluministas ao absolutismo.</p>`);
+
+LV('revolucao-russa',`<h3>Paz, terra e pão</h3>
+<p>Em 1917, a Rússia era um império imenso e majoritariamente camponês, governado por um czar com poder absoluto, e estava perdendo a Primeira Guerra Mundial. Faltavam comida e combustível. Operários, soldados e camponeses se revoltaram. Em poucos meses, o czar caiu, e os bolcheviques tomaram o poder, iniciando a primeira tentativa de construir um Estado socialista.</p>
+[[fig:|Outubro de 1917: os bolcheviques de Lenin tomam o poder com o lema "paz, terra e pão".]]
+<h3>Antecedentes</h3>
+<p>A Rússia czarista tinha uma pequena indústria nas grandes cidades, operários mal pagos e uma enorme massa de camponeses pobres. Em 1905, após o <b>Domingo Sangrento</b>, em que soldados atiraram contra uma manifestação pacífica, houve uma revolução, e o czar criou um parlamento, a <b>Duma</b>, com poderes limitados. A entrada na Primeira Guerra Mundial, em 1914, agravou a crise.</p>
+<h3>As duas revoluções de 1917</h3>
+<ul><li><b>Fevereiro</b>: greves e motins derrubam o czar Nicolau II; forma-se um governo provisório liberal, que mantém a guerra. Ao mesmo tempo, surgem os <b>sovietes</b>, conselhos de operários, soldados e camponeses.</li><li><b>Outubro</b>: os <b>bolcheviques</b>, liderados por Lenin, tomam o poder com apoio dos sovietes, retiram a Rússia da guerra e iniciam a estatização da economia e a distribuição de terras.</li></ul>
+[[fig:a=2|Fevereiro de 1917: queda do czar e formação de um governo provisório.]]
+<h3>Depois da revolução</h3>
+<p>Seguiu-se uma <b>guerra civil</b> (1918–1921) entre os "vermelhos" bolcheviques e os "brancos", apoiados por potências estrangeiras. Depois vieram a <b>NEP</b> (Nova Política Econômica, 1921), a criação da <b>URSS</b> (1922) e, após a morte de Lenin (1924), o governo de <b>Stalin</b>, com planos quinquenais, industrialização acelerada, coletivização forçada do campo e repressão em massa.</p>
+<p>[[exp:a=0|1905]] [[exp:a=6|NEP]] [[exp:a=9|Planos quinquenais]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A Revolução Russa deve ser analisada em suas várias dimensões: houve conquistas sociais, como alfabetização em massa, industrialização e direitos para as mulheres, e também o autoritarismo e a repressão política, sobretudo no período stalinista.</div>
+<h3>Exemplo resolvido</h3>
+<p>Diferencie as duas revoluções russas de 1917.</p>
+<p><b>Resolução:</b></p>
+<ul><li><b>Fevereiro</b>: movimento popular que derrubou o czar e levou a um governo provisório liberal, que manteve a guerra.</li><li><b>Outubro</b>: os bolcheviques tomaram o poder com base nos sovietes, retiraram a Rússia da guerra e iniciaram a construção do socialismo.</li><li>A primeira acabou com a monarquia; a segunda mudou a estrutura econômica e social, com estatização e reforma agrária.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>A reforma agrária foi uma das principais bandeiras da Revolução Russa, como foi das Ligas Camponesas e é do MST no Brasil. Comparar essas experiências ajuda a entender diferentes caminhos para a questão da terra.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o lema "paz, terra e pão" teve tanta força entre os soldados e camponeses russos em 1917?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Crise do czarismo agravada pela Primeira Guerra.</li><li>Fevereiro de 1917: queda do czar; outubro: bolcheviques no poder.</li><li>Guerra civil, NEP, criação da URSS e stalinismo.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a Revolução Russa, o socialismo, o stalinismo e a influência da revolução no século XX. Os vestibulares pedem as diferenças entre mencheviques e bolcheviques e a coletivização.</p>`);
+
+LV('primeira-guerra-mundial',`<h3>Meses de lama para avançar alguns metros</h3>
+<p>Entre 1914 e 1918, milhões de soldados viveram em <b>trincheiras</b> cavadas no norte da França, em meio à lama, aos ratos e às doenças. Os ataques custavam dezenas de milhares de vidas para avançar poucos quilômetros. A <b>Primeira Guerra Mundial</b> foi o primeiro grande conflito industrial da história, com metralhadoras, artilharia pesada, gás venenoso, aviões e tanques.</p>
+[[fig:|1916, guerra de trincheiras: um ataque que tenta avançar 5 km consegue menos de 1 km, com enormes baixas.]]
+<h3>As causas</h3>
+<ul><li><b>Imperialismo</b>: disputa entre as potências europeias por colônias e mercados.</li><li><b>Nacionalismos</b>: rivalidades nacionais e desejo de revanche, como o da França contra a Alemanha pela perda da Alsácia-Lorena em 1871.</li><li><b>Corrida armamentista</b> e sistema de <b>alianças</b>: de um lado, a Tríplice Entente (França, Reino Unido, Rússia); de outro, a Tríplice Aliança (Alemanha, Áustria-Hungria e, inicialmente, Itália).</li><li><b>Estopim</b>: o assassinato do arquiduque austríaco Francisco Ferdinando em Sarajevo, em junho de 1914.</li></ul>
+<h3>As fases da guerra</h3>
+<p>Na <b>guerra de movimento</b> (1914), os exércitos avançaram rapidamente. Logo, porém, a frente se estabilizou na <b>guerra de trincheiras</b> (1915–1917), com batalhas como Verdun e Somme. Em 1917, os Estados Unidos entraram na guerra, a Rússia saiu após a revolução, e o Brasil declarou guerra à Alemanha. Em 11 de novembro de 1918, foi assinado o armistício:</p>
+[[fig:a=1918|1918: a guerra volta a se mover, os ataques avançam mais e o armistício encerra o conflito.]]
+<p>[[exp:a=1914,k=10|Guerra de movimento]] [[exp:a=1917,k=20|Ataque ambicioso em 1917]] [[exp:a=1919,k=5|Tratado de Versalhes]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O Tratado de Versalhes (1919) culpou a Alemanha pela guerra e lhe impôs pesadas reparações, perdas territoriais e redução do exército. O ressentimento causado foi explorado mais tarde pelo nazismo.</div>
+<h3>Exemplo resolvido</h3>
+<p>Explique por que o Tratado de Versalhes é visto como uma das causas da Segunda Guerra Mundial.</p>
+<p><b>Resolução:</b></p>
+<ul><li>O tratado responsabilizou a Alemanha pela guerra e impôs reparações enormes, perdas territoriais e redução do exército.</li><li>Junto com a crise econômica (hiperinflação de 1923 e crise de 1929), isso gerou humilhação e ressentimento na população alemã.</li><li>Hitler e o nazismo exploraram esse ressentimento, prometendo anular Versalhes e reconstruir a "grandeza" alemã.</li></ul>
+<h3>No dia a dia</h3>
+<p>A gripe espanhola, espalhada pelos soldados e pelas viagens no fim da guerra, chegou ao Brasil em 1918 e matou milhares de pessoas, inclusive no Ceará. Foi uma das maiores pandemias da história.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que as novas tecnologias, como a metralhadora e a artilharia, tornaram os ataques tão mortais e a guerra tão parada?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Causas: imperialismo, nacionalismos, alianças e corrida armamentista; estopim em Sarajevo.</li><li>Guerra de trincheiras, com milhões de mortos.</li><li>Tratado de Versalhes: semente de novos conflitos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra as causas e consequências da Primeira Guerra, a guerra industrial e o Tratado de Versalhes. Os vestibulares pedem o sistema de alianças e a participação do Brasil no conflito.</p>`);
