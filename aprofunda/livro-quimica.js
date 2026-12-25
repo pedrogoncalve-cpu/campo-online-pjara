@@ -495,3 +495,101 @@ LV('pilha-de-limao',`<h3>Um LED aceso com limões</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Pilha: oxirredução com elétrons passando por um fio.</li><li>Ânodo (−): oxidação; cátodo (+): redução.</li><li>ΔE = E°<sub>cátodo</sub> − E°<sub>ânodo</sub>; em série, as tensões se somam.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra pilhas, baterias, descarte de metais pesados e a pilha de Daniell. Os vestibulares pedem a identificação de ânodo e cátodo, o cálculo de ΔE e as semirreações.</p>`);
+
+LV('galvanizacao',`<h3>Como se coloca a camada de zinco no arame?</h3>
+<p>O arame galvanizado tem uma camada fina de zinco que o protege da ferrugem. Uma das formas de depositar essa camada é a <b>eletrólise</b>: com uma fonte de energia elétrica, força-se uma reação de oxirredução que não aconteceria sozinha. A quantidade de zinco depositada depende da <b>corrente</b> e do <b>tempo</b>.</p>
+[[fig:|10 A durante 30 minutos: depositam-se cerca de 6,1 g de zinco, uma camada de uns 17 μm.]]
+<h3>Pilha e eletrólise</h3>
+<p>Na pilha, uma reação espontânea produz corrente elétrica. Na <b>eletrólise</b>, é o contrário: uma corrente elétrica externa provoca uma reação não espontânea. O objeto a ser revestido é ligado ao polo negativo e vira o <b>cátodo</b>, onde os íons Zn²⁺ da solução recebem elétrons e se depositam como zinco metálico:</p>
+<div class="lveq">Zn²⁺ + 2 e⁻ → Zn<small>redução no cátodo (o arame)</small></div>
+<h3>As leis de Faraday</h3>
+<p>Cada átomo de zinco depositado precisa de 2 elétrons. Então, a massa de zinco depende da quantidade de carga elétrica que passa pelo circuito. A carga de 1 mol de elétrons é a <b>constante de Faraday</b>, F ≈ 96 500 C:</p>
+<div class="lveq">Q = i · t &nbsp;&nbsp;·&nbsp;&nbsp; n<sub>e⁻</sub> = Q / F &nbsp;&nbsp;·&nbsp;&nbsp; n<sub>Zn</sub> = n<sub>e⁻</sub> / 2<small>i em ampères · t em segundos · Zn = 65,4 g/mol</small></div>
+<p>Dobrando a corrente ou o tempo, a massa depositada dobra:</p>
+[[fig:t=120|Duas horas com 10 A: mais de 24 g de zinco, uma camada grossa que protege por anos.]]
+<p>[[exp:i=1,t=30|Corrente pequena]] [[exp:i=50,t=30|Corrente alta]] [[exp:i=20,t=60|20 A por 1 hora]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Converta o tempo para <b>segundos</b>. E não esqueça a carga do íon: o Zn²⁺ precisa de 2 mols de elétrons por mol de zinco; o Ag⁺, de apenas 1.</div>
+<h3>Exemplo resolvido</h3>
+<p>Quanto zinco se deposita num arame ligado como cátodo, com corrente de 10 A durante 965 s? (Zn = 65,4 g/mol; F = 96 500 C/mol)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Carga: Q = 10 · 965 = 9 650 C.</li><li>Mols de elétrons: 9 650 ÷ 96 500 = 0,1 mol.</li><li>Zinco: 0,1 ÷ 2 = 0,05 mol; massa = 0,05 · 65,4 ≈ <b>3,27 g</b>.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>Arames, pregos, telhas de aço e porteiras galvanizados duram muito mais no campo. Joias folheadas, cromagem de peças de moto e a produção de alumínio e de cobre puro também usam eletrólise. Recarregar a bateria do carro ou do celular é, na prática, uma eletrólise que reverte a reação da pilha.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a produção de alumínio por eletrólise consome tanta energia elétrica, e por que reciclar latinhas economiza tanto?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Eletrólise: corrente externa provoca reação não espontânea.</li><li>No cátodo, os cátions recebem elétrons e se depositam.</li><li>Faraday: Q = i·t; n<sub>e⁻</sub> = Q/96 500.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra galvanoplastia, produção de alumínio, reciclagem e recarga de baterias. Os vestibulares pedem cálculos de massa depositada pelas leis de Faraday.</p>`);
+
+LV('cal-virgem-caiacao',`<h3>A lata que ferve sem fogo</h3>
+<p>Para caiar a casa antes do São João, a cal virgem é "queimada" na água: a lata esquenta, borbulha e solta vapor, sem nenhum fogo por perto. O calor vem de uma <b>reação química</b> entre a cal e a água. Reações que liberam calor são chamadas <b>exotérmicas</b>.</p>
+[[fig:|2 kg de cal virgem em 8 L de água a 25 °C: a calda chega a cerca de 91 °C.]]
+<h3>A reação da cal</h3>
+<p>A cal virgem é o óxido de cálcio (CaO). Em contato com a água, forma a cal hidratada, o hidróxido de cálcio, e libera bastante energia:</p>
+<div class="lveq">CaO(s) + H₂O(l) → Ca(OH)₂(aq) &nbsp;&nbsp; ΔH ≈ −65 kJ/mol</div>
+<h3>Entalpia e reações exotérmicas</h3>
+<p>A <b>entalpia</b> (H) é a energia armazenada nas substâncias. A variação de entalpia, ΔH = H<sub>produtos</sub> − H<sub>reagentes</sub>, indica se a reação libera ou absorve calor:</p>
+<ul><li>ΔH &lt; 0: <b>exotérmica</b>, libera calor (combustão, cal virgem com água).</li><li>ΔH &gt; 0: <b>endotérmica</b>, absorve calor (fotossíntese, bolsa de gelo instantânea).</li></ul>
+<p>O calor liberado é proporcional à quantidade de reagente, e aquece a água conforme Q = m·c·ΔT. Com pouca água, a temperatura sobe tanto que a mistura ferve:</p>
+<div class="lveq">Q = n · |ΔH| &nbsp;&nbsp;·&nbsp;&nbsp; ΔT = Q / (m · c)<small>CaO = 56 g/mol · c<sub>água</sub> ≈ 4,18 J/(g·°C)</small></div>
+[[fig:V=3|A mesma cal em apenas 3 L de água: a mistura ferve e espirra.]]
+<p>[[exp:m=.5,V=8|Pouca cal]] [[exp:m=10,V=30|Muita cal em muita água]] [[exp:m=2,V=20|Mais água]]</p>
+<div class="lva"><b>⚠ Segurança.</b> A cal virgem queima a pele e os olhos: além do calor, a calda é fortemente básica. Misture sempre a cal na água aos poucos, com luvas, óculos e longe de crianças.</div>
+<h3>Exemplo resolvido</h3>
+<p>Na caiação, mistura-se 3 kg de cal virgem com 20 L de água a 25 °C. Quanto calor é liberado? Quanto a água esquenta, se absorver todo o calor? (c = 4,18 J/g·°C)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Mols de CaO: 3 000 ÷ 56 ≈ 53,6 mol.</li><li>Calor liberado: Q = 53,6 · 65 ≈ <b>3 480 kJ</b>.</li><li>Aquecimento: ΔT ≈ 3 480 000 ÷ (20 000 · 4,18) ≈ <b>42 °C</b>: a água iria para cerca de 65 °C.</li></ul>
+<p>[[exp:m=3,V=20|Conferir no experimento]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Caiar as paredes e os troncos das árvores é tradição no sertão. A cal hidratada deixa a parede alcalina, o que inibe fungos e insetos; com o tempo, ela reage com o CO₂ do ar e volta a formar carbonato de cálcio, a mesma substância do calcário, endurecendo a pintura.</p>
+<div class="lvq"><b>💭 Para refletir.</b> A cal da parede caiada endurece reagindo com o CO₂ do ar: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O. Que relação essa reação tem com a calagem do solo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>ΔH &lt; 0: exotérmica; ΔH &gt; 0: endotérmica.</li><li>CaO + H₂O → Ca(OH)₂ libera cerca de 65 kJ/mol.</li><li>Calor liberado: Q = n·|ΔH|; aquecimento: ΔT = Q/(m·c).</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra reações exotérmicas e endotérmicas no cotidiano, bolsas térmicas e combustíveis. Os vestibulares pedem cálculos de ΔH, diagramas de energia e a lei de Hess.</p>`);
+
+LV('comprimido-efervescente',`<h3>Inteiro ou em pó, quente ou gelado?</h3>
+<p>O comprimido efervescente solta gás ao cair na água. Se ele for amassado antes, as bolhas acabam muito mais depressa. Em água quente, também. Nos dois casos a quantidade de gás produzida é a mesma; muda só a <b>rapidez</b> da reação. É a <b>cinética química</b> em ação.</p>
+[[fig:|Comprimido inteiro em água a 25 °C: leva cerca de 60 segundos para reagir todo.]]
+<h3>A reação do comprimido</h3>
+<p>O comprimido contém bicarbonato de sódio e um ácido sólido (como o ácido cítrico). Secos, eles não reagem. Na água, dissolvem-se e reagem, liberando gás carbônico:</p>
+<div class="lveq">HCO₃⁻ + H⁺ → H₂O + CO₂(g)</div>
+<h3>Velocidade média de uma reação</h3>
+<p>A velocidade média é a quantidade de produto formado (ou de reagente consumido) por unidade de tempo:</p>
+<div class="lveq">v<sub>média</sub> = Δ(quantidade) / Δt</div>
+<h3>Superfície de contato e temperatura</h3>
+<p>A reação só acontece onde o sólido encontra a água. Partir ou moer o comprimido aumenta a <b>superfície de contato</b>, expõe mais partículas e aumenta o número de colisões por segundo. Aquecer a água deixa as partículas mais rápidas e energéticas; pela regra prática, cada +10 °C dobra a velocidade, aproximadamente:</p>
+[[fig:sup=9|O mesmo comprimido em pó, a 25 °C: reage em cerca de 20 segundos.]]
+<p>[[exp:T=55,sup=1|Inteiro em água quente]] [[exp:T=5,sup=1|Inteiro em água gelada]] [[exp:T=55,sup=9|Em pó e quente]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Moer o comprimido ou aquecer a água <b>não aumenta</b> a quantidade de gás produzida: a massa de reagentes é a mesma. Só muda o tempo que a reação leva.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um comprimido libera 0,6 g de CO₂. Inteiro, em água a 25 °C, leva 60 s; em pó, 20 s. Qual é a velocidade média em cada caso? E se a água estivesse a 35 °C, com o comprimido inteiro?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Inteiro, 25 °C: v = 0,6 ÷ 60 = <b>0,01 g/s</b>.</li><li>Em pó, 25 °C: v = 0,6 ÷ 20 = <b>0,03 g/s</b>, três vezes maior.</li><li>Inteiro a 35 °C (+10 °C, velocidade dobra): cerca de <b>30 s</b>, ou 0,02 g/s.</li></ul>
+<p>[[exp:T=25,sup=1|Conferir: inteiro]] [[exp:T=25,sup=9|Conferir: em pó]] [[exp:T=35,sup=1|Conferir: 35 °C]]</p>
+<h3>No dia a dia do campo</h3>
+<p>Lenha rachada fina pega fogo mais rápido que tora inteira; milho moído é digerido mais rápido pelo gado que o grão inteiro; o fermento age mais rápido na massa morna. A geladeira conserva os alimentos porque desacelera as reações e o metabolismo dos microrganismos. As enzimas do nosso corpo são catalisadores que aceleram as reações da digestão.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o pó de milho ou de serragem suspenso no ar de um silo pode explodir, se o milho em grão só queima devagar?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Velocidade média: quantidade transformada por tempo.</li><li>Mais superfície de contato: mais colisões, reação mais rápida.</li><li>Mais temperatura: reação mais rápida (cerca de 2× a cada 10 °C).</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra os fatores que alteram a velocidade das reações com exemplos do cotidiano, como comprimidos, alimentos e combustíveis. Os vestibulares pedem cálculos de velocidade média e a interpretação de gráficos.</p>`);
+
+LV('moleculas-do-campo',`<h3>A química do carbono no sítio</h3>
+<p>O biogás do biodigestor, o álcool da cana, o vinagre, o cheiro do caju maduro, a ureia do adubo, o açúcar da garapa: tudo isso é feito de <b>moléculas orgânicas</b>, construídas sobre cadeias de átomos de carbono. A <b>Química Orgânica</b> estuda esses compostos, que formam a base da vida e de boa parte da produção agrícola.</p>
+[[fig:|Etanol, C₂H₅OH: dois carbonos e um grupo –OH, o álcool da cana-de-açúcar.]]
+<h3>Por que o carbono é especial</h3>
+<p>O carbono faz <b>quatro ligações</b> covalentes e consegue se ligar a outros carbonos, formando cadeias longas, ramificadas ou em anel, com ligações simples, duplas ou triplas. Isso permite uma variedade enorme de moléculas, com hidrogênio, oxigênio, nitrogênio e outros elementos.</p>
+<h3>Funções orgânicas</h3>
+<p>Grupos de átomos característicos, os <b>grupos funcionais</b>, dão propriedades parecidas a compostos diferentes. Alguns exemplos do campo:</p>
+<ul><li><b>Hidrocarboneto</b> (só C e H): metano, CH₄, do biogás.</li><li><b>Álcool</b> (–OH ligado a carbono saturado): etanol, da cana.</li><li><b>Ácido carboxílico</b> (–COOH): ácido acético, do vinagre.</li><li><b>Éster</b> (–COO– entre duas cadeias): acetato de etila, do aroma de frutas.</li><li><b>Amida</b> (C=O ligado a N): ureia, do adubo.</li><li><b>Glicídio</b>: glicose, o açúcar das plantas.</li></ul>
+[[fig:m=3|Acetato de etila: um éster, responsável pelo cheiro de fruta madura.]]
+<p>[[exp:m=0|Metano]] [[exp:m=2|Ácido acético]] [[exp:m=4|Ureia]] [[exp:m=5|Glicose]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Nem todo composto com carbono é orgânico: CO₂, carbonatos (como o calcário) e cianetos são estudados na Química Inorgânica. E o grupo –OH do álcool não é o OH⁻ de uma base: o etanol não é básico.</div>
+<h3>Exemplo resolvido</h3>
+<p>Identifique as funções em: etanol (CH₃–CH₂–OH), ácido acético (CH₃–COOH), acetato de etila (CH₃–COO–CH₂–CH₃) e ureia (H₂N–CO–NH₂). Que reação forma o acetato de etila?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Etanol: –OH em carbono saturado → <b>álcool</b>.</li><li>Ácido acético: –COOH → <b>ácido carboxílico</b>.</li><li>Acetato de etila: –COO– entre duas cadeias → <b>éster</b>; ureia: C=O ligado a N → <b>amida</b>.</li><li>O éster se forma por <b>esterificação</b>: CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O.</li></ul>
+<h3>No dia a dia do campo</h3>
+<p>A química orgânica está em toda parte no campo: o metano do biodigestor, o etanol da cana, o ácido acético do vinagre, os ésteres do aroma do caju e da manga, a ureia do adubo, a celulose da palha e o amido da mandioca. O cheiro de fruta madura vem de ésteres; o de peixe, de aminas.</p>
+<div class="lvq"><b>💭 Para refletir.</b> O vinho ou a garapa deixados abertos viram vinagre. Que mudança de função orgânica acontece nessa transformação?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>O carbono faz 4 ligações e forma cadeias variadas.</li><li>Grupos funcionais definem as funções orgânicas.</li><li>Álcool + ácido carboxílico → éster + água (esterificação).</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o reconhecimento de funções orgânicas em moléculas de remédios, alimentos, combustíveis e agrotóxicos. Os vestibulares pedem nomenclatura, fórmulas e isomeria.</p>`);
