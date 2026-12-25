@@ -312,7 +312,7 @@ LV('soro-caseiro',`<h3>A receita que salva vidas</h3>
 <p><b>Resolução:</b></p>
 <ul><li>Sal: C = <b>3,5 g/L</b>; M = 3,5 ÷ 58,5 ≈ <b>0,060 mol/L</b>.</li><li>Açúcar: C = <b>20 g/L</b>; M = 20 ÷ 342 ≈ <b>0,058 mol/L</b>.</li></ul>
 <p><b>Interpretação:</b> as quantidades em mols de sal e de açúcar são quase iguais, como recomendam os protocolos de reidratação. Para 500 mL, usam-se 1,75 g de sal e 10 g de açúcar.</p>
-<p>[[exp:sal=3.5,acu=20,V=1|Conferir: 1 L]] [[exp:sal=2,acu=10,V=.5|Conferir: meio litro]]</p>
+<p>[[exp:sal=3.5,acu=20,V=1|Conferir: 1 L]] [[exp:sal=2,acu=10,V=.5|Meio litro, com 2 g de sal (a medida mais próxima)]]</p>
 <h3>No dia a dia do campo</h3>
 <p>Na zona rural, longe de postos de saúde, saber preparar o soro caseiro salva vidas, principalmente de crianças. A colher-medida distribuída pelos agentes de saúde evita erros de dose. Em caso de vômitos persistentes, sangue nas fezes ou sinais de desidratação grave, a criança deve ser levada ao serviço de saúde.</p>
 <div class="lvq"><b>💭 Para refletir.</b> Se você deixar um copo de soro caseiro destampado ao sol por algumas horas, a concentração aumenta, diminui ou fica igual? Por quê?</div>
@@ -393,3 +393,105 @@ LV('ovo-que-boia',`<h3>O teste da avó</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Densidade: d = m/V.</li><li>Afunda se d<sub>corpo</sub> &gt; d<sub>líquido</sub>; boia se for menor.</li><li>Ovo velho perde água e boia; sal aumenta a densidade da água.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra densidade em contextos como adulteração de combustíveis, separação de lixo plástico e flutuação. Os vestibulares pedem cálculos de densidade e de misturas.</p>`);
+
+LV('meia-vida',`<h3>Quantos anos tem a fogueira dos antigos?</h3>
+<p>Arqueólogos encontraram restos de uma fogueira junto a potes indígenas no sertão. Como saber há quanto tempo ela foi acesa, se ninguém deixou registro escrito? O carvão guarda um relógio natural: o <b>carbono-14</b>, um átomo radioativo que se desintegra num ritmo conhecido, medido pela sua <b>meia-vida</b>.</p>
+[[fig:|Carbono-14 depois de 2 meias-vidas: resta 25% do material, e passaram-se 11 460 anos.]]
+<h3>Radioatividade</h3>
+<p>Alguns núcleos atômicos são instáveis e se transformam espontaneamente em outros, emitindo radiação: é o <b>decaimento radioativo</b>. As principais emissões são as partículas alfa (α, dois prótons e dois nêutrons), as partículas beta (β, elétrons emitidos pelo núcleo) e a radiação gama (γ, onda eletromagnética muito energética). O carbono-14 decai por emissão beta e se transforma em nitrogênio-14.</p>
+<h3>A meia-vida</h3>
+<p><b>Meia-vida</b> (t₁/₂) é o tempo para que metade dos núcleos radioativos de uma amostra se desintegre. Depois de uma meia-vida, resta 1/2; depois de duas, 1/4; depois de três, 1/8, e assim por diante:</p>
+<div class="lveq">m = m₀ / 2ⁿ &nbsp;&nbsp;·&nbsp;&nbsp; t = n · t₁/₂<small>n = número de meias-vidas · carbono-14: t₁/₂ = 5 730 anos</small></div>
+<p>Cada isótopo tem sua meia-vida, que não depende de temperatura, pressão ou quantidade:</p>
+[[fig:n=4|Depois de 4 meias-vidas resta só 6,25%: para o carbono-14, quase 23 000 anos.]]
+<p>[[exp:el=30,n=2|Césio-137 (acidente de Goiânia)]] [[exp:el=.0219,n=3|Iodo-131 (medicina)]] [[exp:el=5730,n=6|Seis meias-vidas]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Depois de duas meias-vidas, <b>não</b> sobra zero: sobra 1/4. A quantidade nunca chega exatamente a zero, só fica cada vez menor. E aquecer ou resfriar a amostra não muda a meia-vida.</div>
+<h3>Como funciona a datação</h3>
+<p>Enquanto vive, uma planta absorve carbono do ar, com uma proporção fixa de carbono-14. Quando morre (ou vira lenha), para de absorver, e o carbono-14 começa a diminuir. Medindo quanto resta em relação a uma amostra atual, calcula-se há quanto tempo ela morreu.</p>
+<h3>Exemplo resolvido</h3>
+<p>Um pedaço de carvão de uma fogueira antiga tem 25% do carbono-14 de uma amostra atual. Qual é sua idade? (t₁/₂ = 5 730 anos)</p>
+<p><b>Resolução:</b></p>
+<ul><li>25% = 1/4 = 1/2²: passaram <b>2 meias-vidas</b>.</li><li>Idade: 2 · 5 730 = <b>11 460 anos</b>.</li><li>Se restassem 12,5% (1/8), seriam 3 meias-vidas: 17 190 anos.</li></ul>
+<p>[[exp:el=5730,n=2|Conferir: 25%]] [[exp:el=5730,n=3|Conferir: 12,5%]]</p>
+<h3>No dia a dia</h3>
+<p>Na Serra da Capivara (PI) e em sítios arqueológicos do Ceará, a datação por carbono-14 de carvões e ossos ajuda a contar a história dos primeiros habitantes da região. Na medicina, radioisótopos diagnosticam e tratam doenças. O acidente com césio-137 em Goiânia, em 1987, mostra por que o material radioativo precisa de controle rigoroso.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o carbono-14 não serve para datar rochas de milhões de anos? Que tipo de isótopo seria adequado?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Núcleos instáveis decaem emitindo α, β ou γ.</li><li>Meia-vida: tempo para a amostra cair à metade.</li><li>m = m₀/2ⁿ; o carbono-14 data restos de até cerca de 50 mil anos.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra meia-vida, datação por carbono-14, lixo nuclear, medicina nuclear e o acidente de Goiânia. Os vestibulares pedem cálculos com meias-vidas e equações de decaimento.</p>`);
+
+LV('charque-na-salmoura',`<h3>Por que o sal conserva a carne?</h3>
+<p>Para fazer carne de sol e charque, a carne vai para o sal. Ela perde água, fica mais firme, e as bactérias que a estragariam não conseguem viver. A mesma salmoura ferve acima de 100 °C e congela abaixo de 0 °C. Todos esses efeitos têm uma origem comum: as <b>propriedades coligativas</b> das soluções.</p>
+[[fig:|Salmoura com 200 g de sal por litro: ferve a cerca de 103,6 °C e conserva bem a carne.]]
+<h3>Propriedades coligativas</h3>
+<p>Quando se dissolve um soluto não volátil na água, algumas propriedades da solução mudam, e essa mudança depende só do <b>número de partículas</b> dissolvidas, não da sua natureza. São as propriedades coligativas:</p>
+<ul><li><b>Ebulioscopia</b>: a temperatura de ebulição aumenta.</li><li><b>Crioscopia</b>: a temperatura de congelamento diminui.</li><li><b>Osmose</b>: a água passa, através de uma membrana, do meio menos concentrado para o mais concentrado.</li></ul>
+<div class="lveq">ΔT<sub>e</sub> = K<sub>e</sub> · W · i &nbsp;&nbsp;·&nbsp;&nbsp; ΔT<sub>c</sub> = K<sub>c</sub> · W · i<small>água: K<sub>e</sub> = 0,52 e K<sub>c</sub> = 1,86 °C·kg/mol · W = mol de soluto por kg de água · i = partículas por fórmula (NaCl: i ≈ 2)</small></div>
+<h3>A osmose no charque</h3>
+<p>A salmoura forte é um meio <b>hipertônico</b>: tem mais partículas dissolvidas que o interior das células da carne e das bactérias. A água sai das células por osmose, e as bactérias, desidratadas, ficam inativas. Com pouco sal, o efeito é fraco:</p>
+[[fig:sal=50|Salmoura com 50 g/L: ferve a menos de 101 °C e conserva pouco.]]
+<p>[[exp:sal=0|Água pura]] [[exp:sal=100|100 g por litro]] [[exp:sal=300|Salmoura saturada]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O sal (NaCl) se dissocia em dois íons, Na⁺ e Cl⁻; por isso tem efeito coligativo cerca de duas vezes maior que o do açúcar, que não se dissocia, na mesma quantidade em mols.</div>
+<h3>Exemplo resolvido</h3>
+<p>Compare o aumento da temperatura de ebulição causado por 1 mol de sal e por 1 mol de açúcar dissolvidos em 1 kg de água.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Açúcar (i = 1): ΔT<sub>e</sub> = 0,52 · 1 · 1 ≈ <b>0,5 °C</b>.</li><li>Sal (i = 2): ΔT<sub>e</sub> = 0,52 · 1 · 2 ≈ <b>1,0 °C</b>.</li></ul>
+<p><b>Interpretação:</b> o sal gera o dobro de partículas e, por isso, o dobro do efeito.</p>
+<h3>No dia a dia do campo</h3>
+<p>A carne de sol, o charque, o peixe salgado e o queijo de manteiga dependem do sal para durar sem geladeira. O doce de leite e as compotas, com muito açúcar, conservam pelo mesmo efeito osmótico. Pôr sal no gelo da caixa de isopor faz as bebidas gelarem mais rápido, porque a mistura de gelo e sal fica bem abaixo de 0 °C.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a alface temperada com sal murcha rapidamente no prato?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Propriedades coligativas dependem do número de partículas dissolvidas.</li><li>Solutos elevam a ebulição e baixam o congelamento.</li><li>Na osmose, a água vai para o meio mais concentrado: o sal desidrata as bactérias.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra osmose na conservação de alimentos, soro fisiológico, dessalinização e o sal no gelo. Os vestibulares pedem a comparação entre soluções e cálculos de ebulioscopia e crioscopia.</p>`);
+
+LV('refrigerante-e-gas',`<h3>Por que o refrigerante quente fica "choco"?</h3>
+<p>Na festa do sítio, o refrigerante que ficou no sol espuma muito quando se abre e logo perde o gás. O gelado guarda o gás por mais tempo. O gás é o CO₂, dissolvido no líquido sob pressão. A quantidade que fica dissolvida depende da <b>temperatura</b> e da <b>pressão</b>.</p>
+[[fig:|Garrafa fechada a 5 °C e 3,5 atm: cerca de 9,4 g de CO₂ dissolvidos por litro.]]
+<h3>Solubilidade dos gases</h3>
+<p>Ao contrário da maioria dos sólidos, os gases se dissolvem <b>menos</b> em água quente. Com o aquecimento, as moléculas de gás ganham energia e escapam do líquido com mais facilidade.</p>
+<h3>A lei de Henry</h3>
+<p>Quanto maior a pressão do gás sobre o líquido, mais gás se dissolve. A <b>lei de Henry</b> diz que a solubilidade de um gás é proporcional à sua pressão parcial:</p>
+<div class="lveq">C = k<sub>H</sub> · P<small>k<sub>H</sub> = constante que depende do gás e diminui com o aumento da temperatura</small></div>
+<p>Na fábrica, o refrigerante é gaseificado sob pressão e fechado. Ao abrir, a pressão cai para 1 atm, e o excesso de CO₂ escapa em bolhas. Quente, ele guarda ainda menos gás:</p>
+[[fig:T=35|A mesma garrafa a 35 °C: só cerca de 4 g de CO₂ por litro ficam dissolvidos.]]
+<p>[[exp:T=5,P=1|Gelado e aberto]] [[exp:T=35,P=1|Quente e aberto]] [[exp:T=2,P=4|Bem gelado e pressurizado]]</p>
+<h3>Equilíbrio químico</h3>
+<p>Na garrafa fechada, há um <b>equilíbrio dinâmico</b>: CO₂ escapa do líquido e volta a se dissolver na mesma velocidade, CO₂(g) ⇌ CO₂(aq). Pelo <b>princípio de Le Chatelier</b>, quando se perturba um equilíbrio, ele se desloca para diminuir a perturbação. Abrindo a garrafa, a pressão cai e o equilíbrio se desloca para o lado do gás; aquecendo, desloca-se no sentido que absorve calor, que é a saída do gás.</p>
+<div class="lva"><b>⚠ Atenção.</b> Gases se dissolvem menos com o <b>aumento</b> da temperatura, o oposto da maioria dos sólidos, como o açúcar. E um equilíbrio químico não está "parado": as duas reações continuam ocorrendo, com a mesma velocidade.</div>
+<h3>Exemplo resolvido</h3>
+<p>Pela lei de Henry, a 5 °C e 3,5 atm um refrigerante tem cerca de 9,4 g/L de CO₂ dissolvido. Ao abrir a garrafa a 5 °C, a pressão cai para 1 atm. Quanto CO₂ tende a escapar por litro?</p>
+<p><b>Resolução:</b></p>
+<ul><li>A concentração é proporcional à pressão: a 1 atm, C ≈ 9,4 ÷ 3,5 ≈ 2,7 g/L.</li><li>Tende a escapar: 9,4 − 2,7 ≈ <b>6,7 g de CO₂ por litro</b>, em forma de bolhas.</li></ul>
+<p>[[exp:T=5,P=3.5|Conferir: fechada]] [[exp:T=5,P=1|Conferir: aberta]]</p>
+<h3>No dia a dia do campo</h3>
+<p>No açude, no verão, a água quente dissolve menos oxigênio, e de madrugada, sem fotossíntese, pode faltar O₂ para os peixes: é quando acontecem as mortandades. Por isso tanques de piscicultura usam aeradores.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a água fervida e depois esfriada tem gosto "sem graça"?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Gases são menos solúveis em água quente.</li><li>Lei de Henry: C = k<sub>H</sub>·P.</li><li>Le Chatelier: o equilíbrio se desloca para compensar mudanças de pressão e temperatura.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a solubilidade de gases em refrigerantes, a falta de oxigênio em rios e açudes e o deslocamento de equilíbrio. Os vestibulares pedem o princípio de Le Chatelier e constantes de equilíbrio.</p>`);
+
+LV('pilha-de-limao',`<h3>Um LED aceso com limões</h3>
+<p>Com limões, pregos galvanizados (cobertos de zinco) e pedaços de fio de cobre, a turma montou uma bateria e acendeu um LED. Não há nenhuma energia "guardada" no limão: a energia vem de uma <b>reação de oxirredução</b> entre os metais, organizada de modo que os elétrons passem pelo fio. É uma <b>pilha</b>.</p>
+[[fig:|Três limões em série com zinco e cobre: cerca de 2,5 V, o suficiente para acender o LED.]]
+<h3>Pilhas: energia química em elétrica</h3>
+<p>Numa pilha, a oxidação e a redução acontecem em lugares separados, e os elétrons vão de um para o outro por um fio externo, formando uma corrente elétrica:</p>
+<ul><li>No <b>ânodo</b> (polo negativo), ocorre a <b>oxidação</b>: o metal perde elétrons. Zn → Zn²⁺ + 2e⁻.</li><li>No <b>cátodo</b> (polo positivo), ocorre a <b>redução</b>: alguma espécie ganha elétrons. No limão, sobretudo os íons H⁺ do ácido: 2H⁺ + 2e⁻ → H₂.</li></ul>
+<p>O suco do limão é a solução de íons, o <b>eletrólito</b>, que fecha o circuito por dentro.</p>
+<h3>A tensão da pilha</h3>
+<p>Cada metal tem um <b>potencial padrão de redução</b> (E°). O que tem menor E° se oxida; o de maior E° é o cátodo. A tensão ideal da pilha é a diferença:</p>
+<div class="lveq">ΔE = E°<sub>cátodo</sub> − E°<sub>ânodo</sub><small>Zn²⁺/Zn = −0,76 V · Fe²⁺/Fe = −0,44 V · Cu²⁺/Cu = +0,34 V · Mg²⁺/Mg = −2,37 V</small></div>
+<p>Na prática, a pilha de limão fornece menos que o valor ideal. Ligando várias em série, as tensões se somam:</p>
+[[fig:n=1|Um limão só: cerca de 0,8 V, pouco para acender o LED.]]
+<p>[[exp:a=-.44,k=.34,n=3|Prego comum (ferro)]] [[exp:a=-2.37,k=.34,n=1|Fita de magnésio]] [[exp:a=-.44,k=-.44,n=6|Dois metais iguais]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Com dois metais iguais não há pilha: a diferença de potencial é zero. E é o metal mais reativo (menor E°) que se desgasta, como o zinco do prego.</div>
+<h3>Exemplo resolvido</h3>
+<p>Numa pilha de limão com prego galvanizado (zinco) e fio de cobre, qual é o ânodo, qual o cátodo e qual a tensão ideal? E com 3 limões em série?</p>
+<p><b>Resolução:</b></p>
+<ul><li>O zinco tem menor E°: <b>ânodo</b> (polo −), onde Zn → Zn²⁺ + 2e⁻.</li><li>O cobre é o <b>cátodo</b> (polo +), onde ocorre a redução.</li><li>Tensão ideal: 0,34 − (−0,76) = <b>1,10 V</b>; três em série, até 3,3 V. Na prática, cada limão dá cerca de 0,8 V, e os três, uns <b>2,5 V</b>.</li></ul>
+<p>[[exp:a=-.76,k=.34,n=3|Conferir no experimento]]</p>
+<h3>No dia a dia</h3>
+<p>A pilha de limão (ou de batata) é uma experiência clássica de feira de ciências. As pilhas e baterias usadas em lanternas, rádios e celulares devem ser descartadas em pontos de coleta, porque contêm metais como zinco, manganês, níquel e lítio, que contaminam solo e água.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que a pilha de limão acende um LED, mas não consegue fazer funcionar um rádio?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Pilha: oxirredução com elétrons passando por um fio.</li><li>Ânodo (−): oxidação; cátodo (+): redução.</li><li>ΔE = E°<sub>cátodo</sub> − E°<sub>ânodo</sub>; em série, as tensões se somam.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra pilhas, baterias, descarte de metais pesados e a pilha de Daniell. Os vestibulares pedem a identificação de ânodo e cátodo, o cálculo de ΔE e as semirreações.</p>`);
