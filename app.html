@@ -13175,7 +13175,9 @@ async function profSync(msg){if(!SBON()||!PONL.length)return;let k=0,err=0;for(c
 Object.assign(SERIE['História'],{'Brasil Império':2});Object.assign(SERIE['Geografia'],{'Geopolítica e globalização':3});Object.assign(SERIE['Espanhol'],{'Leitura em espanhol':2});
 Object.assign(SERIE,{'Artes':{'Artes visuais':1,'Música':1,'História da arte e patrimônio':2,'Cultura popular e teatro':2,'Cinema e arte contemporânea':3},'Educação Física':{'Jogos, danças e lutas':1,'Corpo, saúde e exercício':2,'Esportes':3}});
 
-function route(){cancelAnimationFrame(raf);const s=cur(),h=location.hash.slice(1).split('?')[0];if(!s&&XROUTES[h]){XROUTES[h]();window.scrollTo(0,0);return}s?page(s):home();window.scrollTo(0,0)}
+const SCRN=()=>{const h=location.hash;return(!h||h==='#'||h==='#inicio')?'#inicio':h};const SCRM={};let SCRK=SCRN();window.addEventListener('scroll',()=>{SCRM[SCRK]=window.scrollY},{passive:true});
+function scrRest(k,isList){const y=isList?SCRM[k]||0:0;window.scrollTo(0,y);if(y)requestAnimationFrame(()=>requestAnimationFrame(()=>window.scrollTo(0,y)))}
+function route(){cancelAnimationFrame(raf);const k=SCRN();SCRK='';const s=cur(),h=location.hash.slice(1).split('?')[0];if(!s&&XROUTES[h]){XROUTES[h]();scrRest(k,true);SCRK=k;return}s?page(s):home();scrRest(k,!s);SCRK=k}
 window.addEventListener('hashchange',()=>{const s=cur();if(R3&&(!s||s.id!==R3.id))kill3();route()});route();
 if('serviceWorker' in navigator&&location.protocol==='https:'){window.addEventListener('load',()=>{try{navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{})}catch(e){}})}
 }
