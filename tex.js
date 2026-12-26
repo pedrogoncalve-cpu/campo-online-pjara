@@ -80,7 +80,13 @@ function scriptTex(raw){
  if(GR[raw])return GR[raw];
  try{return conv(tokenize(raw),true)}catch(e){return '\\text{'+esc(raw)+'}'}
 }
-function numTex(v){return v.replace(/,/g,'{,}').replace(/\u2009/g,'\\,')}
+function sci(x){if(!isFinite(x)||x===0)return null;const e=Math.floor(Math.log10(Math.abs(x)));let m=x/Math.pow(10,e);m=Math.round(m*100)/100;let ee=e;if(Math.abs(m)>=10){m/=10;ee++}
+ return String(m).replace('.','{,}')+' \\times 10^{'+ee+'}'}
+function numTex(v){
+ const raw=v.replace(/\u2009/g,'').replace(/\./g,'').replace(',','.');const ip=raw.split('.')[0];
+ if(ip.length>=10&&/^\d/.test(raw)){const r=sci(parseFloat(raw));if(r)return r}
+ if(/^0\.0{4,}\d/.test(raw)){const r=sci(parseFloat(raw));if(r)return r}
+ return v.replace(/,/g,'{,}').replace(/\u2009/g,'\\,')}
 
 // converte uma lista de tokens em LaTeX
 function conv(T,inner){
