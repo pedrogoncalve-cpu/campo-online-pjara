@@ -127,3 +127,112 @@ LV('hidratacao-no-calor',`<h3>Suor no sol do sertão</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>O suor resfria o corpo ao evaporar.</li><li>Perder mais de 2% da massa em água prejudica a saúde.</li><li>Beber água antes, durante e depois; evitar as horas mais quentes.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a termorregulação e a hidratação em Biologia e em Educação Física, e o calor latente de evaporação em Física.</p>`);
+
+LV('corpo-e-midia',`<h3>O corpo que não existe</h3>
+<p>Nas redes sociais e nas propagandas, aparecem todos os dias corpos "perfeitos": pele sem nenhuma marca, cintura finíssima, músculos definidos. Muitas dessas imagens passaram por filtros e edições. Quando esses corpos editados são tomados como modelo, o padrão de beleza se afasta de qualquer corpo real.</p>
+[[fig:|Foto original: o corpo real, com marcas, textura e proporções naturais.]]
+<h3>O padrão de beleza é uma construção social</h3>
+<p>O que se considera um corpo "bonito" muda conforme a época, a cultura e o grupo social. Em diferentes períodos da história, corpos muito diferentes foram valorizados. Hoje, esse padrão é fortemente influenciado pela <b>mídia</b> e pelo <b>mercado</b>, que lucram vendendo produtos, dietas, procedimentos e roupas para alcançá-lo.</p>
+<div class="lveq">padrão de beleza = construção social + mercado + edição de imagem</div>
+<h3>Os efeitos do padrão</h3>
+<p>Comparar-se o tempo todo com imagens irreais pode gerar insatisfação com o próprio corpo, baixa autoestima, ansiedade e práticas prejudiciais à saúde. O padrão também exclui muitos corpos: gordos, negros, com deficiência, idosos, de pessoas do campo marcadas pelo sol e pelo trabalho.</p>
+[[fig:e=2|Afinamento: cintura, rosto e braços estreitados criam um corpo impossível.]]
+<p>[[exp:e=1|Filtro de pele]] [[exp:e=3|Edição total]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Na Educação Física, o objetivo das práticas corporais é a saúde, o prazer, a convivência e a expressão, e não alcançar um padrão estético. Se a preocupação com o corpo estiver causando sofrimento, vale conversar com alguém de confiança ou procurar a unidade de saúde.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma campanha mostra modelos com corpos de vários tamanhos, cores e idades, sem retoques, com o slogan "Beleza real". Que crítica ela faz? Que pergunta crítica ainda cabe?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Ela se opõe ao padrão único de beleza difundido pela mídia.</li><li>Ao recusar retoques, denuncia a edição de imagens que cria corpos irreais. [[exp:e=0|Conferir]]</li><li>Mas a leitura crítica também pergunta: a campanha não continua vendendo um produto? A diversidade foi usada como estratégia de mercado?</li></ul>
+<h3>No dia a dia</h3>
+<p>Antes de se comparar com uma imagem, vale perguntar: essa foto foi editada? Quem a publicou ganha dinheiro com isso? Que corpos não aparecem? Seguir perfis com corpos diversos e reais também muda o que nos parece "normal".</p>
+<div class="lvq"><b>💭 Para refletir.</b> Os corpos que aparecem na TV e nas redes se parecem com os das pessoas da sua comunidade? Por que você acha que isso acontece?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>O padrão de beleza é uma construção social e histórica.</li><li>Mídia, mercado e edição de imagens criam corpos irreais.</li><li>As práticas corporais visam saúde, prazer e convivência.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra com frequência a crítica aos padrões de beleza, a relação entre corpo, mídia e consumo e a leitura de campanhas publicitárias.</p>`);
+
+LV('esporte-espetaculo-doping',`<h3>Um mesmo esporte, muitos sentidos</h3>
+<p>O futebol pode ser a pelada no fim de tarde, a aula de Educação Física, o campeonato municipal ou a final transmitida para bilhões de pessoas, com patrocínio e apostas. O esporte tem diferentes <b>dimensões</b>, e quando ele vira um grande negócio, a pressão por vitória pode levar à fraude do <b>doping</b>.</p>
+[[fig:|Esporte-espetáculo em jogo limpo: produto da mídia, com patrocínio, ídolos e direitos de TV.]]
+<h3>As dimensões do esporte</h3>
+<ul><li><b>Esporte-educação</b>: na escola, com inclusão, cooperação e participação de todos.</li><li><b>Esporte-participação</b>: lazer e saúde, sem obrigação de vencer.</li><li><b>Esporte de rendimento</b>: competição, recordes, treinamento intenso e regras oficiais.</li><li><b>Esporte-espetáculo</b>: o esporte transformado em produto da mídia, com patrocínio, direitos de TV, ídolos e apostas.</li></ul>
+<div class="lveq">mercantilização + pressão por resultado → risco de doping (antiético e perigoso)</div>
+<h3>O doping</h3>
+<p>Doping é o uso de substâncias ou métodos proibidos para melhorar o desempenho. É <b>fraude</b>, porque quebra a igualdade da disputa, e é <b>perigoso</b> para a saúde. A Agência Mundial Antidoping (WADA) publica a lista de substâncias proibidas, e os atletas são testados em competições.</p>
+<ul><li><b>Estimulantes</b>: aumentam o alerta; risco de arritmia e dependência.</li><li><b>Esteroides anabolizantes</b>: aumentam a massa muscular; risco de lesões no fígado e problemas cardíacos e hormonais.</li><li><b>EPO</b>: aumenta os glóbulos vermelhos; sangue mais espesso, risco de trombose e infarto.</li><li><b>Diuréticos</b>: perda rápida de peso e mascaramento de outras substâncias; desidratação.</li></ul>
+[[fig:s=3|EPO no esporte de rendimento: mais resistência, mas sangue mais espesso e risco de trombose.]]
+<p>[[exp:m=0,s=0|Esporte-educação]] [[exp:m=1,s=0|Esporte-participação]] [[exp:s=2|Anabolizantes]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O uso de anabolizantes sem prescrição não acontece só no esporte profissional: em academias, muitos jovens os usam por motivos estéticos, com graves riscos à saúde. A venda sem receita é ilegal.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que a EPO melhora o desempenho em provas de resistência e por que é perigosa?</p>
+<p><b>Resolução:</b></p>
+<ul><li>A EPO estimula a produção de glóbulos vermelhos, que transportam oxigênio.</li><li>Com mais oxigênio nos músculos, o atleta resiste por mais tempo ao esforço.</li><li>Porém o sangue fica mais espesso, o que aumenta o risco de coágulos, trombose, AVC e infarto. [[exp:m=2,s=3|Conferir]]</li></ul>
+<h3>No dia a dia</h3>
+<p>Os campeonatos de bairro e entre comunidades rurais, o futebol de várzea e as olimpíadas escolares são formas de esporte-participação e esporte-educação, em que o mais importante é a convivência e o prazer de jogar.</p>
+<div class="lvq"><b>💭 Para refletir.</b> As casas de apostas que patrocinam times e transmissões mudam a forma como as pessoas se relacionam com o esporte? Que riscos isso traz?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Dimensões: educação, participação, rendimento e espetáculo.</li><li>Mercantilização aumenta a pressão por vitória.</li><li>Doping: fraude e grave risco à saúde.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o esporte como fenômeno social, a mercantilização, o esporte-espetáculo e o doping, frequentemente com reportagens e charges.</p>`);
+
+LV('principios-do-treinamento',`<h3>Por que o treino para de funcionar?</h3>
+<p>Uma pessoa começa a caminhar e, nas primeiras semanas, sente que melhora muito. Depois de alguns meses, a mesma caminhada já não desafia o corpo. E se ela parar por um tempo, perde o que conquistou. Esses fenômenos são explicados pelos <b>princípios do treinamento</b>.</p>
+[[fig:|Princípio da sobrecarga: o estímulo precisa aumentar aos poucos para o corpo continuar se adaptando.]]
+<h3>Os princípios</h3>
+<ul><li><b>Sobrecarga</b>: o estímulo precisa ser um pouco maior do que o corpo está acostumado e aumentar aos poucos.</li><li><b>Individualidade biológica</b>: cada pessoa responde de um jeito ao mesmo treino, conforme idade, genética, histórico e condições de vida.</li><li><b>Especificidade</b>: o corpo se adapta ao tipo de esforço treinado; correr melhora a corrida, não necessariamente a força dos braços.</li><li><b>Reversibilidade</b>: sem treino, as adaptações se perdem com o tempo.</li><li><b>Continuidade e recuperação</b>: é preciso regularidade e descanso; é no descanso que o corpo se reconstrói mais forte.</li></ul>
+<div class="lveq">estímulo adequado + recuperação → adaptação; sem estímulo → reversão</div>
+[[fig:p=3,w=20|Reversibilidade: sem treino, o condicionamento conquistado vai se perdendo com as semanas.]]
+<p>[[exp:p=1|Individualidade]] [[exp:p=2|Especificidade]] [[exp:p=4|Continuidade e recuperação]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Aumentar a carga rápido demais ou não descansar pode causar lesões e o chamado <b>supertreinamento</b>. A progressão deve ser gradual e, sempre que possível, orientada por um profissional de Educação Física.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma pessoa corre 2 km três vezes por semana há seis meses e percebe que não melhora mais. Que princípio explica isso e o que fazer?</p>
+<p><b>Resolução:</b></p>
+<ul><li>O corpo já se adaptou ao estímulo de 2 km: ele deixou de ser desafiador.</li><li>Pelo princípio da <b>sobrecarga</b>, é preciso aumentar gradualmente a distância, a intensidade ou a frequência. [[exp:p=0,w=24|Conferir]]</li><li>O aumento deve ser progressivo, com descanso adequado e, de preferência, orientação profissional.</li></ul>
+<h3>No dia a dia</h3>
+<p>Academias ao ar livre em praças, grupos de caminhada nas unidades de saúde e aulas de ginástica nas comunidades ajudam a manter a regularidade. Treinar junto com outras pessoas também facilita a continuidade.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que dois colegas que fazem exatamente o mesmo treino podem ter resultados diferentes?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Sobrecarga, individualidade, especificidade, reversibilidade, continuidade.</li><li>A adaptação acontece com estímulo adequado e descanso.</li><li>Progressão gradual evita lesões.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra os princípios do treinamento e a relação entre exercício, saúde e qualidade de vida, às vezes com gráficos de condicionamento ao longo do tempo.</p>`);
+
+LV('lutas-e-capoeira',`<h3>Luta não é briga</h3>
+<p>Na roda de capoeira, os jogadores se enfrentam ao som do berimbau, do pandeiro e do atabaque, com golpes, esquivas e ginga. Há confronto, mas também regras, ritual e respeito. Essa é a diferença entre <b>luta</b> e <b>briga</b>: a luta tem regras, objetivos definidos e respeito ao oponente.</p>
+[[fig:|Capoeira: luta, dança, música e jogo criados por africanos escravizados e seus descendentes; Patrimônio Imaterial da Humanidade (Unesco, 2014).]]
+<h3>Classificação pela distância</h3>
+<ul><li><b>Curta distância</b> (agarre): os lutadores se seguram para projetar, derrubar ou imobilizar; judô, huka-huka, luta olímpica.</li><li><b>Média distância</b> (toque): golpes com mãos e pés, sem agarrar; boxe, caratê, taekwondo.</li><li><b>Longa distância</b> (implemento): o toque é feito com um objeto; esgrima, kendô.</li><li><b>Mista</b>: combina distâncias; capoeira.</li></ul>
+<div class="lveq">luta = confronto corporal + regras + respeito ao oponente</div>
+<h3>Lutas de muitas culturas</h3>
+<ul><li><b>Judô</b>: arte marcial japonesa de projeções e imobilizações, com o princípio do máximo de eficiência com o mínimo de força.</li><li><b>Huka-huka</b>: luta dos povos do Xingu, praticada no ritual do Kuarup; o objetivo é derrubar o oponente ou tocar sua perna.</li><li><b>Boxe</b>: golpes com as mãos, com luvas, regras e categorias de peso.</li><li><b>Esgrima</b>: luta com espada (florete, espada, sabre).</li></ul>
+[[fig:l=2|Huka-huka, dos povos do Xingu: luta de agarre praticada no ritual do Kuarup.]]
+<p>[[exp:l=1|Judô]] [[exp:l=3|Boxe]] [[exp:l=4|Esgrima]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A capoeira foi criminalizada no Código Penal de 1890, logo após a abolição, e seus praticantes eram perseguidos pela polícia. Só a partir dos anos 1930 passou a ser tolerada e valorizada, com mestres como Bimba e Pastinha.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que a capoeira é considerada uma manifestação de resistência cultural?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Foi desenvolvida por africanos escravizados e seus descendentes em condições de opressão.</li><li>Misturava luta e dança, o que permitia treinar defesa disfarçada de brincadeira, e preservava músicas e valores de matriz africana.</li><li>Mesmo criminalizada em 1890, sobreviveu e hoje é patrimônio da humanidade, símbolo da cultura afro-brasileira. [[exp:l=0|Conferir]]</li></ul>
+<h3>No dia a dia</h3>
+<p>Grupos de capoeira existem em muitas cidades do interior, inclusive em escolas e associações comunitárias. Além da luta, ensinam música, história e valores como respeito aos mais velhos e à roda.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que as brincadeiras de luta das crianças, como cabo de guerra ou empurrar o colega para fora de um círculo, também podem ser consideradas lutas?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Luta tem regras e respeito; briga não.</li><li>Classificação: curta, média, longa distância e mista.</li><li>Capoeira: resistência cultural afro-brasileira e patrimônio da humanidade.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra muito a capoeira como patrimônio e resistência, as lutas indígenas e a diferença entre luta e violência.</p>`);
+
+LV('praticas-de-aventura',`<h3>Aventura com risco controlado</h3>
+<p>Descer uma pedra de rapel, fazer uma trilha na serra, remar no açude, andar de skate na praça: as <b>práticas corporais de aventura</b> envolvem imprevisibilidade e alguma dose de risco. O desafio é transformar esse risco em <b>risco controlado</b>, com preparo, equipamentos e respeito ao ambiente.</p>
+[[fig:|Trilha com 40% de preparo e segurança: índice de risco de 58%. Risco alto, não pratique assim.]]
+<h3>Aventura na natureza e na cidade</h3>
+<ul><li><b>Na natureza</b>: trilha, rapel, canoagem, escalada, mountain bike. Exigem conhecer o local, ter guia ou instrutor e respeitar o ambiente.</li><li><b>Urbanas</b>: skate (esporte olímpico desde os Jogos de Tóquio), parkour, patins. Ocupam praças, ruas e pistas e exigem progressão gradual e equipamentos de proteção.</li></ul>
+<div class="lveq">aventura = imprevisibilidade + risco gerenciado + respeito ao ambiente</div>
+<h3>Como controlar o risco</h3>
+<ul><li>Equipamentos adequados e certificados: capacete, colete, cordas, cadeirinha.</li><li>Instrutor qualificado e conhecimento do local.</li><li>Consulta à previsão do tempo; nunca ir sozinho.</li><li>Progressão: começar do mais fácil.</li><li><b>Mínimo impacto</b>: não deixar lixo, não danificar a vegetação nem perturbar os animais.</li></ul>
+[[fig:a=1,g=100|Rapel com 100% de preparo e segurança: índice de risco de 10%, risco controlado.]]
+<p>[[exp:a=2,g=80|Canoagem segura]] [[exp:a=3,g=60|Skate sem todos os cuidados]] [[exp:a=4,g=90|Parkour com progressão]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O índice de risco do experimento é ilustrativo. Nenhuma prática tem risco zero, mas com preparo e segurança ele cai muito. Nadar ou remar em açudes sem colete e sem conhecer a profundidade é uma causa frequente de afogamentos no interior.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um grupo quer descer de rapel uma pedra da região. Que cuidados tornam o risco "controlado"?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Usar cordas, cadeirinha, capacete e mosquetões certificados, verificados antes do uso.</li><li>Ter instrutor qualificado, conhecer o local e consultar a previsão do tempo.</li><li>Começar por alturas menores (progressão), nunca ir sozinho e não deixar lixo nem danificar a vegetação. [[exp:a=1,g=100|Conferir]]</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>O sertão tem serras, monólitos, trilhas na caatinga e açudes, com grande potencial para o ecoturismo e as práticas de aventura. Quixadá, no Ceará, com seus monólitos, é conhecida pelo voo livre e pela escalada. Essas práticas podem gerar renda para as comunidades, desde que respeitem o ambiente.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Que lugar da sua região poderia receber uma prática de aventura com segurança? Que cuidados seriam necessários?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Práticas de aventura: natureza e cidade.</li><li>Risco controlado: equipamento, instrutor, progressão, previsão do tempo.</li><li>Mínimo impacto ambiental.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra as práticas corporais de aventura, o lazer, o uso do espaço público e a relação com o meio ambiente e o turismo.</p>`);
