@@ -218,3 +218,108 @@ LV('vanguardas-europeias',`<h3>Uma paisagem, sete olhares</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Vanguardas: ruptura com a imitação da realidade.</li><li>Expressionismo, Cubismo, Futurismo, Dadaísmo, Surrealismo.</li><li>Influência no Modernismo brasileiro.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>As vanguardas europeias são muito cobradas no Enem, com reproduções de obras e trechos de manifestos, e sua relação com o Modernismo brasileiro.</p>`);
+
+LV('arte-afro-indigena',`<h3>Padrões que contam histórias</h3>
+<p>Os desenhos geométricos pintados no corpo, nos cestos e na cerâmica de muitos povos indígenas não são simples enfeites. Cada padrão tem nome, significado e função: liga-se a seres da natureza, a mitos, a rituais ou ao pertencimento a um grupo. O mesmo vale para muitas tradições artísticas africanas e afro-brasileiras.</p>
+[[fig:|Grafismo Huni Kuin (kene), do Acre: padrões em labirinto em tecidos, cestos e pintura corporal; cada desenho tem nome e significado.]]
+<h3>Tradições indígenas</h3>
+<ul><li><b>Kene</b> dos Huni Kuin (Acre): padrões em labirinto em tecidos, cestos e pintura corporal.</li><li><b>Cerâmica marajoara</b> (Ilha de Marajó, Pará, séculos IV a XIV): urnas e vasos com espirais e linhas, uma das mais antigas tradições artísticas do território brasileiro.</li><li><b>Grafismo kadiwéu</b> (Mato Grosso do Sul): pinturas curvilíneas e simétricas, feitas principalmente pelas mulheres.</li></ul>
+<h3>Tradições africanas e afro-brasileiras</h3>
+<ul><li><b>Símbolos adinkra</b> (povos akan, Gana): estampados em tecidos, representam provérbios e valores, como sabedoria e união.</li><li><b>Rubem Valentim</b> (1922–1991): artista baiano que criou uma geometria inspirada nos símbolos das religiões de matriz africana.</li><li><b>Barro do Alto do Moura</b> (Caruaru, PE): herança de Mestre Vitalino, com bonecos que retratam o cotidiano do sertão.</li></ul>
+<div class="lveq">forma (padrão geométrico) + função + significado = identidade cultural</div>
+[[fig:k=3,n=6|Símbolos adinkra dos povos akan: cada símbolo representa um provérbio ou valor.]]
+<p>[[exp:k=1|Cerâmica marajoara]] [[exp:k=2|Kadiwéu]] [[exp:k=4|Rubem Valentim]] [[exp:k=5|Barro de Caruaru]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Usar grafismos indígenas ou símbolos religiosos africanos apenas como estampa de moda, sem conhecer nem respeitar seu significado, é chamado de <b>apropriação cultural</b>. As Leis 10.639/2003 e 11.645/2008 tornaram obrigatório o ensino da história e da cultura afro-brasileira e indígena.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que é inadequado chamar um grafismo indígena de "simples enfeite"?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Cada padrão tem nome e se liga a seres, mitos, rituais ou ao pertencimento a um grupo.</li><li>Cumpre funções sociais e espirituais, como marcar identidade, fases da vida ou cerimônias.</li><li>É uma linguagem visual com significado; reduzi-lo a enfeite é um olhar <b>etnocêntrico</b>.</li></ul>
+<h3>No dia a dia do Ceará</h3>
+<p>No Ceará vivem povos indígenas como os Tremembé, os Tapeba, os Pitaguary, os Jenipapo-Kanindé e os Anacé, e existem dezenas de comunidades quilombolas. Suas artes, como a cerâmica, o artesanato de palha e o toré, fazem parte do patrimônio cultural do estado.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Que padrões e símbolos aparecem no artesanato da sua região? Você conhece o significado deles?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Grafismos indígenas e símbolos africanos têm significado e função.</li><li>Kene, marajoara, kadiwéu, adinkra, Rubem Valentim, barro de Caruaru.</li><li>Respeitar o significado evita a apropriação cultural.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra muito a arte indígena e afro-brasileira, a crítica ao etnocentrismo e a valorização do patrimônio cultural, com imagens de cerâmicas, pinturas corporais e obras.</p>`);
+
+LV('tropicalia-e-mpb',`<h3>A história no dial do rádio</h3>
+<p>Entre o fim dos anos 1940 e os anos 1970, a música popular brasileira passou por transformações profundas, sempre em diálogo com o que acontecia no país: a urbanização, a chegada da televisão, a ditadura militar e a censura. Ouvir essas canções é também estudar história.</p>
+[[fig:|1967, Tropicália: guitarra elétrica, ritmos regionais, rock e poesia de vanguarda; retomada da antropofagia de Oswald.]]
+<h3>Da sanfona à guitarra</h3>
+<ul><li><b>Baião</b> (a partir de 1946): Luiz Gonzaga e Humberto Teixeira levam a sanfona, a zabumba e o triângulo do sertão ao rádio de todo o país.</li><li><b>Bossa Nova</b> (1958): João Gilberto, Tom Jobim e Vinicius de Moraes; violão sincopado, harmonia sofisticada e canto intimista.</li><li><b>Jovem Guarda</b> (1965): Roberto e Erasmo Carlos; rock, guitarras e temas jovens na TV.</li><li><b>Festivais e MPB engajada</b> (1966): Chico Buarque, Elis Regina, Geraldo Vandré; canções de protesto.</li><li><b>Tropicália</b> (1967): Caetano Veloso, Gilberto Gil, Gal Costa, Tom Zé e Os Mutantes.</li><li><b>Censura e exílio</b> (após o AI-5, de 1968): Caetano e Gil são presos e exilados; compositores usam metáforas para driblar a censura.</li><li><b>Clube da Esquina e Movimento Armorial</b> (anos 1970): Milton Nascimento; e, no Nordeste, Ariano Suassuna e o Quinteto Armorial.</li></ul>
+<div class="lveq">música = estética + contexto histórico e político</div>
+[[fig:a=1946|1946: o baião de Luiz Gonzaga leva o sertão nordestino ao rádio de todo o país.]]
+<p>[[exp:a=1958|Bossa Nova]] [[exp:a=1966|Festivais]] [[exp:a=1969|Censura e exílio]] [[exp:a=1972|Clube da Esquina e Armorial]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A Tropicália foi atacada dos dois lados: por nacionalistas que viam a guitarra elétrica como "imperialismo cultural" e por conservadores que a achavam provocadora. Sua proposta era "devorar" as influências estrangeiras e misturá-las às brasileiras, como na antropofagia modernista.</div>
+<h3>Exemplo resolvido</h3>
+<p>Por que a Tropicália foi criticada tanto por defensores da "música brasileira autêntica" quanto por setores conservadores?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Os nacionalistas rejeitavam a guitarra elétrica e o rock como "imperialismo cultural".</li><li>Os conservadores viam nos tropicalistas comportamento e estética provocadores, ligados à contracultura.</li><li>A Tropicália, inspirada na antropofagia, propunha "devorar" influências estrangeiras e misturá-las às brasileiras, o que desagradava aos dois lados.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>"Asa Branca" (1947), de Luiz Gonzaga e Humberto Teixeira, tornou-se uma espécie de hino do sertão, ao falar da seca e da saudade do retirante. O baião influenciou depois a Tropicália e muitos artistas nordestinos, como Alceu Valença, Fagner e Belchior.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Que músicas atuais falam dos problemas do país ou da sua região? Elas usam metáforas ou falam diretamente?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Baião, Bossa Nova, Jovem Guarda, MPB engajada, Tropicália.</li><li>A ditadura e a censura marcaram a música dos anos 1960 e 1970.</li><li>A Tropicália retomou a antropofagia modernista.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem traz com frequência letras de canções de Chico Buarque, Caetano, Gil e Luiz Gonzaga, relacionando-as ao contexto da ditadura, da migração nordestina e da cultura brasileira.</p>`);
+
+LV('arte-urbana',`<h3>A cidade como tela</h3>
+<p>Um muro cinza vira painel colorido; um poste ganha um cartaz com um poema; uma fachada inteira mostra o rosto de uma liderança local. A <b>arte urbana</b> leva a arte para fora dos museus e a coloca no espaço público, ao alcance de todos. Mas também provoca debates: o que é arte e o que é vandalismo?</p>
+[[fig:|Grafite: arte com spray, com valor estético e muitas vezes crítico; exemplos são Os Gêmeos e Eduardo Kobra.]]
+<h3>Formas de arte urbana</h3>
+<ul><li><b>Grafite</b>: pintura com spray, com elaboração estética e muitas vezes mensagem crítica.</li><li><b>Pichação</b>: escrita de assinaturas (tags) e letras estilizadas; é transgressão e marca territorial, considerada crime ambiental quando feita sem autorização.</li><li><b>Muralismo</b>: grandes pinturas em empenas e muros, geralmente autorizadas ou encomendadas.</li><li><b>Lambe-lambe</b>: cartazes de papel colados com cola caseira; arte efêmera e de baixo custo.</li><li><b>Intervenção urbana</b>: ação artística temporária que altera um espaço público e provoca reflexão.</li></ul>
+<div class="lveq">espaço público + expressão artística = arte urbana</div>
+[[fig:y=2|Muralismo: grandes pinturas autorizadas que transformam a paisagem da cidade.]]
+<p>[[exp:y=1|Pichação]] [[exp:y=3|Lambe-lambe]] [[exp:y=4|Intervenção urbana]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A Lei de Crimes Ambientais (Lei 9.605/1998), alterada em 2011, considera crime pichar edificações, mas deixa de considerar crime o grafite feito com autorização do proprietário, com o objetivo de valorizar o patrimônio.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um muro da escola é pintado por alunos e artistas da comunidade, com autorização da direção, retratando agricultoras do município. Como classificar essa obra?</p>
+<p><b>Resolução:</b></p>
+<ul><li>É feita num espaço visível a todos, com técnica e elaboração estética.</li><li>Tem autorização do responsável pelo espaço, o que a diferencia legalmente da pichação.</li><li>Pode ser chamada de <b>grafite</b> ou <b>mural</b>: arte urbana que valoriza a identidade da comunidade. [[exp:y=2|Conferir]]</li></ul>
+<h3>No dia a dia</h3>
+<p>Murais em escolas, praças e associações das cidades do interior podem contar a história da comunidade, homenagear pessoas importantes e discutir temas como a água e o meio ambiente. Fazer um mural coletivo é também uma forma de participação.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se a sua comunidade fosse pintar um mural, quem ou o que deveria aparecer nele? Por quê?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Grafite, pichação, muralismo, lambe-lambe e intervenção.</li><li>A arte urbana democratiza o acesso à arte.</li><li>Debate: arte, transgressão e direito à cidade.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a arte urbana, o debate entre grafite e pichação e a arte como intervenção no espaço público, frequentemente com fotos de murais brasileiros.</p>`);
+
+LV('pop-art',`<h3>Latas de sopa no museu</h3>
+<p>Nos anos 1960, o artista norte-americano <b>Andy Warhol</b> expôs pinturas de 32 latas de sopa idênticas, lado a lado. Pouco depois, fez retratos de celebridades repetidos em cores berrantes. Era a <b>Pop Art</b>: um movimento que transformou os objetos de consumo e as imagens da cultura de massa em arte.</p>
+[[fig:|O mesmo produto repetido 9 vezes, em cores primárias: a lógica da indústria vira linguagem artística.]]
+<h3>Características da Pop Art</h3>
+<ul><li><b>Repetição em série</b>, como na linha de produção.</li><li><b>Cores chapadas</b> e vibrantes, sem degradês.</li><li><b>Ícones do consumo</b>: produtos, embalagens, propagandas, histórias em quadrinhos e celebridades.</li><li>Técnicas industriais, como a <b>serigrafia</b>, e os pontos de impressão ampliados das HQs (Roy Lichtenstein).</li></ul>
+<div class="lveq">repetição + cores chapadas + ícones do consumo = crítica (ou celebração) da cultura de massa</div>
+<p>Os artistas pioneiros incluem <b>Richard Hamilton</b>, na Inglaterra, e <b>Warhol</b> e <b>Lichtenstein</b>, nos Estados Unidos. No Brasil, artistas dialogaram com a Pop Art de forma crítica, num contexto de ditadura.</p>
+[[fig:n=5,p=1|25 repetições em cores neon: a imagem se torna padrão, como a prateleira do supermercado.]]
+<p>[[exp:n=1|Obra única]] [[exp:n=2|4 repetições]] [[exp:n=3,p=2|Vermelho, dourado e preto]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A Pop Art é ambígua: critica a sociedade de consumo ou a celebra? Muitos críticos dizem que as duas coisas ao mesmo tempo. Ela também questiona a ideia da obra única e original, numa época de reprodução em massa.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma obra mostra 32 latas de sopa idênticas, lado a lado, pintadas de forma simples. Que reflexão ela provoca?</p>
+<p><b>Resolução:</b></p>
+<ul><li>A repetição lembra a produção industrial em série e a prateleira do supermercado.</li><li>Um objeto banal de consumo é elevado à condição de arte.</li><li>A obra faz refletir sobre o consumo de massa e sobre o que define uma obra de arte numa época de reprodução em série.</li></ul>
+<h3>No dia a dia</h3>
+<p>Os anúncios, as embalagens e os memes que vemos o tempo todo são herdeiros da estética pop. Até as vendas da agricultura familiar usam essa linguagem: rótulos coloridos e logotipos repetidos nas redes sociais.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se você fizesse uma obra pop sobre a sua região, que produto ou ícone repetiria? Rapadura, chapéu de couro, garrafa de cachaça, celular?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Pop Art: objetos de consumo e cultura de massa como arte.</li><li>Repetição, cores chapadas, serigrafia, HQs.</li><li>Warhol, Lichtenstein, Hamilton.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a Pop Art relacionada à indústria cultural e ao consumo, com imagens de obras de Warhol e Lichtenstein.</p>`);
+
+LV('cinema-linguagem',`<h3>Você é o diretor</h3>
+<p>Num filme, a câmera nunca é neutra. Mostrar o vaqueiro de longe, pequeno no meio da caatinga, ou de perto, com o rosto suado ocupando a tela inteira, produz sentidos diferentes. A <b>linguagem do cinema</b> é feita de escolhas de <b>plano</b> (distância), <b>ângulo</b> (ponto de vista) e <b>montagem</b> (sequência das imagens).</p>
+[[fig:|Plano geral na altura dos olhos: o vaqueiro é pequeno na paisagem, o que sugere solidão ou a grandeza do cenário.]]
+<h3>Os planos</h3>
+<ul><li><b>Plano geral</b>: o ambiente amplo; a pessoa é pequena na paisagem.</li><li><b>Plano de conjunto</b>: a pessoa inteira e parte do ambiente.</li><li><b>Plano americano</b>: corta na altura dos joelhos; tradicional nos faroestes.</li><li><b>Plano médio</b>: da cintura para cima; diálogos.</li><li><b>Primeiro plano</b>: rosto e ombros; emoção.</li><li><b>Plano detalhe</b>: um pormenor, como olhos, mãos ou um objeto; tensão.</li></ul>
+<h3>Os ângulos</h3>
+<ul><li><b>Normal</b>: na altura dos olhos; neutralidade.</li><li><b>Plongée</b> (de cima para baixo): o personagem parece menor e frágil.</li><li><b>Contra-plongée</b> (de baixo para cima): o personagem parece maior e poderoso.</li></ul>
+<div class="lveq">plano (distância) + ângulo (ponto de vista) + montagem = sentido</div>
+[[fig:p=4,a=2|Primeiro plano em contra-plongée: o rosto do vaqueiro enche a tela, e ele parece forte e poderoso.]]
+<p>[[exp:p=0,a=1|Plano geral em plongée]] [[exp:p=3|Plano médio]] [[exp:p=5|Plano detalhe]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O <b>Cinema Novo</b> brasileiro, nos anos 1960, filmou o sertão com câmera na mão e luz dura, recusando o cinema comercial. Filmes como <i>Vidas Secas</i> (1963), de Nelson Pereira dos Santos, e <i>Deus e o Diabo na Terra do Sol</i> (1964), de Glauber Rocha, são marcos dessa estética, chamada por Glauber de "estética da fome".</div>
+<h3>Exemplo resolvido</h3>
+<p>Num filme, o retirante é mostrado minúsculo no meio de uma imensa paisagem seca, filmado do alto. Que efeitos esse plano e esse ângulo produzem?</p>
+<p><b>Resolução:</b></p>
+<ul><li>O <b>plano geral</b> destaca a vastidão do ambiente e reduz o tamanho do personagem.</li><li>O <b>plongée</b> reforça a ideia de fragilidade e de domínio do ambiente sobre a pessoa. [[exp:p=0,a=1|Conferir]]</li><li>Juntos, sugerem a solidão e a opressão da seca sobre o retirante.</li></ul>
+<h3>No dia a dia</h3>
+<p>Com um celular, os estudantes podem fazer curtas-metragens sobre a comunidade, escolhendo planos e ângulos para contar histórias. Vídeos curtos nas redes sociais também usam essa linguagem: o primeiro plano para emocionar e o plano detalhe para mostrar um produto.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Como você filmaria uma agricultora mostrando sua horta para que o público sentisse orgulho e respeito por ela?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Planos: geral, conjunto, americano, médio, primeiro plano e detalhe.</li><li>Ângulos: normal, plongée e contra-plongée.</li><li>Cinema Novo: o sertão e a "estética da fome".</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a linguagem audiovisual, a leitura de imagens e o cinema brasileiro, especialmente o Cinema Novo e suas representações do sertão.</p>`);
