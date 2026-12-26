@@ -35,6 +35,7 @@ function tokenize(s){
     break}
    push('num',v,sp);continue}
   if(c==='R'&&s[i+1]==='$'){push('word','R$',sp);i+=2;continue}
+  if(c==='μ'&&LET.test(s[i+1]||'')){let j=i+1;while(j<n&&LET.test(s[j]))j++;const w=s.slice(i,j);if(!UN.has(w)||(!sp&&i>0&&/[0-9A-Za-z)]/.test(s[i-1]))){push('var',GR[c],sp);i++;continue}}
   if(LET.test(c)||((c==='μ'||c==='°')&&LET.test(s[i+1]||''))){
    let v=c;i++;
    while(i<n){const d=s[i];
@@ -43,7 +44,7 @@ function tokenize(s){
     if(d==='/'&&LET.test(s[i+1]||'')&&(v.length>=2||/[a-zA-Z]/.test(v))&&!/[α-ωΑ-Ω]/.test(s[i+1])){
      // unidade composta (m/s, kg/m³, g/mL)
      let j=i+1,w='';while(j<n&&(LET.test(s[j])||SUPM[s[j]]))j++;w=s.slice(i+1,j);
-     if(!(v.length===1&&w.length===1&&/[A-Z]/.test(v+w))&&(UN.has(v+'/'+w.replace(/[²³]/g,''))||UN.has(v)||v.length<=3)){v+='/'+w.replace(/²/g,'²').replace(/³/g,'³');i=j;continue}
+     if(!(v.length===1&&w.length===1&&!UN.has(v+'/'+w.replace(/[²³]/g,'')))&&(UN.has(v+'/'+w.replace(/[²³]/g,''))||UN.has(v)||v.length<=3)){v+='/'+w.replace(/²/g,'²').replace(/³/g,'³');i=j;continue}
     }
     if((d==='²'||d==='³')&&UN.has(v)&&/^(m|cm|km|dm|mm|s)$/.test(v)){v+=d;i++;continue}
     break}
@@ -188,7 +189,9 @@ function render(list){
   if(list[i].k!=='slash')continue;const A=list[i-1],B=list[i+1];
   if(/^(num|var|grp|frac)$/.test(A.k)&&/^(num|var|grp)$/.test(B.k)&&!B.sp&&!list[i].sp){
    const st=x=>x.k==='grp'&&x.o==='('&&!x.done?render(x.items):texOf(x);
-   list.splice(i-1,3,{k:'frac',v:'\\frac{'+st(A)+'}{'+st(B)+'}',sp:A.sp});i--}
+   let e=i+1;while(list[e+1]&&list[e+1].k==='var'&&!list[e+1].sp)e++;
+   const BT=list.slice(i+1,e+1).map(st).join(' ');
+   list.splice(i-1,e-i+2,{k:'frac',v:'\\frac{'+st(A)+'}{'+BT+'}',sp:A.sp});i--}
  }
  // frações: ÷ e " / " (com espaços)
  for(let i=0;i<list.length;i++){
@@ -302,5 +305,93 @@ function fx(s){
  const h=ps.map(p=>{const r=render1(p);if(r){any=true;return `<span class="kfx">${r}</span>`}return `<span class="kft">${p}</span>`}).join('<span class="ksep"></span>');
  return any?h:null;
 }
-window.LTEX={render1,tex,eq,fx,mathy,_tok:tokenize,_parts:parts};
+
+// ---------- contas no meio do texto (exemplos resolvidos, resumos, resoluções) ----------
+const ILT=/<su([bp])>[\s\S]*?<\/su\1>|<\/?b>|<[^>]*>|\s+|R\$|\d+(?:[.,]\d+)*(?: \d{3}(?!\d))*(?:,\d+)?|[A-Za-zÀ-ÖØ-öø-ÿα-ωΑ-Ω]+(?:-[A-Za-zÀ-ÿ]+)*(?:\/[A-Za-zÀ-ÿ]+[²³]?)?[²³]?|[₀-₉ₙᵢₑₐₓₜₘₖ⁰-⁹ⁿ⁺⁻¹²³]+|[\s\S]/g;
+const IOP=/^[=≈≠≤≥+−\-×÷·\/^→⇒⇌<>]$/;
+function ikind(t){
+ if(/^<su[bp]>/.test(t)||/^[₀-₉ₙᵢₑₐₓₜₘₖ⁰-⁹ⁿ⁺⁻¹²³]+$/.test(t))return 'scr';
+ if(t==='<b>'||t==='</b>')return 'b';
+ if(t[0]==='<')return 'stop';
+ if(/^\s+$/.test(t))return t.indexOf('\n')>=0?'stop':'sp';
+ if(t==='R$'||t==='√')return 'pre';
+ if(/^\d/.test(t))return 'num';
+ if(t==='('||t==='[')return 'open';if(t===')'||t===']')return 'close';
+ if(/^[%°!′]$/.test(t))return 'post';
+ if(IOP.test(t))return 'op';
+ if(/^[A-Za-zÀ-ÿα-ωΑ-Ω]/.test(t)){
+  const b=t.replace(/[²³]$/,'');
+  if(FUN[b])return 'fun';
+  if(b.length===1&&!/[À-ÿ]/.test(b))return 'var';
+  if(/^[α-ωΑ-Ω]{1,2}$/.test(t))return 'var';
+  if(UN.has(b))return 'unit';
+  if(/\//.test(b)){const pp=b.split('/');if(pp.every(p=>p.length===1))return 'var';if(pp.every(p=>UN.has(p.replace(/[²³]/g,''))))return 'unit';if(pp.every(p=>p.length<=2))return 'var'}
+  if(/^([A-Z][a-z]?)+$/.test(t)&&t.length<=8)return 'chemw';
+  return 'word';
+ }
+ return 'stop';
+}
+function inlineRuns(html){
+ const tk=[];let m;ILT.lastIndex=0;while((m=ILT.exec(html))){tk.push({t:m[0],k:ikind(m[0]),p:m.index})}
+ const runs=[];let i=0;
+ const nextNs=j=>{while(j<tk.length&&(tk[j].k==='sp'||tk[j].k==='b'))j++;return j};
+ while(i<tk.length){
+  const k0=tk[i].k;
+  if(!(k0==='num'||k0==='var'||(k0==='unit'&&/\//.test(tk[i].t))||k0==='open'||k0==='pre'||k0==='fun'||(k0==='chemw'&&tk[i+1]&&tk[i+1].k==='scr'))){i++;continue}
+  let j=i,st='E',depth=0,ops=0,vals=0,good=-1,lastV='',bad=false,chem=0;
+  while(j<tk.length){
+   const x=tk[j],k=x.k;
+   if(k==='b'){j++;continue}
+   if(st==='E'){
+    if(k==='sp'){j++;continue}
+    if(k==='open'){depth++;j++;continue}
+    if(k==='pre'||k==='fun'){j++;continue}
+    if(k==='var'&&/^[eaoEAO]$/.test(x.t)){const y=tk[nextNs(j+1)];if(!y||!(y.k==='op'||y.k==='close'||y.k==='scr'||y.k==='post')||tk[j+1].k==='sp'&&y.k==='op'&&/^[+−\-]$/.test(y.t)&&false)break}
+    if(k==='unit'&&/\//.test(x.t)){vals++;lastV='unit';st='A';j++;if(depth===0)good=j;continue}
+    if(k==='num'||k==='var'||(k==='chemw'&&tk[j+1]&&tk[j+1].k==='scr')||(k==='chemw'&&chem)){vals++;lastV=k;if(k==='chemw')chem++;st='A';j++;if(depth===0)good=j;continue}
+    break;
+   }else{
+    if(k==='scr'||k==='post'){j++;if(depth===0)good=j;continue}
+    if(k==='close'){if(depth===0)break;depth--;j++;lastV='close';if(depth===0)good=j;continue}
+    if(k==='op'){ops++;st='E';j++;continue}
+    if(k==='open'){depth++;st='E';j++;continue}
+    if((k==='var'||k==='num'||k==='chemw')){vals++;lastV=k;j++;if(depth===0)good=j;continue}
+    if(k==='unit'&&(lastV==='num'||lastV==='close')){lastV='unit';j++;if(depth===0)good=j;continue}
+    if(k==='sp'){const n2=nextNs(j);const y=tk[n2];
+     if(y&&(y.k==='op'||((y.k==='unit'||(y.k==='var'&&UN.has(y.t)))&&(lastV==='num'||lastV==='close'))||(y.k==='close'&&depth>0))){if(y.k==='var')y.k='unit';j=n2;continue}
+     break}
+    break;
+   }
+  }
+  if(good>i&&ops>=1&&vals>=2){
+   // corta espaços/negrito soltos no fim
+   let e=good;while(e<tk.length&&tk[e].t==='</b>')e++;
+   const s0=tk[i].p,s1=e<tk.length?tk[e].p:html.length;let src=html.slice(s0,s1);
+   // não pega datas e leis (10.639/2003, 21/03/2000)
+   const plain=src.replace(/<[^>]+>/g,'');
+   if(!/[=≈+−×÷·^→\-]/.test(plain)&&/\d{4}/.test(plain)){i=e;continue}
+   // <b> aberto sem fechar dentro do trecho: ajusta
+   const ob=(src.match(/<b>/g)||[]).length,cb=(src.match(/<\/b>/g)||[]).length;
+   if(ob!==cb){i++;continue}
+   runs.push([s0,s1]);i=e;continue;
+  }
+  i++;
+ }
+ return runs;
+}
+function inlineTex(src){
+ const segs=src.split(/(<b>[\s\S]*?<\/b>)/).filter(x=>x.trim());
+ return segs.map(x=>{const b=/^<b>/.test(x);const y=b?x.slice(3,-4):x;const t=tex(y.trim());return b?'\\boldsymbol{'+t+'}':t}).join(' ');
+}
+function inline(html){
+ const k=K();if(!k||typeof html!=='string'||!/\d|<su[bp]>|[=×÷·]/.test(html))return html;
+ if(html.indexOf('[[')>=0||html.indexOf('<button')>=0)return html.split(/(\[\[[\s\S]*?\]\]|<button[\s\S]*?<\/button>)/).map((x,i)=>i%2?x:inline(x)).join('');
+ const runs=inlineRuns(html);if(!runs.length)return html;
+ let out='',last=0;
+ runs.forEach(([a,b])=>{const src=html.slice(a,b);let h=null;
+  try{h=k.renderToString(inlineTex(src),{throwOnError:true,displayMode:false,strict:'ignore',trust:false,output:'html'})}catch(e){h=null}
+  out+=html.slice(last,a)+(h?'<span class="kin">'+h+'</span>':src);last=b});
+ return out+html.slice(last);
+}
+window.LTEX={render1,tex,eq,fx,mathy,inline,_runs:inlineRuns,_tok:tokenize,_parts:parts};
 })();
