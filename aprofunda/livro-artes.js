@@ -109,3 +109,112 @@ LV('ritmo-e-andamento',`<h3>O tempo da zabumba</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Andamento: batidas por minuto (BPM).</li><li>Figuras: semibreve (4), mínima (2), semínima (1), colcheia (½), semicolcheia (¼).</li><li>1 tempo = 60 ÷ BPM segundos.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra elementos da linguagem musical, como ritmo, andamento e timbre, e a diversidade dos ritmos brasileiros, como baião, samba e maracatu.</p>`);
+
+LV('notas-e-frequencias',`<h3>Afinar a viola</h3>
+<p>Para afinar a viola ou o violão, usa-se uma nota de referência: o <b>Lá de 440 Hz</b>, ou seja, uma vibração de 440 vezes por segundo. A partir dele, todas as outras notas têm frequências bem definidas. A música tem uma matemática escondida.</p>
+[[fig:|3 meios-tons acima do Lá 440: o Dó5, com cerca de 523,3 Hz.]]
+<h3>Altura do som e frequência</h3>
+<p>A <b>altura</b> de um som, se é grave ou agudo, depende da sua <b>frequência</b>: quanto maior a frequência, mais agudo o som. Na música ocidental, a <b>oitava</b> se divide em 12 <b>meios-tons</b>: Lá, Lá♯, Si, Dó, Dó♯, Ré, Ré♯, Mi, Fá, Fá♯, Sol, Sol♯, e volta o Lá.</p>
+<h3>A progressão geométrica das notas</h3>
+<p>Subir uma oitava <b>dobra</b> a frequência. Como a oitava tem 12 meios-tons iguais ao ouvido, cada meio-tom multiplica a frequência pelo mesmo fator, ¹²√2 ≈ 1,0595. É o <b>temperamento igual</b>.</p>
+<div class="lveq">f = 440 × 2<sup>n/12</sup> &nbsp;(n = meios-tons a partir do Lá 440)</div>
+[[fig:n=12|12 meios-tons acima: o Lá5, com 880 Hz. Uma oitava acima, a frequência dobra.]]
+<p>[[exp:n=-12|Oitava abaixo]] [[exp:n=-9|Dó central]] [[exp:n=2|Si]] [[exp:n=0|Lá 440]]</p>
+<div class="lva"><b>⚠ Atenção.</b> A mesma nota em instrumentos diferentes tem a mesma frequência, mas soa diferente: é o <b>timbre</b>, causado pelos harmônicos que acompanham a frequência principal.</div>
+<h3>Exemplo resolvido</h3>
+<p>Calcule a frequência do Lá uma oitava abaixo, do Dó central (9 meios-tons abaixo do Lá 440) e do Si (2 meios-tons acima).</p>
+<p><b>Resolução:</b></p>
+<ul><li>Lá uma oitava abaixo: 440 ÷ 2 = <b>220 Hz</b>. [[exp:n=-12|Conferir]]</li><li>Dó central: 440 × 2<sup>−9/12</sup> = 440 × 2<sup>−0,75</sup> ≈ 440 × 0,5946 ≈ <b>261,6 Hz</b>. [[exp:n=-9|Conferir]]</li><li>Si: 440 × 2<sup>2/12</sup> ≈ 440 × 1,1225 ≈ <b>493,9 Hz</b>. [[exp:n=2|Conferir]]</li><li>As frequências formam uma progressão geométrica de razão ¹²√2.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>Os violeiros afinam as cordas de ouvido, comparando com uma corda já afinada, ou com aplicativos de afinação que medem a frequência pelo microfone do celular. A sanfona tem palhetas metálicas afinadas em frequências fixas.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se apertar a corda do violão deixa o som mais agudo, o que acontece com a frequência de vibração da corda?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Altura do som depende da frequência.</li><li>Oitava: frequência dobra; 12 meios-tons iguais.</li><li>f = 440 × 2<sup>n/12</sup>.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra as qualidades do som (altura, intensidade e timbre) em questões de Física e de Artes, e a relação entre notas e frequências.</p>`);
+
+LV('proporcao-aurea',`<h3>O retângulo "perfeito"?</h3>
+<p>Desde a Grécia antiga, artistas e arquitetos se interessaram por uma proporção especial, chamada <b>proporção áurea</b> ou <b>número de ouro</b>, representada pela letra grega φ (fi) e igual a cerca de <b>1,618</b>. Um retângulo cuja largura dividida pela altura dá φ é chamado de <b>retângulo áureo</b>.</p>
+[[fig:|Razão 1,4: perto da folha A4 (√2 ≈ 1,414), mas ainda longe do número de ouro.]]
+<h3>O número de ouro</h3>
+<p>Dividir um segmento na razão áurea significa cortá-lo de modo que a parte inteira esteja para a maior assim como a maior está para a menor:</p>
+<div class="lveq">φ = (1 + √5) ÷ 2 ≈ 1,618 &nbsp;·&nbsp; todo ÷ maior = maior ÷ menor = φ</div>
+<p>Uma propriedade curiosa: se de um retângulo áureo se retira um quadrado, o retângulo que sobra também é áureo. Repetindo isso, obtém-se uma espiral.</p>
+<h3>Fibonacci</h3>
+<p>Na sequência de Fibonacci (1, 1, 2, 3, 5, 8, 13, 21...), cada termo é a soma dos dois anteriores. A razão entre termos vizinhos se aproxima de φ: 13 ÷ 8 = 1,625; 21 ÷ 13 ≈ 1,615.</p>
+[[fig:r=1.62|Razão 1,62: retângulo áureo!]]
+<p>[[exp:r=1|Quadrado]] [[exp:r=1.41|Folha A4]] [[exp:r=1.85|Tela de cinema]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Muitas afirmações populares sobre a proporção áurea, como a de que estaria em todas as obras de arte famosas ou no corpo humano, são exageradas ou não comprovadas. Ela é uma ferramenta de composição entre outras, não uma "lei da beleza".</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma tela de pintura tem 50 cm de altura. Que largura ela deve ter para ser um retângulo áureo? E se dividirmos um segmento de 100 cm na razão áurea?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Retângulo áureo: largura = 50 × 1,618 ≈ <b>80,9 cm</b>. [[exp:r=1.62|Conferir]]</li><li>Divisão do segmento: parte maior = 100 ÷ φ ≈ 100 × 0,618 ≈ <b>61,8 cm</b>; a menor, 100 − 61,8 = <b>38,2 cm</b>.</li><li>Conferindo: 100 ÷ 61,8 ≈ 1,618 e 61,8 ÷ 38,2 ≈ 1,618.</li><li>Num quadro, colocar o horizonte a cerca de 38% ou 62% da altura costuma gerar uma composição mais dinâmica do que no meio.</li></ul>
+<h3>No dia a dia</h3>
+<p>Fotógrafos usam a <b>regra dos terços</b>, uma simplificação da proporção áurea: dividir a imagem em três partes e colocar o horizonte ou o assunto principal sobre essas linhas, e não no centro.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Meça um cartão, uma janela e a tela do seu celular. Algum deles se aproxima do retângulo áureo?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>φ = (1 + √5) ÷ 2 ≈ 1,618.</li><li>Retângulo áureo: largura ÷ altura = φ.</li><li>Fibonacci se aproxima de φ; regra dos terços na fotografia.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a proporção áurea em questões de Matemática (razão, sequência de Fibonacci) e de Artes (composição e arquitetura).</p>`);
+
+LV('simetria-e-padroes',`<h3>Rendas, mandalas e flores</h3>
+<p>A renda de bilro, os azulejos portugueses, as mandalas e muitas flores têm algo em comum: um mesmo motivo se repete em volta de um centro. É a <b>simetria radial</b>, ou de rotação, um dos princípios mais usados nas artes decorativas e muito presente na natureza.</p>
+[[fig:|Padrão com 6 eixos: girando 60°, a figura coincide consigo mesma.]]
+<h3>Tipos de simetria</h3>
+<ul><li><b>Simetria por reflexão</b> (bilateral): um eixo divide a figura em duas metades espelhadas, como uma borboleta ou o rosto humano.</li><li><b>Simetria de rotação</b> (radial): a figura coincide consigo mesma quando girada um certo ângulo em torno de um centro, como uma flor ou uma estrela.</li><li><b>Simetria de translação</b>: um motivo se repete deslocado em linha, como nas barras de renda e nos frisos.</li></ul>
+<div class="lveq">ângulo de repetição = 360° ÷ número de repetições</div>
+[[fig:n=8|Padrão com 8 eixos: repetição a cada 45°.]]
+<p>[[exp:n=5|Flor de 5 pétalas]] [[exp:n=4|Azulejo]] [[exp:n=12|12 eixos]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Uma figura com simetria de rotação de ordem n e motivos espelhados também tem n eixos de reflexão. Mas nem toda simetria de rotação tem eixos de reflexão: um cata-vento gira e coincide, mas não é espelhado.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma rendeira cria uma flor de renda com 6 pétalas iguais distribuídas em volta do centro. Analise a simetria.</p>
+<p><b>Resolução:</b></p>
+<ul><li>O motivo (pétala) se repete 6 vezes em torno de um centro: simetria radial de ordem 6.</li><li>Ângulo de rotação: 360° ÷ 6 = <b>60°</b>. Girando a flor 60°, ela coincide consigo mesma. [[exp:n=6|Conferir]]</li><li>Se cada pétala for espelhada em si, a flor terá também 6 eixos de reflexão.</li><li>Com 8 pétalas: rotação de 360° ÷ 8 = <b>45°</b>. [[exp:n=8|Conferir]]</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>A renda de bilro, tradicional no Ceará em cidades como Aquiraz e Beberibe, e o labirinto, bordado típico do Nordeste, usam padrões simétricos criados pelas rendeiras sem cálculos escritos, só com a experiência. É matemática e arte no saber popular.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Procure na sua casa ou na natureza três objetos com simetria radial. Quantas repetições cada um tem?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Simetria por reflexão, de rotação e de translação.</li><li>Ângulo de repetição = 360° ÷ número de repetições.</li><li>Presente na renda, nos azulejos, nas mandalas e na natureza.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra simetria em questões de Matemática (transformações geométricas, ângulos) com azulejos, rendas e arte indígena, e em Artes com padrões decorativos.</p>`);
+
+LV('fotografia-exposicao',`<h3>Fotografar a festa à noite</h3>
+<p>No sol forte do meio-dia, a foto pode sair "estourada", toda branca. Na festa junina à noite, pode sair escura e tremida. A <b>exposição</b> é a quantidade de luz que chega ao sensor da câmera, e o fotógrafo a controla com dois ajustes: a <b>abertura</b> e o <b>tempo de exposição</b>.</p>
+[[fig:|f/8 a 1/125 s: EV de cerca de 13, bom para um dia claro.]]
+<h3>Abertura e tempo</h3>
+<ul><li><b>Abertura</b> (número f): o tamanho do orifício por onde a luz entra. Quanto <b>menor</b> o número f, maior o orifício e mais luz. A abertura também controla a <b>profundidade de campo</b>: aberturas grandes (f/2) desfocam o fundo; pequenas (f/16) deixam tudo nítido.</li><li><b>Tempo de exposição</b> (velocidade do obturador): quanto tempo o sensor recebe luz. Tempos curtos (1/1000 s) congelam o movimento; longos (1/15 s) mostram rastros e exigem tripé.</li></ul>
+<h3>O valor de exposição</h3>
+<p>O <b>EV</b> (valor de exposição) resume a combinação. Cada ponto de EV a mais significa metade da luz.</p>
+<div class="lveq">EV = log₂(N² × x), com tempo = 1/x segundo</div>
+[[fig:N=2,t=30|f/2 a 1/30 s: EV de cerca de 7, muita luz entrando, adequado para a festa à noite.]]
+<p>[[exp:N=16,t=500|Sol forte do sertão]] [[exp:N=4,t=500|Congelar o movimento]] [[exp:N=16,t=15|Rastros de luz]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Duas combinações diferentes podem dar a mesma exposição: f/8 a 1/125 s e f/4 a 1/500 s deixam entrar a mesma luz. A escolha entre elas é <b>estética</b>: congelar ou não o movimento, desfocar ou não o fundo.</div>
+<h3>Exemplo resolvido</h3>
+<p>Compare: (a) f/8 a 1/125 s; (b) f/16 a 1/125 s; (c) f/4 a 1/500 s.</p>
+<p><b>Resolução:</b></p>
+<ul><li>(a) EV = log₂(8² × 125) = log₂(8 000) ≈ <b>12,97</b>. [[exp:N=8,t=125|Conferir]]</li><li>(b) EV = log₂(16² × 125) = log₂(32 000) ≈ <b>14,97</b>: 2 pontos a mais, ou 1/4 da luz de (a); a foto fica mais escura. [[exp:N=16,t=125|Conferir]]</li><li>(c) EV = log₂(4² × 500) = log₂(8 000) ≈ <b>12,97</b>: a mesma exposição de (a). [[exp:N=4,t=500|Conferir]]</li><li>(a) e (c) dão o mesmo brilho, mas (c) congela melhor o movimento e desfoca mais o fundo.</li></ul>
+<h3>No dia a dia do sertão</h3>
+<p>A luz do sertão é muito forte ao meio-dia e cria sombras duras. Fotógrafos preferem o começo da manhã e o fim da tarde, a chamada "hora dourada", quando a luz é suave e quente, ótima para fotografar a caatinga, os animais e as pessoas.</p>
+<div class="lvq"><b>💭 Para refletir.</b> No celular, o modo "retrato" desfoca o fundo. Que ajuste de câmera ele imita?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Abertura: menor número f, mais luz e fundo desfocado.</li><li>Tempo curto congela; tempo longo mostra rastros.</li><li>EV = log₂(N² × x): combinações diferentes podem dar a mesma exposição.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a fotografia como linguagem artística e a óptica da câmera (lentes, câmara escura) em questões de Física. Os logaritmos aparecem em Matemática.</p>`);
+
+LV('vanguardas-europeias',`<h3>Uma paisagem, sete olhares</h3>
+<p>No início do século XX, num mundo transformado pela indústria, pela fotografia e pela guerra, artistas europeus romperam com a arte acadêmica, que buscava imitar fielmente a realidade. Esses movimentos, chamados de <b>vanguardas</b>, propuseram novas formas de ver e de representar o mundo.</p>
+[[fig:|Cubismo (1907–1920): formas geométricas e vários pontos de vista ao mesmo tempo.]]
+<h3>O ponto de partida</h3>
+<p>O <b>Realismo</b> do século XIX representava a realidade com fidelidade, perspectiva e cores naturais. O <b>Impressionismo</b> (Monet, Renoir) já mudou esse caminho, com pinceladas soltas, luz e cor no instante e pintura ao ar livre.</p>
+<h3>As vanguardas</h3>
+<ul><li><b>Expressionismo</b> (Munch, Kirchner; no Brasil, Anita Malfatti): cores fortes e formas distorcidas; a emoção acima da aparência.</li><li><b>Cubismo</b> (Picasso, Braque): formas geométricas e vários pontos de vista simultâneos; influência das máscaras africanas.</li><li><b>Futurismo</b> (Marinetti, Boccioni): velocidade, máquinas e movimento; exaltação da técnica.</li><li><b>Dadaísmo</b> (Duchamp, Tzara): antiarte, acaso, colagem e <i>ready-made</i>; protesto contra a guerra.</li><li><b>Surrealismo</b> (Breton, Magritte, Dalí, Miró): o sonho, o inconsciente e imagens absurdas.</li></ul>
+<div class="lveq">arte acadêmica (imitar o real) → vanguardas (emoção, forma, movimento, acaso, sonho)</div>
+[[fig:e=6|Surrealismo (1924–1940): o sonho e o inconsciente, inspirados em Freud.]]
+<p>[[exp:e=0|Realismo]] [[exp:e=1|Impressionismo]] [[exp:e=2|Expressionismo]] [[exp:e=4|Futurismo]] [[exp:e=5|Dadaísmo]]</p>
+<div class="lva"><b>⚠ Atenção.</b> As vanguardas influenciaram diretamente o <b>Modernismo brasileiro</b>: a exposição expressionista de Anita Malfatti, em 1917, foi duramente criticada por Monteiro Lobato e ajudou a provocar a Semana de 22. Tarsila do Amaral estudou com mestres cubistas em Paris.</div>
+<h3>Exemplo resolvido</h3>
+<p>Uma pintura mostra um violão desmontado em planos geométricos, com a frente e a lateral visíveis ao mesmo tempo, em tons de ocre e cinza. A que vanguarda se associa?</p>
+<p><b>Resolução:</b></p>
+<ul><li>A decomposição em formas geométricas é a primeira pista.</li><li>Mostrar vários pontos de vista simultaneamente é a principal marca do <b>Cubismo</b>. [[exp:e=3|Conferir]]</li><li>As cores sóbrias (ocres, cinzas) lembram a fase analítica de Picasso e Braque.</li></ul>
+<h3>No dia a dia</h3>
+<p>Muitas imagens atuais herdam as vanguardas: a colagem dos memes lembra o Dadaísmo; as imagens absurdas de propagandas e clipes, o Surrealismo; os filtros de cores fortes, o Expressionismo.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Desenhe a mesma paisagem da sua comunidade em dois estilos diferentes. Qual comunica melhor o que você sente por ela?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Vanguardas: ruptura com a imitação da realidade.</li><li>Expressionismo, Cubismo, Futurismo, Dadaísmo, Surrealismo.</li><li>Influência no Modernismo brasileiro.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>As vanguardas europeias são muito cobradas no Enem, com reproduções de obras e trechos de manifestos, e sua relação com o Modernismo brasileiro.</p>`);
