@@ -278,7 +278,7 @@ const DF=t=>t.replace(/\\frac\{/g,'\\dfrac{');
 function render1(s,display){
  const key=(display?'D':'I')+s;if(cache.has(key))return cache.get(key);
  let h=null;const k=K();
- if(k&&mathy(s)){try{const t=DF(tex(s));h=k.renderToString(t,{throwOnError:true,displayMode:false,strict:'ignore',trust:false,output:'html'})}catch(e){h=null}}
+ if(k&&mathy(s)){try{let t=DF(tex(s));const mc=t.match(/^\\ce\{([\s\S]*)\}$/);if(mc&&mc[1].length>26){const pp=mc[1].split(/\s+(?=(?:->|<=>|<-|<->)(?:\[[^\]]*\])?\s)/);if(pp.length===2)t='\\begin{array}{c}\\ce{'+pp[0]+'}\\\\ \\ce{'+pp[1]+'}\\end{array}'}h=k.renderToString(t,{throwOnError:true,displayMode:false,strict:'ignore',trust:false,output:'html'})}catch(e){h=null}}
  if(cache.size>3000)cache.clear();cache.set(key,h);return h;
 }
 // separadores "  ·  " e "&nbsp;·&nbsp;"
@@ -398,8 +398,8 @@ function inline(html){
  const runs=inlineRuns(html);if(!runs.length)return html;
  let out='',last=0;
  runs.forEach(([a,b])=>{const src=html.slice(a,b);let h=null;
-  try{h=k.renderToString(DF(inlineTex(src)),{throwOnError:true,displayMode:false,strict:'ignore',trust:false,output:'html'})}catch(e){h=null}
-  out+=html.slice(last,a)+(h?'<span class="kin">'+h+'</span>':src);last=b});
+  let tx='';try{tx=DF(inlineTex(src));h=k.renderToString(tx,{throwOnError:true,displayMode:false,strict:'ignore',trust:false,output:'html'})}catch(e){h=null}
+  out+=html.slice(last,a)+(h?'<span class="kin'+(tx.indexOf('\\ce{')>=0?' kce':'')+'">'+h+'</span>':src);last=b});
  return out+html.slice(last);
 }
 window.LTEX={render1,tex,eq,fx,mathy,inline,_runs:inlineRuns,_tok:tokenize,_parts:parts};

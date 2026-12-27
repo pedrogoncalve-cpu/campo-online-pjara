@@ -153,7 +153,7 @@ footer .disp{color:var(--gold);font-size:24px;margin-bottom:6px}
  .stage{top:0;margin:0 calc(-1*max(4vw,14px));padding:8px max(4vw,14px) 6px;background:var(--bg);border-bottom:3px solid #16100c}
  .scene{box-shadow:none}
  .readout{display:flex;align-items:center;gap:10px;justify-content:space-between;padding:6px 2px 0}
- .readout b{flex:none;font-family:var(--disp);font-weight:400;font-size:28px;line-height:1;color:var(--redt);white-space:nowrap}
+ .readout b.lg{flex:0 1 auto;min-width:0;white-space:normal;font-size:21px;line-height:1.1}.readout b.xl{font-size:17px}.enq .src,.enq p,.lv li,.lv p{overflow-wrap:anywhere}html{overflow-x:clip}.kin.kce{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}.readout b{flex:none;font-family:var(--disp);font-weight:400;font-size:28px;line-height:1;color:var(--redt);white-space:nowrap}
  .readout span{flex:1 1 auto;min-width:0;font-size:12px;font-weight:700;text-align:right;padding:3px 8px;border-radius:4px;line-height:1.25}
  .lab .ctrl{padding:4px 14px}.lab .ctrl h2{display:none}
  .row{padding:3px 0}.row label{font-size:14px}.row output{font-size:14px}
@@ -11167,7 +11167,7 @@ function page(s){
  lastTxt={};frame(s,true);loop();if(on3(s))setup3(s);invRender(s);
 }
 let lastTxt={};
-function setT(id,val,html){if(lastTxt[id]===val)return;const first=!(id in lastTxt);lastTxt[id]=val;const e=document.getElementById(id);if(e){if(html)e.innerHTML=val;else e.textContent=val;if(!first&&(id==='big'||id==='big2')&&!RM){e.classList.add('muda');clearTimeout(e._m);e._m=setTimeout(()=>e.classList.remove('muda'),450)}}}
+function setT(id,val,html){if(lastTxt[id]===val)return;const first=!(id in lastTxt);lastTxt[id]=val;const e=document.getElementById(id);if(e){if(html)e.innerHTML=val;else e.textContent=val;if(id==='big2'){const L=(e.textContent||'').length;e.classList.toggle('lg',L>12);e.classList.toggle('xl',L>22)}if(!first&&(id==='big'||id==='big2')&&!RM){e.classList.add('muda');clearTimeout(e._m);e._m=setTimeout(()=>e.classList.remove('muda'),450)}}}
 function frame(s,force){
  const now=performance.now()/1000,v=S[s.id],d=D[s.id];if(!d||!document.getElementById('sc'))return;let moving=false;
  const dtE=lastF?Math.min(.1,now-lastF):.016,a=RM?1:1-Math.exp(-dtE*8);
