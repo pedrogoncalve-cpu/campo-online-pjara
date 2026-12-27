@@ -15,6 +15,8 @@ const decode=s=>s.replace(/&nbsp;/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>
 
 // ---------- tokenizador ----------
 function tokenize(s){
+ s=s.replace(/([⁰¹²³⁴⁵⁶⁷⁸⁹]+)√/g,(m,d)=>'√\uE020'+[...d].map(c=>'⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)).join('')+'\uE021');
+ s=s.replace(/(^|[^A-Za-z0-9])([A-Za-zα-ωΔΣΩ])_([A-Za-z0-9À-ÿ]+)/g,'$1$2<sub>$3</sub>');
  s=s.replace(/<sub>/g,'\uE000').replace(/<\/sub>/g,'\uE001').replace(/<sup>/g,'\uE002').replace(/<\/sup>/g,'\uE003').replace(/<\/?(b|i|em|strong|span[^>]*)>/g,'');
  if(/<[a-z]/i.test(s))throw 'html';
  s=decode(s);
@@ -44,15 +46,16 @@ function tokenize(s){
     if(d==='/'&&LET.test(s[i+1]||'')&&(v.length>=2||/[a-zA-Z]/.test(v))&&!/[α-ωΑ-Ω]/.test(s[i+1])){
      // unidade composta (m/s, kg/m³, g/mL)
      let j=i+1,w='';while(j<n&&(LET.test(s[j])||SUPM[s[j]]))j++;w=s.slice(i+1,j);
-     if(!(v.length===1&&w.length===1&&!UN.has(v+'/'+w.replace(/[²³]/g,'')))&&(UN.has(v+'/'+w.replace(/[²³]/g,''))||UN.has(v)||v.length<=3)){v+='/'+w.replace(/²/g,'²').replace(/³/g,'³');i=j;continue}
+     if(!(v.length===1&&w.length===1&&!UN.has(v+'/'+w.replace(/[²³]/g,'')))&&(UN.has(v+'/'+w.replace(/[²³]/g,''))||(UN.has(v)&&UN.has(w.replace(/[²³]/g,''))))){v+='/'+w.replace(/²/g,'²').replace(/³/g,'³');i=j;continue}
     }
     if((d==='²'||d==='³')&&UN.has(v)&&/^(m|cm|km|dm|mm|s)$/.test(v)){v+=d;i++;continue}
     break}
    if(v.length===1&&/[0-9]/.test(s[i]||'')&&!sp&&false){}
+   {const lt=T[T.length-1];if(/^[A-Za-z]{2,3}$/.test(v)&&!UN.has(v)&&!FUN[v]&&((!sp&&lt&&/num|var|close/.test(lt.k))||(s[i]==='/'&&(!lt||(!sp&&/open|op/.test(lt.k)))))){[...v].forEach((ch,q)=>push('var',ch,q?false:sp));continue}}
    push(v.length>1?'word':'var',v,sp);continue}
   if(c==='Δ'&&/[A-Za-zα-ω]/.test(s[i+1]||'')&&!/[A-Za-zÀ-ÿ]/.test(s[i+2]||'')){const x=s[i+1];push('var','\\Delta '+(GR[x]||x),sp);i+=2;continue}
   if(GR[c]){push('var',GR[c],sp);i++;continue}
-  if(c==='√'){push('sqrt','',sp);i++;continue}
+  if(c==='√'){if(s[i+1]==='\uE020'){const j=s.indexOf('\uE021',i);push('sqrt',s.slice(i+2,j),sp);i=j+1;continue}push('sqrt','',sp);i++;continue}
   if(c==='÷'){push('div','',sp);i++;continue}
   if(c==='/'){const sp2=/\s/.test(s[i+1]||'');push((sp&&sp2)?'div':'slash','',sp);i++;continue}
   if(c==='^'){push('caret','',sp);i++;continue}
@@ -134,7 +137,7 @@ function conv(T,inner){
    case 'div':items.push({k:'div',sp:t.sp});break;
    case 'slash':items.push({k:'slash',sp:t.sp});break;
    case 'caret':items.push({k:'caret',sp:t.sp});break;
-   case 'sqrt':items.push({k:'sqrt',sp:t.sp});break;
+   case 'sqrt':items.push({k:'sqrt',ix:t.v,sp:t.sp});break;
    case 'open':items.push({k:'open',v:t.v,sp:t.sp});break;
    case 'close':items.push({k:'close',v:t.v,sp:t.sp});break;
    case 'bar':items.push({k:'var',v:'|',sp:t.sp});break;
@@ -182,7 +185,7 @@ function render(list){
  }
  // raiz
  for(let i=0;i<list.length;i++){
-  if(list[i].k==='sqrt'&&list[i+1]){const b=list[i+1];const inside=b.k==='grp'?render(b.items):texOf(b);list.splice(i,2,{k:'var',v:'\\sqrt{'+inside+'}',sp:list[i].sp});}
+  if(list[i].k==='sqrt'&&list[i+1]){const b=list[i+1];const inside=b.k==='grp'?render(b.items):texOf(b);list.splice(i,2,{k:'var',v:'\\sqrt'+(list[i].ix?'['+list[i].ix+']':'')+'{'+inside+'}',sp:list[i].sp});}
  }
  // a/b sem espaços entre dois átomos simples
  for(let i=1;i<list.length-1;i++){
@@ -191,7 +194,9 @@ function render(list){
    const st=x=>x.k==='grp'&&x.o==='('&&!x.done?render(x.items):texOf(x);
    let e=i+1;while(list[e+1]&&list[e+1].k==='var'&&!list[e+1].sp)e++;
    const BT=list.slice(i+1,e+1).map(st).join(' ');
-   list.splice(i-1,e-i+2,{k:'frac',v:'\\frac{'+st(A)+'}{'+BT+'}',sp:A.sp});i--}
+   let b0=i-1;while(b0>0&&!list[b0].sp&&/^(num|var)$/.test(list[b0].k)&&/^(num|var)$/.test(list[b0-1].k))b0--;
+   const AT=list.slice(b0,i).map(st).join(' ');
+   list.splice(b0,e-b0+1,{k:'frac',v:'\\frac{'+AT+'}{'+BT+'}',sp:list[b0].sp});i=b0}
  }
  // frações: ÷ e " / " (com espaços)
  for(let i=0;i<list.length;i++){
@@ -269,10 +274,11 @@ function tex(s){
 }
 const K=()=>typeof katex!=='undefined'?katex:null;
 const cache=new Map();
+const DF=t=>t.replace(/\\frac\{/g,'\\dfrac{');
 function render1(s,display){
  const key=(display?'D':'I')+s;if(cache.has(key))return cache.get(key);
  let h=null;const k=K();
- if(k&&mathy(s)){try{const t=tex(s);h=k.renderToString(t,{throwOnError:true,displayMode:false,strict:'ignore',trust:false,output:'html'})}catch(e){h=null}}
+ if(k&&mathy(s)){try{const t=DF(tex(s));h=k.renderToString(t,{throwOnError:true,displayMode:false,strict:'ignore',trust:false,output:'html'})}catch(e){h=null}}
  if(cache.size>3000)cache.clear();cache.set(key,h);return h;
 }
 // separadores "  ·  " e "&nbsp;·&nbsp;"
@@ -323,7 +329,7 @@ function ikind(t){
   const b=t.replace(/[²³]$/,'');
   if(FUN[b])return 'fun';
   if(b.length===1&&!/[À-ÿ]/.test(b))return 'var';
-  if(/^[α-ωΑ-Ω]{1,2}$/.test(t))return 'var';
+  if(/^[α-ωΑ-Ω]{1,2}$/.test(b)||/^Δ[A-Za-zα-ω]{1,2}$/.test(b))return 'var';
   if(UN.has(b))return 'unit';
   if(/\//.test(b)){const pp=b.split('/');if(pp.every(p=>p.length===1))return 'var';if(pp.every(p=>UN.has(p.replace(/[²³]/g,''))))return 'unit';if(pp.every(p=>p.length<=2))return 'var'}
   if(/^([A-Z][a-z]?)+$/.test(t)&&t.length<=8)return 'chemw';
@@ -337,33 +343,36 @@ function inlineRuns(html){
  const nextNs=j=>{while(j<tk.length&&(tk[j].k==='sp'||tk[j].k==='b'))j++;return j};
  while(i<tk.length){
   const k0=tk[i].k;
-  if(!(k0==='num'||k0==='var'||(k0==='unit'&&/\//.test(tk[i].t))||k0==='open'||k0==='pre'||k0==='fun'||(k0==='chemw'&&tk[i+1]&&tk[i+1].k==='scr'))){i++;continue}
-  let j=i,st='E',depth=0,ops=0,vals=0,good=-1,lastV='',bad=false,chem=0;
+  if(!(k0==='num'||k0==='var'||(k0==='scr'&&tk[i+1]&&tk[i+1].t==='√')||(k0==='unit'&&/\//.test(tk[i].t))||k0==='open'||k0==='pre'||k0==='fun'||(k0==='chemw'&&tk[i+1]&&tk[i+1].k==='scr'))){i++;continue}
+  let j=i,st='E',depth=0,ops=0,gops=0,rt=0,vals=0,good=-1,lastV='',bad=false,chem=0;
   while(j<tk.length){
    const x=tk[j],k=x.k;
    if(k==='b'){j++;continue}
    if(st==='E'){
     if(k==='sp'){j++;continue}
     if(k==='open'){depth++;j++;continue}
-    if(k==='pre'||k==='fun'){j++;continue}
+    if(k==='pre'||k==='fun'){if(x.t==='√'){ops++;rt=1}j++;continue}
+    if(k==='scr'&&tk[j+1]&&tk[j+1].t==='√'){j++;continue}
     if(k==='var'&&/^[eaoEAO]$/.test(x.t)){const y=tk[nextNs(j+1)];if(!y||!(y.k==='op'||y.k==='close'||y.k==='scr'||y.k==='post')||tk[j+1].k==='sp'&&y.k==='op'&&/^[+−\-]$/.test(y.t)&&false)break}
-    if(k==='unit'&&/\//.test(x.t)){vals++;lastV='unit';st='A';j++;if(depth===0)good=j;continue}
-    if(k==='num'||k==='var'||(k==='chemw'&&tk[j+1]&&tk[j+1].k==='scr')||(k==='chemw'&&chem)){vals++;lastV=k;if(k==='chemw')chem++;st='A';j++;if(depth===0)good=j;continue}
+    if(k==='unit'&&/\//.test(x.t)){vals++;lastV='unit';st='A';j++;if(depth===0){good=j;gops=ops};continue}
+    if(k==='num'||k==='var'||(k==='chemw'&&tk[j+1]&&tk[j+1].k==='scr')||(k==='chemw'&&chem)){vals++;lastV=k;if(k==='chemw')chem++;st='A';j++;if(depth===0){good=j;gops=ops};continue}
     break;
    }else{
-    if(k==='scr'||k==='post'){j++;if(depth===0)good=j;continue}
-    if(k==='close'){if(depth===0)break;depth--;j++;lastV='close';if(depth===0)good=j;continue}
-    if(k==='op'){ops++;st='E';j++;continue}
+    if(k==='scr'||k==='post'){j++;if(depth===0){good=j;gops=ops};continue}
+    if(k==='close'){if(depth===0)break;depth--;j++;lastV='close';if(depth===0){good=j;gops=ops};continue}
+    if(k==='op'){if(x.t==='-'&&tk[j-1]&&tk[j-1].k!=='sp'&&tk[j+1]&&tk[j+1].k==='num')break;ops++;st='E';j++;continue}
     if(k==='open'){depth++;st='E';j++;continue}
-    if((k==='var'||k==='num'||k==='chemw')){vals++;lastV=k;j++;if(depth===0)good=j;continue}
-    if(k==='unit'&&(lastV==='num'||lastV==='close')){lastV='unit';j++;if(depth===0)good=j;continue}
+    if(k==='pre'&&x.t==='√'){ops++;rt=1;st='E';j++;continue}
+    if(k==='word'&&/^[a-zα-ω]{2,3}$/.test(x.t)&&tk[j-1]&&tk[j-1].k!=='sp'&&(lastV==='num'||lastV==='var'||lastV==='close')){vals++;lastV='var';j++;if(depth===0)good=j;continue}
+    if((k==='var'||k==='num'||k==='chemw')){vals++;lastV=k;j++;if(depth===0){good=j;gops=ops};continue}
+    if(k==='unit'&&(lastV==='num'||lastV==='close')){lastV='unit';j++;if(depth===0){good=j;gops=ops};continue}
     if(k==='sp'){const n2=nextNs(j);const y=tk[n2];
      if(y&&(y.k==='op'||((y.k==='unit'||(y.k==='var'&&UN.has(y.t)))&&(lastV==='num'||lastV==='close'))||(y.k==='close'&&depth>0))){if(y.k==='var')y.k='unit';j=n2;continue}
      break}
     break;
    }
   }
-  if(good>i&&ops>=1&&vals>=2){
+  if(good>i&&gops>=1&&(vals>=2||rt)){
    // corta espaços/negrito soltos no fim
    let e=good;while(e<tk.length&&tk[e].t==='</b>')e++;
    const s0=tk[i].p,s1=e<tk.length?tk[e].p:html.length;let src=html.slice(s0,s1);
@@ -381,15 +390,15 @@ function inlineRuns(html){
 }
 function inlineTex(src){
  const segs=src.split(/(<b>[\s\S]*?<\/b>)/).filter(x=>x.trim());
- return segs.map(x=>{const b=/^<b>/.test(x);const y=b?x.slice(3,-4):x;const t=tex(y.trim());return b?'\\boldsymbol{'+t+'}':t}).join(' ');
+ return segs.map(x=>{const b=/^<b>/.test(x);const y=b?x.slice(3,-4):x;let t=tex(y.trim());const mc=t.match(/^\\ce\{([\s\S]*)\}$/);if(mc)t=mc[1].split(/\s+(?=(?:->|<=>|<-|<->)\s)/).map(p=>'\\ce{'+p+'}').join(' \\allowbreak ');return b?'\\boldsymbol{'+t+'}':t}).join(' ');
 }
 function inline(html){
- const k=K();if(!k||typeof html!=='string'||!/\d|<su[bp]>|[=×÷·]/.test(html))return html;
+ const k=K();if(!k||typeof html!=='string'||!/\d|<su[bp]>|[=×÷·+−\/⇌→√]/.test(html))return html;
  if(html.indexOf('[[')>=0||html.indexOf('<button')>=0)return html.split(/(\[\[[\s\S]*?\]\]|<button[\s\S]*?<\/button>)/).map((x,i)=>i%2?x:inline(x)).join('');
  const runs=inlineRuns(html);if(!runs.length)return html;
  let out='',last=0;
  runs.forEach(([a,b])=>{const src=html.slice(a,b);let h=null;
-  try{h=k.renderToString(inlineTex(src),{throwOnError:true,displayMode:false,strict:'ignore',trust:false,output:'html'})}catch(e){h=null}
+  try{h=k.renderToString(DF(inlineTex(src)),{throwOnError:true,displayMode:false,strict:'ignore',trust:false,output:'html'})}catch(e){h=null}
   out+=html.slice(last,a)+(h?'<span class="kin">'+h+'</span>':src);last=b});
  return out+html.slice(last);
 }
