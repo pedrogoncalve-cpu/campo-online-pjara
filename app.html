@@ -29,7 +29,7 @@
    COLOUR and TYPE: vermelho, dourado e preto; barro na Biologia; Anton condensada nos títulos, com fallback Impact offline
    LAYOUT: faixa vermelha com raios, letreiro de estrelas, grade de cartazes; página de experimento com faixa da disciplina */
 :root{color-scheme:light dark;--bg:light-dark(#f7efdf,#120d0a);--paper:light-dark(#fffaf0,#1c1511);--ink:light-dark(#16100c,#f3ead9);--soft:light-dark(#5c4d3f,#c9b9a3);--card:light-dark(#fffaf0,#1f1813);--line:light-dark(#16100c,#5a4636);--red:#c8102e;--redd:#8f0b20;--redt:light-dark(#a00d25,#ff8a80);--gold:#f2b705;--goldt:light-dark(#7a5200,#f5c451);--clay:#b5652b;--sky:light-dark(#f6e3bd,#1c1510);--ground:light-dark(#c98b4a,#5a3a1f);--ground2:light-dark(#a86d33,#43290f);--water:light-dark(#2d7fc1,#5aa9e6);--leaf:light-dark(#3f7d1e,#7cbf4a);--leaft:light-dark(#2d5a12,#a9d98a);--tank:light-dark(#ece5d8,#2c241d);--dark:light-dark(#16100c,#e9dfcc);--warnbg:light-dark(#fdf0d2,#3a2a08);--badbg:light-dark(#fbe1df,#3a1210);--okbg:light-dark(#e6f2dc,#1e3313);--m:light-dark(#f3e8d4,#18120e);--disp:"Anton",Impact,"Arial Narrow Bold","Franklin Gothic Medium",sans-serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}html.hc,html.hc[data-theme]{color-scheme:light}.scene,.lvf{color-scheme:light}html.hc button,html.hc textarea,html.hc input,html.hc select{border-color:#16100c!important}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}html.hc,html.hc[data-theme]{color-scheme:light}.qq.feita .op:not(.certo){opacity:.55;cursor:default}.qq.feita .op{pointer-events:none}.scene,.lvf{color-scheme:light}html.hc button,html.hc textarea,html.hc input,html.hc select{border-color:#16100c!important}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Trebuchet MS","Segoe UI",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
@@ -11298,7 +11298,7 @@ app.addEventListener('click',e=>{
  const tg=e.target.closest('[data-t]');if(tg){tema=tg.dataset.t;home();document.querySelector('.bar2')?.scrollIntoView({block:'start'});return}
  if(e.target.closest('#act')){const s=cur();S[s.id].seed++;restart(s);upd(s);return}
  if(e.target.closest('#rel-env')){gerarPDF(cur(),true);return}if(e.target.closest('#rel-bx')){gerarPDF(cur(),false);return}
- const o=e.target.closest('[data-o]');if(o){const s=cur(),bx=o.closest('[data-q]'),k=+bx.dataset.q,q=QS(s)[k],j=+o.dataset.o,fb=bx.querySelector('.fb');if(!(OK[s.id]||[]).includes(k)){const st=ST(s.id);st.a[k]=(st.a[k]||0)+1;saveST()}
+ const o=e.target.closest('[data-o]');if(o){const s=cur(),bx=o.closest('[data-q]'),k=+bx.dataset.q,q=QS(s)[k],j=+o.dataset.o,fb=bx.querySelector('.fb');if(bx.classList.contains('feita'))return;if(!(OK[s.id]||[]).includes(k)){const st=ST(s.id);st.a[k]=(st.a[k]||0)+1;saveST()}
   bx.querySelectorAll('.op').forEach(b=>b.classList.remove('errado'));
   if(j===q.a){o.classList.add('certo');bx.classList.add('feita');fb.style.color='var(--leaft)';fb.innerHTML='<b>Acertou!</b> '+FR(q.e);OK[s.id]=OK[s.id]||[];if(!OK[s.id].includes(k))OK[s.id].push(k);if(nOK(s.id)>=QS(s).length)done.add(s.id);save();marcaDia();const sc=document.getElementById('qsc');if(sc)sc.textContent=nOK(s.id)+' de '+QS(s).length}
   else{o.classList.add('errado');fb.style.color='var(--redt)';fb.textContent='Ainda não. Use a simulação para pensar e tente outra alternativa.'}}
