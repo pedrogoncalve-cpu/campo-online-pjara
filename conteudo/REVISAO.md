@@ -96,6 +96,17 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 ### No leitor
 - As questões oficiais do Enem agora mostram fórmulas montadas, no enunciado e nas alternativas; o teste acusa fórmula que apareça como código.
 
+## Física: Estática (2 capítulos, revisados por IA em 30/12/2026)
+- **Fontes abertas**: OpenStax, *University Physics*, v. 1, caps. 9, 10 e 12; provas e gabaritos do Enem (Inep).
+- **Contas**: questões numéricas e exemplos recalculados por script; questões só de texto relidas; todo desafio tem solução nos controles e nenhum começa cumprido.
+- **Enem**: gabaritos de 2012-55, 2015-82, 2018-104, 2018-122 e 2022-103 conferidos nos PDFs do Inep. Nas questões de 2012 e 2022, as figuras das alternativas foram reunidas em uma só imagem.
+- **Experimentos novos**: encontre o centro de gravidade (enxada); o caminhão na pista inclinada; a tábua sobre o riacho.
+- **Avisado no texto**: lâmina tratada como ponto; caminhão sem molas e sem carga solta, com aviso de que o real tomba antes; apoios que só empurram; alavanca e roldanas sem peso próprio e sem atrito.
+- **Pendências**: medidas do antebraço são valores típicos, sem fonte específica.
+
+### No app
+- “Alavanca” e “Roldanas”: quadro de contas com letras maiores e fora da frente da pessoa.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

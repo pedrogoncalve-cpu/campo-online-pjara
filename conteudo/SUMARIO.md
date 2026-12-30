@@ -41,7 +41,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
-| Física | F | 15 | 63 | 75 | 52 |
+| Física | F | 15 | 63 | 75 | 54 |
 | Matemática | M | 13 | 45 | 39 | 22 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **203** |
+| **Total** | | **120** | **419** | **396** | **205** |
 
 ## Física
 
@@ -109,8 +109,8 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| F6.1 | Equilíbrio e centro de gravidade | F1.5, F2.2 | – | Encontre o centro de gravidade | CNT204 | H20 | a fazer |
-| F6.2 | Momento de uma força e máquinas simples | F6.1 | alavanca, roldanas\* | – | CNT204, CNT101 | H18, H20 | a fazer |
+| F6.1 | Equilíbrio e centro de gravidade | F1.5, F2.2 | – | Encontre o centro de gravidade; O caminhão na pista inclinada | CNT204 | H20 | revisado por IA |
+| F6.2 | Momento de uma força e máquinas simples | F6.1 | alavanca, roldanas\* | A tábua sobre o riacho | CNT204, CNT101 | H18, H20 | revisado por IA |
 
 ### F7. Hidrostática e fluidos
 

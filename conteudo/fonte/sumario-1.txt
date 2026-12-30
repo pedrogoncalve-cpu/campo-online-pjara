@@ -25,8 +25,8 @@ Do geocentrismo às leis de Kepler | F1.7 | | A órbita e as áreas de Kepler | 
 Gravitação universal e satélites | F2.4 F5.1 | saca-em-outro-planeta parabolica-satelite | | CNT204 | 20
 A vida das estrelas e a origem do Universo | F5.2 | | O mapa das estrelas: cor e brilho; O Universo em expansão | CNT201 CNT209 | 3
 ## estatica Estática
-Equilíbrio e centro de gravidade | F1.5 F2.2 | | Encontre o centro de gravidade | CNT204 | 20
-Momento de uma força e máquinas simples | F6.1 | alavanca *roldanas | | CNT204 CNT101 | 18 20
+Equilíbrio e centro de gravidade | F1.5 F2.2 | | Encontre o centro de gravidade; O caminhão na pista inclinada | CNT204 | 20
+Momento de uma força e máquinas simples | F6.1 | alavanca *roldanas | A tábua sobre o riacho | CNT204 CNT101 | 18 20
 ## fluidos Hidrostática e fluidos
 Densidade, pressão e lei de Stevin | F2.2 | irrigacao | Do que depende a pressão: força e área | CNT101 CNT310 | 18 20
 Princípio de Pascal | F7.1 | prensa-hidraulica | | CNT101 CNT204 | 18

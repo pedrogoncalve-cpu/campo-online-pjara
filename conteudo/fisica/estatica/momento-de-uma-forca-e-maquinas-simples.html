@@ -1,0 +1,108 @@
+<script type="application/json" data-j="meta">
+{"capa": {"exp": "alavanca", "v": "m=200,dr=0.4,dp=2"}, "pre": ["fisica/estatica/equilibrio-e-centro-de-gravidade|Equilíbrio e centro de gravidade", "fisica/energia/trabalho-e-energia-cinetica|Trabalho e energia cinética"], "bncc": ["EM13CNT204", "EM13CNT101"], "enem": ["2018-104", {"y": 2015, "n": 82, "c": ["Em um experimento, um professor levou para a sala de aula um saco de arroz, um pedaço de madeira triangular e uma barra de ferro cilíndrica e homogênea. Ele propôs que fizessem a medição da massa da barra utilizando esses objetos. Para isso, os alunos fizeram marcações na barra, dividindo-a em oito partes iguais, e em seguida apoiaram-na sobre a base triangular, com o saco de arroz pendurado em uma de suas extremidades, até atingir a situação de equilíbrio.", "<img class=\"enim\" src=\"./aprofunda/enem-img/2015-82-0.webp\" width=\"714\" height=\"308\" alt=\"Barra dividida em oito partes iguais; o saco de arroz de 5,00 kg pende da ponta esquerda e o apoio está na terceira marcação a partir dela\" loading=\"lazy\">"], "f": [], "i": "Nessa situação, qual foi a massa da barra obtida pelos alunos?", "o": ["3,00 kg", "3,75 kg", "5,00 kg", "6,00 kg", "15,00 kg"], "a": 4, "r": "A barra é homogênea: seu peso age no meio, na quarta marcação. O arroz está a 3 divisões do apoio; o centro da barra, a 1 divisão, do outro lado. Momentos iguais: 5,00 · 3 = m · 1, logo m = 15,00 kg. Resposta: E."}, {"y": 2012, "n": 55, "c": ["O mecanismo que permite articular uma porta (de um móvel ou de acesso) é a dobradiça. Normalmente, são necessárias duas ou mais dobradiças para que a porta seja fixada no móvel ou no portal, permanecendo em equilíbrio e podendo ser articulada com facilidade.", "<img class=\"enim\" src=\"./aprofunda/enem-img/2012-55-0.webp\" width=\"585\" height=\"520\" alt=\"Cinco desenhos de uma porta com duas dobradiças à esquerda. A: seta para a esquerda em cima e para a direita embaixo. B: para a direita em cima e para a esquerda embaixo. C: as duas para cima. D: para cima e para a esquerda em cima; para cima e para a direita embaixo. E: para cima e para a direita em cima; para cima e para a esquerda embaixo\" loading=\"lazy\">"], "f": [], "i": "No plano, o diagrama vetorial das forças que as dobradiças exercem na porta está representado em", "o": ["Figura A.", "Figura B.", "Figura C.", "Figura D.", "Figura E."], "a": 3, "r": "As dobradiças precisam sustentar o peso: as duas forças têm uma parte para cima. O peso, no meio da porta, tende a girá-la, afastando a parte de cima do portal e apertando a de baixo contra ele. Por isso, a dobradiça de cima puxa a porta para o lado do portal, e a de baixo a empurra para fora. Resposta: D."}], "ref": ["LING, S. J.; SANNY, J.; MOEBS, W. <i>University Physics</i>, v. 1. Houston: OpenStax, 2016. Capítulo 10, “Fixed-Axis Rotation” (torque), e cap. 12, “Static Equilibrium and Elasticity”. Texto de licença livre (CC BY 4.0).", "INEP. <i>Enem</i>: provas de 2012, 2015 e 2018."]}
+</script>
+<header>
+<p>Experimente fechar uma porta empurrando perto da dobradiça. É muito mais difícil do que empurrar pela maçaneta. A porta é a mesma, a força pode ser a mesma, e o resultado é outro. Com essa ideia simples, uma pessoa sozinha tira do roçado uma pedra que, só com as mãos, nem sairia do lugar.</p>
+</header>
+
+<section data-t="Momento">
+<h2>O que faz girar</h2>
+<p>Para girar um corpo em torno de um eixo, não basta saber quanta força se faz. É preciso saber <b>onde</b> e <b>em que direção</b>. O efeito de rotação de uma força é medido por seu <b>momento</b>, também chamado de <b>torque</b>:</p>
+\[M = F \cdot d\]
+<p>A distância d é o <b>braço</b> da força: vai do eixo até a <b>linha de ação</b> da força, em ângulo reto. A unidade é o newton-metro (N·m). Apesar da semelhança, não se usa joule aqui: momento não é energia.</p>
+<figure><svg viewBox="0 0 480 290" role="img" aria-label="Chave girando uma porca, com uma força perpendicular e outra inclinada e os braços de cada uma"><rect width="480" height="290" fill="#f7f1ea"/><g><rect x="80" y="139" width="270" height="22" rx="9" fill="#aeb6bd" stroke="#1a1412" stroke-width="2"/><circle cx="80" cy="150" r="26" fill="#aeb6bd" stroke="#1a1412" stroke-width="2"/><circle cx="80" cy="150" r="9" fill="#1a1412" stroke="#1a1412" stroke-width="2"/><path d="M330 150L330.0 69.4" stroke="#b3101f" stroke-width="3" fill="none"/><path d="M330 60L324.3 70.4L335.7 70.4z" fill="#b3101f"/><text x="344" y="78" font-size="20" text-anchor="start" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">F₁</text><path d="M330 150L394.4 101.7" stroke="#2c78b0" stroke-width="3" fill="none"/><path d="M402 96L390.3 97.7L397.1 106.7z" fill="#2c78b0"/><text x="414" y="98" font-size="20" text-anchor="start" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">F₂</text><path d="M330.0 150.0L170.0 270.0" stroke="#2c78b0" stroke-width="2" fill="none" stroke-dasharray="6 5" stroke-linejoin="round"/><path d="M80.0 150.0L170.0 270.0" stroke="#2c78b0" stroke-width="4" fill="none" stroke-linejoin="round"/><text x="111.0" y="228.0" font-size="20" text-anchor="end" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">d₂</text><path d="M80.0 150.0L330.0 150.0" stroke="#b3101f" stroke-width="4" fill="none" stroke-linejoin="round"/><text x="195.0" y="130" font-size="20" text-anchor="middle" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">d₁</text><text x="80" y="110" font-size="17" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">eixo</text></g></svg><figcaption>Vista de uma chave. O braço é a distância do eixo até a linha de ação da força, medida em ângulo reto. A força inclinada F₂ tem braço menor que F₁.</figcaption></figure>
+<p>Três consequências:</p>
+<ul>
+<li>dobrar a força ou dobrar o braço tem o mesmo efeito;</li>
+<li>uma força inclinada tem braço menor e gira menos. Se ela faz um ângulo θ com a barra e age à distância L do eixo, então d = L · sen θ;</li>
+<li>uma força que aponta para o eixo não gira nada, porque o braço é zero.</li>
+</ul>
+<div class="ex"><h3>Exemplo resolvido 1: soltar a porca da roda</h3>
+<p>Uma porca exige 90 N·m para se soltar. Que força perpendicular é preciso fazer na ponta de uma chave de 30 cm? E com um cano que a prolongue até 90 cm?</p>
+<ol><li>F = M/d = 90 / 0,30 = <b>300 N</b>.</li><li>Com o cano: F = 90 / 0,90 = <b>100 N</b>.</li></ol>
+<p>Braço três vezes maior, força três vezes menor. Mas cuidado: ao apertar, o cano pode quebrar o parafuso.</p></div>
+</section>
+
+<section data-t="Equilíbrio de rotação">
+<h2>Quando nada gira</h2>
+<p>Duas forças iguais e opostas têm resultante nula. Mesmo assim, podem girar um corpo, como as mãos em um volante. Esse par é chamado de <b>binário</b>. Portanto, para um corpo extenso ficar em equilíbrio, são necessárias <b>duas</b> condições:</p>
+<div class="at"><b>Equilíbrio de um corpo extenso.</b> 1. A soma das forças é zero: o corpo não começa a se deslocar. 2. A soma dos momentos é zero: o corpo não começa a girar.</div>
+<p>Na prática, escolha um ponto de referência e separe os momentos em horários e anti-horários. No equilíbrio, eles se igualam. O ponto pode ser qualquer um. O melhor é aquele em que age uma força desconhecida: como o braço dela é zero, ela some da conta.</p>
+<div class="ex"><h3>Exemplo resolvido 2: a gangorra</h3>
+<p>Ana, de 30 kg, senta-se a 2,0 m do centro de uma gangorra. Onde deve se sentar Beto, de 40 kg, para que ela fique equilibrada?</p>
+<ol><li>Referência no centro. O peso da gangorra e a força do apoio agem ali e não têm momento.</li><li>Momentos iguais: 30 · g · 2,0 = 40 · g · d.</li><li>O g se cancela: d = 60 / 40 = <b>1,5 m</b>, do outro lado.</li></ol></div>
+<h3>Quanto cada apoio sustenta</h3>
+<p>Uma tábua sobre um riacho se apoia nas duas margens. Se você está no meio, cada margem faz a mesma força. Conforme caminha, o apoio mais próximo fica com a parte maior.</p>
+<div data-exp="tabua-no-riacho" data-v="x=1,S=3,m=60" data-desafio="Leve a pessoa para além do apoio B sem a tábua virar." data-ok="v.x>v.S&&!r.vira"></div>
+<p>A tábua do experimento tem 4,0 m e 20 kg e está apenas pousada nos apoios. Eles podem empurrá-la para cima, mas não puxá-la para baixo. Quando a força de A chega a zero, a tábua está prestes a virar.</p>
+<div class="ex"><h3>Exemplo resolvido 3: as forças nas margens</h3>
+<p>A tábua, homogênea, tem 4,0 m e 20 kg. Os apoios A e B estão nas pontas. Uma pessoa de 60 kg está a 1,0 m de A. Quanto vale a força de cada apoio? Use g = 10 m/s².</p>
+<ol><li>Pesos: tábua, 200 N, no meio (2,0 m de A); pessoa, 600 N.</li><li>Referência em A: N<sub>B</sub> · 4,0 = 600 · 1,0 + 200 · 2,0 = 1 000.</li><li>N<sub>B</sub> = <b>250 N</b>.</li><li>Soma das forças: N<sub>A</sub> = 800 − 250 = <b>550 N</b>.</li></ol>
+<p>Teste: com a referência em B, 550 · 4,0 = 2 200 e 600 · 3,0 + 200 · 2,0 = 2 200. Confere.</p></div>
+</section>
+
+<section data-t="Alavancas">
+<h2>Alavancas</h2>
+<p>A <b>alavanca</b> é uma barra que gira em torno de um apoio. De um lado, a <b>força potente</b> F, que fazemos. Do outro, a <b>força resistente</b> R, da carga. No equilíbrio, desprezando o peso da barra:</p>
+\[F \cdot b_p = R \cdot b_r\]
+<p>Os braços b<sub>p</sub> e b<sub>r</sub> são medidos a partir do apoio. A razão R/F é a <b>vantagem mecânica</b>: diz quantas vezes a máquina multiplica a força.</p>
+<div data-exp="alavanca" data-v="m=150,dr=0.3,dp=1.5" data-desafio="Mova uma pedra de 300 kg com menos de 200 N." data-ok="v.m===300&&r.F<200"></div>
+<p>O experimento despreza o peso do pau e supõe forças perpendiculares a ele.</p>
+<p>Conforme a posição do apoio, há três tipos de alavanca:</p>
+<figure><svg viewBox="0 0 480 326" role="img" aria-label="Três barras com apoio, força e resistência em ordens diferentes"><rect width="480" height="326" fill="#f7f1ea"/><path d="M170.0 60.0L450.0 60.0" stroke="#1a1412" stroke-width="7" fill="none" stroke-linejoin="round"/><path d="M268.0 64l-13 24h26z" fill="#5b4f4a"/><path d="M450 16L450.0 44.6" stroke="#2c78b0" stroke-width="3" fill="none"/><path d="M450 54L455.7 43.6L444.3 43.6z" fill="#2c78b0"/><text x="438" y="32" font-size="19" text-anchor="end" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">F</text><path d="M170 16L170.0 44.6" stroke="#b3101f" stroke-width="3" fill="none"/><path d="M170 54L175.7 43.6L164.3 43.6z" fill="#b3101f"/><text x="182" y="32" font-size="19" text-anchor="start" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">R</text><text x="12" y="54" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">interfixa</text><text x="12" y="76" font-size="15" text-anchor="start" fill="#5b4f4a" font-weight="400" font-family="Source Sans 3,Segoe UI,sans-serif">alicate,</text><text x="12" y="94" font-size="15" text-anchor="start" fill="#5b4f4a" font-weight="400" font-family="Source Sans 3,Segoe UI,sans-serif">gangorra</text><path d="M170.0 168.0L450.0 168.0" stroke="#1a1412" stroke-width="7" fill="none" stroke-linejoin="round"/><path d="M170 172l-13 24h26z" fill="#5b4f4a"/><path d="M450 164L450.0 133.4" stroke="#2c78b0" stroke-width="3" fill="none"/><path d="M450 124L444.3 134.4L455.7 134.4z" fill="#2c78b0"/><text x="438" y="140" font-size="19" text-anchor="end" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">F</text><path d="M268.0 124L268.0 152.6" stroke="#b3101f" stroke-width="3" fill="none"/><path d="M268.0 162L273.7 151.6L262.3 151.6z" fill="#b3101f"/><text x="280.0" y="140" font-size="19" text-anchor="start" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">R</text><text x="12" y="162" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">inter-resistente</text><text x="12" y="184" font-size="15" text-anchor="start" fill="#5b4f4a" font-weight="400" font-family="Source Sans 3,Segoe UI,sans-serif">carrinho de mão</text><path d="M170.0 276.0L450.0 276.0" stroke="#1a1412" stroke-width="7" fill="none" stroke-linejoin="round"/><path d="M170 280l-13 24h26z" fill="#5b4f4a"/><path d="M282.0 272L282.0 241.4" stroke="#2c78b0" stroke-width="3" fill="none"/><path d="M282.0 232L276.3 242.4L287.7 242.4z" fill="#2c78b0"/><text x="294.0" y="248" font-size="19" text-anchor="start" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">F</text><path d="M450 232L450.0 260.6" stroke="#b3101f" stroke-width="3" fill="none"/><path d="M450 270L455.7 259.6L444.3 259.6z" fill="#b3101f"/><text x="438" y="248" font-size="19" text-anchor="end" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">R</text><text x="12" y="270" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">interpotente</text><text x="12" y="292" font-size="15" text-anchor="start" fill="#5b4f4a" font-weight="400" font-family="Source Sans 3,Segoe UI,sans-serif">pinça,</text><text x="12" y="310" font-size="15" text-anchor="start" fill="#5b4f4a" font-weight="400" font-family="Source Sans 3,Segoe UI,sans-serif">antebraço</text></svg><figcaption>As três alavancas. O triângulo é o apoio; F é a força que fazemos; R, a que a carga faz sobre a barra. O nome diz quem está no meio.</figcaption></figure>
+<ul>
+<li><b>Interfixa</b> (apoio no meio): pode multiplicar a força ou o movimento, conforme os braços.</li>
+<li><b>Inter-resistente</b> (carga no meio): sempre multiplica a força. É o caso do carrinho de mão e do quebra-nozes.</li>
+<li><b>Interpotente</b> (força no meio): sempre exige força <i>maior</i> que a da carga. Em troca, a ponta se move mais e mais depressa.</li>
+</ul>
+<p>Seu antebraço é do terceiro tipo. O cotovelo é o apoio, a carga está na mão, e o bíceps se prende poucos centímetros à frente do cotovelo.</p>
+<div class="ex"><h3>Exemplo resolvido 4: o esforço do bíceps</h3>
+<p>Uma pessoa segura 4,0 kg com o antebraço na horizontal. A mão está a 35 cm do cotovelo, e o bíceps puxa para cima a 4,0 cm dele. O antebraço pesa 15 N, com centro de gravidade a 15 cm. Qual é a força do músculo? Use g = 10 m/s².</p>
+<ol><li>Referência no cotovelo. Assim, a força do osso do braço não entra na conta.</li><li>Momentos para baixo: 40 · 0,35 + 15 · 0,15 = 14 + 2,25 = 16,25 N·m.</li><li>F · 0,040 = 16,25, logo F ≈ <b>406 N</b>.</li></ol>
+<p>É dez vezes o peso segurado. O corpo gasta força para ganhar rapidez e alcance.</p></div>
+</section>
+
+<section data-t="Máquinas simples">
+<h2>Máquinas simples: nada é de graça</h2>
+<p>Alavanca, roldana, plano inclinado, parafuso, cunha e roda com eixo são <b>máquinas simples</b>. Elas mudam o valor, a direção ou o ponto de aplicação de uma força.</p>
+<p>O <b>sarilho</b> do poço é uma roda com eixo: a manivela tem braço longo e o tambor, raio pequeno. Se a manivela tem 40 cm e o tambor, 8 cm de raio, a força cai cinco vezes. A <b>roldana fixa</b> só muda a direção do puxão. A <b>móvel</b>, sustentada por dois trechos de corda, reduz a força à metade.</p>
+<div data-exp="roldanas" data-v="m=40,n=1,h=8" data-desafio="Levante 120 kg puxando com menos de 200 N." data-ok="v.m===120&&r.F<200"></div>
+<p>Observe na cena quantos metros de corda é preciso puxar. Com metade da força, puxa-se o dobro de corda. Na alavanca acontece o mesmo: a mão desce muito, e a pedra sobe pouco. O trabalho, força vezes deslocamento, é igual nos dois lados, se não houver atrito:</p>
+\[F \cdot d_{\text{mão}} = R \cdot d_{\text{carga}}\]
+<p>Nenhuma máquina cria energia. Ela troca força por distância. Nas reais, parte do trabalho ainda se perde em atrito, e a vantagem é um pouco menor.</p>
+</section>
+
+<section data-t="Resumo">
+<h2>Erros comuns e resumo</h2>
+<ul class="erros">
+<li><b>Medir o braço até o ponto onde a força age, mesmo inclinada.</b> O braço é a distância, em ângulo reto, até a linha de ação.</li>
+<li><b>Verificar só a soma das forças.</b> Um corpo extenso também pode girar.</li>
+<li><b>Esquecer o peso da barra.</b> Se ela for homogênea, ele age no meio.</li>
+<li><b>Achar que toda alavanca reduz a força.</b> A interpotente aumenta.</li>
+<li><b>Dizer que a máquina simples economiza trabalho.</b> Ela economiza força.</li>
+</ul>
+<div class="sintese"><h3>Em resumo</h3><ol>
+<li>Momento: M = F·d, em N·m.</li>
+<li>Equilíbrio de corpo extenso: soma das forças e soma dos momentos iguais a zero.</li>
+<li>Escolha a referência onde age a força desconhecida.</li>
+<li>Alavanca: F·b<sub>p</sub> = R·b<sub>r</sub>.</li>
+<li>Interfixa, inter-resistente, interpotente: o nome indica o que está no meio.</li>
+<li>Máquinas simples trocam força por distância; o trabalho não diminui.</li></ol></div>
+</section>
+
+<script type="application/json" data-j="questoes">
+[
+{"n": "Fixação", "p": "É mais fácil abrir uma porta empurrando longe da dobradiça porque", "o": ["o braço da força é maior.", "a porta é mais leve nesse ponto.", "a força do atrito desaparece.", "a porta tem menos massa perto da maçaneta.", "a dobradiça empurra a favor."], "a": 0, "r": "Com braço maior, a mesma força produz um momento maior."},
+{"n": "Fixação", "p": "Uma força de 20 N age perpendicularmente a uma barra, a 0,50 m do eixo. Seu momento é de", "o": ["0,025 N·m", "10 N·m", "20 N·m", "20,5 N·m", "40 N·m"], "a": 1, "r": "M = 20 · 0,50 = 10 N·m. Dividir leva a 40."},
+{"n": "Fixação", "p": "No carrinho de mão, a carga fica entre a roda e as mãos. Ele é uma alavanca", "o": ["interfixa.", "interpotente.", "que aumenta a força necessária.", "sem apoio.", "inter-resistente."], "a": 4, "r": "O apoio é a roda, em uma ponta; a força das mãos está na outra; a resistência fica no meio."},
+{"n": "Fixação", "p": "Uma máquina simples ideal, sem atrito, permite", "o": ["realizar menos trabalho.", "criar energia.", "fazer menos força no mesmo percurso.", "fazer menos força em um percurso maior.", "eliminar o peso da carga."], "a": 3, "r": "O trabalho é o mesmo. A redução da força é paga com distância."},
+{"n": "Aprofundamento", "p": "Uma criança de 25 kg senta-se a 1,8 m do centro de uma gangorra homogênea. Outra, de 30 kg, equilibra a gangorra sentando-se do outro lado, a", "o": ["1,2 m", "1,5 m", "1,8 m", "2,0 m", "2,2 m"], "a": 1, "r": "25 · 1,8 = 30 · d, logo d = 45/30 = 1,5 m."},
+{"n": "Aprofundamento", "p": "Uma alavanca tem braço potente de 2,0 m e braço resistente de 0,25 m. Para erguer uma carga de 1 600 N, sem considerar o peso da barra, é preciso uma força de", "o": ["100 N", "200 N", "400 N", "800 N", "12 800 N"], "a": 1, "r": "F · 2,0 = 1 600 · 0,25, logo F = 200 N. O último valor inverte os braços."},
+{"n": "Aprofundamento", "p": "Uma força de 50 N é aplicada na ponta de uma chave de 0,20 m, formando 30° com ela. Com sen 30° = 0,50, o momento é de", "o": ["2,5 N·m", "5,0 N·m", "8,7 N·m", "10 N·m", "25 N·m"], "a": 1, "r": "d = 0,20 · 0,50 = 0,10 m e M = 50 · 0,10 = 5,0 N·m. O valor 10 ignora a inclinação."},
+{"n": "Aprofundamento", "p": "Duas pessoas carregam uma lata de 300 N pendurada em uma vara leve de 1,5 m, apoiada nos ombros. A lata está a 0,50 m da pessoa da frente. As forças nos ombros da frente e de trás são, respectivamente,", "o": ["100 N e 200 N", "150 N e 150 N", "200 N e 100 N", "225 N e 75 N", "300 N e 0 N"], "a": 2, "r": "Em relação ao ombro da frente: T · 1,5 = 300 · 0,50, logo atrás são 100 N e à frente, 200 N. Quem está mais perto da carga sustenta mais."},
+{"n": "Aprofundamento", "p": "Em um sarilho, a manivela tem 45 cm e o tambor, 9,0 cm de raio. Sem atrito, para erguer um balde de 150 N, a força na manivela é de", "o": ["15 N", "30 N", "75 N", "150 N", "750 N"], "a": 1, "r": "F · 45 = 150 · 9,0, logo F = 30 N."},
+{"n": "Desafio", "p": "Uma barra homogênea de 2,0 m e 40 N está presa à parede por uma articulação e é mantida na horizontal por um cabo vertical na outra ponta. Uma carga de 100 N pende a 1,5 m da parede. A tração no cabo é de", "o": ["70 N", "75 N", "95 N", "120 N", "140 N"], "a": 2, "r": "Em relação à articulação: T · 2,0 = 100 · 1,5 + 40 · 1,0 = 190, logo T = 95 N. O valor 75 esquece o peso da barra."},
+{"n": "Desafio", "p": "Uma tábua homogênea de 3,0 m e 30 kg tem 1,0 m para fora da borda de uma laje e está apenas pousada nela. Até que distância da borda, no trecho para fora, uma pessoa de 60 kg pode ir sem que a tábua vire?", "o": ["0,17 m", "0,25 m", "0,50 m", "0,75 m", "1,0 m"], "a": 1, "r": "O centro da tábua está a 1,5 m da ponta, ou seja, 0,50 m para dentro da borda. No limite: 60 · x = 30 · 0,50, logo x = 0,25 m."},
+{"n": "Desafio", "p": "Com uma alavanca de braços 1,2 m (potente) e 0,20 m (resistente), uma pessoa ergue uma pedra 5,0 cm. Sem perdas, a mão se desloca", "o": ["0,83 cm", "5,0 cm", "12 cm", "30 cm", "60 cm"], "a": 3, "r": "A razão dos braços é 6. A força é seis vezes menor e o deslocamento, seis vezes maior: 6 · 5,0 = 30 cm."}
+]
+</script>
