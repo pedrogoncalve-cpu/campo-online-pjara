@@ -940,3 +940,38 @@ LV('hormonios-vegetais',`<h3>Como a planta "sabe" para onde crescer?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Fitormônios controlam crescimento, desenvolvimento e respostas ao ambiente.</li><li>Auxina: fototropismo e enraizamento; etileno: amadurecimento; ácido abscísico: fechamento dos estômatos.</li><li>Efeitos dependem do órgão e da concentração.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra fitormônios em situações práticas, como amadurecimento de frutos, enraizamento e tropismos. Os vestibulares pedem os efeitos de cada hormônio e a dominância apical.</p>`);
+
+
+LV('laboratorio-dos-alimentos',`<h3>De que somos feitos?</h3>
+<p>Uma farinha, uma banana e um pedaço de frango parecem não ter nada em comum. No entanto, os três foram seres vivos ou partes deles, e por isso são feitos dos mesmos tipos de molécula. O que muda é a <b>quantidade</b> de cada uma. No laboratório, dá para descobrir quais estão presentes com algumas gotas de reagente.</p>
+[[fig:s=0,q=0,T=25|O iodo fica azul-escuro na farinha de mandioca: há amido.|4]]
+<h3>A água e os sais minerais</h3>
+<p>A água é a substância mais abundante da maioria dos seres vivos: cerca de 60% da massa de um adulto. Ela dissolve e transporta substâncias, participa de reações e ajuda a manter a temperatura. Os sais minerais aparecem em pequena quantidade, mas são indispensáveis: o cálcio nos ossos, o ferro na hemoglobina, o sódio e o potássio nos impulsos nervosos.</p>
+<h3>Carboidratos: energia rápida</h3>
+<p>São os açúcares e seus derivados. Os <b>monossacarídeos</b> são os mais simples, como a glicose:</p>
+<div class="lveq">C₆H₁₂O₆<small>glicose, principal combustível das células</small></div>
+<p>Dois monossacarídeos formam um <b>dissacarídeo</b>, como a sacarose (glicose + frutose) e a lactose (glicose + galactose). Centenas ou milhares formam um <b>polissacarídeo</b>: o <b>amido</b>, reserva das plantas; o <b>glicogênio</b>, reserva dos animais; e a <b>celulose</b>, que dá firmeza às plantas.</p>
+<p>[[exp:s=1,q=1,T=90|Banana com Benedict]] [[exp:s=6,q=1,T=90|Açúcar de mesa com Benedict]]</p>
+<div class="lva"><b>⚠ Atenção.</b> O açúcar de mesa dá negativo no teste de Benedict. Na sacarose, as partes que reagiriam estão presas na ligação entre a glicose e a frutose. Um teste negativo não quer dizer que não há açúcar: quer dizer que não há açúcar <b>redutor</b>.</div>
+<h3>Lipídios: reserva e membranas</h3>
+<p>Óleos, gorduras, ceras e colesterol são lipídios. Eles não se dissolvem em água. O mais comum é o <b>triglicerídeo</b>, formado por glicerol e três ácidos graxos. Os lipídios guardam muita energia, isolam do frio, formam as membranas das células (fosfolipídios) e originam alguns hormônios.</p>
+[[fig:s=5,q=3|O óleo deixa no papel uma mancha que não seca e deixa passar a luz.|4]]
+<h3>Proteínas: construir e fazer funcionar</h3>
+<p>São cadeias de <b>aminoácidos</b>, unidos por <b>ligações peptídicas</b>. Existem 20 tipos comuns, e a ordem em que aparecem define a forma e a função da proteína. A hemoglobina transporta oxigênio, os anticorpos defendem, o colágeno dá resistência à pele e as <b>enzimas</b> aceleram reações.</p>
+<p>O calor e a acidez podem desfazer a forma da proteína, sem quebrar a sequência de aminoácidos. É a <b>desnaturação</b>: a clara do ovo cozida não volta a ser líquida.</p>
+<p>[[exp:s=3,q=2|Frango com biureto]] [[exp:s=4,q=2|Leite com biureto]]</p>
+<h3>Ácidos nucleicos: a informação</h3>
+<p>O <b>DNA</b> e o <b>RNA</b> são cadeias de <b>nucleotídeos</b>. O DNA guarda as instruções para fabricar as proteínas, e o RNA participa da leitura dessas instruções. Com detergente, sal e álcool gelado, é possível ver fios de DNA de uma banana a olho nu.</p>
+<p>[[exp:s=1,q=4|Extrair DNA da banana]]</p>
+<h3>Montar e desmontar</h3>
+<p>Para unir duas unidades, o corpo retira uma molécula de água: é a <b>síntese por desidratação</b>. Para separar, usa água: é a <b>hidrólise</b>. A digestão é uma sequência de hidrólises: o amido vira glicose, a proteína vira aminoácidos, a gordura vira ácidos graxos e outras moléculas menores.</p>
+<h3>Exemplo resolvido</h3>
+<p>Uma refeição tem 80 g de carboidratos, 30 g de proteínas e 20 g de lipídios. Quanta energia ela fornece? Que parte vem dos lipídios?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Use 4 kcal/g para carboidratos e proteínas e 9 kcal/g para lipídios.</li><li>Carboidratos: 4·80 = 320 kcal. Proteínas: 4·30 = 120 kcal. Lipídios: 9·20 = 180 kcal.</li><li>Total: 320 + 120 + 180 = <b>620 kcal</b>.</li><li>Parte dos lipídios: 180/620 ≈ 0,29, ou seja, cerca de <b>29%</b> da energia, com apenas 20 g.</li></ul>
+<h3>No dia a dia</h3>
+<p>O prato de arroz com feijão é uma boa combinação: o arroz tem pouco do aminoácido lisina, abundante no feijão, e o feijão tem pouca metionina, presente no arroz. Juntos, eles se completam.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que o pão fica adocicado quando é mastigado por bastante tempo? Que molécula foi quebrada e que tipo de molécula fez isso?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Carboidratos: energia rápida e sustentação.</li><li>Lipídios: reserva de energia, isolamento e membranas.</li><li>Proteínas: construção, transporte, defesa e enzimas.</li><li>Ácidos nucleicos: informação genética.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem traz situações de alimentação, digestão e saúde e pede a molécula ou a função correta. Os vestibulares cobram também as ligações, os tipos de carboidrato e a desnaturação.</p>`);

@@ -5,7 +5,7 @@ Usuário: Pedro, professor de física em Jaguaretama (CE). Responder sempre em p
 ## O app
 - Site: https://labdocampo.com.br (GitHub Pages deste repo `pedrogoncalve-cpu/campo-online-pjara`).
 - `index.html` = página inicial (landing). `app.html` = o app (arquivo único, ~3,5 MB, HTML/JS/CSS). PWA com `sw.js`.
-- 395 experimentos em `SIMS` dentro de `app.html`, formato `{id:'...',d:'Disciplina',t:'Título',enem:'Conteúdo',ctx:'...',con:'...',c:[controles],run:v=>{...}}`; cenas desenhadas em SVG por funções `WRD('id',(v,r,t)=>...)`.
+- 396 experimentos em `SIMS` dentro de `app.html`, formato `{id:'...',d:'Disciplina',t:'Título',enem:'Conteúdo',ctx:'...',con:'...',c:[controles],run:v=>{...}}`; cenas desenhadas em SVG por funções `WRD('id',(v,r,t)=>...)`.
 - Conteúdo extra em `aprofunda/`:
   - `livro-<disc>.js` = texto "Entenda" estilo livro didático.
   - `<disc>.js` = questões e aprofundamento.
@@ -28,7 +28,4 @@ Usuário: Pedro, professor de física em Jaguaretama (CE). Responder sempre em p
 - Não precisa ficar perguntando; deixar reserva de uso para a semana dele.
 
 ## Pendências
-- Experimentos novos (cenário de laboratório/dia a dia) para conteúdos que só têm resumo em `CONC`:
-  - Biologia: moléculas da vida (biomoléculas).
-  - Ao criar, incluir em `TRILHA` na posição certa e trocar o `c:chave` correspondente em `PRE` pelo id novo.
 - Aguardando o Pedro: URL e chave "anon public" do Supabase (preencher `const SB={url:'',key:''}` em app.html; nunca senha) e verificação no Google Search Console.
