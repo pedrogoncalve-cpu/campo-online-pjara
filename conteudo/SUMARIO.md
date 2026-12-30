@@ -125,12 +125,12 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| F8.1 | Temperatura e escalas | M3.2 | escalas-termometricas | Construa um termômetro; Em busca do zero absoluto | CNT102 | H17, H21 | a fazer |
-| F8.2 | Dilatação térmica | F8.1 | arame-da-cerca | Lâmina bimetálica; Junta de dilatação da ponte; Dilatação dos líquidos | CNT102, CNT307 | H18, H21 | a fazer |
-| F8.3 | Calor e mudanças de estado | F8.1, F3.3 | cafe-no-fogao, banho-de-cuia, engenho-rapadura, pote-de-barro | Dois blocos encostados; Mesmo calor, materiais diferentes; Do gelo ao vapor | CNT101, CNT102 | H18, H21 | rascunho |
-| F8.4 | Propagação do calor | F8.3 | telhado-quente | Convecção na panela; Garrafa térmica; Efeito estufa | CNT102, CNT307 | H18, H21 | a fazer |
-| F8.5 | Gases | F8.1, F7.1 | panela-de-pressao, pistao-dos-gases\* | Gráfico pressão × volume; O balão de ar quente | CNT102, CNT306 | H21 | a fazer |
-| F8.6 | Termodinâmica | F8.3, F8.5, F3.3 | motor-do-trator | Como a geladeira funciona; Ciclo de Carnot | CNT101, CNT102, CNT309 | H21, H23 | a fazer |
+| F8.1 | Temperatura e escalas | M3.2 | escalas-termometricas | Construa um termômetro; Em busca do zero absoluto | CNT102 | H17, H21 | revisado por IA |
+| F8.2 | Dilatação térmica | F8.1 | arame-da-cerca | Lâmina bimetálica; Junta de dilatação da ponte; Dilatação dos líquidos | CNT102, CNT307 | H18, H21 | revisado por IA |
+| F8.3 | Calor e mudanças de estado | F8.1, F3.3 | cafe-no-fogao, banho-de-cuia, engenho-rapadura, pote-de-barro | Dois blocos encostados; Mesmo calor, materiais diferentes; Do gelo ao vapor | CNT101, CNT102 | H18, H21 | revisado por IA |
+| F8.4 | Propagação do calor | F8.3 | telhado-quente | Convecção na panela; Garrafa térmica; Efeito estufa | CNT102, CNT307 | H18, H21 | revisado por IA |
+| F8.5 | Gases | F8.1, F7.1 | panela-de-pressao, pistao-dos-gases\* | Gráfico pressão × volume; O balão de ar quente | CNT102, CNT306 | H21 | revisado por IA |
+| F8.6 | Termodinâmica | F8.3, F8.5, F3.3 | motor-do-trator | Como a geladeira funciona; Ciclo de Carnot | CNT101, CNT102, CNT309 | H21, H23 | revisado por IA |
 
 ### F9. Óptica geométrica
 

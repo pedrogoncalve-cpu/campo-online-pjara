@@ -138,6 +138,8 @@ window.ESTUDAR = LAB => {
 
   // milhar com espaço fino (padrão do SI), como no texto
   const mil = s => String(s).replace(/(\d)\.(?=\d{3}(?!\d))/g, '$1\u202f'), fmt = (c, x) => mil(LAB.fv(c, x));
+  // número e unidade (e a classe do milhar) nunca se separam no fim da linha
+  const junta = el => { const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest('.katex,svg,script,.enqs') ? 2 : 1 }); for (let n; (n = w.nextNode());) { const t = n.data.replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u202f').replace(/(\d) (?=(?:°[CFX]|K|J|W|kJ|kW|MW|kWh|Pa|atm|cal|kcal|mol|mols|mm|cm|cm³|m|m²|m³|km|g|kg|mL|L|s|h|min)(?![\wà-ú]))/g, '$1\u00a0').replace(/([×]) (?=10[⁻⁰-⁹²³])/g, '$1\u00a0').replace(/(\d) (?=×\u00a010)/g, '$1\u00a0'); if (t !== n.data) n.data = t } };
   function monta(A) {
     const { id, D, U, k, C } = A, doc = new DOMParser().parseFromString(tex(A.txt), 'text/html');
     // o JSON é lido do texto original: suas fórmulas são processadas só na hora de mostrar
@@ -156,10 +158,10 @@ window.ESTUDAR = LAB => {
 ${C.s === 'rascunho' ? '<p class="casc cw">Capítulo em rascunho: o texto ainda vai passar por revisão.</p>' : ''}${pre.length ? `<div class="cw cpre"><b>Antes de começar, vale saber:</b> ${pre.join('; ')}.</div>` : ''}
 <main>${secs.map(s => s.outerHTML).join('')}
 ${Q.length ? `<section id="sq"><h2>${qn}. Questões</h2><p class="qpl" aria-live="polite"></p>${NIV.map(nv => { const L = Q.map((q, i) => [q, i]).filter(([q]) => q.n === nv); return L.length ? `<h3>${nv}</h3>` + L.map(([q, i]) => `<div class="cq" data-lq="${i}"><div class="cqp"><b>${i + 1}.</b> ${tex(q.p)}</div>${q.o.map((o, j) => `<button type="button" data-lo="${j}"><b>${'ABCDE'[j]}</b><span>${tex(o)}</span></button>`).join('')}<div class="cr" hidden></div></div>`).join('') : '' }).join('')}</section>` : ''}
-${EN.length ? `<section id="se"><h2>${qn + (Q.length ? 1 : 0)}. Questões oficiais do Enem</h2><p>Questões de provas aplicadas pelo Inep. A resolução é do Lab do Campo.</p>${EN.map(q => `<div class="qq enqq" data-ea="${q.a}"><p class="enqs"><b>Enem ${q.y}</b>, questão ${q.n}</p>${q.c.map(p => `<p>${p}</p>`).join('')}${q.f.length ? `<p class="cfon">${q.f.join(' ')}</p>` : ''}<p><b>${q.i}</b></p>${q.o.map((o, j) => `<button type="button" class="aop" data-ej="${j}"><b>${'ABCDE'[j]})</b> ${o}</button>`).join('')}<div class="fb enr" hidden><p></p><p><b>Resolução:</b> ${LAB.KIN(q.r)}</p></div></div>`).join('')}</section>` : ''}
+${EN.length ? `<section id="se"><h2>${qn + (Q.length ? 1 : 0)}. Questões oficiais do Enem</h2><p>Questões de provas aplicadas pelo Inep. A resolução é do Lab do Campo.</p>${EN.map(q => `<div class="qq enqq" data-ea="${q.a}"><p class="enqs"><b>Enem ${q.y}</b>, questão ${q.n}</p>${q.c.map(p => /^<table/.test(p) ? `<div class="tab">${p}</div>` : `<p>${p}</p>`).join('')}${q.f.length ? `<p class="cfon">${q.f.join(' ')}</p>` : ''}<p><b>${q.i}</b></p>${q.o.map((o, j) => `<button type="button" class="aop" data-ej="${j}"><b>${'ABCDE'[j]})</b> ${o}</button>`).join('')}<div class="fb enr" hidden><p></p><p><b>Resolução:</b> ${LAB.KIN(q.r)}</p></div></div>`).join('')}</section>` : ''}
 <section id="sr" class="cref">${hab ? `<h2>Habilidades da BNCC</h2><ul>${hab}</ul>` : ''}${(meta.ref || []).length ? `<h2>Referências</h2><ul>${meta.ref.map(r => `<li>${r}</li>`).join('')}</ul>` : ''}</section></main>
 <div class="cw cviz">${viz(k - 1)}${viz(k + 1)}</div><div id="cnav"><button type="button" id="ant">Anterior</button><span id="cpos"></span><button type="button" id="prox">Próxima</button></div></div>` + foot;
-    const raiz = $('.cap'); document.documentElement.classList.remove('emaula');
+    const raiz = $('.cap'); document.documentElement.classList.remove('emaula'); junta(raiz);
 
     /* experimentos no texto */
     const labs = [], vivo = () => raiz.isConnected;

@@ -23,13 +23,14 @@ Usuário: Pedro, professor de física em Jaguaretama (CE). Responder sempre em p
 - Estados: "rascunho", "revisado por IA", "revisado por professor" (só o Pedro marca o último). Registrar cada revisão em `conteudo/REVISAO.md`. Citar só fonte consultada de verdade.
 - Cada capítulo: abertura, teoria completa, experimentos com desafio, figuras, 3 a 5 exemplos resolvidos, erros comuns, resumo, 10 a 15 questões em 3 níveis comentadas, Enem oficial, BNCC, pré-requisitos, referências. Revisão em passada separada da escrita (conceitos, contas por script, exemplos, questões, texto, modelo dos experimentos, temas controversos).
 - Ordem: Física, Matemática, Química, Biologia, História, Geografia, Filosofia, Sociologia, Português, Inglês, Espanhol, Artes, Educação Física. Um commit por unidade.
-- **Onde parou**: Etapas 1 (base) e 2 (sumário) feitas. Sumário AGUARDA aprovação do Pedro. Depois: Etapa 3, piloto de Termologia (6 capítulos; o 3 já existe como rascunho), começando por "1. Temperatura e escalas", e nova aprovação. Só então Etapa 4, sem perguntar. "Continue" = retomar daqui.
+- **Padrão de capítulo (piloto)**: abertura com situação; 5 a 7 seções; 2 a 5 experimentos com desafio; 1 ou 2 figuras SVG (viewBox 480, fonte 15 a 18); 4 ou 5 exemplos resolvidos; erros comuns e resumo; 12 questões (4+5+3) com gabaritos espalhados; 3 a 5 do Enem conferidas no gabarito do Inep; referências só do que foi aberto. Fórmula larga vira duas linhas; tabela com no máximo 3 colunas no celular. Simplificação do experimento avisada em `.at`.
+- **Onde parou**: Etapas 1 e 2 aprovadas. Etapa 3 feita: Termologia completa (6 capítulos, "revisado por IA"). AGUARDA aprovação do Pedro. Depois: Etapa 4, sem perguntar, uma unidade por vez, começando pela Unidade 1 de Física (ver `conteudo/SUMARIO.md`). "Continue" = retomar daqui.
 
 ## Publicar
 1. Editar arquivos (python com substituição de string exata; conferir `count==1`).
 2. Subir o número em `sw.js`: `const CACHE='campo-online-vNNN'`.
 3. Se criar arquivo novo, incluir na lista de cache do `sw.js` (menos os capítulos: `conteudo/` tem cache próprio, automático).
-4. Testar: `python3 -m http.server 8765` e `node testes/testar.js` (partes: `livro`, `cenas`, `offline`, `paginas` com `PARTE=1/3`…; rodar em paralelo). Sem erros de JS, sem NaN, sem estouro a 360px.
+4. Testar: `python3 -m http.server 8765` e `node testes/testar.js` (partes: `livro`, `cenas`, `offline`, `livro` e `paginas` aceitam `PARTE=1/3`…; rodar em paralelo). Sem erros de JS, sem NaN, sem estouro a 360px.
 5. `git add -A; git -c user.name="Lab do Campo" -c user.email="lab@labdocampo.com.br" commit -qm "..."; git push -q origin HEAD`
 
 ## Preferências do Pedro
