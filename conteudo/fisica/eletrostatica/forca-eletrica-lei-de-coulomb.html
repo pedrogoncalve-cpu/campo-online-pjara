@@ -1,0 +1,114 @@
+<script type="application/json" data-j="meta">
+{"capa": {"exp": "tres-cargas", "v": "x=20"}, "pre": ["fisica/eletrostatica/carga-eletrica-e-eletrizacao|Carga elétrica e eletrização", "fisica/dinamica/as-tres-leis-de-newton|As três leis de Newton"], "bncc": ["EM13CNT204"], "enem": ["2023-121"], "ref": ["LING, S. J.; SANNY, J.; MOEBS, W. <i>University Physics</i>, v. 2. Houston: OpenStax, 2016. Capítulo 5, “Coulomb’s Law”, e 8, “Molecular Model of a Dielectric”. Texto de licença livre (CC BY 4.0).", "NIST. <i>Fundamental Physical Constants</i>, valores CODATA. physics.nist.gov/cuu/Constants. Consulta em dezembro de 2026.", "INEP. <i>Enem</i>: prova e gabarito de 2023."]}
+</script>
+<header>
+<p>Esfregue dois balões de aniversário no cabelo, pendure-os pelo mesmo ponto e solte. Eles se afastam e ficam parados no ar, separados, como se uma mola invisível os empurrasse. Quanto vale essa força? E por que ela some tão depressa quando você afasta os balões?</p>
+</header>
+
+<section data-t="A lei de Coulomb">
+<h2>Medir uma força quase imperceptível</h2>
+<p>No século XVIII, o francês Charles Coulomb conseguiu medir essa força. Pendurou uma haste leve por um fio muito fino, com uma esfera eletrizada na ponta, e aproximou outra esfera carregada. A repulsão fazia a haste girar e torcia o fio. Quanto maior a força, maior a torção. Ele encontrou duas regras:</p>
+<ul>
+<li>a força é <b>proporcional ao produto</b> das cargas;</li>
+<li>a força é <b>inversamente proporcional ao quadrado</b> da distância.</li>
+</ul>
+\[F = k\,\frac{|q_1|\,|q_2|}{d^2}\]
+<p>No vácuo, a constante vale k ≈ 9,0 · 10⁹ N·m²/C². No ar, o valor é praticamente o mesmo. As cargas entram em coulomb, e a distância, em metro. A lei vale para cargas <b>puntiformes</b>, bem menores que a distância entre elas, e para esferas com carga distribuída por igual, medindo-se d de centro a centro.</p>
+<div data-exp="balanca-de-coulomb" data-v="q1=40,q2=40,d=12" data-desafio="Sem mexer nas cargas, faça a força ficar 9 vezes maior que a inicial." data-ok="v.q1===40&&v.q2===40&&v.d===4"></div>
+<div class="at">No desenho, a haste gira mais quando a força cresce, mas o ângulo e a posição das esferas não estão em escala. Leia a força e a distância nos números e no gráfico.</div>
+<p>Uma carga de 1 C é imensa. Duas delas, a 1 m uma da outra, se empurrariam com 9 bilhões de newtons. Nos experimentos de sala, as cargas são de <b>nanocoulombs</b> (1 nC = 10⁻⁹ C) ou, no máximo, de poucos <b>microcoulombs</b> (1 μC = 10⁻⁶ C).</p>
+<div class="ex"><h3>Exemplo resolvido 1: aplicar a lei</h3>
+<p>Duas esferinhas têm +2,0 μC e −3,0 μC e estão a 30 cm uma da outra. Qual é a força entre elas?</p>
+<ol><li>d = 0,30 m, e d² = 0,090 m².</li><li>|q₁|·|q₂| = 2,0 · 10⁻⁶ · 3,0 · 10⁻⁶ = 6,0 · 10⁻¹² C².</li><li>F = 9,0 · 10⁹ · 6,0 · 10⁻¹²/0,090 = <b>0,60 N</b>, de <b>atração</b>.</li></ol>
+<p>Os sinais servem para decidir entre atração e repulsão. No cálculo, use os valores sem sinal.</p></div>
+<div data-exp="cano-e-la" data-v="q1=2,q2=-3,d=20" data-desafio="Só mudando a distância, faça a força passar de 5 N." data-ok="v.q1===2&&v.q2===-3&&r.F>5"></div>
+</section>
+
+<section data-t="Proporções">
+<h2>Raciocinar sem calculadora</h2>
+<p>Muitos problemas não pedem a força, e sim quantas vezes ela muda. Basta seguir a fórmula:</p>
+<div class="tab"><table><tr><th>O que muda</th><th>A força fica</th></tr>
+<tr><td>uma das cargas dobra</td><td>2 vezes maior</td></tr>
+<tr><td>as duas cargas dobram</td><td>4 vezes maior</td></tr>
+<tr><td>a distância dobra</td><td>4 vezes menor</td></tr>
+<tr><td>a distância cai à metade</td><td>4 vezes maior</td></tr>
+<tr><td>a distância triplica</td><td>9 vezes menor</td></tr></table></div>
+<div class="ex"><h3>Exemplo resolvido 2: antes e depois do contato</h3>
+<p>Duas esferas metálicas iguais têm +6 nC e +2 nC e se repelem com força F. Elas se encostam e voltam à mesma distância. Qual é a nova força?</p>
+<ol><li>No contato, cada uma fica com (6 + 2)/2 = 4 nC.</li><li>O produto das cargas passa de 6 · 2 = 12 para 4 · 4 = 16.</li><li>A distância é a mesma: F′ = 16F/12 ≈ <b>1,3 F</b>.</li></ol></div>
+</section>
+
+<section data-t="Somar forças">
+<h2>A força tem direção e sentido</h2>
+<p>A força elétrica age na reta que une as cargas. Pela terceira lei de Newton, as duas cargas sofrem forças de mesmo valor e sentidos opostos, mesmo que uma carga seja muito maior que a outra.</p>
+<figure><svg viewBox="0 0 480 212" role="img" aria-label="Duas cargas positivas se repelem; uma positiva e uma negativa se atraem"><rect width="480" height="212" fill="#f7f1ea"/><circle cx="170" cy="44" r="20" fill="#b3101f" stroke="#1a1412" stroke-width="2"/><text x="170" y="51" font-size="20" text-anchor="middle" fill="#fff" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">+</text><circle cx="310" cy="44" r="20" fill="#b3101f" stroke="#1a1412" stroke-width="2"/><text x="310" y="51" font-size="20" text-anchor="middle" fill="#fff" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">+</text><path d="M146 44L112.0 44.0" stroke="#1a1412" stroke-width="5" fill="none"/><path d="M100 44L113.2 51.2L113.2 36.8z" fill="#1a1412"/><path d="M334 44L368.0 44.0" stroke="#1a1412" stroke-width="5" fill="none"/><path d="M380 44L366.8 36.8L366.8 51.2z" fill="#1a1412"/><text x="472" y="50" font-size="18" text-anchor="end" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">repulsão</text><circle cx="170" cy="128" r="20" fill="#b3101f" stroke="#1a1412" stroke-width="2"/><text x="170" y="135" font-size="20" text-anchor="middle" fill="#fff" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">+</text><circle cx="310" cy="128" r="20" fill="#2c78b0" stroke="#1a1412" stroke-width="2"/><text x="310" y="135" font-size="20" text-anchor="middle" fill="#fff" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">−</text><path d="M194 128L220.0 128.0" stroke="#1a1412" stroke-width="5" fill="none"/><path d="M232 128L218.8 120.8L218.8 135.2z" fill="#1a1412"/><path d="M286 128L260.0 128.0" stroke="#1a1412" stroke-width="5" fill="none"/><path d="M248 128L261.2 135.2L261.2 120.8z" fill="#1a1412"/><text x="472" y="134" font-size="18" text-anchor="end" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">atração</text><path d="M170.0 166.0L170.0 182.0" stroke="#5b4f4a" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M310.0 166.0L310.0 182.0" stroke="#5b4f4a" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M236 174L180.2 174.0" stroke="#5b4f4a" stroke-width="2" fill="none"/><path d="M172 174L181.0 178.9L181.0 169.1z" fill="#5b4f4a"/><path d="M246 174L299.8 174.0" stroke="#5b4f4a" stroke-width="2" fill="none"/><path d="M308 174L299.0 169.1L299.0 178.9z" fill="#5b4f4a"/><text x="240" y="200" font-size="22" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">d</text></svg><figcaption>As duas forças têm a direção da reta que une as cargas, o mesmo valor e sentidos opostos.</figcaption></figure>
+<p>Quando há três ou mais cargas, calcule a força de cada uma separadamente, como se as outras não existissem, e <b>some os vetores</b>. É o <b>princípio da superposição</b>.</p>
+<div data-exp="tres-cargas" data-v="a=4,c=1,x=10" data-desafio="Com A = +4 μC e C = +1 μC, encontre onde a carga B fica em equilíbrio." data-ok="v.a===4&&v.c===1&&Math.abs(r.T)<0.005"></div>
+<div class="at">A carga B vale +1 μC, e A e C ficam presas a 30 cm uma da outra. O tamanho das setas cresce com a força, mas não em proporção exata.</div>
+<p>O ponto de equilíbrio fica mais perto da carga <b>menor</b>. Ali, a proximidade compensa a carga pequena.</p>
+<div class="ex"><h3>Exemplo resolvido 3: o ponto de equilíbrio</h3>
+<p>Confira por conta o desafio. As cargas de +4 μC e +1 μC estão a 30 cm. A que distância x da maior a força sobre uma terceira carga q é nula?</p>
+<ol><li>Forças de mesmo valor: k·4·q/x² = k·1·q/(30 − x)².</li><li>k e q se cancelam: 4/x² = 1/(30 − x)².</li><li>Raiz quadrada dos dois lados: 2/x = 1/(30 − x).</li><li>60 − 2x = x, e x = <b>20 cm</b>.</li></ol>
+<p>O resultado não depende do valor nem do sinal de q.</p></div>
+<div class="ex"><h3>Exemplo resolvido 4: forças perpendiculares</h3>
+<p>Uma carga de +2,0 μC está no canto de um esquadro. No lado horizontal, a 30 cm, há uma carga de +4,0 μC. No vertical, a 30 cm, uma de +3,0 μC. Qual é a força sobre a carga do canto?</p>
+<ol><li>Da primeira: 9,0 · 10⁹ · 2,0 · 10⁻⁶ · 4,0 · 10⁻⁶/0,090 = 0,80 N, na horizontal.</li><li>Da segunda: 9,0 · 10⁹ · 2,0 · 10⁻⁶ · 3,0 · 10⁻⁶/0,090 = 0,60 N, na vertical.</li><li>As duas são perpendiculares: F = √(0,80² + 0,60²) = <b>1,0 N</b>.</li></ol></div>
+</section>
+
+<section data-t="Equilíbrio">
+<h2>De volta aos balões</h2>
+<p>Em cada balão atuam três forças: o peso, a força elétrica e a tração do fio. Parado, a soma é zero.</p>
+<figure><svg viewBox="0 0 480 252" role="img" aria-label="Dois fios presos no mesmo ponto formam um ângulo; na bolinha da direita atuam F para a direita, P para baixo e T ao longo do fio"><rect width="480" height="252" fill="#f7f1ea"/><path d="M180.0 20.0L300.0 20.0" stroke="#1a1412" stroke-width="6" fill="none" stroke-linejoin="round"/><path d="M240.0 20.0L170.9 175.3" stroke="#5b4f4a" stroke-width="3" fill="none" stroke-linejoin="round"/><path d="M240.0 20.0L309.1 175.3" stroke="#5b4f4a" stroke-width="3" fill="none" stroke-linejoin="round"/><path d="M240.0 20.0L240.0 176.0" stroke="#5b4f4a" stroke-width="2" fill="none" stroke-dasharray="7 6" stroke-linejoin="round"/><circle cx="170.85477067711395" cy="175.30272779924215" r="15" fill="#b3101f" stroke="#1a1412" stroke-width="2"/><circle cx="309.14522932288605" cy="175.30272779924215" r="15" fill="#b3101f" stroke="#1a1412" stroke-width="2"/><path d="M324.14522932288605 175.30272779924215L379.1 175.3" stroke="#b3101f" stroke-width="5" fill="none"/><path d="M391.14522932288605 175.30272779924215L378.0 168.1L378.0 182.5z" fill="#b3101f"/><text x="395.14522932288605" y="182.30272779924215" font-size="22" text-anchor="start" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">F</text><path d="M309.14522932288605 190.30272779924215L309.1 229.3" stroke="#1a1412" stroke-width="5" fill="none"/><path d="M309.14522932288605 241.30272779924215L316.3 228.1L302.0 228.1z" fill="#1a1412"/><text x="321.14522932288605" y="237.30272779924215" font-size="22" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">P</text><path d="M303.14522932288605 161.30272779924215L274.0 96.3" stroke="#2c78b0" stroke-width="5" fill="none"/><path d="M269.14522932288605 85.30272779924215L268.0 100.3L281.1 94.4z" fill="#2c78b0"/><text x="317.14522932288605" y="109.30272779924215" font-size="22" text-anchor="start" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">T</text><text x="258" y="78" font-size="22" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">θ</text></svg><figcaption>Duas bolinhas iguais com cargas de mesmo sinal. Na da direita, a tração T equilibra o peso P e a força elétrica F.</figcaption></figure>
+<p>A parte vertical da tração equilibra o peso: T·cos θ = P. A horizontal equilibra a força elétrica: T·sen θ = F. Dividindo uma pela outra:</p>
+\[\operatorname{tg}\theta = \frac{F}{P}\]
+<div class="ex"><h3>Exemplo resolvido 5: a carga pelo ângulo</h3>
+<p>Duas bolinhas iguais, de 0,90 g, pendem do mesmo ponto e se afastam até ficar a 10 cm uma da outra. Cada fio forma com a vertical um ângulo cuja tangente é 0,10. Qual é a carga de cada uma, se são iguais? Use g = 10 m/s².</p>
+<ol><li>P = 0,90 · 10⁻³ · 10 = 9,0 · 10⁻³ N.</li><li>F = P·tg θ = 9,0 · 10⁻⁴ N.</li><li>q² = F·d²/k = 9,0 · 10⁻⁴ · 0,010/(9,0 · 10⁹) = 1,0 · 10⁻¹⁵ C².</li><li>q ≈ 3,2 · 10⁻⁸ C = <b>32 nC</b>.</li></ol></div>
+</section>
+
+<section data-t="Comparações">
+<h2>Uma força muito maior que a gravidade</h2>
+<p>A lei de Coulomb tem a mesma forma da lei da gravitação. As duas caem com o quadrado da distância. Mas há diferenças importantes:</p>
+<div class="tab"><table><tr><th></th><th>Gravitacional</th><th>Elétrica</th></tr>
+<tr><td>Age entre</td><td>massas</td><td>cargas</td></tr>
+<tr><td>Tipo</td><td>só atração</td><td>atração e repulsão</td></tr>
+<tr><td>Intensidade</td><td>muito fraca</td><td>muito forte</td></tr></table></div>
+<p>Entre o próton e o elétron, a força elétrica é cerca de 2 · 10³⁹ vezes maior que a gravitacional. É ela que mantém o átomo inteiro, liga os átomos nas moléculas e impede que seu pé atravesse o chão. Por que, então, percebemos mais a gravidade? Porque os corpos são quase neutros. As atrações e repulsões se compensam, enquanto a gravidade só soma.</p>
+<h3>Dentro da água, bem mais fraca</h3>
+<p>Em um meio material, as moléculas se polarizam e enfraquecem a força. Na água, ela fica cerca de 80 vezes menor que no vácuo. É parte da razão pela qual o sal de cozinha se dissolve: a atração entre os íons Na⁺ e Cl⁻ diminui, e as moléculas de água os separam.</p>
+<div class="at">A questão do Enem no fim do capítulo trata da atração entre íons, no solo. Ela pede também a eletronegatividade, a tendência de um átomo de atrair elétrons, estudada em Química. Quanto maior a diferença entre os dois elementos, mais iônica é a ligação.</div>
+</section>
+
+<section data-t="Resumo">
+<h2>Erros comuns e resumo</h2>
+<div class="erros"><h3>Erros comuns</h3><ul>
+<li>Esquecer o quadrado da distância.</li>
+<li>Usar centímetro, nC ou μC sem converter.</li>
+<li>Achar que a carga maior exerce força maior do que sofre. As duas forças são iguais em valor.</li>
+<li>Somar forças perpendiculares como se fossem números comuns.</li>
+<li>Pôr o sinal da carga na fórmula e interpretar “força negativa” como força pequena.</li></ul></div>
+<div class="sintese"><h3>Resumo</h3><ul>
+<li>F = k·|q₁|·|q₂|/d², com k ≈ 9,0 · 10⁹ N·m²/C² no vácuo e no ar.</li>
+<li>Dobrar a distância divide a força por 4.</li>
+<li>As forças formam um par: mesmo valor, mesma direção, sentidos opostos, em corpos diferentes.</li>
+<li>Com várias cargas, somam-se os vetores.</li>
+<li>Bolinha eletrizada em um fio: tg θ = F/P.</li>
+<li>Em um meio material, a força é menor que no vácuo.</li></ul></div>
+</section>
+
+<script type="application/json" data-j="questoes">
+[
+{"n": "Fixação", "p": "Duas cargas puntiformes se repelem com força F. Se a distância entre elas triplica, a força passa a ser", "o": ["F/9", "F/6", "F/3", "3F", "9F"], "a": 0, "r": "A força varia com o inverso do quadrado da distância: 3² = 9."},
+{"n": "Fixação", "p": "Uma carga de 5 μC e outra de 1 μC se atraem. A força que a primeira sofre, comparada à que a segunda sofre, é", "o": ["igual em valor.", "5 vezes maior.", "5 vezes menor.", "25 vezes maior.", "25 vezes menor."], "a": 0, "r": "É um par de ação e reação: mesmo valor e sentidos opostos."},
+{"n": "Fixação", "p": "As cargas de duas esferas dobram, e a distância entre elas também. A força elétrica", "o": ["dobra.", "não muda.", "quadruplica.", "cai à metade.", "cai a um quarto."], "a": 1, "r": "O produto das cargas fica 4 vezes maior, e d², também. Os fatores se cancelam."},
+{"n": "Fixação", "p": "Em comparação com a força gravitacional, a força elétrica", "o": ["aumenta quando a distância cresce.", "não depende da distância.", "só existe entre corpos em contato.", "é sempre menor entre partículas.", "pode ser de atração ou de repulsão."], "a": 4, "r": "A gravidade só atrai. As duas diminuem com o quadrado da distância e agem sem contato."},
+{"n": "Aprofundamento", "p": "Duas cargas de 4,0 μC estão a 60 cm uma da outra, no ar. Com k = 9,0 · 10⁹ N·m²/C², a força entre elas é de", "o": ["0,024 N", "0,24 N", "0,40 N", "0,60 N", "4,0 N"], "a": 2, "r": "F = 9,0 · 10⁹ · (4,0 · 10⁻⁶)²/0,36 = 0,144/0,36 = 0,40 N. Quem esquece o quadrado da distância acha 0,24."},
+{"n": "Aprofundamento", "p": "Duas cargas iguais se repelem com 0,90 N quando estão a 10 cm. Cada carga vale", "o": ["0,10 μC", "0,30 μC", "1,0 μC", "3,0 μC", "10 μC"], "a": 2, "r": "q² = F·d²/k = 0,90 · 0,010/(9,0 · 10⁹) = 1,0 · 10⁻¹² C², e q = 1,0 · 10⁻⁶ C."},
+{"n": "Aprofundamento", "p": "Duas esferas metálicas iguais, com +5 nC e −1 nC, atraem-se com força F. Elas se encostam e voltam à distância inicial. Agora elas se", "o": ["repelem com 0,8F.", "repelem com 1,8F.", "atraem com 0,8F.", "atraem com 1,8F.", "repelem com F."], "a": 0, "r": "Cada uma fica com (5 − 1)/2 = +2 nC. O produto passa de 5 para 4: 0,8F, e o sinal igual dá repulsão. Quem ignora o sinal acha 3 nC em cada uma e 1,8F."},
+{"n": "Aprofundamento", "p": "Uma carga recebe de outras duas forças elétricas de 3,0 N para o norte e 4,0 N para o leste. A força resultante vale", "o": ["1,0 N", "3,5 N", "5,0 N", "7,0 N", "12 N"], "a": 2, "r": "Forças perpendiculares: √(3,0² + 4,0²) = 5,0 N."},
+{"n": "Aprofundamento", "p": "Uma bolinha eletrizada de 2,0 g fica em equilíbrio, com o fio formando 45° com a vertical, sob uma força elétrica horizontal. Com g = 10 m/s² e tg 45° = 1, essa força é de", "o": ["0,0020 N", "0,010 N", "0,014 N", "0,020 N", "0,20 N"], "a": 3, "r": "F = P·tg 45° = 2,0 · 10⁻³ · 10 · 1 = 0,020 N."},
+{"n": "Desafio", "p": "Uma carga de +9 μC e outra de +4 μC estão presas a 50 cm uma da outra. Uma terceira carga fica em equilíbrio na reta entre elas, a que distância da primeira?", "o": ["15 cm", "20 cm", "25 cm", "30 cm", "35 cm"], "a": 3, "r": "9/x² = 4/(50 − x)². Logo, 3/x = 2/(50 − x), 150 − 3x = 2x e x = 30 cm, mais longe da carga maior."},
+{"n": "Desafio", "p": "Duas cargas no vácuo atraem-se com força F. Mergulhadas em um líquido que reduz a força elétrica a 1/20 da do vácuo, e com a distância reduzida à metade, a força é", "o": ["F/80", "F/40", "F/20", "F/10", "F/5"], "a": 4, "r": "O líquido divide por 20, e a distância pela metade multiplica por 4: 4F/20 = F/5."},
+{"n": "Desafio", "p": "Em três vértices seguidos de um quadrado há cargas iguais Q. A força entre duas vizinhas vale F. A resultante sobre a carga do meio vale cerca de", "o": ["0,5F", "1,0F", "1,4F", "1,9F", "2,0F"], "a": 2, "r": "A carga do meio recebe duas forças perpendiculares de valor F, uma de cada vizinha: √2·F ≈ 1,4F. Com uma quarta carga no último vértice, seria cerca de 1,9F."}
+]
+</script>

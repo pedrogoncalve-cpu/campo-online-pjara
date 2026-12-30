@@ -57,9 +57,9 @@ Efeito Doppler | F10.4 | doppler | As frentes de onda espremidas | CNT301 | 1
 O espectro eletromagnético | F10.2 | radio-do-sitio espectro-sol | A régua do espectro | CNT103 CNT308 | 1 2 22
 Luz como onda: interferência e polarização | F10.3 F11.1 | oculos-polarizados | A dupla fenda de Young; As cores da bolha de sabão; O reflexo que o filtro apaga | CNT301 CNT201 | 1 22
 ## eletrostatica Eletrostática
-Carga elétrica e eletrização | Q2.2 | cano-e-la | Eletroscópio de folhas | CNT301 CNT306 | 21
-Força elétrica: lei de Coulomb | F12.1 F2.1 | | Balança elétrica de Coulomb | CNT204 | 21
-Campo e potencial elétrico | F12.2 F3.2 | mapa-do-campo-eletrico | | CNT204 CNT301 | 21
+Carga elétrica e eletrização | Q2.2 | cano-e-la | Duas esferas se encostam; Eletrizar sem encostar; O eletroscópio de folhas | CNT301 CNT306 | 21
+Força elétrica: lei de Coulomb | F12.1 F2.1 | *cano-e-la | A balança elétrica de Coulomb; Cabo de guerra entre cargas | CNT204 | 21
+Campo e potencial elétrico | F12.2 F3.2 | mapa-do-campo-eletrico | O desenho do campo elétrico; A gota que flutua | CNT204 CNT301 | 21
 Raios, blindagem e capacitores | F12.3 | | Gaiola de Faraday; O capacitor que guarda energia | CNT306 CNT308 | 2 21
 ## eletrodinamica Eletrodinâmica
 Corrente, tensão e leis de Ohm | F12.3 | bancada-de-ohm extensao-do-curral | | CNT107 CNT308 | 5 21

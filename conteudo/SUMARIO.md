@@ -41,7 +41,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
-| Física | F | 15 | 63 | 75 | 70 |
+| Física | F | 15 | 63 | 75 | 75 |
 | Matemática | M | 13 | 45 | 39 | 22 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **221** |
+| **Total** | | **120** | **419** | **396** | **226** |
 
 ## Física
 
@@ -165,10 +165,10 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| F12.1 | Carga elétrica e eletrização | Q2.2 | cano-e-la | Eletroscópio de folhas | CNT301, CNT306 | H21 | a fazer |
-| F12.2 | Força elétrica: lei de Coulomb | F12.1, F2.1 | – | Balança elétrica de Coulomb | CNT204 | H21 | a fazer |
-| F12.3 | Campo e potencial elétrico | F12.2, F3.2 | mapa-do-campo-eletrico | – | CNT204, CNT301 | H21 | a fazer |
-| F12.4 | Raios, blindagem e capacitores | F12.3 | – | Gaiola de Faraday; O capacitor que guarda energia | CNT306, CNT308 | H2, H21 | a fazer |
+| F12.1 | Carga elétrica e eletrização | Q2.2 | cano-e-la | Duas esferas se encostam; Eletrizar sem encostar; O eletroscópio de folhas | CNT301, CNT306 | H21 | revisado por IA |
+| F12.2 | Força elétrica: lei de Coulomb | F12.1, F2.1 | cano-e-la\* | A balança elétrica de Coulomb; Cabo de guerra entre cargas | CNT204 | H21 | revisado por IA |
+| F12.3 | Campo e potencial elétrico | F12.2, F3.2 | mapa-do-campo-eletrico | O desenho do campo elétrico; A gota que flutua | CNT204, CNT301 | H21 | revisado por IA |
+| F12.4 | Raios, blindagem e capacitores | F12.3 | – | Gaiola de Faraday; O capacitor que guarda energia | CNT306, CNT308 | H2, H21 | revisado por IA |
 
 ### F13. Eletrodinâmica
 

@@ -154,6 +154,15 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 ### No app
 - O sol na roça: o índice UV do mostrador aparecia com muitas casas decimais; agora é arredondado.
 
+## Física: Eletrostática (4 capítulos, revisados por IA em 30/12/2026)
+- **Fontes abertas**: University Physics v. 2 (caps. 5, 7 e 8), da OpenStax; NIST (carga elementar e constante de Coulomb); Inpe (raios no Brasil, 2026, e efeitos do raio no corpo, 2024); Agência Espacial Brasileira/Elat (proteção, 2015); Wikipédia (raio, para-raios e gota de óleo).
+- **Contas**: exemplos, questões, desafios e resultados dos experimentos recalculados por script. Todos os desafios têm solução e nenhum começa cumprido.
+- **Enem**: gabaritos de 2020-91, 2020-133, 2023-121, 2024-100 e 2025-104 e, da 2ª aplicação, 2010-57 e 2022-125, e 2016-62 (3ª aplicação) conferidos nos PDFs do Inep. O de 2010-78 foi conferido na prova azul com respostas marcadas.
+- **Experimentos novos**: o eletroscópio de folhas; eletrizar sem encostar; duas esferas se encostam; a balança elétrica de Coulomb; cabo de guerra entre cargas; o desenho do campo elétrico; a gota que flutua; gaiola de Faraday; o capacitor que guarda energia.
+- **Corrigido**: rótulos cortados ou encostados em três figuras; “cargas em equilíbrio” trocado por “em igual quantidade”; retirada a frase sobre tocar a vítima de raio, sem fonte oficial aberta.
+- **Avisado no texto**: eletroscópio qualitativo; ângulo da balança e setas fora de escala; empuxo do ar desprezado na gota; tela tratada como metal contínuo; efeito de borda desprezado no capacitor; nuvem simplificada.
+- **Pendências**: não achei questão do Enem que cobre diretamente a lei de Coulomb; a usada (2023-121) trata da atração entre íons e pede eletronegatividade, o que está avisado. Questões das provas de 2024 e 2025 ainda não foram distribuídas nas Unidades 1 a 11 (exemplo: 2025-105, sobre ressonância). A tensão média do raio no exemplo 2 é só um valor de estimativa.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
