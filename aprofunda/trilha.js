@@ -4,8 +4,8 @@
    CONC: conteúdos básicos que não têm experimento próprio: [nome, explicação curta]. */
 window.TRILHA={
 'Física':[
- ['Cinemática',['onibus-escolar','moto-arrancando','manga-caindo','mesa-de-forcas','canoa-no-rio','baladeira','polias-forrageira','frenagem']],
- ['Dinâmica: Leis de Newton',['trilho-de-ar','carroca-jumento','empurrao-nos-patins','arrastar-saca','rampa','roldanas','curva-estrada']],
+ ['Cinemática',['onibus-escolar','moto-arrancando','manga-caindo','mesa-de-forcas','canoa-no-rio','baladeira','polias-forrageira']],
+ ['Dinâmica: Leis de Newton',['trilho-de-ar','carroca-jumento','empurrao-nos-patins','arrastar-saca','frenagem','rampa','roldanas','curva-estrada']],
  ['Trabalho, energia e potência',['bate-estaca','ladeira','bomba-solar','catavento','roda-dagua']],
  ['Impulso e quantidade de movimento',['ovo-no-capim','carrinho-de-mao']],
  ['Gravitação',['saca-em-outro-planeta','parabolica-satelite']],
@@ -68,9 +68,9 @@ window.TRILHA={
  ['Biomas',['biomas-brasileiros']],
  ['Questões ambientais',['aquecimento-global','desmatamento-amazonia','desertificacao']],
  ['População',['transicao-demografica','piramide-etaria','migracoes-e-refugiados']],
- ['Urbanização',['urbanizacao-brasil','segregacao-urbana','ilha-de-calor']],
  ['Espaço agrário',['estrutura-fundiaria','agricultura-familiar']],
  ['Indústria, energia e transportes',['industrializacao-brasileira','matriz-energetica','transportes-e-logistica']],
+ ['Urbanização',['urbanizacao-brasil','segregacao-urbana','ilha-de-calor']],
  ['Regionalização e desenvolvimento',['regionalizacoes-do-brasil','idh-do-municipio']],
  ['Geopolítica',['globalizacao-e-blocos','conflitos-e-recursos']]],
 'História':[
@@ -366,7 +366,7 @@ window.PRE={
 'acude-que-seca':['bacias-hidrograficas','climograma-do-sertao'],
 'transposicao-sao-francisco':['bacias-hidrograficas','acude-que-seca'],
 'biomas-brasileiros':['climas-do-brasil','relevo-e-intemperismo'],
-'aquecimento-global':['climas-do-brasil','matriz-energetica'],
+'aquecimento-global':['climas-do-brasil','c:calor-temperatura'],
 'desmatamento-amazonia':['biomas-brasileiros'],
 'desertificacao':['biomas-brasileiros','climograma-do-sertao'],
 'piramide-etaria':['transicao-demografica'],
@@ -410,7 +410,7 @@ window.PRE={
 /* Português */
 'figuras-de-linguagem':['denotacao-conotacao'],
 'ironia-e-humor':['inferencia-e-pressupostos'],
-'intertextualidade':['generos-textuais'],
+'intertextualidade':['inferencia-e-pressupostos','ironia-e-humor'],
 'tipos-de-discurso':['generos-textuais'],
 'textos-multimodais':['generos-textuais'],
 'generos-digitais':['generos-textuais'],
