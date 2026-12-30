@@ -76,13 +76,25 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 ## Física: Impulso e quantidade de movimento (2 capítulos, revisados por IA em 30/12/2026)
 - **Fontes abertas**: OpenStax, *University Physics*, v. 1, cap. 9; provas e gabaritos do Enem (Inep), inclusive a 2ª aplicação de 2014.
 - **Contas**: questões numéricas e exemplos recalculados por script; questões só de texto relidas; todo desafio tem solução nos controles e nenhum começa cumprido.
-- **Enem**: gabaritos de 2014-64, 2014-79 (2ª aplicação), 2016-77 e 2022-105 conferidos nos PDFs do Inep.
+- **Enem**: gabaritos de 2014-64, 2014-79 (2ª aplicação), 2016-77, 2019-111 e 2022-105 conferidos nos PDFs do Inep.
 - **Experimentos novos**: a mesma parada, forças diferentes; recuo.
 - **Avisado no texto**: pulso de força triangular; limite de 25 N e tempos de parada do ovo são valores de modelo; ovo sem quique e sem peso durante a batida; carrinhos sem atrito e só nos dois casos extremos de colisão.
-- **Pendências**: o capítulo 1 tem só uma questão do Enem, porque o tema aparece pouco nas provas.
+- **Pendências**: o capítulo 1 tem só duas questões do Enem, porque o tema aparece pouco nas provas.
 
 ### No app
 - “O ovo que cai no capim”: nomes dos pisos maiores no gráfico. “Colisão de carrinhos”: a legenda agora diz que é a energia cinética que não se conserva.
+
+## Física: Gravitação e Universo (3 capítulos, revisados por IA em 30/12/2026)
+- **Fontes abertas**: OpenStax, *Astronomy 2e* (datas, leis de Kepler, marés, vida das estrelas, expansão, composição do Universo); provas e gabaritos do Enem (Inep), inclusive as 2ªs aplicações de 2015, 2018 e 2019. Conferência cruzada de datas e da faixa de valores da constante de Hubble em verbetes da Wikipédia em português.
+- **Contas**: questões numéricas e exemplos recalculados por script; questões só de texto relidas; todo desafio tem solução nos controles e nenhum começa cumprido.
+- **Corrigido na revisão**: tempo de observação de Tycho Brahe (cerca de vinte anos); efeito do Sol nas marés (um pouco menos da metade do da Lua); figuras com rótulos sobrepostos.
+- **Enem**: gabaritos de 2009-5, 2012-74, 2015-80 (2ª aplicação), 2018-146 (2ª aplicação), 2019-91 e 2019-107 (2ª aplicação) e 2022-123 conferidos nos PDFs do Inep.
+- **Experimentos novos**: a órbita e as áreas de Kepler; o mapa das estrelas; o Universo em expansão.
+- **Avisado no texto**: órbitas e distâncias fora de escala; planeta esférico e sem rotação; regiões do diagrama aproximadas; expansão plana e exagerada; constante de Hubble ainda em discussão.
+- **Pendências**: obras originais de Copérnico, Galileu, Kepler e Newton não consultadas; o capítulo 3 tem só uma questão do Enem.
+
+### No leitor
+- As questões oficiais do Enem agora mostram fórmulas montadas, no enunciado e nas alternativas; o teste acusa fórmula que apareça como código.
 
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.

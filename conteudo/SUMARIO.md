@@ -101,9 +101,9 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| F5.1 | Do geocentrismo às leis de Kepler | F1.7 | – | Órbita elíptica e as áreas de Kepler | CNT201, CNT204 | H3, H20 | a fazer |
-| F5.2 | Gravitação universal e satélites | F2.4, F5.1 | saca-em-outro-planeta, parabolica-satelite | – | CNT204 | H20 | a fazer |
-| F5.3 | A vida das estrelas e a origem do Universo | F5.2 | – | Diagrama de cores e brilhos das estrelas; O Universo em expansão | CNT201, CNT209 | H3 | a fazer |
+| F5.1 | Do geocentrismo às leis de Kepler | F1.7 | – | A órbita e as áreas de Kepler | CNT201, CNT204 | H3, H20 | revisado por IA |
+| F5.2 | Gravitação universal e satélites | F2.4, F5.1 | saca-em-outro-planeta, parabolica-satelite | – | CNT204 | H20 | revisado por IA |
+| F5.3 | A vida das estrelas e a origem do Universo | F5.2 | – | O mapa das estrelas: cor e brilho; O Universo em expansão | CNT201, CNT209 | H3 | revisado por IA |
 
 ### F6. Estática
 
