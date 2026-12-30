@@ -41,7 +41,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
-| Física | F | 15 | 63 | 75 | 78 |
+| Física | F | 15 | 63 | 75 | 82 |
 | Matemática | M | 13 | 45 | 39 | 22 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **229** |
+| **Total** | | **120** | **419** | **396** | **233** |
 
 ## Física
 
@@ -184,10 +184,10 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| F14.1 | Ímãs e campo magnético | F13.1 | bussola-e-fio | Limalha de ferro: desenhe o campo | CNT301, CNT308 | H21 | a fazer |
-| F14.2 | Força magnética e motores | F14.1, F2.1 | motor-eletrico | Carga em movimento no campo magnético | CNT107, CNT308 | H21, H23 | a fazer |
-| F14.3 | Indução eletromagnética | F14.1 | dinamo-da-bicicleta | – | CNT107 | H21, H23 | a fazer |
-| F14.4 | Transformadores e transmissão de energia | F14.3, F13.2 | transformador-do-poste | – | CNT107, CNT310 | H21, H23 | a fazer |
+| F14.1 | Ímãs e campo magnético | F13.1 | bussola-e-fio | Limalha de ferro: desenhe o campo; A bobina que vira ímã | CNT301, CNT308 | H21 | revisado por IA |
+| F14.2 | Força magnética e motores | F14.1, F2.1 | motor-eletrico | A partícula faz a curva; O fio que flutua | CNT107, CNT308 | H21, H23 | revisado por IA |
+| F14.3 | Indução eletromagnética | F14.1 | dinamo-da-bicicleta | O ímã entra na bobina | CNT107 | H21, H23 | revisado por IA |
+| F14.4 | Transformadores e transmissão de energia | F14.3, F13.2 | transformador-do-poste | Da usina à cidade | CNT107, CNT310 | H21, H23 | revisado por IA |
 
 ### F15. Física moderna
 

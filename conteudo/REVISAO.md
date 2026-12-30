@@ -172,6 +172,19 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 - **Avisado no texto**: velocidade dos elétrons exagerada no desenho; resistência da lâmpada por modelo simples; corrente da extensão calculada com 220 V; resistências constantes; bateria ideal; disjuntor que abre no limite exato; corpo como resistor simples; 1 Ω no caminho do terra é valor de exemplo.
 - **Pendências**: a NBR 5410 não foi aberta (é paga), só citada pelas fontes acima; os 60 W da lâmpada incandescente equivalente à LED de 9 W são suposição declarada no exemplo.
 
+## Física: Eletromagnetismo (4 capítulos, revisados por IA em 30/12/2026)
+- **Fontes abertas**: University Physics v. 2 (caps. 11, 12, 13 e 15), da OpenStax; Resenha Energética Brasileira 2025, do Ministério de Minas e Energia (matriz elétrica, linhas de transmissão e perdas em 2024); Wikipédia (campo magnético terrestre, temperatura de Curie, corrente contínua em alta tensão).
+- **Contas**: exemplos, questões, desafios e resultados dos experimentos recalculados por script. Todos os desafios têm solução e nenhum começa cumprido.
+- **Enem**: gabaritos de 2011-56, 2013-85, 2014-72, 2017-133, 2018-97, 2019-92, 2020-98, 2021-105, 2022-95, 2023-108 e 2025-120 e, da 2ª aplicação, 2010-70 e 2010-81 conferidos nos PDFs do Inep.
+- **Experimentos novos**: limalha de ferro; a bobina que vira ímã; a partícula faz a curva; o fio que flutua; o ímã entra na bobina; da usina à cidade.
+- **Corrigido**: figura das linhas do ímã sem as linhas do lado do polo sul; rótulos sobre a curva no gráfico da tensão alternada; texto do rio Madeira trocado pelo dado oficial das linhas em corrente contínua.
+- **Avisado no texto**: ímã como dois polos pontuais; bobina longa e sem ferro; só a força magnética na partícula; valor de exemplo do fluxo no ímã e da resistência da linha; dínamo com um só par de polos; transformador ideal.
+- **Pendências**: intensidade do campo da Terra conferida só na Wikipédia (páginas do Observatório Nacional pedem senha); na questão 85 de 2013, a resolução iguala a força da mola à magnética, como a prova pressupõe.
+
+### No app
+- Farol de dínamo: a frequência mostrada era o dobro da que corresponde à rotação usada na conta da tensão; corrigida.
+- Enem 2017, questão 133: marcadores e maiúsculas do enunciado corrigidos.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
