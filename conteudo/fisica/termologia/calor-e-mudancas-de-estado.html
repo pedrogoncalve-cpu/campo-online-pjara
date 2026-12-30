@@ -1,0 +1,73 @@
+<script type="application/json" data-j="meta">
+{"capa":{"exp":"cafe-no-fogao","v":"m=1000,Tf=100,P=2500"},
+"pre":["Temperatura e escalas termométricas","Energia e potência"],
+"bncc":["EM13CNT101","EM13CNT102"],
+"enem":[],
+"ref":[]}
+</script>
+<header>
+<p>Por que uma chaleira cheia demora mais para ferver? E por que a água do pote de barro fica mais fresca que o ar? Um único conceito responde às duas perguntas: calor é energia em trânsito.</p>
+</header>
+
+<section data-t="Calor">
+<h2>O que é calor?</h2>
+<p>As partículas de qualquer corpo estão em agitação constante. A <b>temperatura</b> mede o grau dessa agitação: quanto maior a temperatura, mais intensa ela é.</p>
+<p>Quando dois corpos com temperaturas diferentes se encostam, as partículas mais agitadas passam energia para as menos agitadas. Essa energia em trânsito, que vai espontaneamente do corpo mais quente para o mais frio, é o <b>calor</b>. A troca para quando as temperaturas se igualam: é o <b>equilíbrio térmico</b>.</p>
+<div data-exp="dois-blocos" data-desafio="Faça o calor passar da direita para a esquerda e terminar em 50 °C." data-ok="v.B>v.A&&v.A+v.B===100"></div>
+<div class="at"><b>Atenção.</b> Um corpo não “tem” calor. Ele tem temperatura e energia térmica. Calor é só a energia que passa de um corpo para outro.</div>
+</section>
+
+<section data-t="Calor sensível">
+<h2>Calor sensível: quando a temperatura muda</h2>
+<p>Se um corpo recebe calor e sua temperatura sobe, sem mudar de estado, dizemos que ele recebeu <b>calor sensível</b>. A quantidade depende de três fatores: a massa, a variação de temperatura e o material.</p>
+\[Q = m \cdot c \cdot \Delta T\]
+<p class="onde">Q: calor (cal); m: massa (g); c: calor específico (cal/g·°C); ΔT: variação de temperatura (°C). 1 cal ≈ 4,18 J.</p>
+<h3>O material importa</h3>
+<p>O <b>calor específico</b> é a energia necessária para elevar em 1 °C a temperatura de 1 g da substância. O da água é alto, 1 cal/g·°C. O do ferro é cerca de nove vezes menor. Compare os quatro materiais recebendo exatamente o mesmo calor:</p>
+<div data-exp="mesmo-calor" data-desafio="Deixe a areia com 50 °C (±1)." data-ok="Math.abs(r.T[2]-50)<=1"></div>
+<p>É por isso que, na praia, a areia queima o pé enquanto o mar continua agradável, embora os dois recebam o mesmo sol. O calor específico é um dos motivos dessa diferença.</p>
+<h3>Quanto tempo leva para esquentar?</h3>
+<p>Uma chama entrega energia em certo ritmo, a <b>potência</b> (P). Conhecendo o calor necessário, encontramos o tempo: \(\Delta t = Q/P\), com Q em joules e P em watts.</p>
+<div data-exp="cafe-no-fogao" data-nome="Esquentando a água do café" data-desafio="Leve 2 000 g de água a 90 °C em menos de 4 minutos." data-ok="v.m>=2000&&v.Tf>=90&&r.tm<4"></div>
+<div class="ex"><h3>Exemplo resolvido</h3><p>Uma chama fornece 1 500 W à água. Quanto tempo ela leva para aquecer 500 g de água de 20 °C a 80 °C?</p><ol><li>Calor: Q = 500 · 1 · 60 = 30 000 cal</li><li>Em joules: 30 000 · 4,18 = 125 400 J</li><li>Tempo: 125 400 / 1 500 ≈ <b>84 s</b></li></ol><p>Na prática demora mais, porque parte do calor escapa para o ar e para a chaleira.</p></div>
+</section>
+
+<section data-t="Trocas de calor">
+<h2>Trocas de calor: o que um perde, o outro ganha</h2>
+<p>Ao misturar água quente com água fria, a quente cede calor e a fria recebe. Se nada escapar para o ambiente, as duas quantidades são iguais, e a soma das trocas é zero:</p>
+\[Q_{\text{cedido}} + Q_{\text{recebido}} = 0\]
+<p class="onde">O calor cedido entra com sinal negativo, porque ΔT é negativo.</p>
+<div data-exp="banho-de-cuia" data-nome="Misturando água para o banho" data-desafio="Prepare pelo menos 10 L de banho entre 37 °C e 39 °C." data-ok="v.mq+v.mf>=10&&r.Te>=37&&r.Te<=39"></div>
+<div class="ex"><h3>Exemplo resolvido</h3><p>Quantos litros de água a 24 °C devem ser misturados a 3 L de água a 80 °C para o banho ficar a 38 °C?</p><ol><li>Quente: 3 · (38 − 80) = −126</li><li>Fria: m · (38 − 24) = 14 · m</li><li>Soma zero: 14 · m = 126, logo m = 9 kg, ou <b>9 L</b></li></ol><p>Confira no experimento: 3 L, 80 °C, 9 L e 24 °C.</p></div>
+</section>
+
+<section data-t="Calor latente">
+<h2>Calor latente: quando o estado muda</h2>
+<p>Aqueça gelo e acompanhe o termômetro. A temperatura sobe até 0 °C e então <b>para</b>, embora o fogo continue aceso. A energia passou a ser usada para desfazer a organização das partículas do gelo, e não para agitá-las mais. O mesmo acontece a 100 °C, na fervura.</p>
+\[Q = m \cdot L\]
+<p class="onde">L: calor latente. Para a água ao nível do mar: 80 cal/g na fusão e 540 cal/g na vaporização.</p>
+<p>No gráfico, cada mudança de estado aparece como um trecho horizontal, o <b>patamar</b>.</p>
+<div data-exp="gelo-ao-vapor" data-desafio="Derreta exatamente metade do gelo." data-ok="r.i===1&&Math.abs(r.p-.5)<.001"></div>
+<p>O patamar da fervura é o mais longo: vaporizar 1 g de água gasta mais de cinco vezes a energia necessária para levá-la de 0 °C a 100 °C. Nos engenhos, isso significa muito tempo de fornalha:</p>
+<div data-exp="engenho-rapadura" data-nome="O engenho de rapadura" data-desafio="Evapore 100 kg de água em menos de 1 hora." data-ok="v.m>=100&&r.tt<60"></div>
+<div class="ex"><h3>Exemplo resolvido</h3><p>Quanto calor transforma 200 g de gelo a 0 °C em água a 20 °C?</p><ol><li>Derreter: 200 · 80 = 16 000 cal</li><li>Aquecer: 200 · 1 · 20 = 4 000 cal</li><li>Total: <b>20 000 cal</b>, ou 20 kcal</li></ol></div>
+<div class="at"><b>Atenção.</b> Aumentar o fogo de uma panela aberta que já ferve não deixa a água mais quente. Só faz a água evaporar mais depressa.</div>
+</section>
+
+<section data-t="Evaporação">
+<h2>Evaporação: esfriar sem geladeira</h2>
+<p>A água não precisa ferver para virar vapor. Na superfície, ela <b>evapora</b> em qualquer temperatura, e para isso também absorve calor latente: cerca de 2 400 J por grama perto da temperatura ambiente.</p>
+<p>O barro tem poros. Um pouco de água atravessa a parede do pote, evapora do lado de fora e retira calor da água que ficou dentro. O suor resfria a pele do mesmo jeito.</p>
+<div data-exp="pote-de-barro" data-nome="O pote de barro" data-desafio="Num dia de 36 °C ou mais, faça a água esfriar pelo menos 10 °C." data-ok="v.T>=36&&r.dT>=10"></div>
+<p>Com ar seco e vento, a evaporação é intensa. Com ar úmido, ela quase para, e o pote perde o efeito.</p>
+<div class="sintese"><h3>Em resumo</h3><ol><li>Calor é energia que passa do corpo mais quente para o mais frio.</li><li>Se a temperatura muda: Q = m · c · ΔT.</li><li>Se o estado muda: Q = m · L, com temperatura constante em uma substância pura, sob pressão constante.</li><li>Num sistema isolado, a soma dos calores trocados é zero.</li></ol></div>
+</section>
+
+<script type="application/json" data-j="questoes">
+[
+{"n":"Fixação","p":"Uma panela de alumínio de 300 g (c = 0,22 cal/g·°C) é aquecida de 20 °C a 120 °C. O calor recebido por ela é","o":["660 cal","2 200 cal","6 600 cal","7 920 cal","30 000 cal"],"a":2,"r":"Q = 300 · 0,22 · 100 = 6 600 cal."},
+{"n":"Fixação","p":"Misturam-se 200 g de água a 90 °C com 300 g de água a 20 °C, sem perdas. A temperatura final é","o":["42 °C","48 °C","55 °C","62 °C","70 °C"],"a":1,"r":"T = (200 · 90 + 300 · 20) / 500 = 24 000 / 500 = 48 °C."},
+{"n":"Aprofundamento","p":"Uma cozinheira mantém o fogo alto depois que a água da panela aberta começou a ferver, para o macarrão cozinhar mais rápido. Em relação ao fogo baixo que apenas mantém a fervura, essa atitude","o":["aumenta a temperatura da água e acelera o cozimento.","diminui o calor latente de vaporização da água.","mantém a temperatura da água e aumenta a evaporação.","reduz a temperatura da água, pois o vapor leva calor.","aumenta o calor específico da água."],"a":2,"r":"Na fervura, sob pressão constante, a temperatura não muda. A energia a mais só vaporiza mais água, e se gasta gás à toa."},
+{"n":"Desafio","p":"Colocam-se 50 g de gelo a 0 °C em 250 g de água a 30 °C, num recipiente isolado. A temperatura final é, aproximadamente,","o":["0 °C","11,7 °C","15 °C","25 °C","28 °C"],"a":1,"r":"Esfriando até 0 °C, a água liberaria 250 · 30 = 7 500 cal. Derreter o gelo usa 50 · 80 = 4 000 cal. Sobram 3 500 cal para 300 g de água: 3 500 / 300 ≈ 11,7 °C."}
+]
+</script>

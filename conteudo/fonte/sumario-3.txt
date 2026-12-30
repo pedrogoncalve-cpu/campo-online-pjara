@@ -1,0 +1,143 @@
+# P portugues Português e Literatura LGG
+## comunicacao Comunicação e língua
+Linguagem, língua e funções da linguagem | | funcoes-da-linguagem | | LP01 LGG101 | 1 19
+Variação linguística e preconceito | P1.1 | variacao-linguistica | O mapa das palavras: macaxeira, aipim, mandioca | LP10 LGG401 LGG402 | 25 26 27
+Oralidade e escrita | P1.1 | | Da fala à escrita: retextualize a entrevista | LP16 LGG402 | 25 26
+## leitura Leitura e sentido
+Estratégias de leitura: tema, ideia central e inferência | P1.1 | inferencia-e-pressupostos | | LP01 LP07 LGG103 | 21 23
+Denotação, conotação e figuras de linguagem | P2.1 | denotacao-conotacao figuras-de-linguagem | | LP06 | 16 18
+Ironia, humor e ambiguidade | P2.2 | ironia-e-humor | | LP06 | 21 23
+Intertextualidade | P2.1 | intertextualidade | | LP03 LP50 | 3 22
+## generos Gêneros e textos
+Gêneros e tipos textuais | P2.1 | generos-textuais | | LP01 LP49 | 1 18
+A narrativa e os tipos de discurso | P3.1 | tipos-de-discurso | | LP07 LP49 | 16 18
+Notícia, reportagem e checagem de fatos | P3.1 | checagem-de-noticias | | LP36 LP38 LP39 LP40 | 21 23 24
+Textos multimodais e publicidade | P3.1 | textos-multimodais | | LP14 LP44 LGG103 | 21 24
+Gêneros digitais | P3.1 | generos-digitais | | LP20 LP43 LGG701 | 28 29 30
+Divulgação científica e texto instrucional | P3.1 | | Do artigo à manchete: o que se perde? | LP31 LP32 LP34 | 1 23
+## gramatica Gramática e norma-padrão
+Fonética, ortografia e acentuação | | acentuacao-grafica | | LP09 | 27
+Formação de palavras | P4.1 | | Monte a palavra: radical e afixos | LP08 LP10 | 18 27
+Classes de palavras | P4.2 | classes-de-palavras | | LP08 LP09 | 18 27
+Verbo: tempos, modos e efeitos de sentido | P4.3 | | O modo verbal muda a certeza | LP07 LP08 | 18 27
+Termos da oração | P4.3 | | Desmonte a oração | LP08 LP09 | 18
+Período composto | P4.5 | | Ligue as orações e veja o sentido | LP08 LP02 | 18
+Concordância verbal e nominal | P4.5 | concordancia-verbal | | LP08 LP09 | 27
+Regência e crase | P4.5 | uso-da-crase | | LP08 LP09 | 27
+Colocação pronominal | P4.5 | | Próclise, mesóclise ou ênclise? | LP08 LP09 | 25 27
+Pontuação | P4.6 | virgula-muda-sentido | | LP06 LP08 | 18 27
+## argumentacao Coesão e argumentação
+Coesão e coerência | P4.6 | conectivos-e-coesao | | LP02 LP08 | 18
+Argumentação: tese e tipos de argumento | P5.1 | tipos-de-argumento | | LP05 LP07 LGG302 | 22 24
+Clareza, paragrafação e reescrita | P5.1 | legibilidade-do-texto | | LP15 | 18 24
+## redacao Redação do Enem
+A redação do Enem e as cinco competências | P5.2 | nota-da-redacao | | LP15 LP05 | 18 24 27
+Repertório, projeto de texto e desenvolvimento | P6.1 | | Monte o projeto de texto | LP11 LP12 LP15 | 22 24
+A proposta de intervenção | P6.2 | proposta-de-intervencao | | LP27 LGG304 | 24
+## teoria-literaria O texto literário
+O que é literatura? Gêneros literários | P2.2 | | Um enredo em três gêneros | LP46 LP49 | 15 16
+Poesia: verso, ritmo e rima | P7.1 | metrica-do-cordel rimas-do-cordel | | LP49 LGG601 | 16 17
+Cordel e poesia popular do Nordeste | P7.2 | *xilogravura-espelhada | Patativa do Assaré: a voz do sertão | LP10 LP52 LGG601 | 16 17 26
+## literatura Literatura brasileira e portuguesa
+Trovadorismo, Humanismo e Classicismo | P7.2 H3.2 | | Cantigas de amor, amigo, escárnio e maldizer | LP48 LP52 | 15 16
+Literatura de informação e Barroco | P8.1 H6.2 | escolas-literarias | A antítese em Gregório de Matos | LP48 LP52 | 15 16
+Arcadismo | P8.2 H6.6 | | O campo ideal e o campo real | LP48 LP52 | 15 16
+Romantismo | P8.3 H8.1 | | Três gerações de poetas; Iracema e a fundação do Ceará | LP48 LP49 LP52 | 15 16 17
+Realismo e Naturalismo | P8.4 H8.2 | | Dom Casmurro: dá para confiar no narrador? | LP48 LP49 LP52 | 15 16 17
+Parnasianismo e Simbolismo | P8.5 | | Forma ou música? Compare os sonetos | LP48 LP52 | 15 16
+Pré-Modernismo | P8.5 H10.2 | | O sertão de Euclides da Cunha | LP48 LP52 | 15 17
+Modernismo: vanguardas e Semana de 22 | P8.6 A4.4 | poesia-modernista | | LP48 LP50 LP52 | 15 16 17
+O romance de 30 e o sertão na literatura | P8.8 | literatura-do-sertao | | LP46 LP52 | 15 17
+Geração de 45, Guimarães Rosa e Clarice Lispector | P8.9 | | Invente palavras como Rosa | LP48 LP52 | 15 16
+Literatura contemporânea, negra e indígena | P8.10 | literatura-contemporanea | | LP51 LP52 | 15 17
+Literaturas africanas de língua portuguesa | P8.10 H11.6 | | Mapa: autores e países | LP48 LP52 | 15 17 20
+
+# N ingles Inglês LGG
+## reading Estratégias e vocabulário
+Estratégias de leitura | P2.1 | skimming-scanning | | LGG403 LGG103 | 5 6
+Cognatos e falsos cognatos | N1.1 | false-friends | | LGG403 | 5
+Formação de palavras em inglês | N1.2 | prefixes-suffixes | | LGG403 | 5
+## grammar Gramática em contexto
+Presente, passado e futuro simples | N1.1 | simple-tenses | | LGG403 | 5
+Tempos contínuos e perfeitos | N2.1 | | A linha do tempo dos verbos | LGG403 | 5
+Pronomes e referência | N2.1 | reference-pronouns | | LGG403 LGG103 | 5
+Verbos modais | N2.1 | modal-verbs | | LGG403 | 5
+Phrasal verbs e expressões idiomáticas | N2.1 | phrasal-verbs | | LGG403 | 5
+Conectivos, comparações e condicionais | N2.1 | | If: a condição e o resultado | LGG403 LGG103 | 5
+Voz passiva e discurso indireto | N2.2 | | Quem fez? Da ativa à passiva | LGG403 | 5
+## genres Gêneros textuais
+Notícias, anúncios e redes sociais | N1.1 | english-genres | | LGG403 LGG103 | 6 7
+Charges, cartuns e campanhas | N3.1 | cartoons-and-campaigns | | LGG403 LGG302 | 6 7
+Rótulos, instruções e infográficos | N3.1 | pesticide-label water-infographic | | LGG403 CNT104 | 6 7
+Poemas e canções | N3.1 | | Leia o poema verso a verso | LGG403 LGG602 | 7 8
+## society Inglês e sociedade
+O inglês no mundo | N1.2 | anglicisms | Mapa: onde e como se fala inglês | LGG401 LGG403 | 8
+Temas globais em inglês | N3.1 | global-issues | | LGG403 LGG303 | 7 8
+
+# E espanhol Espanhol LGG
+## mundo O espanhol no mundo
+O espanhol no mundo | | paises-hispanos | | LGG401 LGG102 | 8
+## primeiros-passos Primeiros passos
+Sons, letras e saudações | E1.1 | | Escute e escolha: os sons do espanhol | LGG401 LGG402 | 5
+Números, horas e datas | E2.1 | numeros-en-espanol que-hora-es | | LGG401 | 5
+Artigos, contrações e substantivos | E2.1 | articulos-contracciones | | LGG401 | 5
+Verbos no presente | E2.1 | conjugacion-presente | | LGG401 | 5
+Verbos no passado e no futuro | E2.4 | | Hice ou he hecho? | LGG401 | 5
+Pronomes e formas de tratamento | E2.4 | | Tú, vos ou usted? | LGG401 LGG402 | 5 8
+Muy, mucho e outros intensificadores | E2.3 | muy-mucho | | LGG401 | 5
+## diferencas Português e espanhol: diferenças
+Falsos amigos | E1.1 | heterosemanticos | | LGG401 | 5
+Heterogenéricos e heterotônicos | E2.3 | heterogenericos heterotonicos | | LGG401 | 5
+## leitura Leitura em espanhol
+Estratégias de leitura e conectores | E3.1 P2.1 | marcadores-del-discurso | | LGG401 LGG103 | 5 6
+Gêneros textuais em espanhol | E4.1 | generos-en-espanol | | LGG401 LGG103 | 6 7
+Literatura e canção hispânicas | E4.2 | | Um poema de Rubén Darío, verso a verso | LGG401 LGG602 | 7 8
+América Latina: cultura, memória e diversidade | E4.2 | america-latina-temas | | LGG102 LGG401 | 7 8
+
+# A artes Artes LGG
+## visual Cor, forma e imagem
+O que é arte? Elementos da linguagem visual | | | Ponto, linha e plano: componha | LGG602 LGG603 | 12 13
+Cor | A1.1 | circulo-cromatico cor-luz-rgb | | LGG602 LGG603 | 12 13
+Espaço, perspectiva e proporção | A1.1 | perspectiva-ponto-de-fuga proporcao-aurea | | LGG601 LGG603 | 12 13
+Simetria, padrões e composição | A1.1 | simetria-e-padroes | | LGG603 MAT105 | 12 13
+## tecnicas Técnicas e linguagens
+Gravura e xilogravura | A1.4 | xilogravura-espelhada | | LGG601 LGG603 | 12 13 14
+Fotografia | A1.2 | fotografia-exposicao | | LGG603 LGG703 | 12 13
+Cinema e audiovisual | A2.2 | cinema-linguagem | | LGG103 LGG703 | 12 13
+## musica Música
+Ritmo, melodia e harmonia | | ritmo-e-andamento notas-e-frequencias | | LGG201 LGG603 | 12 13
+Música nordestina | A3.1 | trio-pe-de-serra | | LGG601 LGG604 | 12 14
+Música brasileira e história | A3.2 | tropicalia-e-mpb | | LGG601 LGG604 | 12 13 14
+## historia História da arte
+Da arte rupestre à Idade Média | A1.1 H1.2 | linha-do-tempo-da-arte | | LGG601 | 12 13
+Do Renascimento ao século XIX | A4.1 H5.1 | | A luz de Caravaggio e a de Monet | LGG601 LGG602 | 12 13
+Arte indígena, africana e afro-brasileira | A4.1 H4.1 | arte-afro-indigena | | LGG601 LGG604 | 12 14
+Vanguardas europeias e modernismo brasileiro | A4.2 | vanguardas-europeias | | LGG601 LGG602 | 12 13
+Arte pop e arte contemporânea | A4.4 | pop-art arte-urbana | | LGG601 LGG604 | 12 13
+## cena Cultura popular, dança e teatro
+Patrimônio cultural | A4.1 | patrimonio-cultural | | LGG601 CHS104 | 12 14
+Manifestações da cultura popular | A5.1 | manifestacoes-populares | | LGG601 LGG604 | 12 14
+Dança: corpo, espaço e tempo | A3.1 | *dancas-populares | Níveis, direções e tempos do movimento | LGG501 LGG603 | 12 13
+Teatro | A5.2 | teatro-do-oprimido | Do teatro grego ao palco de hoje | LGG603 LGG604 | 12 13
+
+# X educacao-fisica Educação~Física LGG
+## praticas Jogos, danças e lutas
+Jogos e brincadeiras | | jogos-populares jogos-indigenas | | LGG501 LGG503 | 9 11
+Danças | X1.1 | dancas-populares | | LGG501 LGG503 | 9 11
+Capoeira e outras lutas | X1.1 | capoeira lutas-e-capoeira | | LGG502 LGG503 | 9 11
+## exercicio Corpo e exercício
+Capacidades físicas e movimento | B6.4 | capacidades-fisicas | | LGG501 | 9 10
+Coração, energia e esforço | X2.1 B6.3 B2.4 | frequencia-cardiaca sistemas-energeticos | | LGG501 CNT207 | 9 10
+Ginástica e princípios do treinamento | X2.2 | principios-do-treinamento | | LGG501 LGG503 | 9 10
+Hidratação, alimentação e calor | X2.2 | hidratacao-no-calor | | LGG503 CNT207 | 9 10
+## saude Saúde
+Atividade física e saúde | X2.2 | atividade-fisica-oms | | LGG503 CNT207 | 10 11
+Postura e ergonomia | X2.1 F6.2 | ergonomia-da-carga postura-no-celular | | LGG501 CNT306 | 9 10
+Primeiros socorros no esporte | X3.1 | | Compressões no ritmo certo | CNT207 CNT306 | 9 11
+## esportes Esportes e aventura
+Esportes: classificação, regras e tática | X2.1 | esportes-coletivos | Três contra dois: crie a superioridade | LGG501 LGG503 | 9 11
+Esportes paralímpicos e inclusão | X4.1 | esportes-paralimpicos | | LGG502 LGG503 | 10 11
+Práticas corporais de aventura | X3.2 | praticas-de-aventura | | LGG503 CNT306 | 9 11
+## sociedade Corpo, esporte e sociedade
+Esporte, mídia, negócio e doping | X4.1 | esporte-espetaculo-doping | | LGG502 CHS303 | 10 11
+Corpo, mídia e padrões de beleza | X3.1 | corpo-e-midia | | LGG502 | 10 11

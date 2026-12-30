@@ -1,0 +1,214 @@
+/* Lab do Campo: livro digital (rota #estudar e #ler) e ajuste das cenas SVG.
+   O conteúdo fica em conteudo/<disciplina>/<unidade>/<capitulo>.html; aqui só há código.
+   app.html chama window.ESTUDAR(LAB) antes de abrir a primeira rota. */
+
+/* ===== Cenas: ids únicos e textos legíveis no celular ===== */
+window.CENA = (() => {
+  let n = 0;
+  // Torna únicos os ids de um SVG em texto, para que cenas iguais convivam na mesma página.
+  const uid = (svg, u = 'u' + (++n)) => svg
+    .replace(/(\s)id="([^"]+)"/g, (_, e, i) => `${e}id="${i}_${u}"`)
+    .replace(/url\((&quot;|['"]?)#([^)'"&]+)\1\)/g, (_, q, i) => `url(#${i}_${u})`)
+    .replace(/href="#([^"]+)"/g, (_, i) => `href="#${i}_${u}"`);
+
+  const PX = 11.5;            // tamanho mínimo desejado, em px de tela
+  const LONGO = 34;           // etiqueta maior que isso vira legenda abaixo da cena
+  const chave = v => Object.values(v).map(x => typeof x === 'number' ? x.toFixed(3) : x).join('|');
+
+  // Aumenta os textos pequenos sem sair da cena, da própria caixa ou por cima de outro texto.
+  function fit(host, leg, v) {
+    const svg = host.firstElementChild;
+    if (!svg || svg.tagName.toLowerCase() !== 'svg') return;
+    const L = svg.clientWidth;
+    if (!L || L >= 560) { if (leg && leg.textContent) leg.textContent = ''; host._fit = null; return }
+    const esc = L / 800, its = [], fora = [];
+    const T = [...svg.querySelectorAll('text')].filter(el => el.textContent.trim() && !el.closest('.hqp,defs')), some = new Set();
+    const ehTag = el => { const p = el.parentNode, rc = el.previousElementSibling; return rc && rc.tagName === 'rect' && p.childElementCount === 2 && rc.getAttribute('rx') === '10.5' && /^translate/.test(p.getAttribute('transform') || '') };
+    const ler = el => { const t = [...el.children]; return (t.length > 1 ? t.map(x => x.textContent).join(' ') : el.textContent).replace(/\s+/g, ' ').trim() };
+    T.forEach(el => {
+      const tx = ler(el), p = el.parentNode;
+      if (p.classList.contains('hqi')) { p.style.display = 'none'; if (tx.length > 14 && !fora.includes(tx)) fora.push(tx); return } // quadro de rodapé
+      if (some.has(p)) { if (tx.length > 14) fora.push(tx); return }
+      if (ehTag(el)) { if (tx.length > LONGO) { fora.push(tx); p.style.display = 'none' } else its.push({ el, g: p, tx }); return }
+      if (tx.length > 46 && !/^["“]/.test(tx) && !(+el.getAttribute('font-size') >= 20)) {
+        // cartão de rodapé (grupo largo e baixo): vai inteiro para a legenda, sem deixar caixa vazia
+        const b = p !== svg && p.getBoundingClientRect();
+        if (b && b.width > L * .6 && b.height < svg.clientHeight * .36) { some.add(p); p.style.display = 'none'; for (let q = its.length - 1; q >= 0; q--) if (its[q].el.parentNode === p) { const [m] = its.splice(q, 1); if (m.tx.length > 14) fora.push(m.tx) } fora.push(tx) }
+        else { fora.push(tx); el.style.display = 'none' }
+        return
+      }
+      its.push({ el, g: null, tx });
+    });
+    const k = chave(v) + '#' + its.length + '#' + L;
+    let F = host._fit;
+    if (!F || F.k !== k) {
+      const B = svg.getBoundingClientRect(), caixas = [];
+      svg.querySelectorAll('rect').forEach(r => { if (r.closest('.hqp,.hqi,defs,clipPath')) return; const b = r.getBoundingClientRect(); if (b.width < L * .92 && b.width > 6) caixas.push(b) });
+      const calc = its => {
+      const M = its.map(({ el, g }) => {
+        const b = (g || el).getBoundingClientRect(), fs = parseFloat(getComputedStyle(el).fontSize) || 12;
+        const m = el.getCTM(), e = m ? Math.hypot(m.a, m.b) : esc;
+        const an = g ? 'middle' : getComputedStyle(el).textAnchor;
+        const pai = g ? null : caixas.filter(c => c.left <= b.left + 1 && c.right >= b.right - 1 && c.top <= b.top + 2 && c.bottom >= b.bottom - 2).sort((x, y) => x.width * x.height - y.width * y.height)[0];
+        const alheias = caixas.filter(c => (c.right <= b.left + 1 || c.left >= b.right - 1 || c.bottom <= b.top + 1 || c.top >= b.bottom - 1));
+        return { alheias, b, fs, e, an, g: !!g, pai: pai || B, larg: pai ? pai.width : L, f: Math.max(1, Math.min(2.6, PX / (fs * e))), rot: m && Math.abs(m.b) > .05 };
+      });
+      const cx = m => { const { b, f, an } = m, w = b.width * f, h = b.height * f; const x = an === 'start' ? b.left : an === 'end' ? b.right - w : b.left + (b.width - w) / 2, y = m.g || m.rot ? b.top + (b.height - h) / 2 : b.bottom - b.height * .22 - h * .78; return [x, y, x + w, y + h] };
+      for (let r = 0; r < 26; r++) {
+        let mexeu = false; const C = M.map(cx), menos = new Set();
+        M.forEach((m, i) => {
+          const [a, b, c, d] = C[i], P = m.pai;
+          if (m.f > 1 && (m.g ? c - a > B.width - 4 : a < P.left - .5 || c > P.right + .5 || b < P.top - 1.5 || d > P.bottom + 1.5 || m.alheias.some(q => a < q.right && c > q.left && b + 2 < q.bottom && d - 2 > q.top))) menos.add(i);
+          for (let j = i + 1; j < M.length; j++) { const q = C[j]; if (a < q[2] && c > q[0] && b + 1 < q[3] && d - 1 > q[1]) { if (m.f > 1 && m.f >= M[j].f * .9) menos.add(i); if (M[j].f > 1 && M[j].f >= m.f * .9) menos.add(j) } }
+        });
+        menos.forEach(i => { M[i].f = Math.max(1, M[i].f * .93); mexeu = true });
+        if (!mexeu) break;
+      }
+      return M.map(m => { let dx = 0; if (m.g) { const [a, , c] = cx(m); dx = a < B.left + 2 ? B.left + 2 - a : c > B.right - 2 ? B.right - 2 - c : 0 } return [m.f, m.fs * m.f, dx / esc, m.f * m.fs * m.e, m.larg] }) };
+      // o que continuar miúdo e for frase também vai para a legenda, o que abre espaço para o resto
+      let f = calc(its); const sai = new Set(); its.forEach((x, i) => { if (f[i][3] < 8.4 && x.tx.length >= 20 && f[i][4] > L * .33 && !/[→←↑↓]|^["“]/.test(x.tx)) sai.add(i) });
+      if (sai.size) { its.forEach((x, i) => { if (sai.has(i)) (x.g || x.el).style.display = 'none' }); const g = calc(its.filter((x, i) => !sai.has(i))); let n = 0; f = its.map((x, i) => sai.has(i) ? null : g[n++]) }
+      host._fit = F = { k, f };
+    }
+    its.forEach((x, i) => { if (F.f[i] === null) { fora.push(x.tx); (x.g || x.el).style.display = 'none' } });
+    if (leg) { const h = [...new Set(fora)].join('\n'); if (leg._t !== h) { leg._t = h; leg.replaceChildren(...[...new Set(fora)].map(t => { const s = document.createElement('span'); s.textContent = t; return s })) } }
+    its.forEach(({ el, g }, i) => {
+      const [f, fs, dx] = F.f[i] || [1]; if (!(f > 1.02)) return;
+      if (g) g.setAttribute('transform', `translate(${dx.toFixed(1)} 0) ${g.getAttribute('transform')} scale(${f.toFixed(2)})`);
+      else { el.style.fontSize = fs.toFixed(1) + 'px'; el.querySelectorAll('tspan[font-size]').forEach(t => { t.style.fontSize = (+t.getAttribute('font-size') * f).toFixed(1) + 'px' }) }
+    });
+  }
+  return { uid, fit };
+})();
+
+/* ===== Livro ===== */
+window.ESTUDAR = LAB => {
+  const { app, XE, foot, RM } = LAB, $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
+  window.LAB = LAB;
+  const NOVOS = {}, prontos = {}, POS = {};
+  // Experimento novo, criado para o livro: conteudo/<disciplina>/<unidade>/experimentos.js
+  LAB.novo = (id, x) => { NOVOS[id] = { id, ...x } };
+  LAB.exp = id => NOVOS[id] || LAB.sim(id);
+
+  let PG = {}; try { PG = JSON.parse(localStorage.getItem('lab-livro') || '{}') || {} } catch (e) { }
+  const pg = c => PG[c] = PG[c] || { q: [], d: [] }, grava = () => { try { localStorage.setItem('lab-livro', JSON.stringify(PG)) } catch (e) { } };
+  const marca = (c, k, x) => { const L = pg(c)[k]; if (!L.includes(x)) { L.push(x); grava() } };
+
+  const script = src => prontos[src] = prontos[src] || new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => { delete prontos[src]; no(Error(src)) }; document.head.append(s) });
+  const indice = () => script('conteudo/indice.js').then(() => window.INDICE);
+  const param = () => new URLSearchParams(location.hash.split('?')[1] || '');
+  const tex = h => h.replace(/\\\[([\s\S]+?)\\\]|\\\(([\s\S]+?)\\\)/g, (m, d, i) => { const t = (d || i).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'); try { return katex.renderToString(t, { displayMode: !!d, throwOnError: false, strict: false }) } catch (e) { return `<i>${XE(t)}</i>` } });
+  const ABAS = a => `<nav class="abas" aria-label="Seções do site"><a href="#estudar"${a ? ' aria-current="page"' : ''}>Estudar</a><a href="#inicio"${a ? '' : ' aria-current="page"'}>Experimentos</a></nav>`;
+  LAB.ABAS = ABAS;
+  const aviso = (t, p) => `<main class="wrap"><div class="xbox"><h2>${t}</h2><p>${p}</p><p><a class="btn" href="#estudar">Voltar ao sumário</a></p></div></main>` + foot;
+  const SEMNET = 'Este conteúdo ainda não foi guardado neste aparelho. Conecte-se à internet e abra de novo. Depois disso, a unidade inteira funciona sem internet.';
+  const fonte = () => { if ($('#livro-fonte')) return; const l = document.createElement('link'); l.id = 'livro-fonte'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap'; document.head.append(l) };
+
+  /* --- sumário: disciplina > unidade > capítulo --- */
+  LAB.XROUTES['estudar'] = async () => {
+    LAB.kill3(); fonte(); const h0 = location.hash; let I;
+    try { I = await indice() } catch (e) { if (location.hash === h0) app.innerHTML = aviso('Sumário indisponível', SEMNET); return }
+    if (location.hash !== h0) return;
+    const d = param().get('d'), D = d && I[d], nc = D => D.u.reduce((a, u) => a + u.c.length, 0), np = D => D.u.reduce((a, u) => a + u.c.filter(c => c.s).length, 0);
+    if (!D) {
+      app.innerHTML = `<header class="shead xh"><div class="wrap"><h1 class="disp">Estudar</h1><p class="ctx">O livro digital do Lab do Campo. A teoria vem completa, com os experimentos dentro da explicação. Escolha a disciplina.</p></div></header><main class="wrap livro">${ABAS(1)}<div class="lds">${Object.entries(I).map(([k, D]) => `<a class="ld ${LAB.DC[D.n] || ''}" href="#estudar?d=${k}"><b>${D.n}</b><span>${D.u.length} unidades, ${nc(D)} capítulos</span><small>${np(D) ? np(D) + (np(D) > 1 ? ' disponíveis' : ' disponível') : 'em preparação'}</small></a>`).join('')}</div></main>` + foot; return
+    }
+    app.innerHTML = `<header class="shead xh"><div class="wrap"><a class="back" href="#estudar">← Todas as disciplinas</a><h1 class="disp">${D.n}</h1><p class="ctx">${D.u.length} unidades na sequência de estudo. Os capítulos em cinza ainda estão em preparação.</p></div></header><main class="wrap livro ${LAB.DC[D.n] || ''}">${D.u.map((u, i) => `<section class="lu"><h2>Unidade ${i + 1}. ${u.t}</h2><ol>${u.c.map((c, j) => { const k = `${d}/${u.id}/${c.id}`, P = PG[k]; return c.s ? `<li><a href="#ler?c=${k}"><b>${j + 1}. ${c.t}</b>${P && P.q.length ? `<small>${P.q.length} ${P.q.length > 1 ? 'questões certas' : 'questão certa'}</small>` : ''}</a></li>` : `<li class="falta">${j + 1}. ${c.t}</li>` }).join('')}</ol></section>`).join('')}</main>` + foot
+  };
+
+  /* --- leitura --- */
+  LAB.XROUTES['ler'] = async () => {
+    LAB.kill3(); fonte(); const h0 = location.hash, id = (param().get('c') || '').replace(/[^a-z0-9/-]/g, ''), [d, u, c] = id.split('/');
+    app.innerHTML = '<main class="wrap"><p class="ctx" style="padding:40px 0">Abrindo o capítulo…</p></main>';
+    let I, D, U, k, txt;
+    try {
+      I = await indice(); D = I[d]; U = D && D.u.find(x => x.id === u); k = U ? U.c.findIndex(x => x.id === c) : -1;
+      if (k < 0 || !U.c[k].s) { if (location.hash === h0) app.innerHTML = aviso('Capítulo em preparação', 'Este capítulo ainda não foi publicado.'); return }
+      const base = `conteudo/${d}/${u}/`;
+      const [r] = await Promise.all([fetch(base + c + '.html'), U.x ? script(base + 'experimentos.js') : 0]);
+      if (!r.ok) throw Error(r.status); txt = await r.text();
+    } catch (e) { if (location.hash === h0) app.innerHTML = aviso('Não deu para abrir o capítulo', SEMNET); return }
+    if (location.hash !== h0) return;
+    monta({ id, d, u, D, U, k, C: U.c[k], txt });
+    if (POS[id]) scrollTo(0, POS[id]);
+    guardaUnidade(d, U);
+  };
+  // Deixa a unidade toda no cache do navegador, para estudar sem internet.
+  const guardaUnidade = (d, U) => { if (navigator.serviceWorker && navigator.serviceWorker.controller) setTimeout(() => U.c.filter(c => c.s).forEach(c => fetch(`conteudo/${d}/${U.id}/${c.id}.html`).catch(() => { })), 2500) };
+
+  // milhar com espaço fino (padrão do SI), como no texto
+  const mil = s => String(s).replace(/(\d)\.(?=\d{3}(?!\d))/g, '$1\u202f'), fmt = (c, x) => mil(LAB.fv(c, x));
+  function monta(A) {
+    const { id, D, U, k, C } = A, doc = new DOMParser().parseFromString(tex(A.txt), 'text/html');
+    // o JSON é lido do texto original: suas fórmulas são processadas só na hora de mostrar
+    const cru = new DOMParser().parseFromString(A.txt, 'text/html'), JC = s => { const e = cru.querySelector(`script[data-j="${s}"]`); return e ? JSON.parse(e.textContent) : null };
+    const meta = JC('meta') || {}, Q = JC('questoes') || [], EN = (meta.enem || []).map(x => typeof x === 'string' ? (window.ENQD || {})[x] : x).filter(Boolean);
+    const ab = doc.querySelector('header'), secs = $$('section', doc.body), n = k + 1, ui = D.u.indexOf(U) + 1;
+    const rot = secs.map(s => { const t = s.dataset.t; s.removeAttribute('data-t'); return t });
+    secs.forEach((s, i) => { s.id = 's' + (i + 1); const h = s.querySelector('h2'); if (h) h.innerHTML = `${i + 1}. ${h.innerHTML}` });
+    const hab = (meta.bncc || []).map(h => `<li><b>${h}</b> ${LAB.BN[h.replace('EM13', '')] || ''}</li>`).join('');
+    const pre = (meta.pre || []).map(p => { const m = String(p).match(/^([a-z-]+\/[a-z0-9-]+\/[a-z0-9-]+)\|(.+)$/); return m ? `<a href="#ler?c=${m[1]}">${m[2]}</a>` : p });
+    const qn = secs.length + 1, NIV = ['Fixação', 'Aprofundamento', 'Desafio'];
+    const viz = i => U.c[i] && U.c[i].s ? `<a href="#ler?c=${A.d}/${A.u}/${U.c[i].id}"><small>${i < k ? 'Capítulo anterior' : 'Próximo capítulo'}</small>${i + 1}. ${U.c[i].t}</a>` : '<span></span>';
+    app.innerHTML = `<div class="cap" data-cap="${id}"><div class="cbar"><div class="cw"><a href="#estudar?d=${A.d}">← ${D.n}</a><button type="button" id="aula">Modo aula</button></div></div>
+<header class="capa"><div class="cw cg${meta.capa ? '' : ' so'}"><div><div class="csup">${D.n} · Unidade ${ui}: ${U.t} · Capítulo ${n}</div><h1>${C.t}</h1>${ab ? ab.innerHTML : ''}</div>${meta.capa ? `<div class="cena" data-capa></div>` : ''}</div>
+<div class="rot"><nav class="cw" aria-label="Seções do capítulo">${secs.map((s, i) => `<button type="button" data-vai="${s.id}">${rot[i] || (s.querySelector('h2') || {}).textContent || ''}</button>`).join('')}${Q.length ? '<button type="button" data-vai="sq">Questões</button>' : ''}</nav></div></header>
+${C.s === 'rascunho' ? '<p class="casc cw">Capítulo em rascunho: o texto ainda vai passar por revisão.</p>' : ''}${pre.length ? `<div class="cw cpre"><b>Antes de começar, vale saber:</b> ${pre.join('; ')}.</div>` : ''}
+<main>${secs.map(s => s.outerHTML).join('')}
+${Q.length ? `<section id="sq"><h2>${qn}. Questões</h2><p class="qpl" aria-live="polite"></p>${NIV.map(nv => { const L = Q.map((q, i) => [q, i]).filter(([q]) => q.n === nv); return L.length ? `<h3>${nv}</h3>` + L.map(([q, i]) => `<div class="cq" data-lq="${i}"><div class="cqp"><b>${i + 1}.</b> ${tex(q.p)}</div>${q.o.map((o, j) => `<button type="button" data-lo="${j}"><b>${'ABCDE'[j]}</b><span>${tex(o)}</span></button>`).join('')}<div class="cr" hidden></div></div>`).join('') : '' }).join('')}</section>` : ''}
+${EN.length ? `<section id="se"><h2>${qn + (Q.length ? 1 : 0)}. Questões oficiais do Enem</h2><p>Questões de provas aplicadas pelo Inep. A resolução é do Lab do Campo.</p>${EN.map(q => `<div class="qq enqq" data-ea="${q.a}"><p class="enqs"><b>Enem ${q.y}</b>, questão ${q.n}</p>${q.c.map(p => `<p>${p}</p>`).join('')}${q.f.length ? `<p class="cfon">${q.f.join(' ')}</p>` : ''}<p><b>${q.i}</b></p>${q.o.map((o, j) => `<button type="button" class="aop" data-ej="${j}"><b>${'ABCDE'[j]})</b> ${o}</button>`).join('')}<div class="fb enr" hidden><p></p><p><b>Resolução:</b> ${LAB.KIN(q.r)}</p></div></div>`).join('')}</section>` : ''}
+<section id="sr" class="cref">${hab ? `<h2>Habilidades da BNCC</h2><ul>${hab}</ul>` : ''}${(meta.ref || []).length ? `<h2>Referências</h2><ul>${meta.ref.map(r => `<li>${r}</li>`).join('')}</ul>` : ''}</section></main>
+<div class="cw cviz">${viz(k - 1)}${viz(k + 1)}</div><div id="cnav"><button type="button" id="ant">Anterior</button><span id="cpos"></span><button type="button" id="prox">Próxima</button></div></div>` + foot;
+    const raiz = $('.cap'); document.documentElement.classList.remove('emaula');
+
+    /* experimentos no texto */
+    const labs = [], vivo = () => raiz.isConnected;
+    const pinta = (l, t, kk) => { let s; try { s = l.x.draw(l.v, l.r, t, kk) } catch (e) { console.error(l.x.id, e); return } l.cena.innerHTML = `<svg viewBox="0 0 800 420" role="img" aria-label="${XE('Cena: ' + l.x.t)}">${CENA.uid(s, l.u)}</svg>`; CENA.fit(l.cena, l.leg, l.v) };
+    const olho = new IntersectionObserver(es => es.forEach(e => { const l = labs.find(l => l.cena === e.target); if (!l) return; if (e.isIntersecting && !l.vis && !l.mexeu) l.k0 = performance.now(); l.vis = e.isIntersecting; if (l.vis && (RM || !l.ja)) { l.ja = 1; pinta(l, RM ? 0 : performance.now() / 1000, RM ? 99 : 0) } }), { rootMargin: '80px 0px' });
+    const nasce = (cena, x, v, leg) => { const l = { x, v, cena, leg, u: 'c' + labs.length, k0: performance.now(), r: x.run(v) }; labs.push(l); olho.observe(cena); return l };
+    const inicial = (x, txt) => { const v = { seed: 7 }; x.c.forEach(c => v[c.id] = c.v); (txt || '').split(',').forEach(p => { const [a, b] = p.split('='); if (b !== undefined) v[a.trim()] = isNaN(+b) ? b.trim() : +b }); return v };
+    let ne = 0;
+    $$('[data-exp]', raiz).forEach(el => {
+      const x = LAB.exp(el.dataset.exp); if (!x) { console.error('Experimento não encontrado: ' + el.dataset.exp); el.remove(); return }
+      ne++; const u = 'e' + ne, v = inicial(x, el.dataset.v), so = 'fig' in el.dataset; el.classList.add('lab-l');
+      const cap = `<div class="cena"></div><div class="leg"></div>`;
+      if (so) { ne--; el.innerHTML = cap + (el.dataset.fig ? `<p class="lfig">${el.dataset.fig}</p>` : ''); nasce($('.cena', el), x, v, $('.leg', el)); return }
+      const des = el.dataset.desafio, ok = el.dataset.ok ? new Function('v', 'r', 'return !!(' + el.dataset.ok + ')') : null;
+      el.innerHTML = `<header><span>Experimento ${n}.${ne}</span><h3>${el.dataset.nome || x.t}</h3></header><div class="lg"><div>${cap}</div><div class="ctl">${x.c.map(c => c.opts ? (c.opts.length > 5 ? `<label for="${u}-${c.id}">${c.l}</label><select id="${u}-${c.id}" data-lc="${c.id}">${c.opts.map(o => `<option value="${XE(o[0])}">${o[1]}</option>`).join('')}</select>` : `<div class="l">${c.l}</div><div class="lop" role="group" aria-label="${XE(c.l)}" data-g="${c.id}">${c.opts.map((o, j) => `<button type="button" data-j="${j}">${o[1]}</button>`).join('')}</div>`) : `<label for="${u}-${c.id}">${c.l}<output></output></label><input type="range" id="${u}-${c.id}" data-lc="${c.id}" min="${c.min}" max="${c.max}" step="${c.s}">`).join('')}</div></div><div class="lres"><div class="lbig" aria-live="polite"></div><div class="lfx"></div></div>${des ? '<div class="des"></div>' : ''}${LAB.sim(x.id) ? `<a class="lvai" href="#${x.id}">Abrir o experimento completo</a>` : ''}`;
+      const l = nasce($('.cena', el), x, v, $('.leg', el));
+      const upd = () => {
+        l.r = x.run(v);
+        x.c.forEach(c => { const g = $(`[data-g="${c.id}"]`, el); if (g) return $$('button', g).forEach((b, j) => b.setAttribute('aria-pressed', c.opts[j][0] == v[c.id])); const i = $('#' + u + '-' + c.id); i.value = v[c.id]; if (!c.opts) i.previousElementSibling.lastChild.textContent = fmt(c, v[c.id]) });
+        $('.lbig', el).innerHTML = `<b>${mil(l.r.big)}</b><span>${mil(l.r.bl)}</span>`; let fx = null; if (l.r.tex) fx = tex(mil(l.r.tex)); else { try { fx = window.LTEX && LTEX.fx(mil(l.r.fx)) } catch (e) { } } $('.lfx', el).innerHTML = fx || LAB.FR(mil(l.r.fx || ''));
+        if (des) { const feito = l.mexeu && ok && ok(v, l.r); if (feito) marca(id, 'd', x.id); const q = $('.des', el); q.classList.toggle('ok', !!feito); q.innerHTML = `<b>${feito ? 'Desafio cumprido.' : 'Desafio:'}</b> ${des}` }
+      };
+      const muda = () => { l.mexeu = 1; if (!x.seguido) l.k0 = performance.now(); upd(); pinta(l, RM ? 0 : performance.now() / 1000, RM ? 99 : 0) };
+      el.addEventListener('input', e => { const c = x.c.find(c => c.id === e.target.dataset.lc); if (c) { v[c.id] = c.opts ? c.opts.find(o => String(o[0]) === e.target.value)[0] : +e.target.value; muda() } });
+      el.addEventListener('click', e => { const b = e.target.closest('[data-j]'); if (b) { const c = x.c.find(c => c.id === b.parentNode.dataset.g); v[c.id] = c.opts[+b.dataset.j][0]; muda() } });
+      l.upd = upd; upd();
+    });
+    if (meta.capa) { const x = LAB.exp(meta.capa.exp); if (x) nasce($('[data-capa]', raiz), x, inicial(x, meta.capa.v)) }
+    // só as cenas visíveis são redesenhadas, no máximo ~18 vezes por segundo
+    let ult = 0; const roda = a => { if (!vivo()) { olho.disconnect(); removeEventListener('scroll', rola); removeEventListener('keydown', tecla); removeEventListener('resize', gira); document.documentElement.classList.remove('emaula'); return } requestAnimationFrame(roda); if (RM || document.hidden || a - ult < 55) return; ult = a; labs.forEach(l => { if (l.vis) pinta(l, a / 1000, Math.max(0, (a - l.k0) / 1000)) }) };
+    requestAnimationFrame(roda);
+    const gira = () => { if (RM) labs.forEach(l => l.ja && pinta(l, 0, 99)) }; addEventListener('resize', gira);
+
+    /* questões */
+    const placar = () => { const p = $('.qpl', raiz); if (p) p.textContent = `Você acertou ${pg(id).q.length} de ${Q.length}.` }; placar();
+    raiz.addEventListener('click', e => {
+      const vai = e.target.closest('[data-vai]'); if (vai) { document.documentElement.classList.contains('emaula') ? ir(S.findIndex(s => s.id === vai.dataset.vai)) : $('#' + vai.dataset.vai).scrollIntoView({ behavior: RM ? 'auto' : 'smooth' }); return }
+      const b = e.target.closest('.cq [data-lo]'); if (!b || b.disabled) return; const p = b.closest('.cq'), q = Q[p.dataset.lq], ok = +b.dataset.lo === q.a;
+      $$('[data-lo]', p).forEach((x, j) => { x.disabled = true; if (j === q.a) x.classList.add('c') }); if (!ok) b.classList.add('e'); else { marca(id, 'q', +p.dataset.lq); placar() }
+      const r = $('.cr', p); r.hidden = false; r.innerHTML = `<b>${ok ? 'Certo.' : `Não foi dessa vez. A resposta é ${'ABCDE'[q.a]}.`}</b> ${tex(q.r)}`
+    });
+
+    /* modo aula: uma seção por vez */
+    const S = $$('main>section', raiz); let at = 0;
+    const ir = i => { at = Math.max(0, Math.min(S.length - 1, i)); S.forEach((s, j) => s.classList.toggle('on', j === at)); $('#cpos').textContent = `${at + 1} de ${S.length}`; $('#ant').disabled = !at; $('#prox').disabled = at === S.length - 1; scrollTo(0, 0) };
+    $('#aula').onclick = () => { const on = document.documentElement.classList.toggle('emaula'); $('#aula').textContent = on ? 'Sair da aula' : 'Modo aula'; if (on) ir(0); else S[at].scrollIntoView() };
+    $('#ant').onclick = () => ir(at - 1); $('#prox').onclick = () => ir(at + 1);
+    const tecla = e => { if (!document.documentElement.classList.contains('emaula') || e.target.matches('input,select')) return; if (e.key === 'ArrowRight') ir(at + 1); if (e.key === 'ArrowLeft') ir(at - 1) }; addEventListener('keydown', tecla);
+    const rola = () => { if (vivo() && !document.documentElement.classList.contains('emaula')) POS[id] = scrollY }; const t0 = POS[id]; setTimeout(() => { if (vivo()) { if (t0) scrollTo(0, t0); addEventListener('scroll', rola, { passive: true }) } }, 80);
+    LAB._labs = labs; // usado nos testes
+  }
+};

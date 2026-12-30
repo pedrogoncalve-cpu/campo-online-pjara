@@ -14,11 +14,22 @@ Usuário: Pedro, professor de física em Jaguaretama (CE). Responder sempre em p
 - `tex.js` = formatação de fórmulas (KaTeX, estilo LaTeX); `FR()` no app formata texto com fórmulas.
 - Tema claro/escuro via `light-dark()`; cenas (`.scene`, `.lvf`) sempre em tema claro.
 
+## O livro (aba "Estudar")
+- Objetivo: livro didático completo, com os experimentos dentro da explicação. Um arquivo por capítulo em `conteudo/<disciplina>/<unidade>/<capitulo>.html`; experimentos novos da unidade em `experimentos.js` na mesma pasta (formato: ver `conteudo/fisica/termologia/`).
+- `estudar.js` + `estudar.css`: leitor. Rotas `#estudar`, `#estudar?d=<disc>`, `#ler?c=<disc>/<unid>/<cap>`. O script do `app.html` roda em bloco; a ponte é `window.ESTUDAR(LAB)`.
+- `CENA.uid` (ids únicos nos SVG) e `CENA.fit` (textos maiores no celular) valem para todas as cenas.
+- Sumário: editar só `conteudo/fonte/sumario-1.txt` (F, M, Q, B), `-2` (H, G, I, S), `-3` (P, N, E, A, X) e `estado.json`; depois `node conteudo/fonte/gerar.js` valida e gera `conteudo/indice.js` e `conteudo/SUMARIO.md`.
+- Capítulo: `<script data-j="meta">` (capa, pré, bncc, enem, ref), `<header>` de abertura, `<section data-t="rótulo">`, `<div data-exp="id" data-nome data-v="a=1" data-desafio data-ok="expressão com v e r">`, `data-fig` para figura sem controles, classes `.ex .at .sintese .erros .onde .tab`, `<script data-j="questoes">[{n,p,o,a,r}]`. Não usar `data-t/q/o/f/k/ar` em elementos novos fora disso: têm tratadores antigos.
+- Estados: "rascunho", "revisado por IA", "revisado por professor" (só o Pedro marca o último). Registrar cada revisão em `conteudo/REVISAO.md`. Citar só fonte consultada de verdade.
+- Cada capítulo: abertura, teoria completa, experimentos com desafio, figuras, 3 a 5 exemplos resolvidos, erros comuns, resumo, 10 a 15 questões em 3 níveis comentadas, Enem oficial, BNCC, pré-requisitos, referências. Revisão em passada separada da escrita (conceitos, contas por script, exemplos, questões, texto, modelo dos experimentos, temas controversos).
+- Ordem: Física, Matemática, Química, Biologia, História, Geografia, Filosofia, Sociologia, Português, Inglês, Espanhol, Artes, Educação Física. Um commit por unidade.
+- **Onde parou**: Etapas 1 (base) e 2 (sumário) feitas. Sumário AGUARDA aprovação do Pedro. Depois: Etapa 3, piloto de Termologia (6 capítulos; o 3 já existe como rascunho), começando por "1. Temperatura e escalas", e nova aprovação. Só então Etapa 4, sem perguntar. "Continue" = retomar daqui.
+
 ## Publicar
 1. Editar arquivos (python com substituição de string exata; conferir `count==1`).
 2. Subir o número em `sw.js`: `const CACHE='campo-online-vNNN'`.
-3. Se criar arquivo novo, incluir na lista de cache do `sw.js`.
-4. Testar: `python3 -m http.server 8765` e playwright (sem erros de JS, sem NaN, sem estouro de tela a 360px).
+3. Se criar arquivo novo, incluir na lista de cache do `sw.js` (menos os capítulos: `conteudo/` tem cache próprio, automático).
+4. Testar: `python3 -m http.server 8765` e `node testes/testar.js` (partes: `livro`, `cenas`, `offline`, `paginas` com `PARTE=1/3`…; rodar em paralelo). Sem erros de JS, sem NaN, sem estouro a 360px.
 5. `git add -A; git -c user.name="Lab do Campo" -c user.email="lab@labdocampo.com.br" commit -qm "..."; git push -q origin HEAD`
 
 ## Preferências do Pedro

@@ -1,0 +1,170 @@
+# H historia História CHS
+## introducao Introdução à História
+O trabalho do historiador: fontes, memória e tempo | | fontes-historicas linha-do-tempo-do-brasil | | CHS101 CHS103 CHS104 | 1 2 4
+Origens humanas e povoamento da América | H1.1 B9.3 | | Mapa: as rotas de povoamento; Datando a Serra da Capivara | CHS104 CHS105 CHS206 | 1 2 26
+## antiguidade Antiguidade
+Primeiras cidades: Mesopotâmia e Egito | H1.2 | | O rio, a cheia e a colheita no Nilo | CHS204 CHS206 | 11 26
+Grécia Antiga | H2.1 | democracia-ateniense | | CHS601 CHS603 | 1 24
+Roma Antiga | H2.2 | | Mapa: a expansão romana; Quem mandava em Roma? | CHS204 CHS603 | 7 11
+## medieval Idade Média
+Império Bizantino e mundo islâmico | H2.3 | | Mapa: a expansão do islã | CHS102 CHS204 | 3 9
+Feudalismo e Igreja na Europa | H2.3 | feudalismo-e-servidao | | CHS204 CHS401 | 9 11
+Crise do feudalismo e renascimento das cidades | H3.2 | | A peste negra e a falta de braços | CHS204 CHS206 | 8 15
+## africa África antes da colonização
+Reinos e sociedades africanas | H3.1 | reinos-africanos | Mapa: as rotas do Saara | CHS204 CHS603 | 1 3 7
+## moderna Idade Moderna
+Renascimento, imprensa e Reforma | H3.3 | imprensa-de-gutenberg | Duas pinturas, dois mundos | CHS101 CHS202 | 1 3 16
+Estados nacionais, absolutismo e mercantilismo | H3.3 | absolutismo-e-mercantilismo | | CHS201 CHS603 | 7 9
+Grandes navegações e conquista da América | H5.2 | grandes-navegacoes | Mapa: rotas e encontros | CHS201 CHS204 | 7 8 15
+Povos da América e a conquista espanhola | H1.2 H5.3 | | Astecas, maias e incas: três territórios | CHS204 CHS603 | 1 7 15
+## colonia Brasil Colônia
+Povos indígenas do Brasil | H1.2 | populacao-indigena | | CHS105 CHS206 CHS601 | 1 3 15
+Colonização, açúcar e pacto colonial | H5.2 H5.3 | ciclo-do-acucar | | CHS204 CHS401 | 9 11 18
+Escravidão e tráfico atlântico | H4.1 H6.2 | trafico-atlantico | | CHS201 CHS503 | 8 11 15
+Resistência negra e quilombos | H6.3 | quilombo-dos-palmares | | CHS503 CHS601 | 3 13 15
+O sertão, o gado e a ocupação do Ceará | H6.1 H6.2 | | Mapa: os caminhos do gado; As charqueadas do Aracati | CHS204 CHS206 | 11 18 26
+Mineração e revoltas coloniais | H6.2 | mineracao-e-inconfidencia | | CHS204 CHS603 | 9 15 18
+## revolucoes Era das Revoluções
+Iluminismo e independência dos Estados Unidos | H5.2 | | A Enciclopédia: que ideia é de quem? | CHS101 CHS603 | 1 23 24
+Revolução Industrial | H5.2 | revolucao-industrial | O dia de trabalho em 1840 | CHS202 CHS403 | 16 18 19
+Revolução Francesa e Napoleão | H7.1 | revolucao-francesa | Mapa: a Europa de Napoleão | CHS603 CHS605 | 15 22 24
+Independências na América | H7.1 H7.3 | independencias-america | A Revolução do Haiti | CHS204 CHS603 | 7 13 15
+## imperio Brasil Império
+Independência e Primeiro Reinado | H7.4 | independencia-e-imperio | A Confederação do Equador no Ceará | CHS602 CHS603 | 11 14 15
+Regências e Segundo Reinado | H8.1 | | Mapa: as revoltas regenciais; O café em números | CHS602 CHS603 | 9 15 18
+Guerra do Paraguai | H8.2 | guerra-do-paraguai | | CHS503 CHS603 | 7 15
+Abolição e crise do Império | H6.3 H8.2 | abolicao-e-o-ceara | | CHS601 CHS605 | 13 22 25
+## imperialismo Imperialismo
+Nacionalismos e imperialismo na África e na Ásia | H7.2 H4.1 | partilha-da-africa | | CHS203 CHS204 | 7 9 15
+## primeira-republica Primeira República
+A República oligárquica | H8.4 | *voto-no-brasil | O voto de cabresto e a comissão que decidia | CHS602 CHS606 | 9 14 24
+Canudos e os conflitos no campo | H9.1 H10.1 | guerra-de-canudos | O Caldeirão do Crato | CHS503 CHS601 | 13 15
+Cangaço, secas e migrações | H10.1 | cangaco-e-lampiao secas-e-retirantes | | CHS201 CHS602 CHS606 | 8 15 27
+Operários, tenentes e modernistas | H10.1 | | Linha do tempo: a crise dos anos 1920 | CHS404 CHS601 | 13 15 18
+## seculo-xx Século XX no mundo
+Primeira Guerra Mundial | H9.1 | primeira-guerra-mundial | | CHS503 CHS603 | 7 15
+Revolução Russa | H11.1 | revolucao-russa | | CHS401 CHS603 | 9 13 15
+Crise de 1929 | H11.1 | crise-de-1929-e-cafe | | CHS306 CHS402 | 9 18
+Totalitarismos, Segunda Guerra e Holocausto | H11.3 | segunda-guerra-e-totalitarismos | Propaganda: leia o cartaz | CHS503 CHS602 CHS605 | 7 15 21 23
+Guerra Fria | H11.4 | guerra-fria-ogivas | | CHS603 CHS604 | 7 9
+Independências na África e na Ásia e o apartheid | H9.1 H11.5 | | Mapa: a África ano a ano | CHS603 CHS604 | 7 10 13
+O mundo depois de 1989 | H11.5 | | Linha do tempo: do Muro ao século XXI | CHS603 CHS604 | 7 9 15
+## republica Brasil República
+Era Vargas | H10.1 H11.3 | era-vargas-direitos | | CHS404 CHS602 | 14 22 24
+A experiência democrática de 1945 a 1964 | H12.1 | brasil-1945-1964 | | CHS602 CHS606 | 9 14 15
+Ditadura militar | H12.2 H11.5 | ditadura-militar | Censurado: o que saiu do jornal | CHS602 CHS605 | 14 15 21 24
+Redemocratização e Constituição de 1988 | H12.3 | voto-no-brasil | A inflação antes do real | CHS601 CHS605 CHS606 | 13 22 24
+A luta pela terra e os movimentos do campo | H12.3 | movimentos-do-campo | | CHS601 CHS606 | 10 13 25
+
+# G geografia Geografia CHS
+## cartografia Cartografia
+Espaço, lugar, paisagem e território | | | A mesma paisagem em três épocas | CHS203 CHS206 | 6 26
+Localização e coordenadas geográficas | G1.1 | coordenadas-geograficas | | CHS106 | 6
+Movimentos da Terra e fusos horários | G1.2 | fuso-horario | Estações do ano: a Terra inclinada | CHS106 | 6 27
+Mapas: escala, projeções e curvas de nível | G1.2 M1.3 | projecao-de-mercator curvas-de-nivel *escala-do-mapa | Mapa temático e sensoriamento remoto | CHS106 | 6
+## relevo Geologia e relevo
+Estrutura da Terra e placas tectônicas | G1.4 | placas-tectonicas | Monte um vulcão, um terremoto, uma cordilheira | CHS106 CNT201 | 6 26
+Rochas, relevo e solos | G2.1 | relevo-e-intemperismo *caatinga-e-erosao | O ciclo das rochas; Perfil do solo do sertão | CHS106 CHS206 | 26 27 29
+## clima Clima
+Atmosfera e fatores do clima | G1.3 | climograma-do-sertao | | CHS106 | 6 27
+Climas do Brasil e do mundo | G3.1 | climas-do-brasil chuva-orografica | | CHS106 CHS206 | 6 26 27
+A chuva no Nordeste e as secas | G3.2 | zcit-e-chuva el-nino-e-seca | | CHS106 CHS206 | 27 28
+## hidrografia Hidrografia
+Ciclo da água e bacias hidrográficas | G2.2 G3.1 | bacias-hidrograficas | Água subterrânea: por que o poço seca | CHS206 CHS302 | 26 29
+Água no semiárido: açudes, cisternas e transposição | G4.1 G3.3 | acude-que-seca transposicao-sao-francisco *volume-cisterna | | CHS301 CHS302 CHS306 | 28 29 30
+## biomas Biomas
+Biomas e domínios do Brasil e do mundo | G3.2 G2.2 | biomas-brasileiros | Mapa: os grandes biomas da Terra | CHS304 CNT206 | 26 30
+## ambiente Questões ambientais
+Mudanças climáticas | G3.1 | aquecimento-global | | CHS304 CNT105 | 28 30
+Desmatamento e desertificação | G5.1 | desmatamento-amazonia desertificacao | | CHS302 CHS304 | 28 29 30
+Conferências, leis e gestão ambiental | G6.1 G6.2 | | Linha do tempo: de Estocolmo à COP30; O lixo da cidade | CHS304 CHS305 | 22 28 30
+## populacao População
+Crescimento e transição demográfica | | transicao-demografica | | CHS201 | 6 8
+Estrutura da população brasileira | G7.1 | piramide-etaria | O Censo 2022 do seu município | CHS201 MAT406 | 6 8
+Migrações e refugiados | G7.1 | migracoes-e-refugiados | | CHS201 CHS605 | 8 15 25
+## agrario Espaço agrário
+Estrutura fundiária e conflitos no campo | H12.5 | estrutura-fundiaria | | CHS204 CHS606 | 10 15 19
+Agricultura familiar, agronegócio e agroecologia | G8.1 | agricultura-familiar | O caminho do alimento até o prato | CHS301 CHS302 CHS402 | 18 19 28
+## industria Indústria, energia e transportes
+Industrialização no mundo | H7.2 | | Fordismo ou toyotismo? | CHS202 CHS403 | 16 18
+Industrialização brasileira | G9.1 H12.1 | industrializacao-brasileira | | CHS202 CHS403 | 17 18
+Energia | G9.2 F3.4 | matriz-energetica | | CHS302 CNT309 | 18 28 29
+Transportes, comunicação e logística | G9.2 | transportes-e-logistica | | CHS201 CHS202 | 17 18
+## cidades Urbanização
+Urbanização e rede urbana | G7.3 G9.2 | urbanizacao-brasil | | CHS201 CHS206 | 18 19
+Problemas urbanos e direito à cidade | G10.1 | segregacao-urbana ilha-de-calor | | CHS206 CHS304 CHS606 | 15 25 28
+## regionalizacao Regionalização e desenvolvimento
+Regionalizações do Brasil | G1.4 | regionalizacoes-do-brasil | | CHS106 CHS203 | 6 9
+O Nordeste e o Ceará | G11.1 G4.2 | | Mapa: as regiões de planejamento do Ceará | CHS203 CHS206 CHS606 | 6 9 26
+Desenvolvimento e desigualdade no mundo | G11.1 | idh-do-municipio | | CHS606 MAT104 | 9 25
+## geopolitica Geopolítica
+Globalização e blocos econômicos | G9.4 H11.7 | globalizacao-e-blocos | | CHS202 CHS604 | 7 9 18
+Ordem mundial e conflitos atuais | G12.1 | conflitos-e-recursos | Mapa: quem está em cada organização | CHS603 CHS604 | 7 9 15
+
+# I filosofia Filosofia CHS
+## origem Origem da filosofia
+O que é filosofia? Do mito ao logos | | mito-e-logos | | CHS101 CHS103 | 1 4 23
+Os pré-socráticos e o problema da mudança | I1.1 | aquiles-e-a-tartaruga | Fragmentos: de que tudo é feito? | CHS101 CHS103 | 1 4
+## antiga Filosofia antiga
+Sócrates e os sofistas | I1.2 H2.2 | socrates-e-sofistas | | CHS103 CHS501 | 1 23 24
+Platão | I2.1 | alegoria-da-caverna | | CHS101 CHS501 | 1 4 23
+Lógica: argumentos válidos e falácias | I2.1 | silogismo-e-venn falacias | | CHS103 | 1 4
+Aristóteles: ética e política | I2.2 | justa-medida | | CHS501 CHS502 | 23 24
+Filosofias helenísticas | I2.4 | | O que depende de você? O teste estoico | CHS501 | 1 23
+## medieval Filosofia medieval
+Fé e razão: Agostinho e Tomás de Aquino | I2.2 I2.4 H3.2 | fe-e-razao | | CHS101 CHS501 | 1 4 23
+## conhecimento Filosofia moderna: conhecimento e ciência
+Bacon, Galileu e a ciência moderna | I2.3 | bacon-metodo | | CHS103 CNT201 | 1 4 16
+Racionalismo e empirismo | I4.1 | duvida-metodica empirismo-racionalismo | | CHS101 CHS103 | 1 4
+Kant e os limites do conhecimento | I4.2 | | Os óculos da razão | CHS101 CHS103 | 1 4
+Filosofia da ciência | I4.1 | inducao-e-falseabilidade | Paradigmas: quando a ciência muda | CHS103 CNT201 | 4 16
+## politica Filosofia moderna: política
+Maquiavel e o poder | H5.2 | maquiavel-o-principe | | CHS601 CHS602 | 9 14 24
+O contrato social: Hobbes, Locke e Rousseau | I5.1 | contrato-social | | CHS601 CHS603 | 14 23 24
+Montesquieu, liberalismo e o Estado de direito | I5.2 | separacao-dos-poderes | | CHS601 CHS605 | 12 22 24
+## etica Ética moderna
+Kant e o utilitarismo | I4.3 I2.4 | imperativo-categorico | O dilema do trem: dever ou consequência? | CHS501 CHS502 | 23
+## contemporanea Filosofia contemporânea
+Hegel e Marx: história e dialética | I5.2 I6.1 | | Tese, antítese e síntese nos textos | CHS101 CHS401 | 1 15
+Nietzsche e a crítica dos valores | I6.1 | nietzsche | | CHS501 CHS504 | 1 23
+Existencialismo: Sartre e Simone de Beauvoir | I7.2 | sartre-existencialismo | | CHS501 CHS502 | 23 25
+Hannah Arendt e a Escola de Frankfurt | I7.1 H11.4 | hannah-arendt | | CHS303 CHS503 CHS602 | 21 23 24
+Foucault: poder e disciplina | I7.2 | foucault-panoptico | | CHS503 CHS504 | 14 15
+Paulo Freire e o pensamento latino-americano, africano e indígena | I7.1 | paulo-freire-educacao | Leituras: Ailton Krenak e a filosofia ubuntu | CHS501 CHS601 CHS102 | 3 4 25
+## hoje Ética e política hoje
+Justiça e bem comum | I6.1 I5.3 | justica-da-agua | | CHS501 CHS502 | 12 23 25
+Bioética, tecnologia e ambiente | I6.1 | etica-ambiental | Inteligência artificial: quem decide? | CHS301 CHS501 CHS504 | 20 23 30
+## estetica Estética
+O belo, o gosto e a arte | I2.2 | estetica | | CHS101 LGG602 | 1 3
+
+# S sociologia Sociologia CHS
+## introducao O que é Sociologia
+O olhar sociológico e o surgimento da Sociologia | H7.2 H7.3 | fato-social | | CHS101 CHS102 | 1 4 11
+Indivíduo, sociedade e socialização | S1.1 | socializacao | | CHS102 CHS502 | 11 14
+Como se pesquisa a sociedade | S1.1 M11.1 | | Monte um questionário sem viés | CHS103 MAT202 | 1 6
+## classicos Os clássicos
+Durkheim: coesão e solidariedade | S1.1 | solidariedade-durkheim | | CHS102 CHS401 | 11 14
+Marx: classes e trabalho | S1.1 | mais-valia | | CHS401 CHS404 | 15 18
+Weber: ação social e dominação | S1.1 | acao-social-weber dominacao-weber | | CHS102 CHS602 | 11 14
+## cultura Cultura
+Cultura, etnocentrismo e relativismo | S1.2 | etnocentrismo | | CHS102 CHS502 | 1 3 15
+Identidade e diversidade cultural | S3.1 | identidade-cultural | | CHS205 CHS502 | 2 3 5
+Indústria cultural, mídia e redes | S3.1 S2.2 | industria-cultural | A bolha: o que o algoritmo mostra | CHS303 LGG702 | 20 21
+## desigualdade Desigualdades
+Estratificação e classes sociais | S2.2 S2.3 | estratificacao-social | | CHS401 CHS606 | 9 11 15
+Pobreza, renda e meritocracia | S4.1 | desigualdade-gini meritocracia-largada | | CHS402 CHS606 MAT104 | 6 25
+Raça e racismo no Brasil | S4.1 H8.4 | racismo-estrutural | | CHS502 CHS503 | 3 15 25
+Gênero e trabalho | S4.1 | trabalho-domestico-genero | | CHS404 CHS502 | 11 22 25
+## trabalho Trabalho e consumo
+O trabalho e suas transformações | S2.2 G9.1 | uberizacao | | CHS403 CHS404 | 16 18 20
+Economia solidária e cooperativismo | S5.1 | cooperativismo | | CHS301 CHS404 | 10 18
+Consumo e sustentabilidade | S3.3 | consumo-obsolescencia | | CHS301 CHS303 | 18 28 30
+## cidadania Cidadania e Estado
+Estado, poder e democracia | S2.3 I5.2 | | Do voto à cadeira: como se elegem os deputados | CHS602 CHS603 | 9 14 24
+Direitos e cidadania | S6.1 | cidadania-marshall | | CHS601 CHS605 | 22 24 25
+Movimentos sociais | S6.2 | movimentos-sociais | | CHS601 CHS605 | 10 13 22
+Políticas públicas e proteção social | S6.2 S4.2 | bolsa-familia | | CHS402 CHS606 | 9 25
+Violência e direitos humanos | S6.2 | violencia-e-direitos | | CHS503 CHS605 | 12 15 25
+## brasil Brasil e sociedade contemporânea
+Intérpretes do Brasil | S3.1 S4.3 | interpretes-do-brasil | | CHS102 CHS606 | 1 3 4
+Modernidade líquida e sociedade em rede | S3.3 S5.3 | modernidade-liquida | | CHS303 CHS504 | 16 20 21

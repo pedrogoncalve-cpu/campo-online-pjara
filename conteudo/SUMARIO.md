@@ -1,0 +1,1097 @@
+# Sumário geral do livro digital
+
+Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.txt`. Não edite este arquivo.
+
+- **Pré-requisitos**: o código traz a letra da disciplina, a unidade e o capítulo. Exemplo: F8.3 é Física, unidade 8, capítulo 3.
+- **Existentes**: id do experimento no app. O asterisco (*) marca experimento retomado, que pertence a outro capítulo.
+- **BNCC**: códigos sem o prefixo EM13. Todos foram conferidos por script com a lista de habilidades que o app já traz.
+- **Enem**: habilidades H1 a H30 da matriz da área da disciplina. **Pendente**: falta conferir com o PDF oficial do Inep, que a rede da sessão bloqueou.
+- **Pendente**: falta comparar com o Documento Curricular Referencial do Ceará, pelo mesmo motivo.
+
+| Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
+|---|---|--:|--:|--:|--:|
+| Física | F | 15 | 63 | 75 | 45 |
+| Matemática | M | 13 | 45 | 39 | 22 |
+| Química | Q | 16 | 36 | 38 | 18 |
+| Biologia | B | 10 | 44 | 40 | 21 |
+| História | H | 12 | 44 | 33 | 28 |
+| Geografia | G | 12 | 31 | 33 | 15 |
+| Filosofia | I | 9 | 25 | 24 | 8 |
+| Sociologia | S | 7 | 23 | 23 | 3 |
+| Português e Literatura | P | 8 | 44 | 28 | 21 |
+| Inglês | N | 4 | 16 | 13 | 5 |
+| Espanhol | E | 4 | 14 | 12 | 4 |
+| Artes | A | 5 | 19 | 20 | 4 |
+| Educação Física | X | 5 | 15 | 18 | 2 |
+| **Total** | | **120** | **419** | **396** | **196** |
+
+## Física
+
+Matriz do Enem: Ciências da Natureza.
+
+### F1. Cinemática
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| F1.1 | Grandezas, unidades e medidas | M1.2 | ordem-de-grandeza\* | Paquímetro e algarismos significativos | CNT301, MAT313 | H17 | a fazer |
+| F1.2 | Movimento uniforme | F1.1, M3.2 | onibus-escolar | Gráfico de posição em tempo real | CNT204, CNT301 | H17, H20 | a fazer |
+| F1.3 | Movimento uniformemente variado | F1.2, M3.3 | moto-arrancando | – | CNT204, CNT301 | H17, H20 | a fazer |
+| F1.4 | Queda livre e lançamento vertical | F1.3 | manga-caindo | – | CNT204 | H20 | a fazer |
+| F1.5 | Vetores e composição de movimentos | F1.2, M7.1 | mesa-de-forcas, canoa-no-rio | – | CNT204 | H20 | a fazer |
+| F1.6 | Lançamento horizontal e oblíquo | F1.4, F1.5 | baladeira | Duas esferas: uma cai, outra é lançada | CNT204 | H20 | a fazer |
+| F1.7 | Movimento circular | F1.2, M6.5 | polias-forrageira | – | CNT204 | H20 | a fazer |
+
+### F2. Dinâmica: leis de Newton
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| F2.1 | As três leis de Newton | F1.3, F1.5 | trilho-de-ar, carroca-jumento, empurrao-nos-patins | – | CNT204, CNT301 | H20 | a fazer |
+| F2.2 | Peso, normal, tração e atrito | F2.1 | arrastar-saca, frenagem, roldanas | A balança dentro do elevador | CNT204, CNT306 | H20 | a fazer |
+| F2.3 | Plano inclinado | F2.2, M7.1 | rampa | – | CNT204 | H20 | a fazer |
+| F2.4 | Força nos movimentos curvos | F1.7, F2.2 | curva-estrada | – | CNT204, CNT306 | H20 | a fazer |
+
+### F3. Trabalho, energia e potência
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| F3.1 | Trabalho e energia cinética | F2.2 | bate-estaca | Área do gráfico força × deslocamento | CNT101, CNT204 | H20, H23 | a fazer |
+| F3.2 | Energia potencial e conservação da energia | F3.1 | ladeira | Mola: lei de Hooke e energia elástica | CNT101 | H20, H23 | a fazer |
+| F3.3 | Potência e rendimento | F3.2 | bomba-solar | – | CNT101, CNT106 | H23 | a fazer |
+| F3.4 | Fontes de energia e geração de eletricidade | F3.3 | catavento, roda-dagua, matriz-energetica\* | – | CNT106, CNT107, CNT309 | H8, H23, H26 | a fazer |
+
+### F4. Impulso e quantidade de movimento
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| F4.1 | Impulso e quantidade de movimento | F2.1 | ovo-no-capim | – | CNT204, CNT306 | H20 | a fazer |
+| F4.2 | Conservação e colisões | F4.1, F3.2 | carrinho-de-mao | Recuo: a explosão que separa dois carrinhos | CNT204 | H20 | a fazer |
+
+### F5. Gravitação e Universo
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| F5.1 | Do geocentrismo às leis de Kepler | F1.7 | – | Órbita elíptica e as áreas de Kepler | CNT201, CNT204 | H3, H20 | a fazer |
+| F5.2 | Gravitação universal e satélites | F2.4, F5.1 | saca-em-outro-planeta, parabolica-satelite | – | CNT204 | H20 | a fazer |
+| F5.3 | A vida das estrelas e a origem do Universo | F5.2 | – | Diagrama de cores e brilhos das estrelas; O Universo em expansão | CNT201, CNT209 | H3 | a fazer |
+
+### F6. Estática
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| F6.1 | Equilíbrio e centro de gravidade | F1.5, F2.2 | – | Encontre o centro de gravidade | CNT204 | H20 | a fazer |
+| F6.2 | Momento de uma força e máquinas simples | F6.1 | alavanca, roldanas\* | – | CNT204, CNT101 | H18, H20 | a fazer |
+
+### F7. Hidrostática e fluidos
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| F7.1 | Densidade, pressão e lei de Stevin | F2.2 | irrigacao | Do que depende a pressão: força e área | CNT101, CNT310 | H18, H20 | a fazer |
+| F7.2 | Princípio de Pascal | F7.1 | prensa-hidraulica | – | CNT101, CNT204 | H18 | a fazer |
+| F7.3 | Empuxo e flutuação | F7.1 | canoa-no-acude, ovo-que-boia\* | – | CNT204, CNT307 | H18, H20 | a fazer |
+| F7.4 | Fluidos em movimento | F7.1, F3.2 | – | Vazão e o cano que estreita; Bernoulli no telhado com vento | CNT101, CNT306 | H20 | a fazer |
+
+### F8. Termologia
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| F8.1 | Temperatura e escalas | M3.2 | escalas-termometricas | Construa um termômetro; Em busca do zero absoluto | CNT102 | H17, H21 | a fazer |
+| F8.2 | Dilatação térmica | F8.1 | arame-da-cerca | Lâmina bimetálica; Junta de dilatação da ponte; Dilatação dos líquidos | CNT102, CNT307 | H18, H21 | a fazer |
+| F8.3 | Calor e mudanças de estado | F8.1, F3.3 | cafe-no-fogao, banho-de-cuia, engenho-rapadura, pote-de-barro | Dois blocos encostados; Mesmo calor, materiais diferentes; Do gelo ao vapor | CNT101, CNT102 | H18, H21 | rascunho |
+| F8.4 | Propagação do calor | F8.3 | telhado-quente | Convecção na panela; Garrafa térmica; Efeito estufa | CNT102, CNT307 | H18, H21 | a fazer |
+| F8.5 | Gases | F8.1, F7.1 | panela-de-pressao, pistao-dos-gases\* | Gráfico pressão × volume; O balão de ar quente | CNT102, CNT306 | H21 | a fazer |
+| F8.6 | Termodinâmica | F8.3, F8.5, F3.3 | motor-do-trator | Como a geladeira funciona; Ciclo de Carnot | CNT101, CNT102, CNT309 | H21, H23 | a fazer |
+
+### F9. Óptica geométrica
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| F9.1 | Princípios da óptica geométrica | M6.2 | camara-escura | Sombra, penumbra e eclipses | CNT301 | H1, H17 | a fazer |
+| F9.2 | Reflexão e espelhos planos | F9.1 | espelho-do-quarto | – | CNT301 | H1, H17 | a fazer |
+| F9.3 | Espelhos esféricos | F9.2 | fogao-solar | Construa a imagem no espelho curvo | CNT103, CNT106 | H18, H22 | a fazer |
+| F9.4 | Refração da luz | F9.1, M7.1 | pesca-de-zagaia, arco-iris | Fibra óptica e reflexão total | CNT301, CNT308 | H1, H18 | a fazer |
+| F9.5 | Lentes | F9.4 | lupa-na-folha | Construa a imagem na lente | CNT301 | H1, H18 | a fazer |
+| F9.6 | O olho humano e os instrumentos ópticos | F9.5 | oculos-da-vovo | – | CNT301, CNT308 | H1, H2 | a fazer |
+
+### F10. Ondulatória e acústica
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| F10.1 | Oscilações e movimento harmônico | F3.2, F1.7 | balanco | O pêndulo e o que muda o seu período | CNT204, CNT301 | H1 | a fazer |
+| F10.2 | Ondas: tipos e equação fundamental | F10.1 | ondas-no-acude | Pulso na corda: transversal e longitudinal | CNT301 | H1 | a fazer |
+| F10.3 | Reflexão, difração e interferência | F10.2 | duas-pedras, difracao | – | CNT301 | H1 | a fazer |
+| F10.4 | O som | F10.2 | trovao, eco-na-serra, barulho-do-trator | – | CNT301, CNT306 | H1, H2 | a fazer |
+| F10.5 | Cordas, tubos e instrumentos musicais | F10.3, F10.4 | viola, pifano, batimento, notas-e-frequencias\* | – | CNT301 | H1 | a fazer |
+| F10.6 | Efeito Doppler | F10.4 | doppler | – | CNT301 | H1 | a fazer |
+
+### F11. Ondas eletromagnéticas
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| F11.1 | O espectro eletromagnético | F10.2 | radio-do-sitio, espectro-sol | – | CNT103, CNT308 | H1, H2, H22 | a fazer |
+| F11.2 | Luz como onda: interferência e polarização | F10.3, F11.1 | oculos-polarizados | A dupla fenda de Young | CNT301, CNT201 | H1, H22 | a fazer |
+
+### F12. Eletrostática
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| F12.1 | Carga elétrica e eletrização | Q2.2 | cano-e-la | Eletroscópio de folhas | CNT301, CNT306 | H21 | a fazer |
+| F12.2 | Força elétrica: lei de Coulomb | F12.1, F2.1 | – | Balança elétrica de Coulomb | CNT204 | H21 | a fazer |
+| F12.3 | Campo e potencial elétrico | F12.2, F3.2 | mapa-do-campo-eletrico | – | CNT204, CNT301 | H21 | a fazer |
+| F12.4 | Raios, blindagem e capacitores | F12.3 | – | Gaiola de Faraday; O capacitor que guarda energia | CNT306, CNT308 | H2, H21 | a fazer |
+
+### F13. Eletrodinâmica
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| F13.1 | Corrente, tensão e leis de Ohm | F12.3 | bancada-de-ohm, extensao-do-curral | – | CNT107, CNT308 | H5, H21 | a fazer |
+| F13.2 | Potência elétrica e consumo | F13.1, F3.3 | chuveiro-eletrico, conta-de-luz | – | CNT106, CNT107 | H5, H6, H23 | a fazer |
+| F13.3 | Associação de resistores | F13.1 | lampadas-do-terreiro | Monte o circuito | CNT107, CNT308 | H5 | a fazer |
+| F13.4 | Geradores, receptores e baterias | F13.3 | pilha-e-bateria | – | CNT107, CNT308 | H5, H23 | a fazer |
+| F13.5 | Instalação elétrica e segurança | F13.2, F13.3 | choque-na-bomba | Quadro de disjuntores da casa | CNT306, CNT308 | H5, H6, H7 | a fazer |
+
+### F14. Eletromagnetismo
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| F14.1 | Ímãs e campo magnético | F13.1 | bussola-e-fio | Limalha de ferro: desenhe o campo | CNT301, CNT308 | H21 | a fazer |
+| F14.2 | Força magnética e motores | F14.1, F2.1 | motor-eletrico | Carga em movimento no campo magnético | CNT107, CNT308 | H21, H23 | a fazer |
+| F14.3 | Indução eletromagnética | F14.1 | dinamo-da-bicicleta | – | CNT107 | H21, H23 | a fazer |
+| F14.4 | Transformadores e transmissão de energia | F14.3, F13.2 | transformador-do-poste | – | CNT107, CNT310 | H21, H23 | a fazer |
+
+### F15. Física moderna
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| F15.1 | Relatividade restrita | F1.2, F11.1 | gemeos-viajantes | – | CNT201, CNT209 | H3 | a fazer |
+| F15.2 | Física quântica | F11.1, F12.1 | luz-arrancando-eletrons, fogos-de-sao-joao | – | CNT103, CNT201 | H3, H22 | a fazer |
+| F15.3 | Núcleo, radiação e energia nuclear | F15.2, Q2.2 | usina-nuclear, meia-vida\* | – | CNT103, CNT104, CNT309 | H22, H23 | a fazer |
+| F15.4 | Semicondutores e a tecnologia do dia a dia | F15.2, F13.1 | – | O LED e a célula solar por dentro | CNT107, CNT308 | H2, H22 | a fazer |
+
+## Matemática
+
+Matriz do Enem: Matemática.
+
+### M1. Números, equações e proporcionalidade
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| M1.1 | Conjuntos numéricos e operações | – | – | A reta numérica e a lupa | MAT301 | H1, H3 | a fazer |
+| M1.2 | Potências, raízes e notação científica | M1.1 | ordem-de-grandeza | – | MAT313 | H1, H3 | a fazer |
+| M1.3 | Razão, proporção e escala | M1.1 | escala-do-mapa | – | MAT314 | H11, H12 | a fazer |
+| M1.4 | Regra de três e grandezas proporcionais | M1.3 | regra-de-tres-colheita, agua-do-rebanho | – | MAT301, MAT314 | H15, H16 | a fazer |
+| M1.5 | Porcentagem | M1.3 | feira-ou-atravessador | Aumentos e descontos seguidos | MAT101, MAT203 | H3, H4 | a fazer |
+| M1.6 | Equações e problemas do 1º grau | M1.1 | equacao-na-balanca | – | MAT301 | H19, H21 | a fazer |
+
+### M2. Conjuntos, lógica e algoritmos
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| M2.1 | Conjuntos e diagramas | M1.1 | diagrama-de-venn | – | MAT311 | H3, H4 | a fazer |
+| M2.2 | Algoritmos e fluxogramas | M2.1 | – | Monte o fluxograma do dia a dia | MAT315, MAT405 | H2, H4 | a fazer |
+
+### M3. Funções
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| M3.1 | A ideia de função | M1.6 | maquina-de-funcoes | – | MAT401, MAT302 | H15, H20 | a fazer |
+| M3.2 | Função afim | M3.1 | aluguel-trator | – | MAT302, MAT401, MAT501 | H19, H20, H21 | a fazer |
+| M3.3 | Função quadrática | M3.1 | bola-na-altura-certa, doce-de-leite-lucro, preco-do-queijo | – | MAT302, MAT402, MAT502, MAT503 | H19, H20, H21 | a fazer |
+| M3.4 | Inequações e funções por partes | M3.2, M3.3 | – | A conta de água por faixas de consumo | MAT404 | H19, H20, H21 | a fazer |
+| M3.5 | Função exponencial | M3.1, M1.2 | galinhas-exponencial | – | MAT304, MAT403 | H19, H20, H21 | a fazer |
+| M3.6 | Logaritmos e função logarítmica | M3.5 | tempo-para-dobrar | A escala Richter e o pH: escala logarítmica | MAT305, MAT403 | H19, H20, H21 | a fazer |
+
+### M4. Sequências
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| M4.1 | Progressão aritmética | M3.2 | covas-em-pa | – | MAT507 | H2 | a fazer |
+| M4.2 | Progressão geométrica | M3.5 | palma-em-pg | – | MAT508 | H2 | a fazer |
+
+### M5. Matemática financeira
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| M5.1 | Juros simples e compostos | M1.5, M3.2, M3.5 | juros-simples-compostos | – | MAT303 | H3, H4, H5 | a fazer |
+| M5.2 | Financiamentos, inflação e planejamento | M5.1 | financiamento | O orçamento do mês e a inflação | MAT101, MAT104, MAT203 | H4, H5 | a fazer |
+
+### M6. Geometria plana
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| M6.1 | Ângulos, polígonos e ladrilhamento | M1.6 | angulos-e-poligonos | – | MAT505 | H7, H8 | a fazer |
+| M6.2 | Semelhança e teorema de Tales | M1.3, M6.1 | sombra-do-cajueiro | – | MAT308 | H8, H9 | a fazer |
+| M6.3 | Triângulo retângulo e teorema de Pitágoras | M6.2 | esquadro-do-pedreiro | – | MAT308 | H8 | a fazer |
+| M6.4 | Perímetros e áreas | M6.3 | cerca-do-rocado, area-do-terreno | – | MAT307, MAT506 | H8, H12 | a fazer |
+| M6.5 | Circunferência e círculo | M6.4 | – | Desenrole o círculo e descubra o π; Setor e coroa circular | MAT307 | H8, H12 | a fazer |
+| M6.6 | Simetrias e transformações no plano | M6.1 | simetria-e-padroes\* | Refletir, girar, transladar e ampliar | MAT105 | H6, H7 | a fazer |
+
+### M7. Trigonometria
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| M7.1 | Razões trigonométricas no triângulo retângulo | M6.3 | tesoura-do-telhado | – | MAT308 | H8, H9 | a fazer |
+| M7.2 | Leis dos senos e dos cossenos | M7.1 | – | A distância até a outra margem | MAT308 | H8, H9 | a fazer |
+| M7.3 | Ciclo trigonométrico e funções periódicas | M7.1, M3.1 | roda-dagua-seno | O ciclo trigonométrico | MAT306 | H8, H20 | a fazer |
+
+### M8. Geometria espacial
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| M8.1 | Sólidos, vistas e planificações | M6.1 | vistas-e-planificacoes | Cortes do cubo | MAT309 | H6, H7 | a fazer |
+| M8.2 | Prismas e cilindros | M8.1, M6.5 | solidos-geometricos, volume-cisterna | – | MAT309, MAT504 | H8, H9, H12 | a fazer |
+| M8.3 | Pirâmides, cones e esferas | M8.2 | silo-de-milho | Três cones enchem um cilindro | MAT309, MAT504 | H8, H9, H12 | a fazer |
+| M8.4 | Projeções cartográficas e deformações | M8.3 | projecao-de-mercator\* | – | MAT509 | H6, H7 | a fazer |
+
+### M9. Matrizes e sistemas lineares
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| M9.1 | Matrizes | M1.1 | matriz-da-feira | Matrizes que movem figuras | MAT301 | H2, H25 | a fazer |
+| M9.2 | Sistemas lineares e determinantes | M1.6, M9.1 | galinhas-e-porcos | – | MAT301 | H19, H21 | a fazer |
+
+### M10. Geometria analítica
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| M10.1 | Pontos, distâncias e retas | M3.2, M6.3 | mapa-do-sitio | – | MAT301, MAT401 | H6, H19, H22 | a fazer |
+| M10.2 | Circunferência e cônicas | M10.1, M3.3 | – | O jardineiro desenha a elipse; Equação da circunferência | MAT301 | H7, H19 | a fazer |
+
+### M11. Estatística
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| M11.1 | Pesquisa, tabelas e gráficos | M1.5 | leitura-de-graficos | O gráfico que engana | MAT102, MAT202, MAT406 | H24, H25, H26 | a fazer |
+| M11.2 | Média, mediana e moda | M11.1 | producao-media-mediana, media-ponderada | – | MAT316 | H27, H28 | a fazer |
+| M11.3 | Medidas de dispersão | M11.2 | chuvas | – | MAT316, MAT407 | H27, H28, H29 | a fazer |
+| M11.4 | Correlação e reta de tendência | M11.1, M3.2 | – | Ajuste a reta aos pontos | MAT510 | H24, H25 | a fazer |
+
+### M12. Combinatória e probabilidade
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| M12.1 | Princípios de contagem | M1.1 | consorcio-combinatoria | – | MAT310 | H2, H4 | a fazer |
+| M12.2 | Permutações, arranjos e combinações | M12.1 | – | Caminhos na malha e o triângulo de Pascal | MAT310 | H2, H4 | a fazer |
+| M12.3 | Probabilidade | M12.1, M2.1 | dados-da-quermesse | – | MAT311, MAT312, MAT511 | H28, H29, H30 | a fazer |
+| M12.4 | Probabilidade condicional e distribuição binomial | M12.2, M12.3 | germinacao | O teste positivo está certo? | MAT312 | H28, H29, H30 | a fazer |
+
+### M13. Complementos do ensino médio
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| M13.1 | Números complexos | M3.3, M7.3 | – | O número que gira no plano | complementar | – | a fazer |
+| M13.2 | Polinômios e equações algébricas | M3.3, M13.1 | – | As raízes no gráfico | complementar | – | a fazer |
+
+## Química
+
+Matriz do Enem: Ciências da Natureza.
+
+### Q1. Matéria e separação de misturas
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| Q1.1 | Matéria, propriedades e densidade | – | ovo-que-boia | – | CNT307 | H17, H18 | a fazer |
+| Q1.2 | Estados físicos, substâncias e misturas | Q1.1 | – | Substância ou mistura? A curva de aquecimento conta | CNT307 | H17, H18 | a fazer |
+| Q1.3 | Separação de misturas e tratamento da água | Q1.2 | agua-barrenta-moringa, dessalinizador | A destilação fracionada | CNT104, CNT310 | H8, H19, H25 | a fazer |
+
+### Q2. Estrutura atômica
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| Q2.1 | Dos filósofos gregos ao modelo de Bohr | Q1.2 | fogos-de-sao-joao\* | O espalhamento de Rutherford | CNT201 | H3 | a fazer |
+| Q2.2 | Número atômico, isótopos e íons | Q2.1 | monte-o-atomo | – | CNT201 | H17, H24 | a fazer |
+| Q2.3 | Configuração eletrônica | Q2.2 | – | Distribua os elétrons nas camadas | CNT201 | H17 | a fazer |
+
+### Q3. Tabela periódica
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| Q3.1 | Organização da tabela e propriedades periódicas | Q2.3 | tabela-periodica | – | CNT201, CNT307 | H17, H24 | a fazer |
+
+### Q4. Ligações e interações
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| Q4.1 | Ligação iônica, covalente e metálica | Q3.1 | ligacoes-quimicas | – | CNT307 | H18, H24 | a fazer |
+| Q4.2 | Geometria molecular e polaridade | Q4.1 | – | Moléculas em 3D: a forma e a polaridade | CNT307 | H18, H24 | a fazer |
+| Q4.3 | Forças intermoleculares | Q4.2 | forcas-intermoleculares | – | CNT307 | H18, H24 | a fazer |
+
+### Q5. Reações químicas
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| Q5.1 | Equações químicas e leis das massas | Q3.1 | balanca-de-lavoisier | – | CNT101, CNT301 | H17, H24, H25 | a fazer |
+| Q5.2 | Tipos de reações e evidências | Q5.1 | – | Misture e observe: haverá reação? | CNT101, CNT306 | H24, H25 | a fazer |
+
+### Q6. Funções inorgânicas
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| Q6.1 | Ácidos e bases | Q4.1, Q5.1 | repolho-roxo | – | CNT205, CNT306 | H17, H24 | a fazer |
+| Q6.2 | Sais e óxidos | Q6.1 | calagem | – | CNT104, CNT205 | H8, H24 | a fazer |
+| Q6.3 | Poluição do ar e química da atmosfera | Q6.2 | chuva-acida, aquecimento-global\* | O escudo de ozônio | CNT104, CNT105 | H10, H12, H27 | a fazer |
+
+### Q7. Oxirredução
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| Q7.1 | Número de oxidação e reações redox | Q5.1, Q2.2 | ferrugem | Metais em fila: quem reage com quem | CNT101, CNT307 | H18, H24 | a fazer |
+
+### Q8. Estequiometria
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| Q8.1 | Massa molar e mol | Q2.2, M1.2 | bancada-do-mol | – | CNT101, CNT301 | H17, H25 | a fazer |
+| Q8.2 | Cálculos estequiométricos | Q8.1, Q5.1, M1.4 | ureia-no-milho, botijao-e-co2 | O reagente que acaba primeiro | CNT101, CNT105 | H17, H25 | a fazer |
+
+### Q9. Gases
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| Q9.1 | Leis dos gases e misturas gasosas | Q8.1, F8.1 | pistao-dos-gases | – | CNT102, CNT301 | H17, H21 | a fazer |
+
+### Q10. Soluções
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| Q10.1 | Solubilidade e concentração | Q4.3, Q8.1 | soro-caseiro, salinizacao | A curva de solubilidade | CNT104, CNT207 | H17, H24, H25 | a fazer |
+| Q10.2 | Diluição, mistura e contaminação da água | Q10.1 | diluicao-de-solucoes, agrotoxico-na-agua | – | CNT104, CNT306 | H10, H24, H27 | a fazer |
+| Q10.3 | Propriedades coligativas | Q10.1, Q4.3 | charque-na-salmoura, celula-no-sal\* | – | CNT101, CNT307 | H17, H24 | a fazer |
+
+### Q11. Termoquímica
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| Q11.1 | Entalpia e calor das reações | Q5.1, F8.3 | cal-virgem-caiacao | – | CNT101, CNT306 | H17, H21 | a fazer |
+| Q11.2 | Lei de Hess, combustíveis e energia | Q11.1 | lenha-ou-gas, biodigestor | O caminho não importa: lei de Hess | CNT106, CNT309 | H23, H25, H26 | a fazer |
+
+### Q12. Cinética química
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| Q12.1 | Velocidade das reações e catálise | Q5.1, Q10.1 | comprimido-efervescente, leite-azedo | O caminho da energia com e sem catalisador | CNT101, CNT205 | H17, H24 | a fazer |
+
+### Q13. Equilíbrio químico
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| Q13.1 | Equilíbrio e princípio de Le Chatelier | Q12.1 | refrigerante-e-gas | O equilíbrio é dinâmico | CNT205 | H17, H24 | a fazer |
+| Q13.2 | pH, hidrólise e solução-tampão | Q13.1, Q6.1, M3.6 | hidrolise-de-sais | Titulação gota a gota | CNT205 | H17, H24 | a fazer |
+
+### Q14. Eletroquímica
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| Q14.1 | Pilhas e baterias | Q7.1 | pilha-de-limao | A pilha de Daniell | CNT107, CNT104 | H21, H24, H26 | a fazer |
+| Q14.2 | Eletrólise e proteção contra a corrosão | Q14.1 | galvanizacao | Eletrólise da água | CNT107, CNT307 | H8, H21, H25 | a fazer |
+
+### Q15. Radioatividade
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| Q15.1 | Radioatividade, meia-vida e aplicações | Q2.2, M3.5 | meia-vida, usina-nuclear\* | Papel, alumínio ou chumbo? | CNT103, CNT104 | H2, H22 | a fazer |
+
+### Q16. Química orgânica
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| Q16.1 | O carbono e os hidrocarbonetos | Q4.1 | – | Monte a cadeia de carbono | CNT307 | H24 | a fazer |
+| Q16.2 | Funções orgânicas | Q16.1 | moleculas-do-campo | – | CNT307 | H24 | a fazer |
+| Q16.3 | Isomeria | Q16.2 | isomeria | – | CNT307 | H24 | a fazer |
+| Q16.4 | Reações orgânicas | Q16.2 | reacoes-organicas, fermentacao-da-garapa, sabao-e-detergente | – | CNT101, CNT307 | H8, H24, H25 | a fazer |
+| Q16.5 | Petróleo e biocombustíveis | Q16.1, Q11.2 | refinaria-de-petroleo | – | CNT106, CNT309 | H8, H23, H26 | a fazer |
+| Q16.6 | Polímeros e o destino do plástico | Q16.4 | plastico-no-rocado | – | CNT104, CNT307 | H8, H10, H27 | a fazer |
+
+## Biologia
+
+Matriz do Enem: Ciências da Natureza.
+
+### B1. Moléculas da vida
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| B1.1 | A ciência que estuda a vida | – | – | Planeje um experimento controlado | CNT301, CNT202 | H3, H15 | a fazer |
+| B1.2 | Água, sais, carboidratos e lipídios | Q4.3 | laboratorio-dos-alimentos | – | CNT202 | H14, H17 | a fazer |
+| B1.3 | Proteínas, enzimas e vitaminas | B1.2 | coalho-do-queijo | A proteína que se dobra | CNT202, CNT207 | H14, H15 | a fazer |
+
+### B2. Citologia e metabolismo
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| B2.1 | A célula e o microscópio | B1.1 | microscopio-da-escola | – | CNT202 | H14, H15 | a fazer |
+| B2.2 | Membrana e transporte | B2.1 | celula-no-sal | – | CNT202 | H14, H15 | a fazer |
+| B2.3 | Citoplasma e organelas | B2.2 | – | Por dentro da célula: siga a proteína | CNT202 | H14 | a fazer |
+| B2.4 | Respiração celular e fermentação | B2.3 | respiracao-no-rocado | – | CNT101, CNT202 | H14, H15 | a fazer |
+| B2.5 | Fotossíntese | B2.4 | fotossintese | – | CNT202, CNT105 | H9, H14, H15 | a fazer |
+
+### B3. Divisão celular, reprodução e desenvolvimento
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| B3.1 | Cromossomos e mitose | B2.3 | mitose-cicatrizacao | – | CNT202 | H13, H14 | a fazer |
+| B3.2 | Meiose e variabilidade | B3.1 | meiose-variabilidade | – | CNT202, CNT208 | H13, H14 | a fazer |
+| B3.3 | Reprodução e desenvolvimento embrionário | B3.2 | – | Do zigoto ao embrião | CNT202, CNT207 | H14 | a fazer |
+
+### B4. Seres vivos
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| B4.1 | Classificação e árvores filogenéticas | B1.1 | – | Monte o cladograma | CNT202, CNT208 | H16 | a fazer |
+| B4.2 | Vírus e bactérias | B4.1 | resistencia-antibioticos | O vírus invade a célula | CNT202, CNT207 | H14, H30 | a fazer |
+| B4.3 | Protozoários, algas e fungos | B4.2 | – | Quem fermenta e quem decompõe | CNT202 | H14, H30 | a fazer |
+| B4.4 | Animais invertebrados | B4.1 | bicho-do-sertao | – | CNT202, CNT206 | H14, H28 | a fazer |
+| B4.5 | Animais vertebrados | B4.4 | calango-e-cabra | – | CNT202 | H16, H28 | a fazer |
+
+### B5. Botânica
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| B5.1 | Os grupos de plantas | B4.1, B2.5 | – | O ciclo de vida das plantas | CNT202 | H16, H28 | a fazer |
+| B5.2 | Flor, fruto, semente e polinização | B5.1 | abelhas-e-polinizacao | – | CNT203, CNT206 | H14, H28 | a fazer |
+| B5.3 | Transporte e transpiração | B5.1, B2.2 | folha-transpirando | – | CNT202 | H14, H28 | a fazer |
+| B5.4 | Hormônios e movimentos das plantas | B5.3 | hormonios-vegetais | – | CNT202 | H14, H29 | a fazer |
+
+### B6. Fisiologia humana
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| B6.1 | Tecidos do corpo humano | B2.3 | – | Identifique o tecido na lâmina | CNT202 | H14 | a fazer |
+| B6.2 | Digestão, nutrição e excreção | B6.1, B1.3 | caminho-do-alimento | – | CNT202, CNT207 | H14, H15 | a fazer |
+| B6.3 | Respiração e circulação | B6.1, B2.4 | coracao-na-capina | A troca de gases no pulmão | CNT202, CNT207 | H14, H15 | a fazer |
+| B6.4 | Sistema nervoso, sentidos e movimento | B6.1 | – | O caminho do reflexo; Bíceps e tríceps | CNT202, CNT207 | H14, H15 | a fazer |
+| B6.5 | Sistema endócrino | B6.3 | glicemia-do-cuscuz | – | CNT202, CNT207 | H14, H15 | a fazer |
+| B6.6 | Reprodução humana e saúde sexual | B6.5, B3.3 | ciclo-menstrual | – | CNT207 | H14, H30 | a fazer |
+| B6.7 | Sistema imunitário e vacinas | B6.3, B4.2 | vacina-do-rebanho | – | CNT207, CNT310 | H14, H30 | a fazer |
+
+### B7. Saúde e ambiente
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| B7.1 | Arboviroses e outras viroses | B4.2, B6.7 | dengue | Quanto uma epidemia cresce | CNT207, CNT310 | H11, H19, H30 | a fazer |
+| B7.2 | Parasitoses e saneamento | B4.3, B4.4 | esquistossomose-no-acude | O ciclo da doença de Chagas | CNT207, CNT310 | H19, H30 | a fazer |
+
+### B8. Genética e biotecnologia
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| B8.1 | DNA, RNA e síntese de proteínas | B2.3, B1.3 | codigo-genetico | – | CNT202, CNT205 | H13, H15 | a fazer |
+| B8.2 | A primeira lei de Mendel | B3.2, M12.3 | genetica, galinha-andaluza | O heredograma | CNT205 | H13 | a fazer |
+| B8.3 | A segunda lei de Mendel | B8.2 | feijao-diibrido | – | CNT205 | H13 | a fazer |
+| B8.4 | Grupos sanguíneos e alelos múltiplos | B8.2, B6.7 | tipo-sanguineo | – | CNT205, CNT207 | H13 | a fazer |
+| B8.5 | Herança ligada ao sexo e alterações cromossômicas | B8.2 | heranca-ligada-ao-sexo | O cariótipo | CNT205, CNT207 | H13 | a fazer |
+| B8.6 | Biotecnologia | B8.1 | biotecnologia-dna | – | CNT304, CNT305 | H11, H13, H29 | a fazer |
+
+### B9. Evolução
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| B9.1 | A origem da vida | B2.1 | – | Pasteur e Miller: dois experimentos históricos | CNT201, CNT209 | H3, H15, H16 | a fazer |
+| B9.2 | Seleção natural e outros fatores evolutivos | B8.2, B9.1 | camuflagem-selecao, resistencia | Deriva genética: o acaso nas populações pequenas | CNT208 | H16 | a fazer |
+| B9.3 | Especiação e evolução humana | B9.2 | – | Uma barreira, duas espécies | CNT208, CNT305 | H16 | a fazer |
+
+### B10. Ecologia
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| B10.1 | Cadeias alimentares e fluxo de energia | B2.5 | piramide-energia, magnificacao-trofica | – | CNT203, CNT101 | H9, H10 | a fazer |
+| B10.2 | Ciclos da matéria | B10.1 | leguminosa-nitrogenio, compostagem | O ciclo do carbono | CNT105 | H9 | a fazer |
+| B10.3 | Relações entre os seres vivos | B10.1 | relacoes-ecologicas, controle-biologico | – | CNT203, CNT206 | H14, H28 | a fazer |
+| B10.4 | Dinâmica de populações | B10.3, M3.5 | cabras-capacidade-suporte | Predador e presa | CNT203 | H10, H14 | a fazer |
+| B10.5 | Sucessão ecológica e biomas | B10.4 | sucessao-ecologica, biomas-brasileiros\* | – | CNT203, CNT206 | H28 | a fazer |
+| B10.6 | Impactos ambientais e conservação | B10.2, B10.5 | eutrofizacao-do-acude, caatinga-e-erosao | – | CNT105, CNT203, CNT206 | H4, H10, H12 | a fazer |
+
+## História
+
+Matriz do Enem: Ciências Humanas.
+
+### H1. Introdução à História
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| H1.1 | O trabalho do historiador: fontes, memória e tempo | – | fontes-historicas, linha-do-tempo-do-brasil | – | CHS101, CHS103, CHS104 | H1, H2, H4 | a fazer |
+| H1.2 | Origens humanas e povoamento da América | H1.1, B9.3 | – | Mapa: as rotas de povoamento; Datando a Serra da Capivara | CHS104, CHS105, CHS206 | H1, H2, H26 | a fazer |
+
+### H2. Antiguidade
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| H2.1 | Primeiras cidades: Mesopotâmia e Egito | H1.2 | – | O rio, a cheia e a colheita no Nilo | CHS204, CHS206 | H11, H26 | a fazer |
+| H2.2 | Grécia Antiga | H2.1 | democracia-ateniense | – | CHS601, CHS603 | H1, H24 | a fazer |
+| H2.3 | Roma Antiga | H2.2 | – | Mapa: a expansão romana; Quem mandava em Roma? | CHS204, CHS603 | H7, H11 | a fazer |
+
+### H3. Idade Média
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| H3.1 | Império Bizantino e mundo islâmico | H2.3 | – | Mapa: a expansão do islã | CHS102, CHS204 | H3, H9 | a fazer |
+| H3.2 | Feudalismo e Igreja na Europa | H2.3 | feudalismo-e-servidao | – | CHS204, CHS401 | H9, H11 | a fazer |
+| H3.3 | Crise do feudalismo e renascimento das cidades | H3.2 | – | A peste negra e a falta de braços | CHS204, CHS206 | H8, H15 | a fazer |
+
+### H4. África antes da colonização
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| H4.1 | Reinos e sociedades africanas | H3.1 | reinos-africanos | Mapa: as rotas do Saara | CHS204, CHS603 | H1, H3, H7 | a fazer |
+
+### H5. Idade Moderna
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| H5.1 | Renascimento, imprensa e Reforma | H3.3 | imprensa-de-gutenberg | Duas pinturas, dois mundos | CHS101, CHS202 | H1, H3, H16 | a fazer |
+| H5.2 | Estados nacionais, absolutismo e mercantilismo | H3.3 | absolutismo-e-mercantilismo | – | CHS201, CHS603 | H7, H9 | a fazer |
+| H5.3 | Grandes navegações e conquista da América | H5.2 | grandes-navegacoes | Mapa: rotas e encontros | CHS201, CHS204 | H7, H8, H15 | a fazer |
+| H5.4 | Povos da América e a conquista espanhola | H1.2, H5.3 | – | Astecas, maias e incas: três territórios | CHS204, CHS603 | H1, H7, H15 | a fazer |
+
+### H6. Brasil Colônia
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| H6.1 | Povos indígenas do Brasil | H1.2 | populacao-indigena | – | CHS105, CHS206, CHS601 | H1, H3, H15 | a fazer |
+| H6.2 | Colonização, açúcar e pacto colonial | H5.2, H5.3 | ciclo-do-acucar | – | CHS204, CHS401 | H9, H11, H18 | a fazer |
+| H6.3 | Escravidão e tráfico atlântico | H4.1, H6.2 | trafico-atlantico | – | CHS201, CHS503 | H8, H11, H15 | a fazer |
+| H6.4 | Resistência negra e quilombos | H6.3 | quilombo-dos-palmares | – | CHS503, CHS601 | H3, H13, H15 | a fazer |
+| H6.5 | O sertão, o gado e a ocupação do Ceará | H6.1, H6.2 | – | Mapa: os caminhos do gado; As charqueadas do Aracati | CHS204, CHS206 | H11, H18, H26 | a fazer |
+| H6.6 | Mineração e revoltas coloniais | H6.2 | mineracao-e-inconfidencia | – | CHS204, CHS603 | H9, H15, H18 | a fazer |
+
+### H7. Era das Revoluções
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| H7.1 | Iluminismo e independência dos Estados Unidos | H5.2 | – | A Enciclopédia: que ideia é de quem? | CHS101, CHS603 | H1, H23, H24 | a fazer |
+| H7.2 | Revolução Industrial | H5.2 | revolucao-industrial | O dia de trabalho em 1840 | CHS202, CHS403 | H16, H18, H19 | a fazer |
+| H7.3 | Revolução Francesa e Napoleão | H7.1 | revolucao-francesa | Mapa: a Europa de Napoleão | CHS603, CHS605 | H15, H22, H24 | a fazer |
+| H7.4 | Independências na América | H7.1, H7.3 | independencias-america | A Revolução do Haiti | CHS204, CHS603 | H7, H13, H15 | a fazer |
+
+### H8. Brasil Império
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| H8.1 | Independência e Primeiro Reinado | H7.4 | independencia-e-imperio | A Confederação do Equador no Ceará | CHS602, CHS603 | H11, H14, H15 | a fazer |
+| H8.2 | Regências e Segundo Reinado | H8.1 | – | Mapa: as revoltas regenciais; O café em números | CHS602, CHS603 | H9, H15, H18 | a fazer |
+| H8.3 | Guerra do Paraguai | H8.2 | guerra-do-paraguai | – | CHS503, CHS603 | H7, H15 | a fazer |
+| H8.4 | Abolição e crise do Império | H6.3, H8.2 | abolicao-e-o-ceara | – | CHS601, CHS605 | H13, H22, H25 | a fazer |
+
+### H9. Imperialismo
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| H9.1 | Nacionalismos e imperialismo na África e na Ásia | H7.2, H4.1 | partilha-da-africa | – | CHS203, CHS204 | H7, H9, H15 | a fazer |
+
+### H10. Primeira República
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| H10.1 | A República oligárquica | H8.4 | voto-no-brasil\* | O voto de cabresto e a comissão que decidia | CHS602, CHS606 | H9, H14, H24 | a fazer |
+| H10.2 | Canudos e os conflitos no campo | H9.1, H10.1 | guerra-de-canudos | O Caldeirão do Crato | CHS503, CHS601 | H13, H15 | a fazer |
+| H10.3 | Cangaço, secas e migrações | H10.1 | cangaco-e-lampiao, secas-e-retirantes | – | CHS201, CHS602, CHS606 | H8, H15, H27 | a fazer |
+| H10.4 | Operários, tenentes e modernistas | H10.1 | – | Linha do tempo: a crise dos anos 1920 | CHS404, CHS601 | H13, H15, H18 | a fazer |
+
+### H11. Século XX no mundo
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| H11.1 | Primeira Guerra Mundial | H9.1 | primeira-guerra-mundial | – | CHS503, CHS603 | H7, H15 | a fazer |
+| H11.2 | Revolução Russa | H11.1 | revolucao-russa | – | CHS401, CHS603 | H9, H13, H15 | a fazer |
+| H11.3 | Crise de 1929 | H11.1 | crise-de-1929-e-cafe | – | CHS306, CHS402 | H9, H18 | a fazer |
+| H11.4 | Totalitarismos, Segunda Guerra e Holocausto | H11.3 | segunda-guerra-e-totalitarismos | Propaganda: leia o cartaz | CHS503, CHS602, CHS605 | H7, H15, H21, H23 | a fazer |
+| H11.5 | Guerra Fria | H11.4 | guerra-fria-ogivas | – | CHS603, CHS604 | H7, H9 | a fazer |
+| H11.6 | Independências na África e na Ásia e o apartheid | H9.1, H11.5 | – | Mapa: a África ano a ano | CHS603, CHS604 | H7, H10, H13 | a fazer |
+| H11.7 | O mundo depois de 1989 | H11.5 | – | Linha do tempo: do Muro ao século XXI | CHS603, CHS604 | H7, H9, H15 | a fazer |
+
+### H12. Brasil República
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| H12.1 | Era Vargas | H10.1, H11.3 | era-vargas-direitos | – | CHS404, CHS602 | H14, H22, H24 | a fazer |
+| H12.2 | A experiência democrática de 1945 a 1964 | H12.1 | brasil-1945-1964 | – | CHS602, CHS606 | H9, H14, H15 | a fazer |
+| H12.3 | Ditadura militar | H12.2, H11.5 | ditadura-militar | Censurado: o que saiu do jornal | CHS602, CHS605 | H14, H15, H21, H24 | a fazer |
+| H12.4 | Redemocratização e Constituição de 1988 | H12.3 | voto-no-brasil | A inflação antes do real | CHS601, CHS605, CHS606 | H13, H22, H24 | a fazer |
+| H12.5 | A luta pela terra e os movimentos do campo | H12.3 | movimentos-do-campo | – | CHS601, CHS606 | H10, H13, H25 | a fazer |
+
+## Geografia
+
+Matriz do Enem: Ciências Humanas.
+
+### G1. Cartografia
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| G1.1 | Espaço, lugar, paisagem e território | – | – | A mesma paisagem em três épocas | CHS203, CHS206 | H6, H26 | a fazer |
+| G1.2 | Localização e coordenadas geográficas | G1.1 | coordenadas-geograficas | – | CHS106 | H6 | a fazer |
+| G1.3 | Movimentos da Terra e fusos horários | G1.2 | fuso-horario | Estações do ano: a Terra inclinada | CHS106 | H6, H27 | a fazer |
+| G1.4 | Mapas: escala, projeções e curvas de nível | G1.2, M1.3 | projecao-de-mercator, curvas-de-nivel, escala-do-mapa\* | Mapa temático e sensoriamento remoto | CHS106 | H6 | a fazer |
+
+### G2. Geologia e relevo
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| G2.1 | Estrutura da Terra e placas tectônicas | G1.4 | placas-tectonicas | Monte um vulcão, um terremoto, uma cordilheira | CHS106, CNT201 | H6, H26 | a fazer |
+| G2.2 | Rochas, relevo e solos | G2.1 | relevo-e-intemperismo, caatinga-e-erosao\* | O ciclo das rochas; Perfil do solo do sertão | CHS106, CHS206 | H26, H27, H29 | a fazer |
+
+### G3. Clima
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| G3.1 | Atmosfera e fatores do clima | G1.3 | climograma-do-sertao | – | CHS106 | H6, H27 | a fazer |
+| G3.2 | Climas do Brasil e do mundo | G3.1 | climas-do-brasil, chuva-orografica | – | CHS106, CHS206 | H6, H26, H27 | a fazer |
+| G3.3 | A chuva no Nordeste e as secas | G3.2 | zcit-e-chuva, el-nino-e-seca | – | CHS106, CHS206 | H27, H28 | a fazer |
+
+### G4. Hidrografia
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| G4.1 | Ciclo da água e bacias hidrográficas | G2.2, G3.1 | bacias-hidrograficas | Água subterrânea: por que o poço seca | CHS206, CHS302 | H26, H29 | a fazer |
+| G4.2 | Água no semiárido: açudes, cisternas e transposição | G4.1, G3.3 | acude-que-seca, transposicao-sao-francisco, volume-cisterna\* | – | CHS301, CHS302, CHS306 | H28, H29, H30 | a fazer |
+
+### G5. Biomas
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| G5.1 | Biomas e domínios do Brasil e do mundo | G3.2, G2.2 | biomas-brasileiros | Mapa: os grandes biomas da Terra | CHS304, CNT206 | H26, H30 | a fazer |
+
+### G6. Questões ambientais
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| G6.1 | Mudanças climáticas | G3.1 | aquecimento-global | – | CHS304, CNT105 | H28, H30 | a fazer |
+| G6.2 | Desmatamento e desertificação | G5.1 | desmatamento-amazonia, desertificacao | – | CHS302, CHS304 | H28, H29, H30 | a fazer |
+| G6.3 | Conferências, leis e gestão ambiental | G6.1, G6.2 | – | Linha do tempo: de Estocolmo à COP30; O lixo da cidade | CHS304, CHS305 | H22, H28, H30 | a fazer |
+
+### G7. População
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| G7.1 | Crescimento e transição demográfica | – | transicao-demografica | – | CHS201 | H6, H8 | a fazer |
+| G7.2 | Estrutura da população brasileira | G7.1 | piramide-etaria | O Censo 2022 do seu município | CHS201, MAT406 | H6, H8 | a fazer |
+| G7.3 | Migrações e refugiados | G7.1 | migracoes-e-refugiados | – | CHS201, CHS605 | H8, H15, H25 | a fazer |
+
+### G8. Espaço agrário
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| G8.1 | Estrutura fundiária e conflitos no campo | H12.5 | estrutura-fundiaria | – | CHS204, CHS606 | H10, H15, H19 | a fazer |
+| G8.2 | Agricultura familiar, agronegócio e agroecologia | G8.1 | agricultura-familiar | O caminho do alimento até o prato | CHS301, CHS302, CHS402 | H18, H19, H28 | a fazer |
+
+### G9. Indústria, energia e transportes
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| G9.1 | Industrialização no mundo | H7.2 | – | Fordismo ou toyotismo? | CHS202, CHS403 | H16, H18 | a fazer |
+| G9.2 | Industrialização brasileira | G9.1, H12.1 | industrializacao-brasileira | – | CHS202, CHS403 | H17, H18 | a fazer |
+| G9.3 | Energia | G9.2, F3.4 | matriz-energetica | – | CHS302, CNT309 | H18, H28, H29 | a fazer |
+| G9.4 | Transportes, comunicação e logística | G9.2 | transportes-e-logistica | – | CHS201, CHS202 | H17, H18 | a fazer |
+
+### G10. Urbanização
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| G10.1 | Urbanização e rede urbana | G7.3, G9.2 | urbanizacao-brasil | – | CHS201, CHS206 | H18, H19 | a fazer |
+| G10.2 | Problemas urbanos e direito à cidade | G10.1 | segregacao-urbana, ilha-de-calor | – | CHS206, CHS304, CHS606 | H15, H25, H28 | a fazer |
+
+### G11. Regionalização e desenvolvimento
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| G11.1 | Regionalizações do Brasil | G1.4 | regionalizacoes-do-brasil | – | CHS106, CHS203 | H6, H9 | a fazer |
+| G11.2 | O Nordeste e o Ceará | G11.1, G4.2 | – | Mapa: as regiões de planejamento do Ceará | CHS203, CHS206, CHS606 | H6, H9, H26 | a fazer |
+| G11.3 | Desenvolvimento e desigualdade no mundo | G11.1 | idh-do-municipio | – | CHS606, MAT104 | H9, H25 | a fazer |
+
+### G12. Geopolítica
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| G12.1 | Globalização e blocos econômicos | G9.4, H11.7 | globalizacao-e-blocos | – | CHS202, CHS604 | H7, H9, H18 | a fazer |
+| G12.2 | Ordem mundial e conflitos atuais | G12.1 | conflitos-e-recursos | Mapa: quem está em cada organização | CHS603, CHS604 | H7, H9, H15 | a fazer |
+
+## Filosofia
+
+Matriz do Enem: Ciências Humanas.
+
+### I1. Origem da filosofia
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| I1.1 | O que é filosofia? Do mito ao logos | – | mito-e-logos | – | CHS101, CHS103 | H1, H4, H23 | a fazer |
+| I1.2 | Os pré-socráticos e o problema da mudança | I1.1 | aquiles-e-a-tartaruga | Fragmentos: de que tudo é feito? | CHS101, CHS103 | H1, H4 | a fazer |
+
+### I2. Filosofia antiga
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| I2.1 | Sócrates e os sofistas | I1.2, H2.2 | socrates-e-sofistas | – | CHS103, CHS501 | H1, H23, H24 | a fazer |
+| I2.2 | Platão | I2.1 | alegoria-da-caverna | – | CHS101, CHS501 | H1, H4, H23 | a fazer |
+| I2.3 | Lógica: argumentos válidos e falácias | I2.1 | silogismo-e-venn, falacias | – | CHS103 | H1, H4 | a fazer |
+| I2.4 | Aristóteles: ética e política | I2.2 | justa-medida | – | CHS501, CHS502 | H23, H24 | a fazer |
+| I2.5 | Filosofias helenísticas | I2.4 | – | O que depende de você? O teste estoico | CHS501 | H1, H23 | a fazer |
+
+### I3. Filosofia medieval
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| I3.1 | Fé e razão: Agostinho e Tomás de Aquino | I2.2, I2.4, H3.2 | fe-e-razao | – | CHS101, CHS501 | H1, H4, H23 | a fazer |
+
+### I4. Filosofia moderna: conhecimento e ciência
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| I4.1 | Bacon, Galileu e a ciência moderna | I2.3 | bacon-metodo | – | CHS103, CNT201 | H1, H4, H16 | a fazer |
+| I4.2 | Racionalismo e empirismo | I4.1 | duvida-metodica, empirismo-racionalismo | – | CHS101, CHS103 | H1, H4 | a fazer |
+| I4.3 | Kant e os limites do conhecimento | I4.2 | – | Os óculos da razão | CHS101, CHS103 | H1, H4 | a fazer |
+| I4.4 | Filosofia da ciência | I4.1 | inducao-e-falseabilidade | Paradigmas: quando a ciência muda | CHS103, CNT201 | H4, H16 | a fazer |
+
+### I5. Filosofia moderna: política
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| I5.1 | Maquiavel e o poder | H5.2 | maquiavel-o-principe | – | CHS601, CHS602 | H9, H14, H24 | a fazer |
+| I5.2 | O contrato social: Hobbes, Locke e Rousseau | I5.1 | contrato-social | – | CHS601, CHS603 | H14, H23, H24 | a fazer |
+| I5.3 | Montesquieu, liberalismo e o Estado de direito | I5.2 | separacao-dos-poderes | – | CHS601, CHS605 | H12, H22, H24 | a fazer |
+
+### I6. Ética moderna
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| I6.1 | Kant e o utilitarismo | I4.3, I2.4 | imperativo-categorico | O dilema do trem: dever ou consequência? | CHS501, CHS502 | H23 | a fazer |
+
+### I7. Filosofia contemporânea
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| I7.1 | Hegel e Marx: história e dialética | I5.2, I6.1 | – | Tese, antítese e síntese nos textos | CHS101, CHS401 | H1, H15 | a fazer |
+| I7.2 | Nietzsche e a crítica dos valores | I6.1 | nietzsche | – | CHS501, CHS504 | H1, H23 | a fazer |
+| I7.3 | Existencialismo: Sartre e Simone de Beauvoir | I7.2 | sartre-existencialismo | – | CHS501, CHS502 | H23, H25 | a fazer |
+| I7.4 | Hannah Arendt e a Escola de Frankfurt | I7.1, H11.4 | hannah-arendt | – | CHS303, CHS503, CHS602 | H21, H23, H24 | a fazer |
+| I7.5 | Foucault: poder e disciplina | I7.2 | foucault-panoptico | – | CHS503, CHS504 | H14, H15 | a fazer |
+| I7.6 | Paulo Freire e o pensamento latino-americano, africano e indígena | I7.1 | paulo-freire-educacao | Leituras: Ailton Krenak e a filosofia ubuntu | CHS501, CHS601, CHS102 | H3, H4, H25 | a fazer |
+
+### I8. Ética e política hoje
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| I8.1 | Justiça e bem comum | I6.1, I5.3 | justica-da-agua | – | CHS501, CHS502 | H12, H23, H25 | a fazer |
+| I8.2 | Bioética, tecnologia e ambiente | I6.1 | etica-ambiental | Inteligência artificial: quem decide? | CHS301, CHS501, CHS504 | H20, H23, H30 | a fazer |
+
+### I9. Estética
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| I9.1 | O belo, o gosto e a arte | I2.2 | estetica | – | CHS101, LGG602 | H1, H3 | a fazer |
+
+## Sociologia
+
+Matriz do Enem: Ciências Humanas.
+
+### S1. O que é Sociologia
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| S1.1 | O olhar sociológico e o surgimento da Sociologia | H7.2, H7.3 | fato-social | – | CHS101, CHS102 | H1, H4, H11 | a fazer |
+| S1.2 | Indivíduo, sociedade e socialização | S1.1 | socializacao | – | CHS102, CHS502 | H11, H14 | a fazer |
+| S1.3 | Como se pesquisa a sociedade | S1.1, M11.1 | – | Monte um questionário sem viés | CHS103, MAT202 | H1, H6 | a fazer |
+
+### S2. Os clássicos
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| S2.1 | Durkheim: coesão e solidariedade | S1.1 | solidariedade-durkheim | – | CHS102, CHS401 | H11, H14 | a fazer |
+| S2.2 | Marx: classes e trabalho | S1.1 | mais-valia | – | CHS401, CHS404 | H15, H18 | a fazer |
+| S2.3 | Weber: ação social e dominação | S1.1 | acao-social-weber, dominacao-weber | – | CHS102, CHS602 | H11, H14 | a fazer |
+
+### S3. Cultura
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| S3.1 | Cultura, etnocentrismo e relativismo | S1.2 | etnocentrismo | – | CHS102, CHS502 | H1, H3, H15 | a fazer |
+| S3.2 | Identidade e diversidade cultural | S3.1 | identidade-cultural | – | CHS205, CHS502 | H2, H3, H5 | a fazer |
+| S3.3 | Indústria cultural, mídia e redes | S3.1, S2.2 | industria-cultural | A bolha: o que o algoritmo mostra | CHS303, LGG702 | H20, H21 | a fazer |
+
+### S4. Desigualdades
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| S4.1 | Estratificação e classes sociais | S2.2, S2.3 | estratificacao-social | – | CHS401, CHS606 | H9, H11, H15 | a fazer |
+| S4.2 | Pobreza, renda e meritocracia | S4.1 | desigualdade-gini, meritocracia-largada | – | CHS402, CHS606, MAT104 | H6, H25 | a fazer |
+| S4.3 | Raça e racismo no Brasil | S4.1, H8.4 | racismo-estrutural | – | CHS502, CHS503 | H3, H15, H25 | a fazer |
+| S4.4 | Gênero e trabalho | S4.1 | trabalho-domestico-genero | – | CHS404, CHS502 | H11, H22, H25 | a fazer |
+
+### S5. Trabalho e consumo
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| S5.1 | O trabalho e suas transformações | S2.2, G9.1 | uberizacao | – | CHS403, CHS404 | H16, H18, H20 | a fazer |
+| S5.2 | Economia solidária e cooperativismo | S5.1 | cooperativismo | – | CHS301, CHS404 | H10, H18 | a fazer |
+| S5.3 | Consumo e sustentabilidade | S3.3 | consumo-obsolescencia | – | CHS301, CHS303 | H18, H28, H30 | a fazer |
+
+### S6. Cidadania e Estado
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| S6.1 | Estado, poder e democracia | S2.3, I5.2 | – | Do voto à cadeira: como se elegem os deputados | CHS602, CHS603 | H9, H14, H24 | a fazer |
+| S6.2 | Direitos e cidadania | S6.1 | cidadania-marshall | – | CHS601, CHS605 | H22, H24, H25 | a fazer |
+| S6.3 | Movimentos sociais | S6.2 | movimentos-sociais | – | CHS601, CHS605 | H10, H13, H22 | a fazer |
+| S6.4 | Políticas públicas e proteção social | S6.2, S4.2 | bolsa-familia | – | CHS402, CHS606 | H9, H25 | a fazer |
+| S6.5 | Violência e direitos humanos | S6.2 | violencia-e-direitos | – | CHS503, CHS605 | H12, H15, H25 | a fazer |
+
+### S7. Brasil e sociedade contemporânea
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| S7.1 | Intérpretes do Brasil | S3.1, S4.3 | interpretes-do-brasil | – | CHS102, CHS606 | H1, H3, H4 | a fazer |
+| S7.2 | Modernidade líquida e sociedade em rede | S3.3, S5.3 | modernidade-liquida | – | CHS303, CHS504 | H16, H20, H21 | a fazer |
+
+## Português e Literatura
+
+Matriz do Enem: Linguagens.
+
+### P1. Comunicação e língua
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| P1.1 | Linguagem, língua e funções da linguagem | – | funcoes-da-linguagem | – | LP01, LGG101 | H1, H19 | a fazer |
+| P1.2 | Variação linguística e preconceito | P1.1 | variacao-linguistica | O mapa das palavras: macaxeira, aipim, mandioca | LP10, LGG401, LGG402 | H25, H26, H27 | a fazer |
+| P1.3 | Oralidade e escrita | P1.1 | – | Da fala à escrita: retextualize a entrevista | LP16, LGG402 | H25, H26 | a fazer |
+
+### P2. Leitura e sentido
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| P2.1 | Estratégias de leitura: tema, ideia central e inferência | P1.1 | inferencia-e-pressupostos | – | LP01, LP07, LGG103 | H21, H23 | a fazer |
+| P2.2 | Denotação, conotação e figuras de linguagem | P2.1 | denotacao-conotacao, figuras-de-linguagem | – | LP06 | H16, H18 | a fazer |
+| P2.3 | Ironia, humor e ambiguidade | P2.2 | ironia-e-humor | – | LP06 | H21, H23 | a fazer |
+| P2.4 | Intertextualidade | P2.1 | intertextualidade | – | LP03, LP50 | H3, H22 | a fazer |
+
+### P3. Gêneros e textos
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| P3.1 | Gêneros e tipos textuais | P2.1 | generos-textuais | – | LP01, LP49 | H1, H18 | a fazer |
+| P3.2 | A narrativa e os tipos de discurso | P3.1 | tipos-de-discurso | – | LP07, LP49 | H16, H18 | a fazer |
+| P3.3 | Notícia, reportagem e checagem de fatos | P3.1 | checagem-de-noticias | – | LP36, LP38, LP39, LP40 | H21, H23, H24 | a fazer |
+| P3.4 | Textos multimodais e publicidade | P3.1 | textos-multimodais | – | LP14, LP44, LGG103 | H21, H24 | a fazer |
+| P3.5 | Gêneros digitais | P3.1 | generos-digitais | – | LP20, LP43, LGG701 | H28, H29, H30 | a fazer |
+| P3.6 | Divulgação científica e texto instrucional | P3.1 | – | Do artigo à manchete: o que se perde? | LP31, LP32, LP34 | H1, H23 | a fazer |
+
+### P4. Gramática e norma-padrão
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| P4.1 | Fonética, ortografia e acentuação | – | acentuacao-grafica | – | LP09 | H27 | a fazer |
+| P4.2 | Formação de palavras | P4.1 | – | Monte a palavra: radical e afixos | LP08, LP10 | H18, H27 | a fazer |
+| P4.3 | Classes de palavras | P4.2 | classes-de-palavras | – | LP08, LP09 | H18, H27 | a fazer |
+| P4.4 | Verbo: tempos, modos e efeitos de sentido | P4.3 | – | O modo verbal muda a certeza | LP07, LP08 | H18, H27 | a fazer |
+| P4.5 | Termos da oração | P4.3 | – | Desmonte a oração | LP08, LP09 | H18 | a fazer |
+| P4.6 | Período composto | P4.5 | – | Ligue as orações e veja o sentido | LP08, LP02 | H18 | a fazer |
+| P4.7 | Concordância verbal e nominal | P4.5 | concordancia-verbal | – | LP08, LP09 | H27 | a fazer |
+| P4.8 | Regência e crase | P4.5 | uso-da-crase | – | LP08, LP09 | H27 | a fazer |
+| P4.9 | Colocação pronominal | P4.5 | – | Próclise, mesóclise ou ênclise? | LP08, LP09 | H25, H27 | a fazer |
+| P4.10 | Pontuação | P4.6 | virgula-muda-sentido | – | LP06, LP08 | H18, H27 | a fazer |
+
+### P5. Coesão e argumentação
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| P5.1 | Coesão e coerência | P4.6 | conectivos-e-coesao | – | LP02, LP08 | H18 | a fazer |
+| P5.2 | Argumentação: tese e tipos de argumento | P5.1 | tipos-de-argumento | – | LP05, LP07, LGG302 | H22, H24 | a fazer |
+| P5.3 | Clareza, paragrafação e reescrita | P5.1 | legibilidade-do-texto | – | LP15 | H18, H24 | a fazer |
+
+### P6. Redação do Enem
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| P6.1 | A redação do Enem e as cinco competências | P5.2 | nota-da-redacao | – | LP15, LP05 | H18, H24, H27 | a fazer |
+| P6.2 | Repertório, projeto de texto e desenvolvimento | P6.1 | – | Monte o projeto de texto | LP11, LP12, LP15 | H22, H24 | a fazer |
+| P6.3 | A proposta de intervenção | P6.2 | proposta-de-intervencao | – | LP27, LGG304 | H24 | a fazer |
+
+### P7. O texto literário
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| P7.1 | O que é literatura? Gêneros literários | P2.2 | – | Um enredo em três gêneros | LP46, LP49 | H15, H16 | a fazer |
+| P7.2 | Poesia: verso, ritmo e rima | P7.1 | metrica-do-cordel, rimas-do-cordel | – | LP49, LGG601 | H16, H17 | a fazer |
+| P7.3 | Cordel e poesia popular do Nordeste | P7.2 | xilogravura-espelhada\* | Patativa do Assaré: a voz do sertão | LP10, LP52, LGG601 | H16, H17, H26 | a fazer |
+
+### P8. Literatura brasileira e portuguesa
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| P8.1 | Trovadorismo, Humanismo e Classicismo | P7.2, H3.2 | – | Cantigas de amor, amigo, escárnio e maldizer | LP48, LP52 | H15, H16 | a fazer |
+| P8.2 | Literatura de informação e Barroco | P8.1, H6.2 | escolas-literarias | A antítese em Gregório de Matos | LP48, LP52 | H15, H16 | a fazer |
+| P8.3 | Arcadismo | P8.2, H6.6 | – | O campo ideal e o campo real | LP48, LP52 | H15, H16 | a fazer |
+| P8.4 | Romantismo | P8.3, H8.1 | – | Três gerações de poetas; Iracema e a fundação do Ceará | LP48, LP49, LP52 | H15, H16, H17 | a fazer |
+| P8.5 | Realismo e Naturalismo | P8.4, H8.2 | – | Dom Casmurro: dá para confiar no narrador? | LP48, LP49, LP52 | H15, H16, H17 | a fazer |
+| P8.6 | Parnasianismo e Simbolismo | P8.5 | – | Forma ou música? Compare os sonetos | LP48, LP52 | H15, H16 | a fazer |
+| P8.7 | Pré-Modernismo | P8.5, H10.2 | – | O sertão de Euclides da Cunha | LP48, LP52 | H15, H17 | a fazer |
+| P8.8 | Modernismo: vanguardas e Semana de 22 | P8.6, A4.4 | poesia-modernista | – | LP48, LP50, LP52 | H15, H16, H17 | a fazer |
+| P8.9 | O romance de 30 e o sertão na literatura | P8.8 | literatura-do-sertao | – | LP46, LP52 | H15, H17 | a fazer |
+| P8.10 | Geração de 45, Guimarães Rosa e Clarice Lispector | P8.9 | – | Invente palavras como Rosa | LP48, LP52 | H15, H16 | a fazer |
+| P8.11 | Literatura contemporânea, negra e indígena | P8.10 | literatura-contemporanea | – | LP51, LP52 | H15, H17 | a fazer |
+| P8.12 | Literaturas africanas de língua portuguesa | P8.10, H11.6 | – | Mapa: autores e países | LP48, LP52 | H15, H17, H20 | a fazer |
+
+## Inglês
+
+Matriz do Enem: Linguagens.
+
+### N1. Estratégias e vocabulário
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| N1.1 | Estratégias de leitura | P2.1 | skimming-scanning | – | LGG403, LGG103 | H5, H6 | a fazer |
+| N1.2 | Cognatos e falsos cognatos | N1.1 | false-friends | – | LGG403 | H5 | a fazer |
+| N1.3 | Formação de palavras em inglês | N1.2 | prefixes-suffixes | – | LGG403 | H5 | a fazer |
+
+### N2. Gramática em contexto
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| N2.1 | Presente, passado e futuro simples | N1.1 | simple-tenses | – | LGG403 | H5 | a fazer |
+| N2.2 | Tempos contínuos e perfeitos | N2.1 | – | A linha do tempo dos verbos | LGG403 | H5 | a fazer |
+| N2.3 | Pronomes e referência | N2.1 | reference-pronouns | – | LGG403, LGG103 | H5 | a fazer |
+| N2.4 | Verbos modais | N2.1 | modal-verbs | – | LGG403 | H5 | a fazer |
+| N2.5 | Phrasal verbs e expressões idiomáticas | N2.1 | phrasal-verbs | – | LGG403 | H5 | a fazer |
+| N2.6 | Conectivos, comparações e condicionais | N2.1 | – | If: a condição e o resultado | LGG403, LGG103 | H5 | a fazer |
+| N2.7 | Voz passiva e discurso indireto | N2.2 | – | Quem fez? Da ativa à passiva | LGG403 | H5 | a fazer |
+
+### N3. Gêneros textuais
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| N3.1 | Notícias, anúncios e redes sociais | N1.1 | english-genres | – | LGG403, LGG103 | H6, H7 | a fazer |
+| N3.2 | Charges, cartuns e campanhas | N3.1 | cartoons-and-campaigns | – | LGG403, LGG302 | H6, H7 | a fazer |
+| N3.3 | Rótulos, instruções e infográficos | N3.1 | pesticide-label, water-infographic | – | LGG403, CNT104 | H6, H7 | a fazer |
+| N3.4 | Poemas e canções | N3.1 | – | Leia o poema verso a verso | LGG403, LGG602 | H7, H8 | a fazer |
+
+### N4. Inglês e sociedade
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| N4.1 | O inglês no mundo | N1.2 | anglicisms | Mapa: onde e como se fala inglês | LGG401, LGG403 | H8 | a fazer |
+| N4.2 | Temas globais em inglês | N3.1 | global-issues | – | LGG403, LGG303 | H7, H8 | a fazer |
+
+## Espanhol
+
+Matriz do Enem: Linguagens.
+
+### E1. O espanhol no mundo
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| E1.1 | O espanhol no mundo | – | paises-hispanos | – | LGG401, LGG102 | H8 | a fazer |
+
+### E2. Primeiros passos
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| E2.1 | Sons, letras e saudações | E1.1 | – | Escute e escolha: os sons do espanhol | LGG401, LGG402 | H5 | a fazer |
+| E2.2 | Números, horas e datas | E2.1 | numeros-en-espanol, que-hora-es | – | LGG401 | H5 | a fazer |
+| E2.3 | Artigos, contrações e substantivos | E2.1 | articulos-contracciones | – | LGG401 | H5 | a fazer |
+| E2.4 | Verbos no presente | E2.1 | conjugacion-presente | – | LGG401 | H5 | a fazer |
+| E2.5 | Verbos no passado e no futuro | E2.4 | – | Hice ou he hecho? | LGG401 | H5 | a fazer |
+| E2.6 | Pronomes e formas de tratamento | E2.4 | – | Tú, vos ou usted? | LGG401, LGG402 | H5, H8 | a fazer |
+| E2.7 | Muy, mucho e outros intensificadores | E2.3 | muy-mucho | – | LGG401 | H5 | a fazer |
+
+### E3. Português e espanhol: diferenças
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| E3.1 | Falsos amigos | E1.1 | heterosemanticos | – | LGG401 | H5 | a fazer |
+| E3.2 | Heterogenéricos e heterotônicos | E2.3 | heterogenericos, heterotonicos | – | LGG401 | H5 | a fazer |
+
+### E4. Leitura em espanhol
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| E4.1 | Estratégias de leitura e conectores | E3.1, P2.1 | marcadores-del-discurso | – | LGG401, LGG103 | H5, H6 | a fazer |
+| E4.2 | Gêneros textuais em espanhol | E4.1 | generos-en-espanol | – | LGG401, LGG103 | H6, H7 | a fazer |
+| E4.3 | Literatura e canção hispânicas | E4.2 | – | Um poema de Rubén Darío, verso a verso | LGG401, LGG602 | H7, H8 | a fazer |
+| E4.4 | América Latina: cultura, memória e diversidade | E4.2 | america-latina-temas | – | LGG102, LGG401 | H7, H8 | a fazer |
+
+## Artes
+
+Matriz do Enem: Linguagens.
+
+### A1. Cor, forma e imagem
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| A1.1 | O que é arte? Elementos da linguagem visual | – | – | Ponto, linha e plano: componha | LGG602, LGG603 | H12, H13 | a fazer |
+| A1.2 | Cor | A1.1 | circulo-cromatico, cor-luz-rgb | – | LGG602, LGG603 | H12, H13 | a fazer |
+| A1.3 | Espaço, perspectiva e proporção | A1.1 | perspectiva-ponto-de-fuga, proporcao-aurea | – | LGG601, LGG603 | H12, H13 | a fazer |
+| A1.4 | Simetria, padrões e composição | A1.1 | simetria-e-padroes | – | LGG603, MAT105 | H12, H13 | a fazer |
+
+### A2. Técnicas e linguagens
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| A2.1 | Gravura e xilogravura | A1.4 | xilogravura-espelhada | – | LGG601, LGG603 | H12, H13, H14 | a fazer |
+| A2.2 | Fotografia | A1.2 | fotografia-exposicao | – | LGG603, LGG703 | H12, H13 | a fazer |
+| A2.3 | Cinema e audiovisual | A2.2 | cinema-linguagem | – | LGG103, LGG703 | H12, H13 | a fazer |
+
+### A3. Música
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| A3.1 | Ritmo, melodia e harmonia | – | ritmo-e-andamento, notas-e-frequencias | – | LGG201, LGG603 | H12, H13 | a fazer |
+| A3.2 | Música nordestina | A3.1 | trio-pe-de-serra | – | LGG601, LGG604 | H12, H14 | a fazer |
+| A3.3 | Música brasileira e história | A3.2 | tropicalia-e-mpb | – | LGG601, LGG604 | H12, H13, H14 | a fazer |
+
+### A4. História da arte
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| A4.1 | Da arte rupestre à Idade Média | A1.1, H1.2 | linha-do-tempo-da-arte | – | LGG601 | H12, H13 | a fazer |
+| A4.2 | Do Renascimento ao século XIX | A4.1, H5.1 | – | A luz de Caravaggio e a de Monet | LGG601, LGG602 | H12, H13 | a fazer |
+| A4.3 | Arte indígena, africana e afro-brasileira | A4.1, H4.1 | arte-afro-indigena | – | LGG601, LGG604 | H12, H14 | a fazer |
+| A4.4 | Vanguardas europeias e modernismo brasileiro | A4.2 | vanguardas-europeias | – | LGG601, LGG602 | H12, H13 | a fazer |
+| A4.5 | Arte pop e arte contemporânea | A4.4 | pop-art, arte-urbana | – | LGG601, LGG604 | H12, H13 | a fazer |
+
+### A5. Cultura popular, dança e teatro
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| A5.1 | Patrimônio cultural | A4.1 | patrimonio-cultural | – | LGG601, CHS104 | H12, H14 | a fazer |
+| A5.2 | Manifestações da cultura popular | A5.1 | manifestacoes-populares | – | LGG601, LGG604 | H12, H14 | a fazer |
+| A5.3 | Dança: corpo, espaço e tempo | A3.1 | dancas-populares\* | Níveis, direções e tempos do movimento | LGG501, LGG603 | H12, H13 | a fazer |
+| A5.4 | Teatro | A5.2 | teatro-do-oprimido | Do teatro grego ao palco de hoje | LGG603, LGG604 | H12, H13 | a fazer |
+
+## Educação Física
+
+Matriz do Enem: Linguagens.
+
+### X1. Jogos, danças e lutas
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| X1.1 | Jogos e brincadeiras | – | jogos-populares, jogos-indigenas | – | LGG501, LGG503 | H9, H11 | a fazer |
+| X1.2 | Danças | X1.1 | dancas-populares | – | LGG501, LGG503 | H9, H11 | a fazer |
+| X1.3 | Capoeira e outras lutas | X1.1 | capoeira, lutas-e-capoeira | – | LGG502, LGG503 | H9, H11 | a fazer |
+
+### X2. Corpo e exercício
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| X2.1 | Capacidades físicas e movimento | B6.4 | capacidades-fisicas | – | LGG501 | H9, H10 | a fazer |
+| X2.2 | Coração, energia e esforço | X2.1, B6.3, B2.4 | frequencia-cardiaca, sistemas-energeticos | – | LGG501, CNT207 | H9, H10 | a fazer |
+| X2.3 | Ginástica e princípios do treinamento | X2.2 | principios-do-treinamento | – | LGG501, LGG503 | H9, H10 | a fazer |
+| X2.4 | Hidratação, alimentação e calor | X2.2 | hidratacao-no-calor | – | LGG503, CNT207 | H9, H10 | a fazer |
+
+### X3. Saúde
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| X3.1 | Atividade física e saúde | X2.2 | atividade-fisica-oms | – | LGG503, CNT207 | H10, H11 | a fazer |
+| X3.2 | Postura e ergonomia | X2.1, F6.2 | ergonomia-da-carga, postura-no-celular | – | LGG501, CNT306 | H9, H10 | a fazer |
+| X3.3 | Primeiros socorros no esporte | X3.1 | – | Compressões no ritmo certo | CNT207, CNT306 | H9, H11 | a fazer |
+
+### X4. Esportes e aventura
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| X4.1 | Esportes: classificação, regras e tática | X2.1 | esportes-coletivos | Três contra dois: crie a superioridade | LGG501, LGG503 | H9, H11 | a fazer |
+| X4.2 | Esportes paralímpicos e inclusão | X4.1 | esportes-paralimpicos | – | LGG502, LGG503 | H10, H11 | a fazer |
+| X4.3 | Práticas corporais de aventura | X3.2 | praticas-de-aventura | – | LGG503, CNT306 | H9, H11 | a fazer |
+
+### X5. Corpo, esporte e sociedade
+
+| Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
+|---|---|---|---|---|---|---|---|
+| X5.1 | Esporte, mídia, negócio e doping | X4.1 | esporte-espetaculo-doping | – | LGG502, CHS303 | H10, H11 | a fazer |
+| X5.2 | Corpo, mídia e padrões de beleza | X3.1 | corpo-e-midia | – | LGG502 | H10, H11 | a fazer |

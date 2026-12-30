@@ -1,0 +1,35 @@
+/* Experimentos novos da unidade de Termologia (só existem no livro). */
+{
+const { br, novo } = LAB, F = 'Source Sans 3,Segoe UI,sans-serif';
+const tx = (x, y, s, f = 15, a = 'middle', c = '#1a1412', w = 700) => `<text x="${x}" y="${y}" font-size="${f}" text-anchor="${a}" fill="${c}" font-weight="${w}" font-family="${F}">${s}</text>`;
+const mix = (T, a = 0, b = 100) => { const u = Math.max(0, Math.min(1, (T - a) / (b - a))); return `rgb(${Math.round(50 + u * 150)},${Math.round(110 - u * 75)},${Math.round(175 - u * 140)})` };
+const FUNDO = '<rect width="800" height="420" fill="#f7f1ea"/>';
+
+/* Dois blocos iguais e isolados: T final = média. A aproximação no tempo é exponencial (lei do resfriamento), sem escala real. */
+novo('dois-blocos', { t: 'Dois blocos encostados', c: [{ id: 'A', l: 'Bloco da esquerda', min: 0, max: 100, s: 5, v: 90, u: '°C' }, { id: 'B', l: 'Bloco da direita', min: 0, max: 100, s: 5, v: 10, u: '°C' }],
+  run: v => { const Te = (v.A + v.B) / 2; return { Te, big: br(Te, 1) + ' °C', bl: 'Temperatura final dos dois', tex: v.A === v.B ? 'Temperaturas iguais: não há calor passando de um bloco para o outro.' : `O calor passa do bloco da ${v.A > v.B ? 'esquerda para a direita' : 'direita para a esquerda'}. Como os blocos são iguais, a temperatura final é a média: (${v.A} + ${v.B}) / 2 = ${br(Te, 1)} °C.` } },
+  draw: (v, r, t, k) => { const f = Math.exp(-k / 4), a = r.Te + (v.A - r.Te) * f, b = r.Te + (v.B - r.Te) * f; let s = FUNDO;
+    [[a, 90], [b, 400]].forEach(([T, x], j) => { s += `<rect x="${x}" y="90" width="310" height="230" fill="${mix(T)}"/>`; const am = 1 + T * .085; for (let i = 0; i < 35; i++) { const cx = x + 35 + (i % 7) * 40, cy = 122 + Math.floor(i / 7) * 42; s += `<circle cx="${(cx + Math.sin(t * 13 + i * 2.1 + j) * am).toFixed(1)}" cy="${(cy + Math.cos(t * 11 + i * 1.7) * am).toFixed(1)}" r="9" fill="#fff" opacity=".9"/>` } s += tx(x + 155, 68, br(T, 0) + ' °C', 34) });
+    const d = a - b; if (Math.abs(d) > 1) { const g = Math.sign(d); for (let i = 0; i < 3; i++) { const p = (t * .5 + i / 3) % 1, x = 400 + g * (-70 + p * 140); s += `<path d="M${x - g * 14} 187 l${g * 22} 18 l${-g * 22} 18" fill="none" stroke="#f2b61c" stroke-width="9" opacity="${Math.abs(Math.sin(p * 3.14)).toFixed(2)}"/>` } s += tx(400, 366, 'calor ' + (g > 0 ? '→' : '←'), 26, 'middle', '#b3101f') } else s += tx(400, 366, 'equilíbrio térmico', 26, 'middle', '#b3101f');
+    return s + tx(400, 400, 'quanto mais quente, mais as partículas vibram', 24, 'middle', '#5b4f4a', 400) } });
+
+const MAT = [['Água', 1], ['Óleo de soja', .47], ['Areia', .2], ['Ferro', .11]];
+novo('mesmo-calor', { t: 'Mesmo calor, materiais diferentes', c: [{ id: 'Q', l: 'Calor fornecido a cada um', min: 0, max: 1500, s: 50, v: 800, u: 'cal' }, { id: 'm', l: 'Massa de cada material', min: 100, max: 500, s: 50, v: 100, u: 'g' }],
+  run: v => { const T = MAT.map(([, c]) => 25 + v.Q / (v.m * c)); return { T, big: br(T[3], 0) + ' °C', bl: `Ferro. A água chega a ${br(T[0], 0)} °C`, tex: `Todos começam a 25 °C. \\(\\Delta T = \\dfrac{Q}{m\\,c}\\)<br>Água: ${v.Q} / (${v.m} · 1) = ${br(T[0] - 25, 1)} °C<br>Ferro: ${v.Q} / (${v.m} · 0,11) = ${br(T[3] - 25, 1)} °C` } },
+  draw: (v, r, t, k) => { const f = Math.min(1, k / 2.5); let s = FUNDO + '<path d="M40 330H760" stroke="#1a1412" stroke-width="3"/>';
+    MAT.forEach(([n, c], i) => { const T = 25 + (r.T[i] - 25) * f, x = 70 + i * 180, h = T * 1.55; s += `<rect x="${x}" y="${(330 - h).toFixed(1)}" width="120" height="${h.toFixed(1)}" fill="${mix(T, 20, 130)}"/>` + tx(x + 60, 330 - h - 12, br(T, 0) + ' °C', 28) + tx(x + 60, 362, n, 24) + tx(x + 60, 392, 'c = ' + String(c).replace('.', ','), 24, 'middle', '#5b4f4a', 400) }); return s } });
+
+/* q = energia por grama (cal/g), partindo de gelo a −20 °C, ao nível do mar. */
+const agua = q => { const e = [[10, -20, 0, 'Gelo esquentando'], [80, 0, 0, 'Gelo derretendo'], [100, 0, 100, 'Água esquentando'], [540, 100, 100, 'Água fervendo']]; let r = q, i = 0; while (i < 3 && r >= e[i][0]) { r -= e[i][0]; i++ } const p = Math.min(1, r / e[i][0]); return { i, p, T: e[i][1] + (e[i][2] - e[i][1]) * p, nome: e[i][3] } };
+novo('gelo-ao-vapor', { seguido: 1, t: 'Do gelo ao vapor', c: [{ id: 'q', l: 'Energia recebida por grama', min: 0, max: 730, s: 5, v: 60, u: 'cal/g' }, { id: 'm', l: 'Massa de gelo a −20 °C', min: 50, max: 500, s: 50, v: 100, u: 'g' }],
+  run: v => { const e = agua(v.q); return { ...e, big: br(e.T, 0) + ' °C', bl: e.nome, tex: `Energia total: ${v.m} g · ${v.q} cal/g = ${br(v.m * v.q / 1000, 1)} kcal. ` + ['O gelo (c = 0,5) ainda não chegou a 0 °C.', `Já derreteram ${br(v.m * e.p, 0)} g. A temperatura não sai de 0 °C.`, 'Todo o gelo derreteu. Agora o calor aumenta a temperatura da água.', `Já viraram vapor ${br(v.m * e.p, 0)} g. A temperatura não sai de 100 °C.`][e.i] } },
+  draw: (v, r, t) => { let s = FUNDO; const { i, p } = r, gelo = i === 0 ? 1 : i === 1 ? 1 - p : 0, vap = i === 3 ? p : 0, liq = 1 - gelo - vap, am = .45 + v.m / 500 * .55, H = 170 * am, hl = H * liq, hg = H * gelo;
+    s += `<rect x="70" y="${330 - hl - hg}" width="190" height="${hl + hg}" fill="#4a90c8" opacity="${liq > 0 ? .75 : 0}"/>`;
+    if (gelo > 0) for (let j = 0; j < 8; j++) { const kx = 74 + (j % 4) * 46, ky = 330 - (liq ? hl + hg * .5 : hg * .5) - (j > 3 ? 0 : hg * .5); s += `<rect x="${kx}" y="${ky.toFixed(1)}" width="44" height="${(hg * .5).toFixed(1)}" rx="5" fill="#dceefa" stroke="#8ab4d4" stroke-width="2"/>` }
+    if (i === 3) for (let j = 0; j < 9; j++) { const u = (t * .9 + j / 9) % 1; s += `<circle cx="${85 + j * 20}" cy="${(326 - u * hl).toFixed(1)}" r="${(3 + u * 5).toFixed(1)}" fill="#fff" opacity=".8"/><circle cx="${(100 + j * 15 + Math.sin(t + j) * 8).toFixed(1)}" cy="${(130 - u * 90).toFixed(1)}" r="${(8 + u * 16).toFixed(1)}" fill="#a9a19c" opacity="${(.4 * (1 - u)).toFixed(2)}"/>` }
+    s += '<path d="M66 130V332H264V130" fill="none" stroke="#1a1412" stroke-width="6"/>'; for (let j = 0; j < 5; j++) { const h = 26 + Math.sin(t * 9 + j * 2) * 7; s += `<path d="M${95 + j * 35 - 11} 372q0 ${(-h * .5).toFixed(1)} 11 ${(-h).toFixed(1)}q11 ${(h * .5).toFixed(1)} 11 ${h.toFixed(1)}z" fill="#f28a1a"/>` }
+    const X = q => 330 + q / 730 * 440, Y = T => 330 - (T + 20) / 140 * 250, pts = [[0, -20], [10, 0], [90, 0], [190, 100], [730, 100]];
+    s += `<path d="M330 60V${Y(-20)}H775" stroke="#1a1412" stroke-width="3" fill="none"/><path d="M330 ${Y(0)}H770M330 ${Y(100)}H770" stroke="#cbbfb8" stroke-width="2" stroke-dasharray="6 6"/><path d="M${pts.map(a => X(a[0]) + ' ' + Y(a[1])).join('L')}" fill="none" stroke="#b3101f" stroke-width="6" stroke-linejoin="round"/>`;
+    s += tx(322, Y(0) + 6, '0', 24, 'end') + tx(322, Y(100) + 6, '100', 24, 'end') + tx(330, 42, 'temperatura (°C)', 24, 'start') + tx(550, 368, 'energia recebida por grama (cal/g)', 24) + tx(X(100), Y(0) + 24, 'fusão', 24, 'start') + tx(X(460), Y(100) - 16, 'vaporização', 24);
+    return s + `<circle cx="${X(v.q)}" cy="${Y(r.T)}" r="12" fill="#f2b61c" stroke="#1a1412" stroke-width="4"/>` + tx(165, 408, r.nome, 24) } });
+}

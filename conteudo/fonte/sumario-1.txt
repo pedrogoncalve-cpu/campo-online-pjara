@@ -1,0 +1,249 @@
+# F fisica Física CNT
+## cinematica Cinemática
+Grandezas, unidades e medidas | M1.2 | *ordem-de-grandeza | Paquímetro e algarismos significativos | CNT301 MAT313 | 17
+Movimento uniforme | F1.1 M3.2 | onibus-escolar | Gráfico de posição em tempo real | CNT204 CNT301 | 17 20
+Movimento uniformemente variado | F1.2 M3.3 | moto-arrancando | | CNT204 CNT301 | 17 20
+Queda livre e lançamento vertical | F1.3 | manga-caindo | | CNT204 | 20
+Vetores e composição de movimentos | F1.2 M7.1 | mesa-de-forcas canoa-no-rio | | CNT204 | 20
+Lançamento horizontal e oblíquo | F1.4 F1.5 | baladeira | Duas esferas: uma cai, outra é lançada | CNT204 | 20
+Movimento circular | F1.2 M6.5 | polias-forrageira | | CNT204 | 20
+## dinamica Dinâmica: leis de Newton
+As três leis de Newton | F1.3 F1.5 | trilho-de-ar carroca-jumento empurrao-nos-patins | | CNT204 CNT301 | 20
+Peso, normal, tração e atrito | F2.1 | arrastar-saca frenagem roldanas | A balança dentro do elevador | CNT204 CNT306 | 20
+Plano inclinado | F2.2 M7.1 | rampa | | CNT204 | 20
+Força nos movimentos curvos | F1.7 F2.2 | curva-estrada | | CNT204 CNT306 | 20
+## energia Trabalho, energia e potência
+Trabalho e energia cinética | F2.2 | bate-estaca | Área do gráfico força × deslocamento | CNT101 CNT204 | 20 23
+Energia potencial e conservação da energia | F3.1 | ladeira | Mola: lei de Hooke e energia elástica | CNT101 | 20 23
+Potência e rendimento | F3.2 | bomba-solar | | CNT101 CNT106 | 23
+Fontes de energia e geração de eletricidade | F3.3 | catavento roda-dagua *matriz-energetica | | CNT106 CNT107 CNT309 | 8 23 26
+## impulso Impulso e quantidade de movimento
+Impulso e quantidade de movimento | F2.1 | ovo-no-capim | | CNT204 CNT306 | 20
+Conservação e colisões | F4.1 F3.2 | carrinho-de-mao | Recuo: a explosão que separa dois carrinhos | CNT204 | 20
+## gravitacao Gravitação e Universo
+Do geocentrismo às leis de Kepler | F1.7 | | Órbita elíptica e as áreas de Kepler | CNT201 CNT204 | 3 20
+Gravitação universal e satélites | F2.4 F5.1 | saca-em-outro-planeta parabolica-satelite | | CNT204 | 20
+A vida das estrelas e a origem do Universo | F5.2 | | Diagrama de cores e brilhos das estrelas; O Universo em expansão | CNT201 CNT209 | 3
+## estatica Estática
+Equilíbrio e centro de gravidade | F1.5 F2.2 | | Encontre o centro de gravidade | CNT204 | 20
+Momento de uma força e máquinas simples | F6.1 | alavanca *roldanas | | CNT204 CNT101 | 18 20
+## fluidos Hidrostática e fluidos
+Densidade, pressão e lei de Stevin | F2.2 | irrigacao | Do que depende a pressão: força e área | CNT101 CNT310 | 18 20
+Princípio de Pascal | F7.1 | prensa-hidraulica | | CNT101 CNT204 | 18
+Empuxo e flutuação | F7.1 | canoa-no-acude *ovo-que-boia | | CNT204 CNT307 | 18 20
+Fluidos em movimento | F7.1 F3.2 | | Vazão e o cano que estreita; Bernoulli no telhado com vento | CNT101 CNT306 | 20
+## termologia Termologia
+Temperatura e escalas | M3.2 | escalas-termometricas | Construa um termômetro; Em busca do zero absoluto | CNT102 | 17 21
+Dilatação térmica | F8.1 | arame-da-cerca | Lâmina bimetálica; Junta de dilatação da ponte; Dilatação dos líquidos | CNT102 CNT307 | 18 21
+Calor e mudanças de estado | F8.1 F3.3 | cafe-no-fogao banho-de-cuia engenho-rapadura pote-de-barro | Dois blocos encostados; Mesmo calor, materiais diferentes; Do gelo ao vapor | CNT101 CNT102 | 18 21
+Propagação do calor | F8.3 | telhado-quente | Convecção na panela; Garrafa térmica; Efeito estufa | CNT102 CNT307 | 18 21
+Gases | F8.1 F7.1 | panela-de-pressao *pistao-dos-gases | Gráfico pressão × volume; O balão de ar quente | CNT102 CNT306 | 21
+Termodinâmica | F8.3 F8.5 F3.3 | motor-do-trator | Como a geladeira funciona; Ciclo de Carnot | CNT101 CNT102 CNT309 | 21 23
+## optica Óptica geométrica
+Princípios da óptica geométrica | M6.2 | camara-escura | Sombra, penumbra e eclipses | CNT301 | 1 17
+Reflexão e espelhos planos | F9.1 | espelho-do-quarto | | CNT301 | 1 17
+Espelhos esféricos | F9.2 | fogao-solar | Construa a imagem no espelho curvo | CNT103 CNT106 | 18 22
+Refração da luz | F9.1 M7.1 | pesca-de-zagaia arco-iris | Fibra óptica e reflexão total | CNT301 CNT308 | 1 18
+Lentes | F9.4 | lupa-na-folha | Construa a imagem na lente | CNT301 | 1 18
+O olho humano e os instrumentos ópticos | F9.5 | oculos-da-vovo | | CNT301 CNT308 | 1 2
+## ondas Ondulatória e acústica
+Oscilações e movimento harmônico | F3.2 F1.7 | balanco | O pêndulo e o que muda o seu período | CNT204 CNT301 | 1
+Ondas: tipos e equação fundamental | F10.1 | ondas-no-acude | Pulso na corda: transversal e longitudinal | CNT301 | 1
+Reflexão, difração e interferência | F10.2 | duas-pedras difracao | | CNT301 | 1
+O som | F10.2 | trovao eco-na-serra barulho-do-trator | | CNT301 CNT306 | 1 2
+Cordas, tubos e instrumentos musicais | F10.3 F10.4 | viola pifano batimento *notas-e-frequencias | | CNT301 | 1
+Efeito Doppler | F10.4 | doppler | | CNT301 | 1
+## ondas-eletromagneticas Ondas eletromagnéticas
+O espectro eletromagnético | F10.2 | radio-do-sitio espectro-sol | | CNT103 CNT308 | 1 2 22
+Luz como onda: interferência e polarização | F10.3 F11.1 | oculos-polarizados | A dupla fenda de Young | CNT301 CNT201 | 1 22
+## eletrostatica Eletrostática
+Carga elétrica e eletrização | Q2.2 | cano-e-la | Eletroscópio de folhas | CNT301 CNT306 | 21
+Força elétrica: lei de Coulomb | F12.1 F2.1 | | Balança elétrica de Coulomb | CNT204 | 21
+Campo e potencial elétrico | F12.2 F3.2 | mapa-do-campo-eletrico | | CNT204 CNT301 | 21
+Raios, blindagem e capacitores | F12.3 | | Gaiola de Faraday; O capacitor que guarda energia | CNT306 CNT308 | 2 21
+## eletrodinamica Eletrodinâmica
+Corrente, tensão e leis de Ohm | F12.3 | bancada-de-ohm extensao-do-curral | | CNT107 CNT308 | 5 21
+Potência elétrica e consumo | F13.1 F3.3 | chuveiro-eletrico conta-de-luz | | CNT106 CNT107 | 5 6 23
+Associação de resistores | F13.1 | lampadas-do-terreiro | Monte o circuito | CNT107 CNT308 | 5
+Geradores, receptores e baterias | F13.3 | pilha-e-bateria | | CNT107 CNT308 | 5 23
+Instalação elétrica e segurança | F13.2 F13.3 | choque-na-bomba | Quadro de disjuntores da casa | CNT306 CNT308 | 5 6 7
+## eletromagnetismo Eletromagnetismo
+Ímãs e campo magnético | F13.1 | bussola-e-fio | Limalha de ferro: desenhe o campo | CNT301 CNT308 | 21
+Força magnética e motores | F14.1 F2.1 | motor-eletrico | Carga em movimento no campo magnético | CNT107 CNT308 | 21 23
+Indução eletromagnética | F14.1 | dinamo-da-bicicleta | | CNT107 | 21 23
+Transformadores e transmissão de energia | F14.3 F13.2 | transformador-do-poste | | CNT107 CNT310 | 21 23
+## moderna Física moderna
+Relatividade restrita | F1.2 F11.1 | gemeos-viajantes | | CNT201 CNT209 | 3
+Física quântica | F11.1 F12.1 | luz-arrancando-eletrons fogos-de-sao-joao | | CNT103 CNT201 | 3 22
+Núcleo, radiação e energia nuclear | F15.2 Q2.2 | usina-nuclear *meia-vida | | CNT103 CNT104 CNT309 | 22 23
+Semicondutores e a tecnologia do dia a dia | F15.2 F13.1 | | O LED e a célula solar por dentro | CNT107 CNT308 | 2 22
+
+# M matematica Matemática MAT
+## numeros Números, equações e proporcionalidade
+Conjuntos numéricos e operações | | | A reta numérica e a lupa | MAT301 | 1 3
+Potências, raízes e notação científica | M1.1 | ordem-de-grandeza | | MAT313 | 1 3
+Razão, proporção e escala | M1.1 | escala-do-mapa | | MAT314 | 11 12
+Regra de três e grandezas proporcionais | M1.3 | regra-de-tres-colheita agua-do-rebanho | | MAT301 MAT314 | 15 16
+Porcentagem | M1.3 | feira-ou-atravessador | Aumentos e descontos seguidos | MAT101 MAT203 | 3 4
+Equações e problemas do 1º grau | M1.1 | equacao-na-balanca | | MAT301 | 19 21
+## logica Conjuntos, lógica e algoritmos
+Conjuntos e diagramas | M1.1 | diagrama-de-venn | | MAT311 | 3 4
+Algoritmos e fluxogramas | M2.1 | | Monte o fluxograma do dia a dia | MAT315 MAT405 | 2 4
+## funcoes Funções
+A ideia de função | M1.6 | maquina-de-funcoes | | MAT401 MAT302 | 15 20
+Função afim | M3.1 | aluguel-trator | | MAT302 MAT401 MAT501 | 19 20 21
+Função quadrática | M3.1 | bola-na-altura-certa doce-de-leite-lucro preco-do-queijo | | MAT302 MAT402 MAT502 MAT503 | 19 20 21
+Inequações e funções por partes | M3.2 M3.3 | | A conta de água por faixas de consumo | MAT404 | 19 20 21
+Função exponencial | M3.1 M1.2 | galinhas-exponencial | | MAT304 MAT403 | 19 20 21
+Logaritmos e função logarítmica | M3.5 | tempo-para-dobrar | A escala Richter e o pH: escala logarítmica | MAT305 MAT403 | 19 20 21
+## sequencias Sequências
+Progressão aritmética | M3.2 | covas-em-pa | | MAT507 | 2
+Progressão geométrica | M3.5 | palma-em-pg | | MAT508 | 2
+## financeira Matemática financeira
+Juros simples e compostos | M1.5 M3.2 M3.5 | juros-simples-compostos | | MAT303 | 3 4 5
+Financiamentos, inflação e planejamento | M5.1 | financiamento | O orçamento do mês e a inflação | MAT101 MAT104 MAT203 | 4 5
+## plana Geometria plana
+Ângulos, polígonos e ladrilhamento | M1.6 | angulos-e-poligonos | | MAT505 | 7 8
+Semelhança e teorema de Tales | M1.3 M6.1 | sombra-do-cajueiro | | MAT308 | 8 9
+Triângulo retângulo e teorema de Pitágoras | M6.2 | esquadro-do-pedreiro | | MAT308 | 8
+Perímetros e áreas | M6.3 | cerca-do-rocado area-do-terreno | | MAT307 MAT506 | 8 12
+Circunferência e círculo | M6.4 | | Desenrole o círculo e descubra o π; Setor e coroa circular | MAT307 | 8 12
+Simetrias e transformações no plano | M6.1 | *simetria-e-padroes | Refletir, girar, transladar e ampliar | MAT105 | 6 7
+## trigonometria Trigonometria
+Razões trigonométricas no triângulo retângulo | M6.3 | tesoura-do-telhado | | MAT308 | 8 9
+Leis dos senos e dos cossenos | M7.1 | | A distância até a outra margem | MAT308 | 8 9
+Ciclo trigonométrico e funções periódicas | M7.1 M3.1 | roda-dagua-seno | O ciclo trigonométrico | MAT306 | 8 20
+## espacial Geometria espacial
+Sólidos, vistas e planificações | M6.1 | vistas-e-planificacoes | Cortes do cubo | MAT309 | 6 7
+Prismas e cilindros | M8.1 M6.5 | solidos-geometricos volume-cisterna | | MAT309 MAT504 | 8 9 12
+Pirâmides, cones e esferas | M8.2 | silo-de-milho | Três cones enchem um cilindro | MAT309 MAT504 | 8 9 12
+Projeções cartográficas e deformações | M8.3 | *projecao-de-mercator | | MAT509 | 6 7
+## matrizes Matrizes e sistemas lineares
+Matrizes | M1.1 | matriz-da-feira | Matrizes que movem figuras | MAT301 | 2 25
+Sistemas lineares e determinantes | M1.6 M9.1 | galinhas-e-porcos | | MAT301 | 19 21
+## analitica Geometria analítica
+Pontos, distâncias e retas | M3.2 M6.3 | mapa-do-sitio | | MAT301 MAT401 | 6 19 22
+Circunferência e cônicas | M10.1 M3.3 | | O jardineiro desenha a elipse; Equação da circunferência | MAT301 | 7 19
+## estatistica Estatística
+Pesquisa, tabelas e gráficos | M1.5 | leitura-de-graficos | O gráfico que engana | MAT102 MAT202 MAT406 | 24 25 26
+Média, mediana e moda | M11.1 | producao-media-mediana media-ponderada | | MAT316 | 27 28
+Medidas de dispersão | M11.2 | chuvas | | MAT316 MAT407 | 27 28 29
+Correlação e reta de tendência | M11.1 M3.2 | | Ajuste a reta aos pontos | MAT510 | 24 25
+## probabilidade Combinatória e probabilidade
+Princípios de contagem | M1.1 | consorcio-combinatoria | | MAT310 | 2 4
+Permutações, arranjos e combinações | M12.1 | | Caminhos na malha e o triângulo de Pascal | MAT310 | 2 4
+Probabilidade | M12.1 M2.1 | dados-da-quermesse | | MAT311 MAT312 MAT511 | 28 29 30
+Probabilidade condicional e distribuição binomial | M12.2 M12.3 | germinacao | O teste positivo está certo? | MAT312 | 28 29 30
+## complementos Complementos do ensino médio
+Números complexos | M3.3 M7.3 | | O número que gira no plano | - | -
+Polinômios e equações algébricas | M3.3 M13.1 | | As raízes no gráfico | - | -
+
+# Q quimica Química CNT
+## materia Matéria e separação de misturas
+Matéria, propriedades e densidade | | ovo-que-boia | | CNT307 | 17 18
+Estados físicos, substâncias e misturas | Q1.1 | | Substância ou mistura? A curva de aquecimento conta | CNT307 | 17 18
+Separação de misturas e tratamento da água | Q1.2 | agua-barrenta-moringa dessalinizador | A destilação fracionada | CNT104 CNT310 | 8 19 25
+## atomo Estrutura atômica
+Dos filósofos gregos ao modelo de Bohr | Q1.2 | *fogos-de-sao-joao | O espalhamento de Rutherford | CNT201 | 3
+Número atômico, isótopos e íons | Q2.1 | monte-o-atomo | | CNT201 | 17 24
+Configuração eletrônica | Q2.2 | | Distribua os elétrons nas camadas | CNT201 | 17
+## tabela Tabela periódica
+Organização da tabela e propriedades periódicas | Q2.3 | tabela-periodica | | CNT201 CNT307 | 17 24
+## ligacoes Ligações e interações
+Ligação iônica, covalente e metálica | Q3.1 | ligacoes-quimicas | | CNT307 | 18 24
+Geometria molecular e polaridade | Q4.1 | | Moléculas em 3D: a forma e a polaridade | CNT307 | 18 24
+Forças intermoleculares | Q4.2 | forcas-intermoleculares | | CNT307 | 18 24
+## reacoes Reações químicas
+Equações químicas e leis das massas | Q3.1 | balanca-de-lavoisier | | CNT101 CNT301 | 17 24 25
+Tipos de reações e evidências | Q5.1 | | Misture e observe: haverá reação? | CNT101 CNT306 | 24 25
+## inorganica Funções inorgânicas
+Ácidos e bases | Q4.1 Q5.1 | repolho-roxo | | CNT205 CNT306 | 17 24
+Sais e óxidos | Q6.1 | calagem | | CNT104 CNT205 | 8 24
+Poluição do ar e química da atmosfera | Q6.2 | chuva-acida *aquecimento-global | O escudo de ozônio | CNT104 CNT105 | 10 12 27
+## oxirreducao Oxirredução
+Número de oxidação e reações redox | Q5.1 Q2.2 | ferrugem | Metais em fila: quem reage com quem | CNT101 CNT307 | 18 24
+## estequiometria Estequiometria
+Massa molar e mol | Q2.2 M1.2 | bancada-do-mol | | CNT101 CNT301 | 17 25
+Cálculos estequiométricos | Q8.1 Q5.1 M1.4 | ureia-no-milho botijao-e-co2 | O reagente que acaba primeiro | CNT101 CNT105 | 17 25
+## gases Gases
+Leis dos gases e misturas gasosas | Q8.1 F8.1 | pistao-dos-gases | | CNT102 CNT301 | 17 21
+## solucoes Soluções
+Solubilidade e concentração | Q4.3 Q8.1 | soro-caseiro salinizacao | A curva de solubilidade | CNT104 CNT207 | 17 24 25
+Diluição, mistura e contaminação da água | Q10.1 | diluicao-de-solucoes agrotoxico-na-agua | | CNT104 CNT306 | 10 24 27
+Propriedades coligativas | Q10.1 Q4.3 | charque-na-salmoura *celula-no-sal | | CNT101 CNT307 | 17 24
+## termoquimica Termoquímica
+Entalpia e calor das reações | Q5.1 F8.3 | cal-virgem-caiacao | | CNT101 CNT306 | 17 21
+Lei de Hess, combustíveis e energia | Q11.1 | lenha-ou-gas biodigestor | O caminho não importa: lei de Hess | CNT106 CNT309 | 23 25 26
+## cinetica Cinética química
+Velocidade das reações e catálise | Q5.1 Q10.1 | comprimido-efervescente leite-azedo | O caminho da energia com e sem catalisador | CNT101 CNT205 | 17 24
+## equilibrio Equilíbrio químico
+Equilíbrio e princípio de Le Chatelier | Q12.1 | refrigerante-e-gas | O equilíbrio é dinâmico | CNT205 | 17 24
+pH, hidrólise e solução-tampão | Q13.1 Q6.1 M3.6 | hidrolise-de-sais | Titulação gota a gota | CNT205 | 17 24
+## eletroquimica Eletroquímica
+Pilhas e baterias | Q7.1 | pilha-de-limao | A pilha de Daniell | CNT107 CNT104 | 21 24 26
+Eletrólise e proteção contra a corrosão | Q14.1 | galvanizacao | Eletrólise da água | CNT107 CNT307 | 8 21 25
+## radioatividade Radioatividade
+Radioatividade, meia-vida e aplicações | Q2.2 M3.5 | meia-vida *usina-nuclear | Papel, alumínio ou chumbo? | CNT103 CNT104 | 2 22
+## organica Química orgânica
+O carbono e os hidrocarbonetos | Q4.1 | | Monte a cadeia de carbono | CNT307 | 24
+Funções orgânicas | Q16.1 | moleculas-do-campo | | CNT307 | 24
+Isomeria | Q16.2 | isomeria | | CNT307 | 24
+Reações orgânicas | Q16.2 | reacoes-organicas fermentacao-da-garapa sabao-e-detergente | | CNT101 CNT307 | 8 24 25
+Petróleo e biocombustíveis | Q16.1 Q11.2 | refinaria-de-petroleo | | CNT106 CNT309 | 8 23 26
+Polímeros e o destino do plástico | Q16.4 | plastico-no-rocado | | CNT104 CNT307 | 8 10 27
+
+# B biologia Biologia CNT
+## vida Moléculas da vida
+A ciência que estuda a vida | | | Planeje um experimento controlado | CNT301 CNT202 | 3 15
+Água, sais, carboidratos e lipídios | Q4.3 | laboratorio-dos-alimentos | | CNT202 | 14 17
+Proteínas, enzimas e vitaminas | B1.2 | coalho-do-queijo | A proteína que se dobra | CNT202 CNT207 | 14 15
+## celula Citologia e metabolismo
+A célula e o microscópio | B1.1 | microscopio-da-escola | | CNT202 | 14 15
+Membrana e transporte | B2.1 | celula-no-sal | | CNT202 | 14 15
+Citoplasma e organelas | B2.2 | | Por dentro da célula: siga a proteína | CNT202 | 14
+Respiração celular e fermentação | B2.3 | respiracao-no-rocado | | CNT101 CNT202 | 14 15
+Fotossíntese | B2.4 | fotossintese | | CNT202 CNT105 | 9 14 15
+## divisao Divisão celular, reprodução e desenvolvimento
+Cromossomos e mitose | B2.3 | mitose-cicatrizacao | | CNT202 | 13 14
+Meiose e variabilidade | B3.1 | meiose-variabilidade | | CNT202 CNT208 | 13 14
+Reprodução e desenvolvimento embrionário | B3.2 | | Do zigoto ao embrião | CNT202 CNT207 | 14
+## seres-vivos Seres vivos
+Classificação e árvores filogenéticas | B1.1 | | Monte o cladograma | CNT202 CNT208 | 16
+Vírus e bactérias | B4.1 | resistencia-antibioticos | O vírus invade a célula | CNT202 CNT207 | 14 30
+Protozoários, algas e fungos | B4.2 | | Quem fermenta e quem decompõe | CNT202 | 14 30
+Animais invertebrados | B4.1 | bicho-do-sertao | | CNT202 CNT206 | 14 28
+Animais vertebrados | B4.4 | calango-e-cabra | | CNT202 | 16 28
+## plantas Botânica
+Os grupos de plantas | B4.1 B2.5 | | O ciclo de vida das plantas | CNT202 | 16 28
+Flor, fruto, semente e polinização | B5.1 | abelhas-e-polinizacao | | CNT203 CNT206 | 14 28
+Transporte e transpiração | B5.1 B2.2 | folha-transpirando | | CNT202 | 14 28
+Hormônios e movimentos das plantas | B5.3 | hormonios-vegetais | | CNT202 | 14 29
+## corpo Fisiologia humana
+Tecidos do corpo humano | B2.3 | | Identifique o tecido na lâmina | CNT202 | 14
+Digestão, nutrição e excreção | B6.1 B1.3 | caminho-do-alimento | | CNT202 CNT207 | 14 15
+Respiração e circulação | B6.1 B2.4 | coracao-na-capina | A troca de gases no pulmão | CNT202 CNT207 | 14 15
+Sistema nervoso, sentidos e movimento | B6.1 | | O caminho do reflexo; Bíceps e tríceps | CNT202 CNT207 | 14 15
+Sistema endócrino | B6.3 | glicemia-do-cuscuz | | CNT202 CNT207 | 14 15
+Reprodução humana e saúde sexual | B6.5 B3.3 | ciclo-menstrual | | CNT207 | 14 30
+Sistema imunitário e vacinas | B6.3 B4.2 | vacina-do-rebanho | | CNT207 CNT310 | 14 30
+## saude Saúde e ambiente
+Arboviroses e outras viroses | B4.2 B6.7 | dengue | Quanto uma epidemia cresce | CNT207 CNT310 | 11 19 30
+Parasitoses e saneamento | B4.3 B4.4 | esquistossomose-no-acude | O ciclo da doença de Chagas | CNT207 CNT310 | 19 30
+## genetica Genética e biotecnologia
+DNA, RNA e síntese de proteínas | B2.3 B1.3 | codigo-genetico | | CNT202 CNT205 | 13 15
+A primeira lei de Mendel | B3.2 M12.3 | genetica galinha-andaluza | O heredograma | CNT205 | 13
+A segunda lei de Mendel | B8.2 | feijao-diibrido | | CNT205 | 13
+Grupos sanguíneos e alelos múltiplos | B8.2 B6.7 | tipo-sanguineo | | CNT205 CNT207 | 13
+Herança ligada ao sexo e alterações cromossômicas | B8.2 | heranca-ligada-ao-sexo | O cariótipo | CNT205 CNT207 | 13
+Biotecnologia | B8.1 | biotecnologia-dna | | CNT304 CNT305 | 11 13 29
+## evolucao Evolução
+A origem da vida | B2.1 | | Pasteur e Miller: dois experimentos históricos | CNT201 CNT209 | 3 15 16
+Seleção natural e outros fatores evolutivos | B8.2 B9.1 | camuflagem-selecao resistencia | Deriva genética: o acaso nas populações pequenas | CNT208 | 16
+Especiação e evolução humana | B9.2 | | Uma barreira, duas espécies | CNT208 CNT305 | 16
+## ecologia Ecologia
+Cadeias alimentares e fluxo de energia | B2.5 | piramide-energia magnificacao-trofica | | CNT203 CNT101 | 9 10
+Ciclos da matéria | B10.1 | leguminosa-nitrogenio compostagem | O ciclo do carbono | CNT105 | 9
+Relações entre os seres vivos | B10.1 | relacoes-ecologicas controle-biologico | | CNT203 CNT206 | 14 28
+Dinâmica de populações | B10.3 M3.5 | cabras-capacidade-suporte | Predador e presa | CNT203 | 10 14
+Sucessão ecológica e biomas | B10.4 | sucessao-ecologica *biomas-brasileiros | | CNT203 CNT206 | 28
+Impactos ambientais e conservação | B10.2 B10.5 | eutrofizacao-do-acude caatinga-e-erosao | | CNT105 CNT203 CNT206 | 4 10 12
