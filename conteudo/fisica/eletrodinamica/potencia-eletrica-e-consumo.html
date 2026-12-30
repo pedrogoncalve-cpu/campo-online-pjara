@@ -1,0 +1,105 @@
+<script type="application/json" data-j="meta">
+{"capa": {"exp": "chuveiro-eletrico", "v": "R=11"}, "pre": ["fisica/eletrodinamica/corrente-tensao-e-leis-de-ohm|Corrente, tensão e leis de Ohm", "fisica/energia/potencia-e-rendimento|Potência e rendimento"], "bncc": ["EM13CNT106", "EM13CNT107"], "enem": ["2013-75", {"y": "2015, 2ª aplicação", "n": 52, "c": ["A rede elétrica de uma residência tem tensão de 110 V e o morador compra, por engano, uma lâmpada incandescente com potência nominal de 100 W e tensão nominal de 220 V."], "f": [], "i": "Se essa lâmpada for ligada na rede de 110 V, o que acontecerá?", "o": ["A lâmpada brilhará normalmente, mas como a tensão é a metade da prevista, a corrente elétrica será o dobro da normal, pois a potência elétrica é o produto de tensão pela corrente.", "A lâmpada não acenderá, pois ela é feita para trabalhar apenas com tensão de 220 V, e não funciona com tensão abaixo desta.", "A lâmpada irá acender dissipando uma potência de 50 W, pois como a tensão é metade da esperada, a potência também será reduzida à metade.", "A lâmpada irá brilhar fracamente, pois com a metade da tensão nominal, a corrente elétrica também será menor e a potência dissipada será menos da metade da nominal.", "A lâmpada queimará, pois como a tensão é menor do que a esperada, a corrente será maior, ultrapassando a corrente para a qual o filamento foi projetado."], "a": 3, "r": "Com menos tensão, a corrente diminui. Como tensão e corrente caem, o produto Ui fica abaixo da metade. Se a resistência fosse constante, a potência seria um quarto, 25 W. O filamento mais frio tem resistência menor, e o valor real fica um pouco acima disso."}, "2021-128", {"y": "2023, 2ª aplicação", "n": 98, "c": ["Lâmpadas incandescentes são constituídas de um filamento de tungstênio dentro de um bulbo de vidro com um gás a baixa pressão. Essas lâmpadas podem apresentar diferentes potências quando submetidas à mesma tensão elétrica."], "f": [], "i": "Um estudante precisa selecionar uma lâmpada que forneça o maior brilho, para isso deverá selecionar aquela que possui o filamento mais", "o": ["curto, pois terá a menor resistência.", "comprido, pois terá a maior resistência.", "curto, pois terá a menor resistividade.", "curto, pois terá a menor corrente elétrica.", "comprido, pois terá a menor resistividade."], "a": 0, "r": "Na mesma tensão, P = U²/R: a maior potência é a da menor resistência. Como R = ρL/A, o filamento deve ser curto. A resistividade é do material e não depende do comprimento."}], "ref": ["LING, S. J.; SANNY, J.; MOEBS, W. <i>University Physics</i>, v. 2. Houston: OpenStax, 2016. Capítulo 9, “Electrical Energy and Power”. Texto de licença livre (CC BY 4.0).", "BRASIL. Ministério de Minas e Energia. <i>Informativo Tarifário do Setor Elétrico</i>, 1º semestre de 2026. www.gov.br/mme. Consulta em dezembro de 2026.", "AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA (ANEEL). <i>ANEEL mantém bandeira tarifária amarela em setembro</i>, 28 ago. 2026. www.gov.br/aneel. Consulta em dezembro de 2026.", "INEP. <i>Enem</i>: provas e gabaritos de 2013 e 2021 e 2ª aplicação de 2015 e de 2023."]}
+</script>
+<header>
+<p>Na etiqueta do chuveiro está escrito 5 500 W. Na da lâmpada, 9 W. O chuveiro fica ligado uns minutos; a lâmpada, a noite toda. Quem pesa mais na conta? E por que a chave “inverno” esquenta mais a água, se a tomada é a mesma?</p>
+</header>
+
+<section data-t="Potência">
+<h2>Energia por segundo</h2>
+<p>Cada coulomb que atravessa um aparelho sob tensão U entrega U joules. Se passam i coulombs por segundo, a energia entregue por segundo, a <b>potência</b>, é o produto dos dois:</p>
+\[P = U\,i\]
+<p>A unidade é o <b>watt</b> (W): 1 W = 1 J/s = 1 V·A. Uma corrente de 25 A sob 220 V dá 5 500 W.</p>
+<p>A etiqueta de um aparelho traz os valores <b>nominais</b>: a tensão para a qual ele foi feito e a potência que ele tem <b>nessa</b> tensão. Com eles se descobre a corrente, que serve para escolher fio e disjuntor.</p>
+<div class="ex"><h3>Exemplo resolvido 1: ler a etiqueta</h3>
+<p>Um ferro de passar é de 1 100 W e 220 V. Que corrente ele puxa? Qual é a resistência dele em uso?</p>
+<ol><li>i = P/U = 1 100/220 = <b>5,0 A</b>.</li><li>R = U/i = 220/5,0 = <b>44 Ω</b>.</li></ol></div>
+</section>
+
+<section data-t="Efeito Joule">
+<h2>Corrente que vira calor</h2>
+<p>Em um resistor, toda a energia elétrica vira <b>energia térmica</b>. É o <b>efeito Joule</b>. Ferro, chuveiro, sanduicheira e secador funcionam assim. Em um motor, parte vira movimento, e o calor é perda. Em um LED, a maior parte da perda também é calor, mas ela é bem menor que a da antiga lâmpada de filamento.</p>
+<p>Junte P = Ui com U = Ri, e a potência de um resistor pode ser escrita de mais duas formas:</p>
+\[P = R\,i^2 \qquad P = \frac{U^2}{R}\]
+<p>As duas são corretas e parecem se contradizer: em uma, R multiplica; na outra, divide. A escolha depende do que está <b>fixo</b>:</p>
+<ul>
+<li>Na tomada, a <b>tensão</b> é fixa. Use P = U²/R: resistência <b>menor</b> dá potência <b>maior</b>.</li>
+<li>Em um fio em série com o aparelho, a <b>corrente</b> é a mesma. Use P = Ri²: o trecho de resistência <b>maior</b> esquenta mais.</li>
+</ul>
+<p>Por isso o resistor do chuveiro ferve, e o fio que o alimenta, percorrido pela mesma corrente, fica só morno.</p>
+<div data-exp="chuveiro-eletrico" data-v="R=22,U=220,q=4" data-desafio="Deixe o banho entre 33 °C e 42 °C sem baixar a vazão de 4 L/min." data-ok="v.q>=4&&r.Tf>=33&&r.Tf<=42"></div>
+<p>A chave do chuveiro não muda a tensão. Ela muda o pedaço do resistor em uso. Na posição “inverno”, o trecho é mais curto, a resistência é menor, e a corrente e a potência são maiores.</p>
+<div class="at">O experimento supõe que todo o calor vai para a água, que entra a 18 °C, e que a resistência não muda com a temperatura.</div>
+<div class="ex"><h3>Exemplo resolvido 2: quanto a água esquenta</h3>
+<p>Um chuveiro de 5 600 W recebe 4,0 L de água por minuto. De quantos graus ele aquece a água? O calor específico dela é de 4 200 J/(kg·°C).</p>
+<ol><li>Em um minuto passam 4,0 kg de água.</li><li>Energia em um minuto: E = 5 600 · 60 = 336 000 J.</li><li>Q = m·c·ΔT: ΔT = 336 000/(4,0 · 4 200) = <b>20 °C</b>.</li></ol>
+<p>Se a vazão cai à metade, o aquecimento dobra. É por isso que se fecha um pouco o registro nos dias frios.</p></div>
+</section>
+
+<section data-t="Tensão errada">
+<h2>Ligar em 110, 127 ou 220 V</h2>
+<p>O que acontece com um aparelho de 220 V na tomada de 110 V? A resistência é praticamente a mesma. Se a tensão cai à metade, P = U²/R cai a <b>um quarto</b>, e não à metade. O chuveiro esfria a água, e o ferro mal esquenta.</p>
+<p>O contrário é pior. Um aparelho de 110 V ligado em 220 V teria, no primeiro instante, <b>quatro vezes</b> a potência prevista. Ele queima. Alguns carregadores aceitam de 100 a 240 V, pois ajustam a tensão por dentro. Leia a etiqueta antes de ligar.</p>
+<div class="ex"><h3>Exemplo resolvido 3: tensão mais baixa</h3>
+<p>Uma torneira elétrica de 4 400 W e 220 V é ligada em 127 V. Que potência ela tem?</p>
+<ol><li>R = U²/P = 220²/4 400 = 11 Ω.</li><li>P′ = 127²/11 ≈ <b>1 470 W</b>, um terço da nominal.</li></ol>
+<p>A razão entre as potências é (127/220)² ≈ 0,33.</p></div>
+</section>
+
+<section data-t="Alta tensão">
+<h2>Por que a energia viaja em alta tensão</h2>
+<p>Entre a usina e a cidade há centenas de quilômetros de cabos, e todo cabo tem resistência. A perda é P = Ri². O segredo, então, é usar corrente pequena. Como P = Ui, a mesma potência pode ser levada com corrente pequena e tensão alta. Multiplicar a tensão por 10 divide a corrente por 10 e a perda por <b>100</b>.</p>
+<p>É por isso que as linhas de transmissão trabalham com centenas de milhares de volts. Perto das casas, os <b>transformadores</b> dos postes baixam a tensão. Como eles funcionam é assunto da próxima unidade.</p>
+<div class="at">A tensão que importa nesta conta é a perda ao longo do cabo, U = Ri, e não a tensão entre o cabo e o chão. Usar U²/R com a tensão da linha dá resultado errado.</div>
+</section>
+
+<section data-t="A conta de luz">
+<h2>Potência vezes tempo</h2>
+<p>O medidor da casa não cobra potência. Cobra <b>energia</b>:</p>
+\[E = P\,\Delta t\]
+<p>O joule é pequeno demais para isso. As distribuidoras usam o <b>quilowatt-hora</b> (kWh), a energia de um aparelho de 1 000 W ligado por uma hora. Como uma hora tem 3 600 s, 1 kWh = 3,6 · 10⁶ J.</p>
+<figure><svg viewBox="0 0 480 266" role="img" aria-label="Barras: chuveiro 55, geladeira 40, ventilador 24, TV 15 e lâmpadas 6,75 quilowatts-hora"><rect width="480" height="266" fill="#f7f1ea"/><text x="16" y="30" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">Chuveiro 5 500 W, 20 min/dia</text><rect x="16" y="38" width="363.0" height="18" fill="#b3101f"/><text x="387.0" y="54" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">55 kWh</text><text x="16" y="80" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">Geladeira (etiqueta)</text><rect x="16" y="88" width="264.0" height="18" fill="#f2b61c"/><text x="288.0" y="104" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">40 kWh</text><text x="16" y="130" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">Ventilador 80 W, 10 h/dia</text><rect x="16" y="138" width="158.4" height="18" fill="#f2b61c"/><text x="182.39999999999998" y="154" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">24 kWh</text><text x="16" y="180" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">TV 100 W, 5 h/dia</text><rect x="16" y="188" width="99.0" height="18" fill="#f2b61c"/><text x="123.0" y="204" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">15 kWh</text><text x="16" y="230" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">5 lâmpadas de 9 W, 5 h/dia</text><rect x="16" y="238" width="44.5" height="18" fill="#f2b61c"/><text x="68.55" y="254" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">6,8 kWh</text></svg><figcaption>Consumo em 30 dias de uma casa de exemplo. O chuveiro, ligado só 20 minutos por dia, gasta mais que o ventilador ligado 10 horas.</figcaption></figure>
+<p>Aparelhos que aquecem têm potência alta e pesam mesmo em pouco tempo. Aparelhos de potência baixa pesam quando ficam ligados muitas horas. A geladeira é um caso à parte: o motor liga e desliga sozinho. O consumo mensal vem na etiqueta de eficiência.</p>
+<div data-exp="conta-de-luz" data-v="bo=1,ve=8,tv=4,la=6,ta=0.75" data-desafio="Sem desligar nada de vez e sem mexer na tarifa, deixe o consumo abaixo de 70 kWh." data-ok="v.bo>0&&v.ve>0&&v.tv>0&&v.la>0&&Math.abs(v.ta-0.75)<0.001&&r.kwh<70"></div>
+<h3>Quanto custa um kWh</h3>
+<p>A Agência Nacional de Energia Elétrica (Aneel) aprova as tarifas de cada distribuidora. A tarifa residencial comum da Enel Ceará, em vigor de abril de 2026 a abril de 2027, é de R$ 749,80 por megawatt-hora, isto é, cerca de <b>R$ 0,75 por kWh</b> (Ministério de Minas e Energia, 2026). À conta se somam outros itens, como tributos e iluminação pública. Quando a geração fica mais cara, entra a <b>bandeira tarifária</b>. Entre maio e setembro de 2026, a bandeira amarela acrescentou R$ 1,885 a cada 100 kWh.</p>
+<div class="ex"><h3>Exemplo resolvido 4: o banho no fim do mês</h3>
+<p>Quatro pessoas tomam, cada uma, um banho de 10 minutos por dia em um chuveiro de 5 500 W. Quanto isso custa em 30 dias, a R$ 0,75 por kWh?</p>
+<ol><li>Tempo: 4 · 10 · 30 = 1 200 min = 20 h.</li><li>E = 5,5 kW · 20 h = 110 kWh.</li><li>Custo: 110 · 0,75 = <b>R$ 82,50</b>.</li><li>Com banhos de 6 minutos: 66 kWh e R$ 49,50. Economia de <b>R$ 33,00</b> por mês.</li></ol></div>
+<div class="ex"><h3>Exemplo resolvido 5: vale trocar a lâmpada?</h3>
+<p>Suponha que uma lâmpada LED de 9 W ilumine tanto quanto uma incandescente de 60 W. Usada 5 horas por dia, quanto a troca economiza em um ano (365 dias), a R$ 0,75 por kWh?</p>
+<ol><li>Diferença de potência: 60 − 9 = 51 W = 0,051 kW.</li><li>Tempo: 5 · 365 = 1 825 h.</li><li>E = 0,051 · 1 825 ≈ 93 kWh.</li><li>Economia: 93 · 0,75 ≈ <b>R$ 70</b> por lâmpada.</li></ol></div>
+</section>
+
+<section data-t="Resumo">
+<h2>Erros comuns e resumo</h2>
+<div class="erros"><h3>Erros comuns</h3><ul>
+<li>Achar que resistência maior sempre esquenta mais. Com tensão fixa, é o contrário.</li>
+<li>Escrever kW/h. O certo é kWh: quilowatt <b>vezes</b> hora.</li>
+<li>Pensar que metade da tensão dá metade da potência. Dá um quarto.</li>
+<li>Usar watt com hora e esquecer de dividir por 1 000.</li>
+<li>Confundir potência com energia: 5 500 W é a rapidez do gasto, não o gasto.</li></ul></div>
+<div class="sintese"><h3>Resumo</h3><ul>
+<li>P = Ui. Em resistores, também P = Ri² = U²/R.</li>
+<li>Efeito Joule: energia elétrica vira térmica.</li>
+<li>Na tomada, resistência menor dá potência maior.</li>
+<li>E = PΔt. 1 kWh = 3,6 · 10⁶ J.</li>
+<li>Custo = energia em kWh vezes a tarifa.</li></ul></div>
+</section>
+
+<script type="application/json" data-j="questoes">
+[
+{"n": "Fixação", "p": "O quilowatt-hora é uma unidade de", "o": ["energia.", "potência.", "corrente.", "tensão.", "tempo."], "a": 0, "r": "É potência vezes tempo, isto é, energia: 1 kWh = 3,6 · 10⁶ J."},
+{"n": "Fixação", "p": "Na mesma tomada, o chuveiro na posição “inverno” aquece mais a água que na posição “verão” porque tem resistência", "o": ["igual e corrente maior.", "maior e potência maior.", "menor e tensão maior.", "maior e corrente menor.", "menor e potência maior."], "a": 4, "r": "Com tensão fixa, P = U²/R: diminuir R aumenta a corrente e a potência."},
+{"n": "Fixação", "p": "Qual destes aparelhos transforma quase toda a energia elétrica em energia térmica, por projeto?", "o": ["Ferro de passar", "Ventilador", "Rádio", "Liquidificador", "Celular"], "a": 0, "r": "O ferro é um resistor. Nos outros, o calor é perda."},
+{"n": "Fixação", "p": "Um aparelho de 100 W e outro de 200 W são ligados na mesma tensão. O segundo", "o": ["recebe o dobro da tensão.", "tem resistência duas vezes maior.", "é percorrido por uma corrente duas vezes menor.", "gasta a mesma energia no mesmo tempo.", "é percorrido por uma corrente duas vezes maior."], "a": 4, "r": "i = P/U: o dobro da potência, na mesma tensão, exige o dobro da corrente. A resistência dele é metade."},
+{"n": "Aprofundamento", "p": "Um chuveiro de 6 600 W é ligado a 220 V. A corrente nele é de", "o": ["3,3 A", "14,5 A", "22 A", "30 A", "33 A"], "a": 3, "r": "i = 6 600/220 = 30 A."},
+{"n": "Aprofundamento", "p": "Um forno elétrico de 1 500 W funciona 40 minutos por dia. Em 30 dias, gasta", "o": ["1,0 kWh", "18 kWh", "30 kWh", "45 kWh", "1 800 kWh"], "a": 2, "r": "Tempo: 40 · 30 = 1 200 min = 20 h. E = 1,5 · 20 = 30 kWh."},
+{"n": "Aprofundamento", "p": "Um aquecedor de 2 000 W e 220 V é ligado em 110 V. Com resistência constante, sua potência é de", "o": ["0 W", "500 W", "1 000 W", "2 000 W", "4 000 W"], "a": 1, "r": "Metade da tensão, um quarto da potência: 500 W. Quem usa proporção direta marca 1 000 W."},
+{"n": "Aprofundamento", "p": "Um resistor de 5,0 Ω é percorrido por 4,0 A. Em 1 minuto, ele libera", "o": ["20 J", "80 J", "1 200 J", "4 800 J", "6 000 J"], "a": 3, "r": "P = 5,0 · 4,0² = 80 W. E = 80 · 60 = 4 800 J."},
+{"n": "Aprofundamento", "p": "Uma TV de 120 W fica ligada 5 horas por dia. A R$ 0,75 por kWh, o gasto em 30 dias é de", "o": ["R$ 0,45", "R$ 4,50", "R$ 13,50", "R$ 18,00", "R$ 90,00"], "a": 2, "r": "E = 0,12 · 150 = 18 kWh. Custo: 18 · 0,75 = R$ 13,50."},
+{"n": "Desafio", "p": "Um chuveiro de 7 000 W aquece a água de 22 °C para 38 °C. O calor específico é de 4 200 J/(kg·°C), e 1 L de água tem 1 kg. A vazão é de cerca de", "o": ["0,10 L/min", "2,6 L/min", "4,2 L/min", "6,3 L/min", "10 L/min"], "a": 3, "r": "Em 1 min, E = 420 000 J. m = 420 000/(4 200 · 16) = 6,25 kg, cerca de 6,3 L por minuto."},
+{"n": "Desafio", "p": "O fio que liga uma bomba distante tem 2,0 Ω no total, e a corrente é de 8,0 A. Trocando a bomba por outra, de mesma potência útil, ligada no dobro da tensão, a corrente cai à metade. A perda no fio passa de", "o": ["16 W para 8 W.", "128 W para 32 W.", "128 W para 64 W.", "128 W para 256 W.", "32 W para 128 W."], "a": 1, "r": "P = Ri²: 2,0 · 64 = 128 W e 2,0 · 16 = 32 W. Metade da corrente, um quarto da perda. É por isso que a energia viaja em alta tensão."},
+{"n": "Desafio", "p": "Cortando o resistor de um chuveiro ao meio e ligando só uma das metades na mesma tomada, a potência", "o": ["dobra.", "cai à metade.", "não muda.", "cai a um quarto.", "quadruplica."], "a": 0, "r": "Metade do comprimento, metade da resistência. Com U fixa, P = U²/R dobra. A corrente também dobra, e fio e disjuntor podem não suportar."}
+]
+</script>

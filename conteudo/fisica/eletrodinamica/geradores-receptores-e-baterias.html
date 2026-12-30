@@ -1,0 +1,117 @@
+<script type="application/json" data-j="meta">
+{"capa": {"exp": "pilhas-em-serie", "v": "n=3"}, "pre": ["fisica/eletrodinamica/associacao-de-resistores|Associação de resistores"], "bncc": ["EM13CNT107", "EM13CNT308"], "enem": ["2022-119", "2017-129", {"y": "2022, 2ª aplicação", "n": 123, "c": ["Carregadores elétricos são projetados para fornecerem energia a baterias recarregáveis, como as usadas em aparelhos celulares e máquinas fotográficas. As especificações típicas de um desses dispositivos são:", "<b>Carregador</b>: entrada AC 100-240 V / 200 mA / 50-60 Hz; saída DC 5,0 V / 1 000 mA.", "<b>Bateria recarregável</b>: 1,5 V / 4 000 mAh."], "f": [], "i": "Usando o carregador com corrente máxima, o tempo total de recarga dessa bateria totalmente descarregada, em hora, é", "o": ["1/6.", "5/6.", "4.", "6.", "8."], "a": 2, "r": "A bateria precisa receber 4 000 mAh. Com a corrente máxima de saída, 1 000 mA: Δt = 4 000/1 000 = 4 h."}, {"y": "2022, 2ª aplicação", "n": 131, "c": ["Um multímetro pode atuar como voltímetro (leitura em volt) ou como amperímetro (leitura em ampère), dependendo da função selecionada. A forma de conectar o multímetro ao circuito depende da grandeza física a ser medida. Uma lâmpada de lanterna, de resistência elétrica igual a 40 Ω, brilha quando conectada a quatro pilhas em série, cada uma com 1,5 V de tensão elétrica. O multímetro 2 indica o valor 5,62, conforme a figura, e o multímetro 1 está conectado, porém desligado.", "<img class=\"enim\" src=\"./aprofunda/enem-img/2022p-131-0.webp\" width=\"400\" height=\"389\" alt=\"Foto: quatro pilhas em série, multímetro 1 no caminho entre as pilhas e a lâmpada, multímetro 2 ligado às duas pontas da lâmpada\" loading=\"lazy\">"], "f": [], "i": "Ao se ligar o multímetro 1, a grandeza física e o seu valor correspondente indicados na tela são, respectivamente,", "o": ["corrente elétrica e 0,14.", "corrente elétrica e 0,15.", "corrente elétrica e 0,29.", "tensão elétrica e 0,14.", "tensão elétrica e 225."], "a": 0, "r": "O multímetro 1 está em série: mede corrente. O 2, em paralelo com a lâmpada, mede a tensão dela, 5,62 V, um pouco menor que os 6,0 V das quatro pilhas. i = 5,62/40 ≈ 0,14 A."}], "ref": ["LING, S. J.; SANNY, J.; MOEBS, W. <i>University Physics</i>, v. 2. Houston: OpenStax, 2016. Capítulo 10, “Electromotive Force” e “Kirchhoff’s Rules”. Texto de licença livre (CC BY 4.0).", "INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS (IBAMA). <i>Ibama cria ponto para entrega voluntária de pilhas e baterias em Boa Vista/RR</i>, 2 jul. 2025. www.gov.br/ibama. Consulta em dezembro de 2026.", "INEP. <i>Enem</i>: provas e gabaritos de 2017 e 2022 e 2ª aplicação de 2022."]}
+</script>
+<header>
+<p>A lanterna está fraca. Você mede as pilhas com um voltímetro, e ele marca quase 1,5 V em cada uma, como novas. Põe de volta na lanterna, e a luz continua fraca. O voltímetro mentiu? Não. Ele mediu a pilha descansando. O problema aparece quando ela trabalha.</p>
+</header>
+
+<section data-t="Geradores">
+<h2>Quem empurra as cargas</h2>
+<p>Um <b>gerador elétrico</b> transforma outra forma de energia em elétrica e mantém uma diferença de potencial entre dois polos. Ele <b>não cria carga</b>. As cargas já estão no circuito, e ele lhes dá energia, como uma bomba que ergue a água que já está no encanamento.</p>
+<ul>
+<li>Pilhas e baterias usam energia <b>química</b>.</li>
+<li>Os geradores das usinas usam energia de <b>movimento</b>, tema do capítulo sobre indução.</li>
+<li>Os painéis solares usam a energia da <b>luz</b>.</li>
+</ul>
+<p>A energia que o gerador dá a cada coulomb é a <b>força eletromotriz</b>, ε. O nome é antigo e engana. Não é força, é energia por carga, medida em <b>volt</b>. Uma pilha comum tem ε = 1,5 V.</p>
+</section>
+
+<section data-t="Resistência interna">
+<h2>A pilha também esquenta</h2>
+<p>A corrente atravessa a própria pilha, e os materiais de dentro resistem. É a <b>resistência interna</b>, r. Parte da energia se perde ali, em forma de calor.</p>
+<figure><svg viewBox="0 0 480 212" role="img" aria-label="Dentro de uma moldura tracejada, a fonte e a resistência r; fora, a lâmpada R"><rect width="480" height="212" fill="#f7f1ea"/><rect x="40" y="70" width="190" height="96" rx="10" fill="#fffaf3" stroke="#5b4f4a" stroke-width="2.5" stroke-dasharray="8 6"/><path d="M40.0 118.0L20.0 118.0L20.0 34.0L360.0 34.0L360.0 86.0" stroke="#1a1412" stroke-width="4" fill="none" stroke-linejoin="round"/><path d="M230.0 118.0L250.0 118.0L250.0 196.0L360.0 196.0L360.0 126.0" stroke="#1a1412" stroke-width="4" fill="none" stroke-linejoin="round"/><path d="M40.0 118.0L86.0 118.0" stroke="#1a1412" stroke-width="4" fill="none" stroke-linejoin="round"/><path d="M86.0 96.0L86.0 140.0" stroke="#2c78b0" stroke-width="8" fill="none" stroke-linejoin="round"/><path d="M102.0 84.0L102.0 152.0" stroke="#b3101f" stroke-width="5" fill="none" stroke-linejoin="round"/><path d="M102.0 118.0L148.0 118.0" stroke="#1a1412" stroke-width="4" fill="none" stroke-linejoin="round"/><rect x="147.0" y="101.0" width="62" height="34" rx="6" fill="#f7dba0" stroke="#1a1412" stroke-width="3"/><text x="178" y="125" font-size="20" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">r</text><path d="M209.0 118.0L230.0 118.0" stroke="#1a1412" stroke-width="4" fill="none" stroke-linejoin="round"/><circle cx="360" cy="106" r="20" fill="#fff3cd" stroke="#1a1412" stroke-width="2"/><path d="M347.0 93.0L373.0 119.0" stroke="#1a1412" stroke-width="2.5" fill="none" stroke-linejoin="round"/><path d="M347.0 119.0L373.0 93.0" stroke="#1a1412" stroke-width="2.5" fill="none" stroke-linejoin="round"/><text x="94" y="60" font-size="22" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">ε</text><text x="178" y="152" font-size="16" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">interna</text><text x="390" y="112" font-size="22" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">R</text><text x="134" y="192" font-size="18" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">pilha por dentro</text></svg><figcaption>Uma pilha real equivale a uma fonte de força eletromotriz ε em série com uma resistência interna r.</figcaption></figure>
+<p>A tensão que sobra nos polos, a <b>tensão útil</b>, é:</p>
+\[U = \varepsilon - r\,i\]
+<p>Sem corrente, U = ε. Foi o que o voltímetro leu, pois ele quase não deixa passar corrente. Com a lanterna ligada, desconta-se r·i. Com o uso, a resistência interna da pilha cresce, e o desconto também.</p>
+<figure><svg viewBox="0 0 480 242" role="img" aria-label="Gráfico de tensão por corrente com duas retas que partem de 1,5 V: a da pilha nova quase horizontal e a da gasta que chega a zero"><rect width="480" height="242" fill="#f7f1ea"/><path d="M70 206L431.2 206.0" stroke="#1a1412" stroke-width="2.5" fill="none"/><path d="M440 206L430.3 200.7L430.3 211.3z" fill="#1a1412"/><path d="M70 206L70.0 28.8" stroke="#1a1412" stroke-width="2.5" fill="none"/><path d="M70 20L64.7 29.7L75.3 29.7z" fill="#1a1412"/><text x="436" y="234" font-size="18" text-anchor="end" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">corrente (A)</text><text x="80" y="28" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">tensão nos polos (V)</text><text x="180" y="228" font-size="16" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">1</text><path d="M70.0 71.0L400.0 206.0" stroke="#b3101f" stroke-width="4" fill="none" stroke-linejoin="round"/><path d="M70.0 71.0L400.0 98.0" stroke="#2e8b57" stroke-width="4" fill="none" stroke-linejoin="round"/><text x="446" y="78" font-size="18" text-anchor="end" fill="#2e8b57" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">pilha nova</text><text x="238" y="176" font-size="18" text-anchor="end" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">pilha gasta</text><text x="62" y="77.0" font-size="22" text-anchor="end" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">ε</text><text x="404" y="196" font-size="16" text-anchor="start" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">curto</text></svg><figcaption>As duas marcam 1,5 V sem corrente. Com corrente, a tensão da pilha gasta cai muito mais, pois sua resistência interna é maior.</figcaption></figure>
+<p>Ligado a um resistor R, o gerador fornece a corrente:</p>
+\[i = \frac{\varepsilon}{R + r}\]
+<div data-exp="pilha-e-bateria" data-v="e=3,r=2,R=6" data-desafio="Sem mexer na força eletromotriz nem na lâmpada, faça a tensão útil passar de 2,8 V." data-ok="v.e===3&&v.R===6&&r.U>2.8"></div>
+<p>Se os polos são ligados por um fio de resistência quase nula, R ≈ 0, a corrente é a maior possível: a <b>corrente de curto-circuito</b>, i = ε/r. Toda a energia vira calor dentro do gerador. Uma bateria de carro tem r muito pequena, e o curto dela derrete metal.</p>
+<div class="ex"><h3>Exemplo resolvido 1: descobrir ε e r</h3>
+<p>Uma bateria marca 9,0 V em aberto. Alimentando uma lâmpada com 0,50 A, marca 8,0 V. Qual é a resistência interna? E a da lâmpada?</p>
+<ol><li>Em aberto, U = ε = 9,0 V.</li><li>8,0 = 9,0 − r · 0,50: r = 1,0/0,50 = <b>2,0 Ω</b>.</li><li>Lâmpada: R = 8,0/0,50 = <b>16 Ω</b>.</li><li>Conferência: 9,0/(16 + 2,0) = 0,50 A.</li></ol></div>
+<h3>Rendimento</h3>
+<p>Da potência total ε·i, a parte útil é U·i. O <b>rendimento</b> é a razão entre as duas:</p>
+\[\eta = \frac{U}{\varepsilon}\]
+<p>No exemplo, 8,0/9,0 ≈ 89%.</p>
+</section>
+
+<section data-t="Associar pilhas">
+<h2>Em série, em paralelo e ao contrário</h2>
+<p>Em <b>série</b>, o polo positivo de uma toca o negativo da outra. As forças eletromotrizes se somam, e as resistências internas também. Duas pilhas de 1,5 V dão 3,0 V.</p>
+<p>Em <b>paralelo</b>, com pilhas <b>iguais</b>, positivo com positivo e negativo com negativo, a força eletromotriz continua 1,5 V. As pilhas dividem a corrente, e a resistência interna do conjunto cai. Elas duram mais.</p>
+<p>E se uma da fila entra <b>invertida</b>? A força eletromotriz dela se subtrai. Com três pilhas, sobra a de uma só: 1,5 V. Mas as três resistências internas continuam no caminho.</p>
+<div data-exp="pilhas-em-serie" data-v="n=2,m=0,R=6" data-desafio="Com três pilhas em série, escolha a lâmpada que receba exatamente 3 V." data-ok="v.n===3&&v.m===0&&Math.abs(r.U-3)<0.01"></div>
+<div class="at">Cada pilha do experimento tem 1,5 V e 0,5 Ω, e a lâmpada segue a lei de Ohm. Não misture pilhas novas com gastas nem inverta pilhas de verdade: elas podem vazar ou aquecer demais.</div>
+<div class="ex"><h3>Exemplo resolvido 2: quatro pilhas no rádio</h3>
+<p>Um rádio usa quatro pilhas em série, de 1,5 V e 0,25 Ω cada, e equivale a um resistor de 11 Ω. Que corrente passa? Que tensão o rádio recebe?</p>
+<ol><li>ε = 4 · 1,5 = 6,0 V; r = 4 · 0,25 = 1,0 Ω.</li><li>i = 6,0/(11 + 1,0) = <b>0,50 A</b>.</li><li>U = 11 · 0,50 = <b>5,5 V</b>.</li></ol></div>
+</section>
+
+<section data-t="Receptores">
+<h2>Quem recebe energia sem ser só resistor</h2>
+<p>O motor de um ventilador e o celular em recarga são <b>receptores</b>. Transformam energia elétrica em outra que não é só calor: movimento, no motor; energia química, na bateria. Eles têm uma <b>força contraeletromotriz</b>, ε′, que se opõe à passagem da corrente, e uma resistência interna, r′. A tensão nos polos do receptor é:</p>
+\[U = \varepsilon' + r'\,i\]
+<p>Compare os sinais. No gerador, a perda interna <b>diminui</b> a tensão. No receptor, é preciso fornecer a parte útil <b>mais</b> a perda. A mesma bateria muda de papel: é gerador quando acende o farol e receptor quando recarrega.</p>
+<p>Em um circuito com uma só malha, isto é, um só caminho fechado, vale o balanço de energia:</p>
+\[i = \frac{\varepsilon - \varepsilon'}{R + r + r'}\]
+<div class="ex"><h3>Exemplo resolvido 3: recarregar uma bateria</h3>
+<p>Um carregador de ε = 14 V e r = 0,10 Ω recarrega uma bateria de ε′ = 12 V e r′ = 0,10 Ω. Os fios têm 0,20 Ω. Qual é a corrente? Que potência é guardada, e que potência vira calor?</p>
+<ol><li>i = (14 − 12)/(0,20 + 0,10 + 0,10) = <b>5,0 A</b>.</li><li>Guardada: ε′·i = 12 · 5,0 = <b>60 W</b>.</li><li>Calor: R total · i² = 0,40 · 25 = <b>10 W</b>.</li><li>Conferência: o carregador converte 14 · 5,0 = 70 W.</li></ol></div>
+<h3>Quanto dura uma bateria</h3>
+<p>A inscrição em Ah ou mAh informa a carga que ela fornece. Multiplicando pela tensão, tem-se a <b>energia</b>. Uma bateria de 12 V e 60 Ah guarda cerca de 12 · 60 = 720 Wh, ou 0,72 kWh.</p>
+<div class="ex"><h3>Exemplo resolvido 4: luz para a casa de farinha</h3>
+<p>Uma bateria de 12 V e 60 Ah alimenta três lâmpadas LED de 8 W. Para não estragá-la, usa-se só metade da carga. Por quantas horas as lâmpadas ficam acesas?</p>
+<ol><li>Energia disponível: 0,5 · 720 = 360 Wh.</li><li>Potência: 3 · 8 = 24 W.</li><li>Δt = 360/24 = <b>15 h</b>.</li></ol></div>
+<div class="at">Pilhas e baterias têm metais e outras substâncias que podem contaminar o solo e a água. Não jogue no lixo comum nem no fogo. Devolva ao comércio onde comprou ou leve a um ponto de coleta.</div>
+</section>
+
+<section data-t="Leis de Kirchhoff">
+<h2>Quando há mais de uma fonte</h2>
+<p>Às vezes, duas fontes diferentes alimentam o mesmo aparelho, como a bateria e o alternador de um carro. Nem série nem paralelo de pilhas iguais resolvem. Usam-se duas regras, do alemão Gustav Kirchhoff, que são duas leis de conservação aplicadas ao circuito.</p>
+<ul>
+<li><b>Lei dos nós</b> (conservação da carga): em um ponto onde os fios se dividem, a soma das correntes que chegam é igual à soma das que saem.</li>
+<li><b>Lei das malhas</b> (conservação da energia): em uma volta completa por qualquer caminho fechado, o que se ganha de potencial é igual ao que se perde.</li>
+</ul>
+<figure><svg viewBox="0 0 480 216" role="img" aria-label="Circuito com duas malhas: baterias de 12 V e 13 V em paralelo ligadas a um resistor de 2 ohms"><rect width="480" height="216" fill="#f7f1ea"/><path d="M60.0 106.0L60.0 40.0L400.0 40.0L400.0 92.0" stroke="#1a1412" stroke-width="4" fill="none" stroke-linejoin="round"/><path d="M60.0 124.0L60.0 200.0L400.0 200.0L400.0 148.0" stroke="#1a1412" stroke-width="4" fill="none" stroke-linejoin="round"/><path d="M230.0 40.0L230.0 106.0" stroke="#1a1412" stroke-width="4" fill="none" stroke-linejoin="round"/><path d="M230.0 124.0L230.0 200.0" stroke="#1a1412" stroke-width="4" fill="none" stroke-linejoin="round"/><path d="M36.0 107.0L84.0 107.0" stroke="#b3101f" stroke-width="5" fill="none" stroke-linejoin="round"/><path d="M47.0 123.0L73.0 123.0" stroke="#2c78b0" stroke-width="8" fill="none" stroke-linejoin="round"/><path d="M206.0 107.0L254.0 107.0" stroke="#b3101f" stroke-width="5" fill="none" stroke-linejoin="round"/><path d="M217.0 123.0L243.0 123.0" stroke="#2c78b0" stroke-width="8" fill="none" stroke-linejoin="round"/><rect x="369.0" y="92.0" width="62" height="56" rx="6" fill="#f7dba0" stroke="#1a1412" stroke-width="3"/><text x="400" y="127" font-size="20" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">2 Ω</text><circle cx="230" cy="40" r="6" fill="#1a1412" stroke="#1a1412" stroke-width="2"/><circle cx="230" cy="200" r="6" fill="#1a1412" stroke="#1a1412" stroke-width="2"/><path d="M110 40L146.7 40.0" stroke="#b3101f" stroke-width="6" fill="none"/><path d="M160 40L145.4 32.0L145.4 48.0z" fill="#b3101f"/><path d="M230 92L230.0 71.3" stroke="#b3101f" stroke-width="6" fill="none"/><path d="M230 58L222.0 72.6L238.0 72.6z" fill="#b3101f"/><path d="M290 40L326.7 40.0" stroke="#b3101f" stroke-width="6" fill="none"/><path d="M340 40L325.4 32.0L325.4 48.0z" fill="#b3101f"/><text x="135" y="26" font-size="22" text-anchor="middle" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">i₁</text><text x="246" y="82" font-size="22" text-anchor="start" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">i₂</text><text x="315" y="26" font-size="22" text-anchor="middle" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">i₃</text><text x="92" y="121" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">12 V</text><text x="262" y="121" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">13 V</text><text x="92" y="144" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">1 Ω</text><text x="262" y="144" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">1 Ω</text></svg><figcaption>Duas baterias, cada uma com 1 Ω de resistência interna, alimentam o mesmo resistor.</figcaption></figure>
+<p>O roteiro é sempre o mesmo. Escolha um sentido para cada corrente. Escreva a lei dos nós. Percorra as malhas, somando ε nas fontes e descontando Ri nos resistores. Resolva o sistema. Se uma corrente der <b>negativa</b>, o sentido real é o contrário do escolhido.</p>
+<div class="ex"><h3>Exemplo resolvido 5: duas baterias</h3>
+<p>Calcule as três correntes do circuito da figura.</p>
+<ol><li>Nó de cima: i₃ = i₁ + i₂.</li><li>Malha com a primeira bateria e o resistor: 12 − 1·i₁ − 2·i₃ = 0.</li><li>Malha com a segunda e o resistor: 13 − 1·i₂ − 2·i₃ = 0.</li><li>Trocando i₃ pela soma: 3i₁ + 2i₂ = 12 e 2i₁ + 3i₂ = 13.</li><li>Some as duas: 5i₁ + 5i₂ = 25, logo i₁ + i₂ = 5 A = <b>i₃</b>.</li><li>Então i₁ = 12 − 2 · 5 = <b>2 A</b> e i₂ = 13 − 2 · 5 = <b>3 A</b>.</li></ol>
+<p>A bateria de maior força eletromotriz fornece mais corrente. Se a primeira tivesse menos de 8,7 V, sua corrente seria negativa: ela estaria sendo <b>recarregada</b> pela outra.</p></div>
+</section>
+
+<section data-t="Resumo">
+<h2>Erros comuns e resumo</h2>
+<div class="erros"><h3>Erros comuns</h3><ul>
+<li>Dizer que a pilha fornece elétrons ao circuito. Ela fornece energia.</li>
+<li>Julgar uma pilha só pela tensão em aberto.</li>
+<li>Somar as tensões de pilhas em paralelo.</li>
+<li>Ignorar a resistência interna da pilha invertida.</li>
+<li>Usar U = ε − ri no receptor. O sinal é outro.</li></ul></div>
+<div class="sintese"><h3>Resumo</h3><ul>
+<li>Gerador: U = ε − ri; i = ε/(R + r); rendimento U/ε.</li>
+<li>Em curto: i = ε/r.</li>
+<li>Pilhas em série: somam-se ε e r. Iguais em paralelo: mesma ε e r/n.</li>
+<li>Receptor: U = ε′ + r′i.</li>
+<li>Nós: corrente que chega = corrente que sai. Malhas: ganhos = perdas de potencial.</li>
+<li>Energia da bateria: tensão vezes carga, em Wh.</li></ul></div>
+</section>
+
+<script type="application/json" data-j="questoes">
+[
+{"n": "Fixação", "p": "A função de um gerador em um circuito é", "o": ["diminuir a resistência dos fios.", "criar os elétrons que passam pelo circuito.", "armazenar a corrente que volta do circuito.", "dar energia às cargas que já existem no circuito.", "transformar corrente em tensão."], "a": 3, "r": "As cargas já estão nos fios. O gerador converte outra forma de energia em elétrica."},
+{"n": "Fixação", "p": "Um voltímetro ideal ligado aos polos de uma pilha desligada do circuito indica", "o": ["a potência máxima.", "a resistência interna.", "a corrente de curto-circuito.", "zero, pois não há corrente.", "a força eletromotriz."], "a": 4, "r": "Sem corrente, r·i = 0 e U = ε."},
+{"n": "Fixação", "p": "Três pilhas iguais, de 1,5 V, são ligadas em paralelo. A força eletromotriz do conjunto é de", "o": ["0,5 V", "1,5 V", "3,0 V", "4,5 V", "6,0 V"], "a": 1, "r": "Em paralelo, os polos iguais ficam no mesmo potencial: 1,5 V. Em série, seriam 4,5 V."},
+{"n": "Fixação", "p": "É exemplo de receptor, e não de simples resistor,", "o": ["o fio de uma extensão.", "a resistência de um chuveiro.", "o filamento de uma lâmpada.", "o motor de um ventilador.", "a resistência de um ferro de passar."], "a": 3, "r": "O motor converte parte da energia em movimento. Os outros só produzem calor e luz."},
+{"n": "Aprofundamento", "p": "Uma pilha de ε = 1,5 V e r = 0,50 Ω alimenta uma lâmpada de 2,5 Ω. A corrente é de", "o": ["0,50 A", "0,60 A", "0,75 A", "3,0 A", "4,5 A"], "a": 0, "r": "i = 1,5/(2,5 + 0,50) = 0,50 A. Quem ignora r acha 0,60 A."},
+{"n": "Aprofundamento", "p": "Uma bateria de ε = 12 V e r = 0,20 Ω fornece 10 A. A tensão nos polos é de", "o": ["2,0 V", "10 V", "11,8 V", "12 V", "14 V"], "a": 1, "r": "U = 12 − 0,20 · 10 = 10 V. O valor 14 V viria do sinal de receptor."},
+{"n": "Aprofundamento", "p": "A corrente de curto-circuito de uma bateria de 9,0 V é de 4,5 A. Sua resistência interna é de", "o": ["0,50 Ω", "2,0 Ω", "4,5 Ω", "13,5 Ω", "40 Ω"], "a": 1, "r": "r = ε/i = 9,0/4,5 = 2,0 Ω."},
+{"n": "Aprofundamento", "p": "Um motor de ε′ = 100 V e r′ = 2,0 Ω é percorrido por 5,0 A. A tensão nos seus polos é de", "o": ["50 V", "90 V", "100 V", "105 V", "110 V"], "a": 4, "r": "U = 100 + 2,0 · 5,0 = 110 V. Usar a fórmula do gerador leva a 90 V."},
+{"n": "Aprofundamento", "p": "Uma bateria de 12 V e 50 Ah alimenta uma bomba de 120 W. Se toda a carga pudesse ser usada, a bomba funcionaria por", "o": ["0,42 h", "2,4 h", "5,0 h", "10 h", "60 h"], "a": 2, "r": "Energia: 12 · 50 = 600 Wh. Δt = 600/120 = 5,0 h."},
+{"n": "Desafio", "p": "Uma bateria fornece 2,0 A a um resistor de 5,0 Ω e 1,0 A a um resistor de 11 Ω. Sua força eletromotriz e sua resistência interna são", "o": ["10 V e 0,50 Ω.", "11 V e 1,0 Ω.", "12 V e 1,0 Ω.", "12 V e 2,0 Ω.", "16 V e 5,0 Ω."], "a": 2, "r": "ε = 2,0(5,0 + r) e ε = 1,0(11 + r). Então 10 + 2r = 11 + r, r = 1,0 Ω e ε = 12 V."},
+{"n": "Desafio", "p": "Quatro pilhas de 1,5 V e 0,50 Ω são postas em série em uma lanterna de 4,0 Ω, com uma delas invertida. A corrente é de", "o": ["0,50 A", "0,60 A", "0,75 A", "0,90 A", "1,0 A"], "a": 0, "r": "ε = 3 · 1,5 − 1,5 = 3,0 V. As quatro resistências internas somam 2,0 Ω. i = 3,0/(4,0 + 2,0) = 0,50 A."},
+{"n": "Desafio", "p": "Um gerador de ε = 12 V e r = 2,0 Ω alimenta um resistor R. A potência no resistor é a maior quando R = r. Nesse caso, a potência útil e o rendimento são", "o": ["18 W e 50%.", "18 W e 100%.", "36 W e 50%.", "36 W e 100%.", "72 W e 50%."], "a": 0, "r": "i = 12/4,0 = 3,0 A. P = 2,0 · 9,0 = 18 W. U = 6,0 V, metade de ε. Potência máxima não é rendimento máximo."}
+]
+</script>

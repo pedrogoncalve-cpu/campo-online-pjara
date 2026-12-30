@@ -163,6 +163,15 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 - **Avisado no texto**: eletroscópio qualitativo; ângulo da balança e setas fora de escala; empuxo do ar desprezado na gota; tela tratada como metal contínuo; efeito de borda desprezado no capacitor; nuvem simplificada.
 - **Pendências**: não achei questão do Enem que cobre diretamente a lei de Coulomb; a usada (2023-121) trata da atração entre íons e pede eletronegatividade, o que está avisado. Questões das provas de 2024 e 2025 ainda não foram distribuídas nas Unidades 1 a 11 (exemplo: 2025-105, sobre ressonância). A tensão média do raio no exemplo 2 é só um valor de estimativa.
 
+## Física: Eletrodinâmica (5 capítulos, revisados por IA em 30/12/2026)
+- **Fontes abertas**: University Physics v. 2 (caps. 9 e 10), da OpenStax; Ministério de Minas e Energia (tarifas, 1º semestre de 2026); Aneel (bandeira tarifária, 2026); memorial de instalações elétricas da Receita Federal (2022, capacidade dos fios); apresentação da Canpat 2022, Ministério do Trabalho (DR e aterramento, segundo a NBR 5410); guia de primeiros socorros da Secretaria Nacional dos Direitos da Criança e do Adolescente (2020); Ibama (pilhas, 2025); Wikipédia (ponte de Wheatstone).
+- **Contas**: exemplos, questões, desafios e resultados dos experimentos recalculados por script. Todos os desafios têm solução e nenhum começa cumprido.
+- **Enem**: gabaritos de 2009-45, 2013-75, 2013-79, 2017-93, 2017-129, 2021-109, 2021-128, 2022-116, 2022-119, 2023-120 e 2025-135 e, da 2ª aplicação, 2015-46, 2015-52, 2018-130, 2022-123, 2022-127, 2022-131 e 2023-98, e 2016-65 (3ª aplicação) conferidos nos PDFs do Inep.
+- **Experimentos novos**: a passeata dos elétrons; monte o circuito; pilhas em série, em paralelo e trocadas; o quadro de disjuntores da casa; a geladeira que dá choque.
+- **Corrigido**: elétrons desenhados sobre os íons; rótulos encostados em três figuras; limite de tensão errado no comentário do exemplo das duas baterias (era 10 V; o certo é 8,7 V); acrescentadas a ponte de Wheatstone e as leis de Kirchhoff, que faltavam.
+- **Avisado no texto**: velocidade dos elétrons exagerada no desenho; resistência da lâmpada por modelo simples; corrente da extensão calculada com 220 V; resistências constantes; bateria ideal; disjuntor que abre no limite exato; corpo como resistor simples; 1 Ω no caminho do terra é valor de exemplo.
+- **Pendências**: a NBR 5410 não foi aberta (é paga), só citada pelas fontes acima; os 60 W da lâmpada incandescente equivalente à LED de 9 W são suposição declarada no exemplo.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

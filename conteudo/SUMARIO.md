@@ -41,7 +41,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
-| Física | F | 15 | 63 | 75 | 75 |
+| Física | F | 15 | 63 | 75 | 78 |
 | Matemática | M | 13 | 45 | 39 | 22 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **226** |
+| **Total** | | **120** | **419** | **396** | **229** |
 
 ## Física
 
@@ -174,11 +174,11 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| F13.1 | Corrente, tensão e leis de Ohm | F12.3 | bancada-de-ohm, extensao-do-curral | – | CNT107, CNT308 | H5, H21 | a fazer |
-| F13.2 | Potência elétrica e consumo | F13.1, F3.3 | chuveiro-eletrico, conta-de-luz | – | CNT106, CNT107 | H5, H6, H23 | a fazer |
-| F13.3 | Associação de resistores | F13.1 | lampadas-do-terreiro | Monte o circuito | CNT107, CNT308 | H5 | a fazer |
-| F13.4 | Geradores, receptores e baterias | F13.3 | pilha-e-bateria | – | CNT107, CNT308 | H5, H23 | a fazer |
-| F13.5 | Instalação elétrica e segurança | F13.2, F13.3 | choque-na-bomba | Quadro de disjuntores da casa | CNT306, CNT308 | H5, H6, H7 | a fazer |
+| F13.1 | Corrente, tensão e leis de Ohm | F12.3 | bancada-de-ohm, extensao-do-curral | A passeata dos elétrons | CNT107, CNT308 | H5, H21 | revisado por IA |
+| F13.2 | Potência elétrica e consumo | F13.1, F3.3 | chuveiro-eletrico, conta-de-luz | – | CNT106, CNT107 | H5, H6, H23 | revisado por IA |
+| F13.3 | Associação de resistores | F13.1 | lampadas-do-terreiro | Monte o circuito | CNT107, CNT308 | H5 | revisado por IA |
+| F13.4 | Geradores, receptores e baterias | F13.3 | pilha-e-bateria | Pilhas em série, em paralelo e trocadas | CNT107, CNT308 | H5, H23 | revisado por IA |
+| F13.5 | Instalação elétrica e segurança | F13.2, F13.3 | choque-na-bomba | O quadro de disjuntores da casa; A geladeira que dá choque | CNT306, CNT308 | H5, H6, H7 | revisado por IA |
 
 ### F14. Eletromagnetismo
 

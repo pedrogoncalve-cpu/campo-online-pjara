@@ -62,11 +62,11 @@ Força elétrica: lei de Coulomb | F12.1 F2.1 | *cano-e-la | A balança elétric
 Campo e potencial elétrico | F12.2 F3.2 | mapa-do-campo-eletrico | O desenho do campo elétrico; A gota que flutua | CNT204 CNT301 | 21
 Raios, blindagem e capacitores | F12.3 | | Gaiola de Faraday; O capacitor que guarda energia | CNT306 CNT308 | 2 21
 ## eletrodinamica Eletrodinâmica
-Corrente, tensão e leis de Ohm | F12.3 | bancada-de-ohm extensao-do-curral | | CNT107 CNT308 | 5 21
+Corrente, tensão e leis de Ohm | F12.3 | bancada-de-ohm extensao-do-curral | A passeata dos elétrons | CNT107 CNT308 | 5 21
 Potência elétrica e consumo | F13.1 F3.3 | chuveiro-eletrico conta-de-luz | | CNT106 CNT107 | 5 6 23
 Associação de resistores | F13.1 | lampadas-do-terreiro | Monte o circuito | CNT107 CNT308 | 5
-Geradores, receptores e baterias | F13.3 | pilha-e-bateria | | CNT107 CNT308 | 5 23
-Instalação elétrica e segurança | F13.2 F13.3 | choque-na-bomba | Quadro de disjuntores da casa | CNT306 CNT308 | 5 6 7
+Geradores, receptores e baterias | F13.3 | pilha-e-bateria | Pilhas em série, em paralelo e trocadas | CNT107 CNT308 | 5 23
+Instalação elétrica e segurança | F13.2 F13.3 | choque-na-bomba | O quadro de disjuntores da casa; A geladeira que dá choque | CNT306 CNT308 | 5 6 7
 ## eletromagnetismo Eletromagnetismo
 Ímãs e campo magnético | F13.1 | bussola-e-fio | Limalha de ferro: desenhe o campo | CNT301 CNT308 | 21
 Força magnética e motores | F14.1 F2.1 | motor-eletrico | Carga em movimento no campo magnético | CNT107 CNT308 | 21 23
