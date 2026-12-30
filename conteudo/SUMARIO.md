@@ -41,7 +41,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
-| Física | F | 15 | 63 | 75 | 58 |
+| Física | F | 15 | 63 | 75 | 61 |
 | Matemática | M | 13 | 45 | 39 | 22 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **209** |
+| **Total** | | **120** | **419** | **396** | **212** |
 
 ## Física
 
@@ -136,12 +136,12 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| F9.1 | Princípios da óptica geométrica | M6.2 | camara-escura | Sombra, penumbra e eclipses | CNT301 | H1, H17 | a fazer |
-| F9.2 | Reflexão e espelhos planos | F9.1 | espelho-do-quarto | – | CNT301 | H1, H17 | a fazer |
-| F9.3 | Espelhos esféricos | F9.2 | fogao-solar | Construa a imagem no espelho curvo | CNT103, CNT106 | H1, H18 | a fazer |
-| F9.4 | Refração da luz | F9.1, M7.1 | pesca-de-zagaia, arco-iris | Fibra óptica e reflexão total | CNT301, CNT308 | H1, H18 | a fazer |
-| F9.5 | Lentes | F9.4 | lupa-na-folha | Construa a imagem na lente | CNT301 | H1, H18 | a fazer |
-| F9.6 | O olho humano e os instrumentos ópticos | F9.5 | oculos-da-vovo | – | CNT301, CNT308 | H1, H2 | a fazer |
+| F9.1 | Princípios da óptica geométrica | M6.2 | camara-escura | Sombra, penumbra e eclipses | CNT301 | H1, H17 | revisado por IA |
+| F9.2 | Reflexão e espelhos planos | F9.1 | espelho-do-quarto | O raio no espelho que gira; Dois espelhos, muitas imagens | CNT301 | H1, H17 | revisado por IA |
+| F9.3 | Espelhos esféricos | F9.2 | fogao-solar | Construa a imagem no espelho curvo | CNT103, CNT106 | H1, H18 | revisado por IA |
+| F9.4 | Refração da luz | F9.1, M7.1 | pesca-de-zagaia, arco-iris | Reflexão total | CNT301, CNT308 | H1, H18 | revisado por IA |
+| F9.5 | Lentes | F9.4 | lupa-na-folha | Construa a imagem na lente | CNT301 | H1, H18 | revisado por IA |
+| F9.6 | O olho humano e os instrumentos ópticos | F9.5 | oculos-da-vovo | O olho que focaliza | CNT301, CNT308 | H1, H2 | revisado por IA |
 
 ### F10. Ondulatória e acústica
 

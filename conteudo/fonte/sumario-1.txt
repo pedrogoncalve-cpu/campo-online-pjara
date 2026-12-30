@@ -41,11 +41,11 @@ Gases | F8.1 F7.1 | panela-de-pressao *pistao-dos-gases | Gráfico pressão × v
 Termodinâmica | F8.3 F8.5 F3.3 | motor-do-trator | Como a geladeira funciona; Ciclo de Carnot | CNT101 CNT102 CNT309 | 21 23
 ## optica Óptica geométrica
 Princípios da óptica geométrica | M6.2 | camara-escura | Sombra, penumbra e eclipses | CNT301 | 1 17
-Reflexão e espelhos planos | F9.1 | espelho-do-quarto | | CNT301 | 1 17
+Reflexão e espelhos planos | F9.1 | espelho-do-quarto | O raio no espelho que gira; Dois espelhos, muitas imagens | CNT301 | 1 17
 Espelhos esféricos | F9.2 | fogao-solar | Construa a imagem no espelho curvo | CNT103 CNT106 | 1 18
-Refração da luz | F9.1 M7.1 | pesca-de-zagaia arco-iris | Fibra óptica e reflexão total | CNT301 CNT308 | 1 18
+Refração da luz | F9.1 M7.1 | pesca-de-zagaia arco-iris | Reflexão total | CNT301 CNT308 | 1 18
 Lentes | F9.4 | lupa-na-folha | Construa a imagem na lente | CNT301 | 1 18
-O olho humano e os instrumentos ópticos | F9.5 | oculos-da-vovo | | CNT301 CNT308 | 1 2
+O olho humano e os instrumentos ópticos | F9.5 | oculos-da-vovo | O olho que focaliza | CNT301 CNT308 | 1 2
 ## ondas Ondulatória e acústica
 Oscilações e movimento harmônico | F3.2 F1.7 | balanco | O pêndulo e o que muda o seu período | CNT204 CNT301 | 1
 Ondas: tipos e equação fundamental | F10.1 | ondas-no-acude | Pulso na corda: transversal e longitudinal | CNT301 | 1

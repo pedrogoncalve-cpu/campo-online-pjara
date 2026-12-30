@@ -8468,16 +8468,16 @@ WRD('arco-iris',(v,r,t,k)=>{k=k||0;const HY=300;let s=HQDEFS()+`<rect width="800
  /* nuvens de chuva e cortina */
  for(let i=0;i<5;i++)s+=`<ellipse cx="${380+i*90}" cy="${40+HQR(i)*20}" rx="90" ry="36" fill="#5a6474" opacity=".85"/>`;for(let i=0;i<70;i++){const x=300+HQR(i)*500,y=((HQR(i+3)*300+t*300)%300);s+=`<path d="M${HQf(x)} ${HQf(y)} l-3 14" stroke="#dfe8f2" stroke-width="1.2" opacity=".5"/>`}
  /* sol baixo à esquerda (atrás do observador) */
- const sy=HY-v.h*4.2;s+=`<circle cx="40" cy="${HQf(sy)}" r="110" fill="url(#hqSun)"/><circle cx="40" cy="${HQf(sy)}" r="22" fill="#fff7d6"/>`+HQTAG(70,sy-34,`sol a ${v.h}° de altura`,'#b8650a',10.5);
+ const sy=HY-v.h*4.2;s+=`<circle cx="40" cy="${HQf(sy)}" r="110" fill="url(#hqSun)"/><circle cx="40" cy="${HQf(sy)}" r="22" fill="#fff7d6"/>`;
  /* arco-íris centrado no ponto antissolar */
  const pd=6.6,cx=520,cy=HY+v.h*pd,cols=['#8a3ac8','#3a4ad8','#3a9ad8','#3aa83a','#f2d03a','#f28a1a','#d8202a'],op=v.ch>.8?.75:.4;
  s+=`<defs><clipPath id="hqSkyC"><rect width="800" height="${HY}"/></clipPath></defs><g clip-path="url(#hqSkyC)">`;for(let i=0;i<7;i++){const ang=r.aV+(r.aR-r.aV)*i/6,R=ang*pd;s+=`<circle cx="${cx}" cy="${HQf(cy)}" r="${HQf(R)}" fill="none" stroke="${cols[i]}" stroke-width="${HQf((r.aR-r.aV)*pd/6+1.5)}" opacity="${op}"/>`}s+=`<circle cx="${cx}" cy="${HQf(cy)}" r="${HQf(r.aV*pd-3)}" fill="#fff" opacity=".08"/></g>`;
  /* chão */
  s+=HQFAR(HY+10).replace(/hqS1/g,'hqS2')+HQTREES(HY+4,10,8)+HQFIELD(HY+6,8);
- s+=HQP(200,380,.8,{sk:KSK[2],sh:'#c8102e',pt:'#3a4a6a',ex:4,lk:1,t});
+ s+=HQTAG(80,Math.max(212,sy-34),`sol a ${v.h}° de altura`,'#b8650a',10.5);s+=HQP(200,380,.8,{sk:KSK[2],sh:'#c8102e',pt:'#3a4a6a',ex:4,lk:1,t});
  s+=`<path d="M200 330 L${cx} ${HQf(cy-r.aR*pd)}" stroke="#d8202a" stroke-width="1.5" stroke-dasharray="5 5"/>`+HQTAG(cx,Math.max(cy-r.aR*pd-18,26),`topo a ${br(r.top,0)}° acima do horizonte`,'#3a2a1a',11);
  /* gota com dispersão */
- const gx=110,gy=110;s+=`<g transform="translate(${gx} ${gy})"><rect x="-90" y="-70" width="180" height="140" rx="14" fill="#fffaf0" opacity=".95"/><circle r="40" fill="#bfe3f7" stroke="#4fa3d9" stroke-width="2"/><path d="M-90 -20 L-34 -20" stroke="#fff" stroke-width="4"/><path d="M-90 -20 L-34 -20" stroke="#bbb" stroke-width="1"/><path d="M-34 -20 L28 28 L-14 38 L-80 60" stroke="#d8202a" stroke-width="2" fill="none"/><path d="M-34 -20 L32 24 L-8 39 L-66 68" stroke="#8a3ac8" stroke-width="2" fill="none"/><text y="-50" font-size="10.5" font-weight="900" text-anchor="middle" fill="#3a2a1a">cada gota separa as cores</text></g>`;
+ const gx=110,gy=110;s+=`<g transform="translate(${gx} ${gy})"><rect x="-90" y="-70" width="180" height="140" rx="14" fill="#fffaf0" opacity=".95"/><circle r="40" fill="#bfe3f7" stroke="#4fa3d9" stroke-width="2"/><path d="M-20.4 -34.4 L37.3 -14.5 L8.1 39.2 L-21.3 66" stroke="#d8202a" stroke-width="2" fill="none"/><path d="M-20.4 -34.4 L37.8 -13.1 L5.3 39.7 L-28.1 66" stroke="#8a3ac8" stroke-width="2" fill="none"/><path d="M-90 -34.4 H-20.4" stroke="#555" stroke-width="2.5"/><text y="-50" font-size="10.5" font-weight="900" text-anchor="middle" fill="#3a2a1a">cada gota separa as cores</text></g>`;
  s+=HQCARD(24,300,222,'altura do topo do arco',r.big,HQCOL(r.st),'vermelho a 42°, violeta a 40°');
  return s});
 
@@ -8486,7 +8486,7 @@ WRD('lupa-na-folha',(v,r,t,k)=>{k=k||0;let s=HQDEFS()+`<rect width="800" height=
  const ax=230,AY=230,lx=460,sc=Math.min(9,300/Math.max(v.p,Math.abs(r.pp)||1,v.f*1.4)),oh=40,ih=oh*Math.min(Math.abs(r.A),5)*(r.real?-1:1);
  s+=`<path d="M20 ${AY} H780" stroke="#5a6470" stroke-width="1.5"/>`;
  /* focos */
- [lx-v.f*sc,lx+v.f*sc].forEach((x,i)=>s+=`<circle cx="${HQf(x)}" cy="${AY}" r="5" fill="#c8102e"/><text x="${HQf(x)}" y="${AY+22}" font-size="11.5" font-weight="900" text-anchor="middle" fill="#c8102e">F</text>`);
+ [lx-v.f*sc,lx+v.f*sc].forEach((x,i)=>s+=`<circle cx="${HQf(x)}" cy="${AY}" r="5" fill="#c8102e"/><text x="${HQf(x)}" y="${AY+30}" font-size="11.5" font-weight="900" text-anchor="middle" fill="#c8102e">F</text>`);
  /* lente */
  s+=`<ellipse cx="${lx}" cy="${AY}" rx="14" ry="120" fill="#bfe3f7" opacity=".7" stroke="#4fa3d9" stroke-width="2.5"/><path d="M${lx} ${AY+120} V${AY+190}" stroke="#6a4426" stroke-width="10" stroke-linecap="round"/>`;
  const ox=lx-v.p*sc;s+=HQARROWOBJ(ox,AY,oh,'#2d8a3a');s+=HQTAG(ox,AY+44,'objeto (letra da bula)','#2d8a3a',10.5);
@@ -8497,7 +8497,7 @@ WRD('lupa-na-folha',(v,r,t,k)=>{k=k||0;let s=HQDEFS()+`<rect width="800" height=
   const sl=(AY-ty)/(lx-ox);s+=`<path d="M${HQf(ox)} ${ty} L780 ${HQf(ty+sl*(780-ox))}" stroke="#4fa3d9" stroke-width="2.2"/>`;
   if(!r.real)s+=`<path d="M${lx} ${ty} L${HQf(ixx)} ${HQf(AY-H)} M${HQf(ox)} ${ty} L${HQf(ixx)} ${HQf(AY-H)}" stroke="#c8102e" stroke-width="1.4" stroke-dasharray="5 4"/>`}
  else s+=HQTAG(lx+160,AY-140,'objeto no foco: a imagem vai para o infinito','#c8102e',11);
- s+=HQDIM(ox,AY+80,lx,AY+80,`p = ${v.p} cm`)+HQDIM(lx,AY+110,lx+v.f*sc,AY+110,`f = ${v.f} cm`,'#c8102e');
+ s+=HQDIM(ox,AY+78,lx,AY+78,`p = ${v.p} cm`)+HQDIM(lx,AY+124,lx+v.f*sc,AY+124,`f = ${v.f} cm`,'#c8102e');
  /* sol queimando (dica) */
  s+=`<g transform="translate(680 80)"><circle r="16" fill="#f2b705"/>${Array.from({length:8},(_,i)=>`<path d="M${HQf(Math.cos(i*.785)*20)} ${HQf(Math.sin(i*.785)*20)} l${HQf(Math.cos(i*.785)*7)} ${HQf(Math.sin(i*.785)*7)}" stroke="#f2b705" stroke-width="3"/>`).join('')}</g>`+HQTAG(680,118,`para queimar: folha a ${v.f} cm, no foco`,'#b8650a',10.5);
  s+=HQCARD(24,18,222,'aumento da imagem',r.big,HQCOL(r.st),r.real?'imagem real (do outro lado)':'imagem virtual (mesmo lado)');

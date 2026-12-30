@@ -110,13 +110,25 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 ## Física: Hidrostática e fluidos (4 capítulos, revisados por IA em 30/12/2026)
 - **Fontes abertas**: OpenStax, *University Physics*, v. 1, cap. 14; provas e gabaritos do Enem (Inep).
 - **Contas**: 79 resultados (exemplos, questões, desafios e questões do Enem) recalculados por script; questões só de texto relidas; todo desafio tem solução nos controles e nenhum começa cumprido (o da irrigação começava e foi trocado).
-- **Enem**: gabaritos de 2011-73, 2012-47, 2012-67, 2013-57, 2014-55, 2020-106, 2020-107 e, da 2ª aplicação, 2015-58, 2016-46 e 2020-98 conferidos nos PDFs do Inep. A questão 2012-77 ficou de fora: a fração submersa do enunciado não combina com a densidade dada. Em 2013-57, a resolução avisa que a figura da prova é esquemática (o jato de baixo é o mais veloz, mas não o de maior alcance).
+- **Enem**: gabaritos de 2011-73, 2012-47, 2012-67, 2013-57, 2014-55, 2020-106, 2020-107 e, da 2ª aplicação, 2015-58 e 2020-98, e 2016-46 (3ª aplicação) conferidos nos PDFs do Inep. A questão 2012-77 ficou de fora: a fração submersa do enunciado não combina com a densidade dada. Em 2013-57, a resolução avisa que a figura da prova é esquemática (o jato de baixo é o mais veloz, mas não o de maior alcance).
 - **Experimentos novos**: força e área; a pressão no mergulho; o êmbolo e os três medidores; o peso aparente; o cano que estreita; o furo na caixa-d’água; o vento no telhado.
 - **Avisado no texto**: limite do solo ilustrativo; êmbolo leve e sem atrito; canoa só com peso e empuxo; telhado com vento uniforme e telhas soltas; Bernoulli só sem atrito e sem turbulência forte; vazão real do furo menor que a calculada.
 - **Pendências**: massas por área das coberturas, densidade do gelo e do óleo de prensa e medidas de freio e elevador são valores típicos, sem fonte específica; o tratado de Pascal e a obra de Bernoulli não foram consultados no original; só uma questão do Enem sobre o princípio de Pascal.
 
 ### No app
 - “O macaco hidráulico da oficina”: o quadro de contas não estoura mais no celular. “Gotejamento e a caixa d’água”: letreiro fora das plantas.
+
+## Física: Óptica geométrica (6 capítulos, revisados por IA em 30/12/2026)
+- **Fontes abertas**: OpenStax, *University Physics*, v. 3, caps. 1 e 2; *Astronomy 2e* (eclipses e diâmetro do Sol); *College Physics* (astigmatismo e correção da visão); provas e gabaritos do Enem (Inep).
+- **Contas**: 65 resultados (exemplos, questões, desafios e questão do Enem) recalculados por script; questões só de texto relidas; todo desafio tem solução nos controles e nenhum começa cumprido.
+- **Enem**: gabaritos conferidos nos PDFs do Inep, menos os de 2011-58 e 2011-62 (2ª aplicação), cujo gabarito oficial não foi localizado; a resolução avisa. A questão 2019-107 (2ª aplicação) também aparece em Gravitação.
+- **Experimentos novos**: sombra e penumbra; o espelho que gira; dois espelhos em ângulo; imagem no espelho curvo; reflexão total; imagem na lente; o olho que focaliza.
+- **Avisado no texto**: raios próximos do eixo e lentes delgadas; fórmula dos dois espelhos e sua condição; perdas simplificadas no fogão solar; intensidade da luz refletida não calculada; olho reduzido, com desvio ampliado no desenho; distância entre óculos e olho desprezada.
+- **Pendências**: só uma questão do Enem nos capítulos de espelhos planos e de lentes; índices da fibra de plástico e raio do retrovisor são valores típicos, sem fonte específica.
+
+### No app
+- “O arco-íris depois da chuva”: o caminho da luz na gota foi recalculado, pois o vermelho saía menos inclinado que o violeta. Letreiro do Sol sem sobreposição. “A lupa”: letra F e medidas separadas.
+- Unidade 7: a questão 46 de 2016 estava como 2ª aplicação; é da 3ª.
 
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
