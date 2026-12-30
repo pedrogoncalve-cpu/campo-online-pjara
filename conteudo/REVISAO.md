@@ -13,4 +13,5 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
-- **Pendências**: conferir as habilidades H1 a H30 com a matriz oficial do Enem e comparar com o Documento Curricular Referencial do Ceará.
+- **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
+- **Pendência**: comparar com o Documento Curricular Referencial do Ceará (site da Seduc com certificado vencido).

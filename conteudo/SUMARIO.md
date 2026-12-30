@@ -5,8 +5,39 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 - **Pré-requisitos**: o código traz a letra da disciplina, a unidade e o capítulo. Exemplo: F8.3 é Física, unidade 8, capítulo 3.
 - **Existentes**: id do experimento no app. O asterisco (*) marca experimento retomado, que pertence a outro capítulo.
 - **BNCC**: códigos sem o prefixo EM13. Todos foram conferidos por script com a lista de habilidades que o app já traz.
-- **Enem**: habilidades H1 a H30 da matriz da área da disciplina. **Pendente**: falta conferir com o PDF oficial do Inep, que a rede da sessão bloqueou.
-- **Pendente**: falta comparar com o Documento Curricular Referencial do Ceará, pelo mesmo motivo.
+- **Enem**: habilidades H1 a H30 da matriz da área da disciplina, conferidas com a Matriz de Referência do Inep (PDF em download.inep.gov.br, consultado em 30/12/2026).
+- **Pendente**: falta comparar com o Documento Curricular Referencial do Ceará. O site da Seduc estava com o certificado de segurança vencido na consulta.
+
+### Conteúdos da matriz do Enem que os títulos não mostram
+
+- F5.2: marés
+- F6.1: centro de massa
+- F13.3: medidores elétricos (amperímetro e voltímetro)
+- F14.1: campo magnético da Terra
+- M3.4: funções racionais simples e desigualdades
+- Q1.2: coloides e suspensões
+- Q8.1: determinação de fórmulas químicas
+- Q13.1: produção de amônia e ácido sulfúrico
+- Q14.2: metalurgia do ferro, do cobre e do alumínio; produção de cloro e hidróxido de sódio; leis de Faraday
+- Q16.4: sabões, detergentes e fermentação
+- B3.1: câncer (neoplasias)
+- B3.3: células-tronco e diferenciação celular
+- B5.3: tecidos vegetais
+- B6.4: uso indevido de drogas
+- B6.6: gravidez na adolescência e infecções sexualmente transmissíveis
+- B8.5: aconselhamento genético
+- B8.6: teste de paternidade, clonagem e transgênicos
+- H7.1: revoluções inglesas do século XVII
+- H8.2: café e imigração
+- H10.1: borracha na Amazônia
+- H11.4: franquismo e salazarismo
+- H11.5: revoluções Chinesa e Cubana
+- H12.3: ditaduras na América Latina
+- G1.4: geotecnologias: GPS, satélite e mapa digital
+- G6.3: unidades de conservação e zoneamento
+- G11.3: Índice de Desenvolvimento Humano
+- S5.1: fordismo e toyotismo
+- S6.4: ações afirmativas
 
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
@@ -107,7 +138,7 @@ Matriz do Enem: Ciências da Natureza.
 |---|---|---|---|---|---|---|---|
 | F9.1 | Princípios da óptica geométrica | M6.2 | camara-escura | Sombra, penumbra e eclipses | CNT301 | H1, H17 | a fazer |
 | F9.2 | Reflexão e espelhos planos | F9.1 | espelho-do-quarto | – | CNT301 | H1, H17 | a fazer |
-| F9.3 | Espelhos esféricos | F9.2 | fogao-solar | Construa a imagem no espelho curvo | CNT103, CNT106 | H18, H22 | a fazer |
+| F9.3 | Espelhos esféricos | F9.2 | fogao-solar | Construa a imagem no espelho curvo | CNT103, CNT106 | H1, H18 | a fazer |
 | F9.4 | Refração da luz | F9.1, M7.1 | pesca-de-zagaia, arco-iris | Fibra óptica e reflexão total | CNT301, CNT308 | H1, H18 | a fazer |
 | F9.5 | Lentes | F9.4 | lupa-na-folha | Construa a imagem na lente | CNT301 | H1, H18 | a fazer |
 | F9.6 | O olho humano e os instrumentos ópticos | F9.5 | oculos-da-vovo | – | CNT301, CNT308 | H1, H2 | a fazer |
@@ -466,7 +497,7 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| B7.1 | Arboviroses e outras viroses | B4.2, B6.7 | dengue | Quanto uma epidemia cresce | CNT207, CNT310 | H11, H19, H30 | a fazer |
+| B7.1 | Arboviroses e outras viroses | B4.2, B6.7 | dengue | Quanto uma epidemia cresce | CNT207, CNT310 | H19, H30 | a fazer |
 | B7.2 | Parasitoses e saneamento | B4.3, B4.4 | esquistossomose-no-acude | O ciclo da doença de Chagas | CNT207, CNT310 | H19, H30 | a fazer |
 
 ### B8. Genética e biotecnologia
@@ -516,7 +547,7 @@ Matriz do Enem: Ciências Humanas.
 |---|---|---|---|---|---|---|---|
 | H2.1 | Primeiras cidades: Mesopotâmia e Egito | H1.2 | – | O rio, a cheia e a colheita no Nilo | CHS204, CHS206 | H11, H26 | a fazer |
 | H2.2 | Grécia Antiga | H2.1 | democracia-ateniense | – | CHS601, CHS603 | H1, H24 | a fazer |
-| H2.3 | Roma Antiga | H2.2 | – | Mapa: a expansão romana; Quem mandava em Roma? | CHS204, CHS603 | H7, H11 | a fazer |
+| H2.3 | Roma Antiga | H2.2 | – | Mapa: a expansão romana; Quem mandava em Roma? | CHS204, CHS603 | H9, H11 | a fazer |
 
 ### H3. Idade Média
 
@@ -524,13 +555,13 @@ Matriz do Enem: Ciências Humanas.
 |---|---|---|---|---|---|---|---|
 | H3.1 | Império Bizantino e mundo islâmico | H2.3 | – | Mapa: a expansão do islã | CHS102, CHS204 | H3, H9 | a fazer |
 | H3.2 | Feudalismo e Igreja na Europa | H2.3 | feudalismo-e-servidao | – | CHS204, CHS401 | H9, H11 | a fazer |
-| H3.3 | Crise do feudalismo e renascimento das cidades | H3.2 | – | A peste negra e a falta de braços | CHS204, CHS206 | H8, H15 | a fazer |
+| H3.3 | Crise do feudalismo e renascimento das cidades | H3.2 | – | A peste negra e a falta de braços | CHS204, CHS206 | H15, H18 | a fazer |
 
 ### H4. África antes da colonização
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| H4.1 | Reinos e sociedades africanas | H3.1 | reinos-africanos | Mapa: as rotas do Saara | CHS204, CHS603 | H1, H3, H7 | a fazer |
+| H4.1 | Reinos e sociedades africanas | H3.1 | reinos-africanos | Mapa: as rotas do Saara | CHS204, CHS603 | H1, H3, H9 | a fazer |
 
 ### H5. Idade Moderna
 
@@ -786,7 +817,7 @@ Matriz do Enem: Ciências Humanas.
 |---|---|---|---|---|---|---|---|
 | S1.1 | O olhar sociológico e o surgimento da Sociologia | H7.2, H7.3 | fato-social | – | CHS101, CHS102 | H1, H4, H11 | a fazer |
 | S1.2 | Indivíduo, sociedade e socialização | S1.1 | socializacao | – | CHS102, CHS502 | H11, H14 | a fazer |
-| S1.3 | Como se pesquisa a sociedade | S1.1, M11.1 | – | Monte um questionário sem viés | CHS103, MAT202 | H1, H6 | a fazer |
+| S1.3 | Como se pesquisa a sociedade | S1.1, M11.1 | – | Monte um questionário sem viés | CHS103, MAT202 | H1, H14 | a fazer |
 
 ### S2. Os clássicos
 
@@ -809,7 +840,7 @@ Matriz do Enem: Ciências Humanas.
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
 | S4.1 | Estratificação e classes sociais | S2.2, S2.3 | estratificacao-social | – | CHS401, CHS606 | H9, H11, H15 | a fazer |
-| S4.2 | Pobreza, renda e meritocracia | S4.1 | desigualdade-gini, meritocracia-largada | – | CHS402, CHS606, MAT104 | H6, H25 | a fazer |
+| S4.2 | Pobreza, renda e meritocracia | S4.1 | desigualdade-gini, meritocracia-largada | – | CHS402, CHS606, MAT104 | H8, H25 | a fazer |
 | S4.3 | Raça e racismo no Brasil | S4.1, H8.4 | racismo-estrutural | – | CHS502, CHS503 | H3, H15, H25 | a fazer |
 | S4.4 | Gênero e trabalho | S4.1 | trabalho-domestico-genero | – | CHS404, CHS502 | H11, H22, H25 | a fazer |
 
@@ -828,7 +859,7 @@ Matriz do Enem: Ciências Humanas.
 | S6.1 | Estado, poder e democracia | S2.3, I5.2 | – | Do voto à cadeira: como se elegem os deputados | CHS602, CHS603 | H9, H14, H24 | a fazer |
 | S6.2 | Direitos e cidadania | S6.1 | cidadania-marshall | – | CHS601, CHS605 | H22, H24, H25 | a fazer |
 | S6.3 | Movimentos sociais | S6.2 | movimentos-sociais | – | CHS601, CHS605 | H10, H13, H22 | a fazer |
-| S6.4 | Políticas públicas e proteção social | S6.2, S4.2 | bolsa-familia | – | CHS402, CHS606 | H9, H25 | a fazer |
+| S6.4 | Políticas públicas e proteção social | S6.2, S4.2 | bolsa-familia | – | CHS402, CHS606 | H8, H22, H25 | a fazer |
 | S6.5 | Violência e direitos humanos | S6.2 | violencia-e-direitos | – | CHS503, CHS605 | H12, H15, H25 | a fazer |
 
 ### S7. Brasil e sociedade contemporânea
@@ -854,10 +885,10 @@ Matriz do Enem: Linguagens.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| P2.1 | Estratégias de leitura: tema, ideia central e inferência | P1.1 | inferencia-e-pressupostos | – | LP01, LP07, LGG103 | H21, H23 | a fazer |
+| P2.1 | Estratégias de leitura: tema, ideia central e inferência | P1.1 | inferencia-e-pressupostos | – | LP01, LP07, LGG103 | H18, H22, H23 | a fazer |
 | P2.2 | Denotação, conotação e figuras de linguagem | P2.1 | denotacao-conotacao, figuras-de-linguagem | – | LP06 | H16, H18 | a fazer |
 | P2.3 | Ironia, humor e ambiguidade | P2.2 | ironia-e-humor | – | LP06 | H21, H23 | a fazer |
-| P2.4 | Intertextualidade | P2.1 | intertextualidade | – | LP03, LP50 | H3, H22 | a fazer |
+| P2.4 | Intertextualidade | P2.1 | intertextualidade | – | LP03, LP50 | H16, H22 | a fazer |
 
 ### P3. Gêneros e textos
 
@@ -868,7 +899,7 @@ Matriz do Enem: Linguagens.
 | P3.3 | Notícia, reportagem e checagem de fatos | P3.1 | checagem-de-noticias | – | LP36, LP38, LP39, LP40 | H21, H23, H24 | a fazer |
 | P3.4 | Textos multimodais e publicidade | P3.1 | textos-multimodais | – | LP14, LP44, LGG103 | H21, H24 | a fazer |
 | P3.5 | Gêneros digitais | P3.1 | generos-digitais | – | LP20, LP43, LGG701 | H28, H29, H30 | a fazer |
-| P3.6 | Divulgação científica e texto instrucional | P3.1 | – | Do artigo à manchete: o que se perde? | LP31, LP32, LP34 | H1, H23 | a fazer |
+| P3.6 | Divulgação científica e texto instrucional | P3.1 | – | Do artigo à manchete: o que se perde? | LP31, LP32, LP34 | H18, H23 | a fazer |
 
 ### P4. Gramática e norma-padrão
 
@@ -936,19 +967,19 @@ Matriz do Enem: Linguagens.
 |---|---|---|---|---|---|---|---|
 | N1.1 | Estratégias de leitura | P2.1 | skimming-scanning | – | LGG403, LGG103 | H5, H6 | a fazer |
 | N1.2 | Cognatos e falsos cognatos | N1.1 | false-friends | – | LGG403 | H5 | a fazer |
-| N1.3 | Formação de palavras em inglês | N1.2 | prefixes-suffixes | – | LGG403 | H5 | a fazer |
+| N1.3 | Formação de palavras em inglês | N1.2 | prefixes-suffixes | – | LGG403 | H5, H6 | a fazer |
 
 ### N2. Gramática em contexto
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| N2.1 | Presente, passado e futuro simples | N1.1 | simple-tenses | – | LGG403 | H5 | a fazer |
-| N2.2 | Tempos contínuos e perfeitos | N2.1 | – | A linha do tempo dos verbos | LGG403 | H5 | a fazer |
-| N2.3 | Pronomes e referência | N2.1 | reference-pronouns | – | LGG403, LGG103 | H5 | a fazer |
-| N2.4 | Verbos modais | N2.1 | modal-verbs | – | LGG403 | H5 | a fazer |
+| N2.1 | Presente, passado e futuro simples | N1.1 | simple-tenses | – | LGG403 | H6, H7 | a fazer |
+| N2.2 | Tempos contínuos e perfeitos | N2.1 | – | A linha do tempo dos verbos | LGG403 | H6, H7 | a fazer |
+| N2.3 | Pronomes e referência | N2.1 | reference-pronouns | – | LGG403, LGG103 | H6, H7 | a fazer |
+| N2.4 | Verbos modais | N2.1 | modal-verbs | – | LGG403 | H6, H7 | a fazer |
 | N2.5 | Phrasal verbs e expressões idiomáticas | N2.1 | phrasal-verbs | – | LGG403 | H5 | a fazer |
-| N2.6 | Conectivos, comparações e condicionais | N2.1 | – | If: a condição e o resultado | LGG403, LGG103 | H5 | a fazer |
-| N2.7 | Voz passiva e discurso indireto | N2.2 | – | Quem fez? Da ativa à passiva | LGG403 | H5 | a fazer |
+| N2.6 | Conectivos, comparações e condicionais | N2.1 | – | If: a condição e o resultado | LGG403, LGG103 | H6, H7 | a fazer |
+| N2.7 | Voz passiva e discurso indireto | N2.2 | – | Quem fez? Da ativa à passiva | LGG403 | H6, H7 | a fazer |
 
 ### N3. Gêneros textuais
 
@@ -980,13 +1011,13 @@ Matriz do Enem: Linguagens.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| E2.1 | Sons, letras e saudações | E1.1 | – | Escute e escolha: os sons do espanhol | LGG401, LGG402 | H5 | a fazer |
-| E2.2 | Números, horas e datas | E2.1 | numeros-en-espanol, que-hora-es | – | LGG401 | H5 | a fazer |
-| E2.3 | Artigos, contrações e substantivos | E2.1 | articulos-contracciones | – | LGG401 | H5 | a fazer |
-| E2.4 | Verbos no presente | E2.1 | conjugacion-presente | – | LGG401 | H5 | a fazer |
-| E2.5 | Verbos no passado e no futuro | E2.4 | – | Hice ou he hecho? | LGG401 | H5 | a fazer |
-| E2.6 | Pronomes e formas de tratamento | E2.4 | – | Tú, vos ou usted? | LGG401, LGG402 | H5, H8 | a fazer |
-| E2.7 | Muy, mucho e outros intensificadores | E2.3 | muy-mucho | – | LGG401 | H5 | a fazer |
+| E2.1 | Sons, letras e saudações | E1.1 | – | Escute e escolha: os sons do espanhol | LGG401, LGG402 | H6, H7 | a fazer |
+| E2.2 | Números, horas e datas | E2.1 | numeros-en-espanol, que-hora-es | – | LGG401 | H6, H7 | a fazer |
+| E2.3 | Artigos, contrações e substantivos | E2.1 | articulos-contracciones | – | LGG401 | H6, H7 | a fazer |
+| E2.4 | Verbos no presente | E2.1 | conjugacion-presente | – | LGG401 | H6, H7 | a fazer |
+| E2.5 | Verbos no passado e no futuro | E2.4 | – | Hice ou he hecho? | LGG401 | H6, H7 | a fazer |
+| E2.6 | Pronomes e formas de tratamento | E2.4 | – | Tú, vos ou usted? | LGG401, LGG402 | H6, H7, H8 | a fazer |
+| E2.7 | Muy, mucho e outros intensificadores | E2.3 | muy-mucho | – | LGG401 | H6, H7 | a fazer |
 
 ### E3. Português e espanhol: diferenças
 
@@ -1079,7 +1110,7 @@ Matriz do Enem: Linguagens.
 |---|---|---|---|---|---|---|---|
 | X3.1 | Atividade física e saúde | X2.2 | atividade-fisica-oms | – | LGG503, CNT207 | H10, H11 | a fazer |
 | X3.2 | Postura e ergonomia | X2.1, F6.2 | ergonomia-da-carga, postura-no-celular | – | LGG501, CNT306 | H9, H10 | a fazer |
-| X3.3 | Primeiros socorros no esporte | X3.1 | – | Compressões no ritmo certo | CNT207, CNT306 | H9, H11 | a fazer |
+| X3.3 | Primeiros socorros no esporte | X3.1 | – | Compressões no ritmo certo | CNT207, CNT306 | H10 | a fazer |
 
 ### X4. Esportes e aventura
 

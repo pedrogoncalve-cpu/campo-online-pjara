@@ -42,7 +42,7 @@ Termodinâmica | F8.3 F8.5 F3.3 | motor-do-trator | Como a geladeira funciona; C
 ## optica Óptica geométrica
 Princípios da óptica geométrica | M6.2 | camara-escura | Sombra, penumbra e eclipses | CNT301 | 1 17
 Reflexão e espelhos planos | F9.1 | espelho-do-quarto | | CNT301 | 1 17
-Espelhos esféricos | F9.2 | fogao-solar | Construa a imagem no espelho curvo | CNT103 CNT106 | 18 22
+Espelhos esféricos | F9.2 | fogao-solar | Construa a imagem no espelho curvo | CNT103 CNT106 | 1 18
 Refração da luz | F9.1 M7.1 | pesca-de-zagaia arco-iris | Fibra óptica e reflexão total | CNT301 CNT308 | 1 18
 Lentes | F9.4 | lupa-na-folha | Construa a imagem na lente | CNT301 | 1 18
 O olho humano e os instrumentos ópticos | F9.5 | oculos-da-vovo | | CNT301 CNT308 | 1 2
@@ -227,7 +227,7 @@ Sistema endócrino | B6.3 | glicemia-do-cuscuz | | CNT202 CNT207 | 14 15
 Reprodução humana e saúde sexual | B6.5 B3.3 | ciclo-menstrual | | CNT207 | 14 30
 Sistema imunitário e vacinas | B6.3 B4.2 | vacina-do-rebanho | | CNT207 CNT310 | 14 30
 ## saude Saúde e ambiente
-Arboviroses e outras viroses | B4.2 B6.7 | dengue | Quanto uma epidemia cresce | CNT207 CNT310 | 11 19 30
+Arboviroses e outras viroses | B4.2 B6.7 | dengue | Quanto uma epidemia cresce | CNT207 CNT310 | 19 30
 Parasitoses e saneamento | B4.3 B4.4 | esquistossomose-no-acude | O ciclo da doença de Chagas | CNT207 CNT310 | 19 30
 ## genetica Genética e biotecnologia
 DNA, RNA e síntese de proteínas | B2.3 B1.3 | codigo-genetico | | CNT202 CNT205 | 13 15

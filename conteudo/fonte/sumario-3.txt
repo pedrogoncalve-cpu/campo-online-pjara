@@ -4,17 +4,17 @@ Linguagem, língua e funções da linguagem | | funcoes-da-linguagem | | LP01 LG
 Variação linguística e preconceito | P1.1 | variacao-linguistica | O mapa das palavras: macaxeira, aipim, mandioca | LP10 LGG401 LGG402 | 25 26 27
 Oralidade e escrita | P1.1 | | Da fala à escrita: retextualize a entrevista | LP16 LGG402 | 25 26
 ## leitura Leitura e sentido
-Estratégias de leitura: tema, ideia central e inferência | P1.1 | inferencia-e-pressupostos | | LP01 LP07 LGG103 | 21 23
+Estratégias de leitura: tema, ideia central e inferência | P1.1 | inferencia-e-pressupostos | | LP01 LP07 LGG103 | 18 22 23
 Denotação, conotação e figuras de linguagem | P2.1 | denotacao-conotacao figuras-de-linguagem | | LP06 | 16 18
 Ironia, humor e ambiguidade | P2.2 | ironia-e-humor | | LP06 | 21 23
-Intertextualidade | P2.1 | intertextualidade | | LP03 LP50 | 3 22
+Intertextualidade | P2.1 | intertextualidade | | LP03 LP50 | 16 22
 ## generos Gêneros e textos
 Gêneros e tipos textuais | P2.1 | generos-textuais | | LP01 LP49 | 1 18
 A narrativa e os tipos de discurso | P3.1 | tipos-de-discurso | | LP07 LP49 | 16 18
 Notícia, reportagem e checagem de fatos | P3.1 | checagem-de-noticias | | LP36 LP38 LP39 LP40 | 21 23 24
 Textos multimodais e publicidade | P3.1 | textos-multimodais | | LP14 LP44 LGG103 | 21 24
 Gêneros digitais | P3.1 | generos-digitais | | LP20 LP43 LGG701 | 28 29 30
-Divulgação científica e texto instrucional | P3.1 | | Do artigo à manchete: o que se perde? | LP31 LP32 LP34 | 1 23
+Divulgação científica e texto instrucional | P3.1 | | Do artigo à manchete: o que se perde? | LP31 LP32 LP34 | 18 23
 ## gramatica Gramática e norma-padrão
 Fonética, ortografia e acentuação | | acentuacao-grafica | | LP09 | 27
 Formação de palavras | P4.1 | | Monte a palavra: radical e afixos | LP08 LP10 | 18 27
@@ -56,15 +56,15 @@ Literaturas africanas de língua portuguesa | P8.10 H11.6 | | Mapa: autores e pa
 ## reading Estratégias e vocabulário
 Estratégias de leitura | P2.1 | skimming-scanning | | LGG403 LGG103 | 5 6
 Cognatos e falsos cognatos | N1.1 | false-friends | | LGG403 | 5
-Formação de palavras em inglês | N1.2 | prefixes-suffixes | | LGG403 | 5
+Formação de palavras em inglês | N1.2 | prefixes-suffixes | | LGG403 | 5 6
 ## grammar Gramática em contexto
-Presente, passado e futuro simples | N1.1 | simple-tenses | | LGG403 | 5
-Tempos contínuos e perfeitos | N2.1 | | A linha do tempo dos verbos | LGG403 | 5
-Pronomes e referência | N2.1 | reference-pronouns | | LGG403 LGG103 | 5
-Verbos modais | N2.1 | modal-verbs | | LGG403 | 5
+Presente, passado e futuro simples | N1.1 | simple-tenses | | LGG403 | 6 7
+Tempos contínuos e perfeitos | N2.1 | | A linha do tempo dos verbos | LGG403 | 6 7
+Pronomes e referência | N2.1 | reference-pronouns | | LGG403 LGG103 | 6 7
+Verbos modais | N2.1 | modal-verbs | | LGG403 | 6 7
 Phrasal verbs e expressões idiomáticas | N2.1 | phrasal-verbs | | LGG403 | 5
-Conectivos, comparações e condicionais | N2.1 | | If: a condição e o resultado | LGG403 LGG103 | 5
-Voz passiva e discurso indireto | N2.2 | | Quem fez? Da ativa à passiva | LGG403 | 5
+Conectivos, comparações e condicionais | N2.1 | | If: a condição e o resultado | LGG403 LGG103 | 6 7
+Voz passiva e discurso indireto | N2.2 | | Quem fez? Da ativa à passiva | LGG403 | 6 7
 ## genres Gêneros textuais
 Notícias, anúncios e redes sociais | N1.1 | english-genres | | LGG403 LGG103 | 6 7
 Charges, cartuns e campanhas | N3.1 | cartoons-and-campaigns | | LGG403 LGG302 | 6 7
@@ -78,13 +78,13 @@ Temas globais em inglês | N3.1 | global-issues | | LGG403 LGG303 | 7 8
 ## mundo O espanhol no mundo
 O espanhol no mundo | | paises-hispanos | | LGG401 LGG102 | 8
 ## primeiros-passos Primeiros passos
-Sons, letras e saudações | E1.1 | | Escute e escolha: os sons do espanhol | LGG401 LGG402 | 5
-Números, horas e datas | E2.1 | numeros-en-espanol que-hora-es | | LGG401 | 5
-Artigos, contrações e substantivos | E2.1 | articulos-contracciones | | LGG401 | 5
-Verbos no presente | E2.1 | conjugacion-presente | | LGG401 | 5
-Verbos no passado e no futuro | E2.4 | | Hice ou he hecho? | LGG401 | 5
-Pronomes e formas de tratamento | E2.4 | | Tú, vos ou usted? | LGG401 LGG402 | 5 8
-Muy, mucho e outros intensificadores | E2.3 | muy-mucho | | LGG401 | 5
+Sons, letras e saudações | E1.1 | | Escute e escolha: os sons do espanhol | LGG401 LGG402 | 6 7
+Números, horas e datas | E2.1 | numeros-en-espanol que-hora-es | | LGG401 | 6 7
+Artigos, contrações e substantivos | E2.1 | articulos-contracciones | | LGG401 | 6 7
+Verbos no presente | E2.1 | conjugacion-presente | | LGG401 | 6 7
+Verbos no passado e no futuro | E2.4 | | Hice ou he hecho? | LGG401 | 6 7
+Pronomes e formas de tratamento | E2.4 | | Tú, vos ou usted? | LGG401 LGG402 | 6 7 8
+Muy, mucho e outros intensificadores | E2.3 | muy-mucho | | LGG401 | 6 7
 ## diferencas Português e espanhol: diferenças
 Falsos amigos | E1.1 | heterosemanticos | | LGG401 | 5
 Heterogenéricos e heterotônicos | E2.3 | heterogenericos heterotonicos | | LGG401 | 5
@@ -133,7 +133,7 @@ Hidratação, alimentação e calor | X2.2 | hidratacao-no-calor | | LGG503 CNT2
 ## saude Saúde
 Atividade física e saúde | X2.2 | atividade-fisica-oms | | LGG503 CNT207 | 10 11
 Postura e ergonomia | X2.1 F6.2 | ergonomia-da-carga postura-no-celular | | LGG501 CNT306 | 9 10
-Primeiros socorros no esporte | X3.1 | | Compressões no ritmo certo | CNT207 CNT306 | 9 11
+Primeiros socorros no esporte | X3.1 | | Compressões no ritmo certo | CNT207 CNT306 | 10
 ## esportes Esportes e aventura
 Esportes: classificação, regras e tática | X2.1 | esportes-coletivos | Três contra dois: crie a superioridade | LGG501 LGG503 | 9 11
 Esportes paralímpicos e inclusão | X4.1 | esportes-paralimpicos | | LGG502 LGG503 | 10 11
