@@ -85,10 +85,10 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| F3.1 | Trabalho e energia cinética | F2.2 | bate-estaca | Área do gráfico força × deslocamento | CNT101, CNT204 | H20, H23 | a fazer |
-| F3.2 | Energia potencial e conservação da energia | F3.1 | ladeira | Mola: lei de Hooke e energia elástica | CNT101 | H20, H23 | a fazer |
-| F3.3 | Potência e rendimento | F3.2 | bomba-solar | – | CNT101, CNT106 | H23 | a fazer |
-| F3.4 | Fontes de energia e geração de eletricidade | F3.3 | catavento, roda-dagua, matriz-energetica\* | – | CNT106, CNT107, CNT309 | H8, H23, H26 | a fazer |
+| F3.1 | Trabalho e energia cinética | F2.2 | bate-estaca | A área do gráfico é o trabalho | CNT101, CNT204 | H20, H23 | revisado por IA |
+| F3.2 | Energia potencial e conservação da energia | F3.1 | ladeira | A mola que lança | CNT101 | H20, H23 | revisado por IA |
+| F3.3 | Potência e rendimento | F3.2 | bomba-solar | – | CNT101, CNT106 | H23 | revisado por IA |
+| F3.4 | Fontes de energia e geração de eletricidade | F3.3 | catavento, roda-dagua, matriz-energetica\* | – | CNT106, CNT107, CNT309 | H8, H23, H26 | revisado por IA |
 
 ### F4. Impulso e quantidade de movimento
 

@@ -1,0 +1,119 @@
+<script type="application/json" data-j="meta">
+{"capa": {"exp": "bomba-solar", "v": "n=3"}, "pre": ["fisica/energia/energia-potencial-e-conservacao-da-energia|Energia potencial e conservação da energia"], "bncc": ["EM13CNT101", "EM13CNT106"], "enem": [{"y": 2021, "n": 107, "c": ["Analisando a ficha técnica de um automóvel popular, verificam-se algumas características em relação ao seu desempenho. Considerando o mesmo automóvel em duas versões, uma delas funcionando a álcool e outra, a gasolina, tem-se os dados apresentados no quadro, em relação ao desempenho de cada motor.", "<table><thead><tr><th>Parâmetro</th><th>Motor a gasolina</th><th>Motor a álcool</th></tr></thead><tbody><tr><td>Aceleração</td><td>de 0 a 100 km/h em 13,4 s</td><td>de 0 a 100 km/h em 12,9 s</td></tr><tr><td>Velocidade máxima</td><td>165 km/h</td><td>163 km/h</td></tr></tbody></table>"], "f": [], "i": "Considerando desprezível a resistência do ar, qual versão apresenta a maior potência?", "o": ["Como a versão a gasolina consegue a maior aceleração, esta é a que desenvolve a maior potência.", "Como a versão a gasolina atinge o maior valor de energia cinética, esta é a que desenvolve a maior potência.", "Como a versão a álcool apresenta a maior taxa de variação de energia cinética, esta é a que desenvolve a maior potência.", "Como ambas as versões apresentam a mesma variação de velocidade no cálculo da aceleração, a potência desenvolvida é a mesma.", "Como a versão a gasolina fica com o motor trabalhando por mais tempo para atingir os 100 km/h, esta é a que desenvolve a maior potência."], "a": 2, "r": "O carro é o mesmo: de 0 a 100 km/h, ganha a mesma energia cinética nas duas versões. A versão a álcool faz isso em menos tempo (12,9 s), ou seja, com maior taxa de variação de energia. Potência é essa taxa. Resposta: C."}, {"y": 2015, "n": 49, "c": ["<img class=\"enim\" src=\"./aprofunda/enem-img/2015-49-0.webp\" width=\"330\" height=\"225\" alt=\"Carro solar, baixo e coberto por um painel fotovoltaico\" loading=\"lazy\">", "Considere uma região plana onde a insolação (energia solar por unidade de tempo e de área que chega à superfície da Terra) seja de 1 000 W/m², que o carro solar possua massa de 200 kg e seja construído de forma que o painel fotovoltaico em seu topo tenha uma área de 9,0 m² e rendimento de 30%."], "f": [], "i": "Desprezando as forças de resistência do ar, o tempo que esse carro solar levaria, a partir do repouso, para atingir a velocidade de 108 km/h é um valor mais próximo de", "o": ["1,0 s.", "4,0 s.", "10 s.", "33 s.", "300 s."], "a": 3, "r": "Potência recebida: 1 000 · 9,0 = 9 000 W. Útil: 30%, ou 2 700 W. Energia cinética a 30 m/s: 200 · 30² / 2 = 90 000 J. Tempo: 90 000 / 2 700 ≈ 33 s. Resposta: D."}, "2016-47"], "ref": ["LING, S. J.; SANNY, J.; MOEBS, W. <i>University Physics</i>, v. 1. Houston: OpenStax, 2016. Capítulo 7, “Work and Kinetic Energy”, seção sobre potência. Texto de licença livre (CC BY 4.0).", "INEP. <i>Enem</i>: provas de 2015, 2016 e 2021."]}
+</script>
+<header>
+<p>Duas bombas podem encher a mesma cisterna. Uma leva uma hora; a outra, a tarde inteira. No fim, as duas ergueram a mesma água até a mesma altura e, portanto, forneceram a ela a mesma energia. O que as diferencia não é o quanto, e sim o ritmo. Esse ritmo tem nome e vem escrito na etiqueta de todo motor, lâmpada e chuveiro.</p>
+</header>
+
+<section data-t="Potência">
+<h2>O ritmo da energia</h2>
+<p><b>Potência</b> é a rapidez com que se realiza trabalho ou se transforma energia. A potência média é a energia dividida pelo tempo:</p>
+\[P = \frac{E}{\Delta t}\]
+<p>No SI, a unidade é o <b>watt</b> (W): 1 W equivale a 1 joule por segundo. Usam-se muito os múltiplos quilowatt (1 kW = 1 000 W), megawatt (1 MW = 1 milhão de watts) e gigawatt (1 GW = 1 bilhão).</p>
+<div class="tab"><table><caption>Ordem de grandeza de algumas potências</caption><thead><tr><th>Situação</th><th>Potência</th></tr></thead><tbody>
+<tr><td>Lâmpada LED comum</td><td>cerca de 10 W</td></tr>
+<tr><td>Subir uma escada andando</td><td>algumas centenas de W</td></tr>
+<tr><td>Chuveiro elétrico</td><td>cerca de 5 kW</td></tr>
+<tr><td>Motor de carro popular, no máximo</td><td>cerca de 50 a 60 kW</td></tr>
+<tr><td>Uma turbina de Itaipu</td><td>700 MW</td></tr></tbody></table></div>
+<p>Em motores, ainda aparecem unidades antigas: o <b>cavalo-vapor</b> (1 cv ≈ 735,5 W) e o <i>horsepower</i> (1 hp ≈ 746 W). São quase iguais, mas não são a mesma unidade.</p>
+<div class="ex"><h3>Exemplo resolvido 1: subindo a escada</h3>
+<p>Uma pessoa de 60 kg sobe uma escada de 4,5 m de altura em 9,0 s. Que potência média ela desenvolve contra a gravidade? Use g = 10 m/s².</p>
+<ol><li>Energia: 60 · 10 · 4,5 = 2 700 J.</li><li>P = 2 700 / 9,0 = <b>300 W</b>.</li></ol>
+<p>Correndo, em metade do tempo, a energia seria a mesma e a potência, o dobro: 600 W. É por isso que a corrida cansa mais depressa.</p></div>
+</section>
+
+<section data-t="Força e velocidade">
+<h2>Potência de quem puxa e empurra</h2>
+<p>Se uma força constante empurra um corpo no sentido do movimento, o trabalho é F·d. Dividindo pelo tempo, d/Δt é a velocidade:</p>
+\[P = F\,v\]
+<p>Com a velocidade média, obtemos a potência média; com a velocidade de um instante, a <b>potência instantânea</b>.</p>
+<p>A relação explica o câmbio dos veículos. A potência do motor tem um limite. Em uma subida, o carro precisa de muita força, e o jeito de obtê-la é reduzir a marcha e andar mais devagar. Na estrada plana, precisa de pouca força e pode ir rápido.</p>
+<div class="ex"><h3>Exemplo resolvido 2: o carro na estrada</h3>
+<p>A 90 km/h, em estrada plana, um carro enfrenta forças de resistência que somam 600 N. Que potência chega às rodas para manter a velocidade constante?</p>
+<ol><li>Velocidade constante: a força para a frente também vale 600 N.</li><li>90 km/h = 25 m/s.</li><li>P = 600 · 25 = 15 000 W = <b>15 kW</b>, cerca de 20 cv.</li></ol>
+<p>A resistência do ar cresce com o quadrado da velocidade. Assim, a potência necessária para vencê-la cresce com o cubo: ao dobrar a velocidade, essa parcela fica oito vezes maior. Andar mais devagar economiza combustível.</p></div>
+<h3>A potência do corpo</h3>
+<p>Seu corpo também é uma máquina que transforma energia. Quem consome 2 000 kcal por dia recebe cerca de 8,4 milhões de joules. Dividindo pelos 86 400 segundos do dia, dá uma potência média próxima de 100 W, a de uma lâmpada incandescente antiga. A maior parte mantém o corpo aquecido e os órgãos funcionando.</p>
+<p>No esforço, a potência sobe. Em uma pedalada firme, uma pessoa entrega algumas centenas de watts aos pedais, mas só por algum tempo. E o corpo gasta várias vezes mais do que entrega, porque os músculos também têm rendimento: boa parte da energia química vira calor. É por isso que suamos.</p>
+</section>
+
+<section data-t="Quilowatt-hora">
+<h2>A energia da conta de luz</h2>
+<p>Se a potência diz o ritmo, a energia é o ritmo multiplicado pelo tempo: E = P·Δt. O joule é pequeno demais para o consumo de uma casa. Por isso, a conta usa o <b>quilowatt-hora</b> (kWh): a energia de um aparelho de 1 kW ligado durante 1 hora.</p>
+\[1\ \text{kWh} = 1\,000\ \text{W}\cdot 3\,600\ \text{s}\]
+\[1\ \text{kWh} = 3{,}6\cdot 10^{6}\ \text{J}\]
+<div class="at"><b>kWh não é kW por hora.</b> É quilowatt <i>vezes</i> hora. Quilowatt mede potência; quilowatt-hora mede energia.</div>
+<div class="ex"><h3>Exemplo resolvido 3: o banho</h3>
+<p>Um chuveiro de 5 500 W é usado 40 minutos por dia, somando os banhos da família. Quanta energia gasta em 30 dias? A R$ 1,00 por kWh, quanto custa?</p>
+<ol><li>P = 5,5 kW. Tempo no mês: 40 · 30 = 1 200 min = 20 h.</li><li>E = 5,5 · 20 = <b>110 kWh</b>.</li><li>Custo: <b>R$ 110,00</b>.</li></ol>
+<p>A tarifa é um valor redondo, só para a conta. Procure a da sua casa na fatura. Uma lâmpada de 9 W acesa 5 horas por dia gasta, no mesmo mês, apenas 1,35 kWh.</p></div>
+<h3>Quem pesa mais na conta?</h3>
+<p>A tabela aplica E = P·Δt a uma casa imaginária. As potências são típicas; confira sempre a etiqueta do aparelho.</p>
+<div class="tab"><table><caption>Consumo em 30 dias, em uma casa de exemplo</caption><thead><tr><th>Aparelho</th><th>Uso por dia</th><th>kWh/mês</th></tr></thead><tbody>
+<tr><td>Chuveiro, 5 500 W</td><td>40 min</td><td>110</td></tr>
+<tr><td>Televisor, 100 W</td><td>5 h</td><td>15</td></tr>
+<tr><td>Ventilador, 80 W</td><td>8 h</td><td>19,2</td></tr>
+<tr><td>4 lâmpadas LED de 9 W</td><td>5 h</td><td>5,4</td></tr>
+<tr><td>Ferro, 1 200 W</td><td>10 min</td><td>6</td></tr></tbody></table></div>
+<p>O chuveiro lidera porque junta potência alta e uso diário. O ferro é potente, mas fica pouco tempo ligado. Para economizar, vale atacar primeiro o que tem maior produto P·Δt, e não o que tem maior potência.</p>
+<p>A geladeira é um caso especial. O motor liga e desliga ao longo do dia, e multiplicar a potência por 24 h daria um consumo exagerado. Por isso, a etiqueta de eficiência informa diretamente os quilowatts-hora por mês, medidos em teste. Ao comparar duas geladeiras de mesmo tamanho, é esse número que interessa.</p>
+</section>
+
+<section data-t="Rendimento">
+<h2>Nem tudo o que entra é aproveitado</h2>
+<p>Nenhuma máquina entrega, na forma desejada, toda a energia que recebe. Uma parte vira calor, ruído ou vibração. O <b>rendimento</b> η (eta) compara a energia útil com a total recebida. Também pode ser calculado com as potências:</p>
+\[\eta = \frac{E_{\text{útil}}}{E_{\text{total}}} = \frac{P_{\text{útil}}}{P_{\text{total}}}\]
+<p>É um número entre 0 e 1, muitas vezes escrito em porcentagem. Não tem unidade.</p>
+<figure><svg viewBox="0 0 480 200" role="img" aria-label="Seta larga de energia recebida que se divide em parte útil, 30 por cento, e parte dissipada, 70 por cento"><rect width="480" height="200" fill="#f7f1ea"/><path d="M20 62H210V92Q215 92 225 92V150H205L245 190L285 150H265V92H330V62z" fill="none"/><rect x="20" y="50" width="150" height="80" fill="#f2b61c"/><path d="M170 50H350V34L400 62L350 90V74H170z" fill="#2c78b0"/><path d="M170 74H190Q240 74 240 122V150H258L215 188L172 150H190V130H170z" fill="#b3101f"/><text x="95" y="84" font-size="18" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">energia</text><text x="95" y="106" font-size="17" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">recebida: 100%</text><text x="270" y="68" font-size="18" text-anchor="middle" fill="#fff" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">útil: 30%</text><text x="410" y="68" font-size="16" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">eixo gira</text><text x="276" y="128" font-size="18" text-anchor="start" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">dissipada: 70%</text><text x="276" y="150" font-size="16" text-anchor="start" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">calor, atrito e ruído</text></svg><figcaption>Balanço de um motor com rendimento de 30%. Valores de exemplo: a soma das saídas é sempre igual à entrada.</figcaption></figure>
+<p>A energia não é destruída: a parte dissipada só deixou de ser aproveitável para aquela finalidade. Um motor que queima combustível tem rendimento baixo porque esbarra no limite das máquinas térmicas. Motores elétricos não têm esse limite, e os bons passam de 90%.</p>
+<p>Quando há várias etapas em sequência, os rendimentos se <b>multiplicam</b>. Um motor de 90% que move uma bomba de 60% resulta em 0,90 · 0,60 = 0,54, ou 54%.</p>
+<div class="ex"><h3>Exemplo resolvido 4: escolhendo a bomba</h3>
+<p>É preciso levar 3 000 L de água por hora de um poço a uma caixa 24 m acima. O conjunto motor e bomba tem rendimento de 40%. Qual deve ser a potência elétrica? Use g = 10 m/s².</p>
+<ol><li>Em uma hora, 3 000 kg de água.</li><li>Energia útil: 3 000 · 10 · 24 = 720 000 J.</li><li>Potência útil: 720 000 / 3 600 = 200 W.</li><li>Potência elétrica: 200 / 0,40 = <b>500 W</b>.</li></ol>
+<p>Atenção ao último passo: a potência recebida é maior que a útil. Quem multiplica por 0,40 encontra 80 W, menos do que a água precisa.</p></div>
+<h3>Eficiência é a economia que não se vê</h3>
+<p>Trocar uma lâmpada incandescente de 60 W por uma LED de 9 W mantém mais ou menos a mesma iluminação e reduz o consumo em 85%. Ninguém ficou no escuro: o que se cortou foi o calor inútil da lâmpada antiga. Regular o motor, calibrar os pneus, vedar a porta da geladeira e consertar vazamentos em canos seguem a mesma lógica: a mesma tarefa, com menos energia recebida.</p>
+<h3>Água com a energia do Sol</h3>
+<p>No sertão, muitos poços ficam longe da rede elétrica. A bomba solar resolve: as placas transformam parte da luz em eletricidade e ela ergue a água. A caixa cheia funciona como uma "bateria", pois guarda energia na altura.</p>
+<div data-exp="bomba-solar" data-v="n=3,hsp=5.5,H=25,eta=40" data-desafio="Com 1 placa, 5,5 h de sol pleno e rendimento de 40%, qual é a maior altura para bombear pelo menos 20 000 L por dia?" data-ok="v.n===1&&v.hsp===5.5&&v.eta===40&&v.H===17"></div>
+<p>As "horas de sol pleno" resumem o dia inteiro: a energia que chega do amanhecer ao fim da tarde equivale à de algumas horas com sol de 1 000 W/m². O experimento já desconta 20% de perdas nas placas e nos fios e despreza o atrito da água no cano.</p>
+<div class="ex"><h3>Exemplo resolvido 5: conferindo o experimento</h3>
+<p>Uma placa de 550 W recebe 5,5 h de sol pleno. Descontados 20% de perdas, quanta energia elétrica produz por dia? Com bomba de 40%, quanta água sobe 17 m? Use g = 9,8 m/s².</p>
+<ol><li>Energia elétrica: 0,55 · 5,5 · 0,80 = 2,42 kWh.</li><li>Em joules: 2,42 · 3,6 · 10⁶ ≈ 8,7 · 10⁶ J.</li><li>Útil: 0,40 · 8,7 · 10⁶ ≈ 3,5 · 10⁶ J.</li><li>m = E / (g·h) = 3,5 · 10⁶ / (9,8 · 17) ≈ 21 000 kg, ou <b>cerca de 21 000 L</b>.</li></ol></div>
+</section>
+
+<section data-t="Resumo">
+<h2>Erros comuns e resumo</h2>
+<ul class="erros">
+<li><b>Confundir potência com energia.</b> Um aparelho potente usado por pouco tempo pode gastar menos que um fraco ligado o dia todo.</li>
+<li><b>Escrever kW/h.</b> A unidade de energia é kWh, um produto.</li>
+<li><b>Multiplicar pelo rendimento para achar a potência recebida.</b> Ela é maior que a útil: divida.</li>
+<li><b>Somar rendimentos de etapas em sequência.</b> Multiplique.</li>
+<li><b>Usar minutos em E = P·Δt.</b> Com watts, use segundos; com quilowatts e kWh, use horas.</li>
+</ul>
+<div class="sintese"><h3>Em resumo</h3><ol>
+<li>Potência: P = E/Δt, em watts.</li>
+<li>Força constante no sentido do movimento: P = F·v.</li>
+<li>Energia: E = P·Δt. 1 kWh = 3,6 · 10⁶ J.</li>
+<li>Rendimento: útil dividido por total, sempre menor que 1 nas máquinas reais.</li>
+<li>Etapas em sequência: os rendimentos se multiplicam.</li>
+<li>1 cv ≈ 735,5 W; 1 hp ≈ 746 W.</li></ol></div>
+</section>
+
+<script type="application/json" data-j="questoes">
+[
+{"n": "Fixação", "p": "Uma máquina realiza 6 000 J de trabalho em 2,0 minutos. Sua potência média é", "o": ["25 W", "50 W", "100 W", "3 000 W", "12 000 W"], "a": 1, "r": "2,0 min = 120 s. P = 6 000 / 120 = 50 W. Dividir por 2,0 dá 3 000."},
+{"n": "Fixação", "p": "Um ferro de passar de 1 200 W fica ligado por 30 minutos. A energia consumida é", "o": ["0,04 kWh", "0,6 kWh", "2,4 kWh", "36 kWh", "600 kWh"], "a": 1, "r": "1,2 kW · 0,50 h = 0,6 kWh."},
+{"n": "Fixação", "p": "O quilowatt-hora é uma unidade de", "o": ["energia.", "tempo.", "potência.", "força.", "rendimento."], "a": 0, "r": "É potência multiplicada por tempo, ou seja, energia: 3,6 milhões de joules."},
+{"n": "Fixação", "p": "Um motor recebe 800 J de energia elétrica e realiza 600 J de trabalho. Seu rendimento e a energia dissipada são", "o": ["25% e 200 J", "75% e 200 J", "75% e 600 J", "133% e 200 J", "60% e 400 J"], "a": 1, "r": "600 / 800 = 0,75. Dissipada: 800 − 600 = 200 J."},
+{"n": "Aprofundamento", "p": "Um guincho ergue uma carga de 500 kg com velocidade constante de 0,40 m/s. Com g = 10 m/s², sua potência útil é", "o": ["200 W", "1 250 W", "2 000 W", "5 000 W", "12 500 W"], "a": 2, "r": "P = F·v = 5 000 · 0,40 = 2 000 W."},
+{"n": "Aprofundamento", "p": "Duas pessoas de mesma massa sobem a mesma escada, uma em 10 s e outra em 20 s. Contra a gravidade,", "o": ["a mais rápida realiza o dobro do trabalho.", "a mais lenta desenvolve o dobro da potência.", "as duas desenvolvem a mesma potência.", "a mais lenta realiza mais trabalho.", "as duas realizam o mesmo trabalho e a mais rápida desenvolve o dobro da potência."], "a": 4, "r": "Mesma massa e mesma altura: mesmo trabalho. Em metade do tempo, o dobro da potência."},
+{"n": "Aprofundamento", "p": "Uma bomba com rendimento de 50% ergue 10 kg de água por segundo a 6,0 m de altura. Com g = 10 m/s², a potência que ela recebe é", "o": ["60 W", "300 W", "600 W", "1 200 W", "3 000 W"], "a": 3, "r": "Útil: 10 · 10 · 6,0 = 600 W. Recebida: 600 / 0,50 = 1 200 W. Multiplicar por 0,50 dá 300."},
+{"n": "Aprofundamento", "p": "Um televisor de 100 W fica ligado 6 h por dia; um micro-ondas de 1 500 W, 10 min por dia. Em um dia,", "o": ["o micro-ondas consome 15 vezes mais.", "o micro-ondas consome cerca do dobro.", "os dois consomem o mesmo.", "o televisor consome cerca de 2,4 vezes mais.", "o televisor consome 36 vezes mais."], "a": 3, "r": "Televisor: 0,100 · 6 = 0,60 kWh. Micro-ondas: 1,5 · (1/6) = 0,25 kWh. Razão: 2,4."},
+{"n": "Aprofundamento", "p": "Um motor de rendimento 80% aciona uma bomba de rendimento 50%. O rendimento do conjunto é", "o": ["30%", "40%", "65%", "80%", "130%"], "a": 1, "r": "0,80 · 0,50 = 0,40. Em sequência, os rendimentos se multiplicam."},
+{"n": "Desafio", "p": "Um carro de 1 000 kg vai de 0 a 72 km/h em 10 s, em pista plana. Sem resistências, a potência média é", "o": ["2,0 kW", "10 kW", "20 kW", "40 kW", "259 kW"], "a": 2, "r": "v = 20 m/s. E = 1 000 · 400 / 2 = 200 000 J. P = 200 000 / 10 = 20 kW. Sem converter a velocidade, daria 259."},
+{"n": "Desafio", "p": "Para vencer só a resistência do ar, proporcional a v², um carro usa 4 kW a 60 km/h. A 120 km/h, usará", "o": ["8 kW", "16 kW", "24 kW", "32 kW", "64 kW"], "a": 3, "r": "Força quatro vezes maior e velocidade duas vezes maior: P = F·v fica 8 vezes maior, 32 kW."},
+{"n": "Desafio", "p": "Um aquecedor de 2,0 kW e rendimento de 84% aquece 20 L de água de 20 °C para 40 °C. Com c = 4,2 kJ/(kg·°C), o tempo necessário é de, aproximadamente,", "o": ["7 min", "12 min", "14 min", "17 min", "28 min"], "a": 3, "r": "Q = 20 · 4,2 · 20 = 1 680 kJ. Potência útil: 1,68 kW. t = 1 000 s, cerca de 17 min. Ignorar o rendimento dá 14."}
+]
+</script>

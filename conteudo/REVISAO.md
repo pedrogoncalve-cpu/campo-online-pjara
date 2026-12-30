@@ -62,6 +62,17 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 ### No app
 - No celular, textos ampliados não cobrem mais barras e quadros vizinhos (`estudar.js`): trilho de ar e saca arrastada, entre outros.
 
+## Física: Trabalho, energia e potência (4 capítulos, revisados por IA em 30/12/2026)
+- **Fontes abertas**: MME, *Resenha Energética Brasileira 2025* (dados do BEN 2025/EPE e da AIE, ano-base 2024); OpenStax, *University Physics*, v. 1, caps. 7 e 8; provas e gabaritos do Enem (Inep).
+- **Contas**: questões numéricas e exemplos recalculados por script; questões só de texto relidas; matriz elétrica somando 100,0% e 88,2% renovável, como na fonte; todo desafio tem solução nos controles e nenhum começa cumprido.
+- **Enem**: gabaritos de 2009-20, 2011-86, 2012-50, 2012-71, 2014-66, 2015-49, 2015-64, 2016-47, 2017-105, 2018-131, 2019-121, 2021-107, 2022-93 e 2022-112 conferidos nos PDFs do Inep. Na 2019-121, o banco de dados tinha perdido a fração 1/3, recolocada pela prova.
+- **Experimentos novos**: a área do gráfico é o trabalho; a mola que lança.
+- **Avisado no texto**: bate-estaca sem perdas; mola sem massa e bola sem girar; bomba com 20% de perdas e sem atrito no cano; matriz simplificada, sem energia nuclear; tarifa de R$ 1,00 por kWh só para a conta.
+- **Pendências**: potências de aparelhos e do carro popular são valores típicos, sem fonte específica; o capítulo 1 tem só uma questão do Enem e o 3, três; atualizar os dados quando o MME publicar a resenha de 2026.
+
+### No app
+- Barras comparativas de 43 cenas antigas: o nome agora fica dentro da barra, quase duas vezes maior. Na matriz energética, as fontes viraram legenda abaixo da barra.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
