@@ -41,7 +41,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
-| Física | F | 15 | 63 | 75 | 82 |
+| Física | F | 15 | 63 | 75 | 86 |
 | Matemática | M | 13 | 45 | 39 | 22 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **233** |
+| **Total** | | **120** | **419** | **396** | **237** |
 
 ## Física
 
@@ -193,10 +193,10 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| F15.1 | Relatividade restrita | F1.2, F11.1 | gemeos-viajantes | – | CNT201, CNT209 | H3 | a fazer |
-| F15.2 | Física quântica | F11.1, F12.1 | luz-arrancando-eletrons, fogos-de-sao-joao | – | CNT103, CNT201 | H3, H22 | a fazer |
-| F15.3 | Núcleo, radiação e energia nuclear | F15.2, Q2.2 | usina-nuclear, meia-vida\* | – | CNT103, CNT104, CNT309 | H22, H23 | a fazer |
-| F15.4 | Semicondutores e a tecnologia do dia a dia | F15.2, F13.1 | – | O LED e a célula solar por dentro | CNT107, CNT308 | H2, H22 | a fazer |
+| F15.1 | Relatividade restrita | F1.2, F11.1 | gemeos-viajantes | O relógio de luz | CNT201, CNT209 | H3 | revisado por IA |
+| F15.2 | Física quântica | F11.1, F12.1 | luz-arrancando-eletrons, fogos-de-sao-joao | Fóton a fóton | CNT103, CNT201 | H3, H22 | revisado por IA |
+| F15.3 | Núcleo, radiação e energia nuclear | F15.2, Q2.2 | usina-nuclear, meia-vida\* | A curva que explica as estrelas e as usinas | CNT103, CNT104, CNT309 | H22, H23 | revisado por IA |
+| F15.4 | Semicondutores e a tecnologia do dia a dia | F15.2, F13.1 | – | A cor do LED; O painel ao sol | CNT107, CNT308 | H2, H22 | revisado por IA |
 
 ## Matemática
 

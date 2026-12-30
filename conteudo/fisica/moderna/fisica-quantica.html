@@ -1,0 +1,110 @@
+<script type="application/json" data-j="meta">
+{"capa": {"exp": "foton-a-foton", "v": "N=2000,l=650"}, "pre": ["fisica/ondas-eletromagneticas/o-espectro-eletromagnetico|O espectro eletromagnético", "fisica/ondas-eletromagneticas/luz-como-onda-interferencia-e-polarizacao|Luz como onda: interferência e polarização"], "bncc": ["EM13CNT103", "EM13CNT201"], "enem": ["2019-105", "2017-97", {"y": "2016, 3ª aplicação", "n": 84, "c": ["Algumas crianças, ao brincarem de esconde-esconde, tapam os olhos com as mãos, acreditando que, ao adotarem tal procedimento, não poderão ser vistas."], "f": [], "i": "Essa percepção da criança contraria o conhecimento científico porque, para serem vistos, os objetos", "o": ["refletem partículas de luz (fótons), que atingem os olhos.", "geram partículas de luz (fótons), convertidas pela fonte externa.", "são atingidos por partículas de luz (fótons), emitidas pelos olhos.", "refletem partículas de luz (fótons), que se chocam com os fótons emitidos pelos olhos.", "são atingidos pelas partículas de luz (fótons), emitidas pela fonte externa e pelos olhos."], "a": 0, "r": "Os fótons vêm de uma fonte, são refletidos pela criança e chegam aos olhos de quem procura. Os olhos não emitem luz. Tapar os próprios olhos não muda esse caminho."}, {"y": "2023, 2ª aplicação", "n": 102, "c": ["O ser humano é incapaz de enxergar a radiação infravermelha e as ondas de rádio (baixas frequências), assim como a ultravioleta e os raios X (altas frequências). A observação dessas faixas do espectro pode ser realizada por meios indiretos, por exemplo, usando um cintilador, que é uma placa utilizada como sensor para detectar um feixe de raios X, pois emite luz quando o feixe incide sobre ela."], "f": [], "i": "Para que uma pessoa enxergue a incidência de raios X no cintilador, é necessário que essa placa", "o": ["reflita o feixe de raios X, alterando sua polarização.", "transmita o feixe de raios X, alterando sua polarização.", "absorva o feixe de raios X, reemitindo parte de sua energia na região do visível.", "absorva o feixe de raios X, reemitindo parte de sua energia na região do ultravioleta.", "absorva o feixe de raios X, reemitindo parte de sua energia na região do infravermelho."], "a": 2, "r": "O fóton de raios X tem muita energia. O material o absorve, seus elétrons sobem de nível e, ao descer em etapas, emitem fótons menos energéticos. Só os da faixa visível podem ser vistos."}], "ref": ["LING, S. J.; SANNY, J.; MOEBS, W. <i>University Physics</i>, v. 3. Houston: OpenStax, 2016. Capítulo 6, “Blackbody Radiation”, “Photoelectric Effect”, “Bohr’s Model of the Hydrogen Atom”, “De Broglie’s Matter Waves” e “Wave-Particle Duality”, e cap. 7, “The Heisenberg Uncertainty Principle”. Texto de licença livre (CC BY 4.0).", "NIST. <i>Fundamental Physical Constants</i>, valores CODATA. physics.nist.gov/cuu/Constants. Consulta em dezembro de 2026.", "WIKIPÉDIA. <i>Albert Einstein</i>; <i>Interpretações da mecânica quântica</i>. pt.wikipedia.org. Consulta em dezembro de 2026.", "INEP. <i>Enem</i>: provas e gabaritos de 2017 e 2019, 3ª aplicação de 2016 e 2ª aplicação de 2023."]}
+</script>
+<header>
+<p>Uma lâmpada forte, vermelha, ilumina uma placa de metal por horas. Nada acontece. Uma luz violeta, fraquinha, bate na mesma placa, e elétrons saltam dela na hora. Como a luz fraca consegue o que a forte não consegue? A resposta deu o Nobel a Einstein e abriu a física do muito pequeno.</p>
+</header>
+
+<section data-t="O quantum">
+<h2>Energia em pacotes</h2>
+<p>Um ferro em brasa brilha vermelho. Mais quente, fica alaranjado e depois quase branco. No fim do século XIX, a física tentava calcular quanto de cada cor um corpo quente emite. A conta com a física da época previa um absurdo: energia sem limite no ultravioleta.</p>
+<p>Em 1900, o alemão <b>Max Planck</b> resolveu o problema com uma hipótese estranha. A energia só pode ser trocada em pacotes, os <b>quanta</b> (no singular, <i>quantum</i>). Cada um vale:</p>
+\[E = h\,f\]
+<p>f é a frequência da radiação, e h é a <b>constante de Planck</b>, 6,63 · 10⁻³⁴ J·s. Em 1905, Einstein foi além: a própria luz é feita desses pacotes, hoje chamados <b>fótons</b>.</p>
+<p>Em átomos, o joule é grande demais. Usa-se o <b>elétron-volt</b>: 1 eV = 1,6 · 10⁻¹⁹ J, a energia que um elétron ganha ao atravessar 1 V. Como f = c/λ, há uma forma prática, com λ em nanômetros:</p>
+\[E\,(\text{eV}) \approx \frac{1240}{\lambda\,(\text{nm})}\]
+<div class="ex"><h3>Exemplo resolvido 1: quantos fótons por segundo?</h3>
+<p>Um apontador a laser vermelho, de 650 nm, emite 5,0 mW. Qual é a energia de cada fóton? Quantos saem por segundo?</p>
+<ol><li>E = 1240/650 ≈ <b>1,9 eV</b>.</li><li>Em joules: 1,91 · 1,6 · 10⁻¹⁹ ≈ 3,05 · 10⁻¹⁹ J.</li><li>N = 5,0 · 10⁻³/(3,05 · 10⁻¹⁹) ≈ <b>1,6 · 10¹⁶ fótons</b> por segundo.</li></ol>
+<p>São tantos que a luz parece contínua, como a areia vista de longe.</p></div>
+</section>
+
+<section data-t="Efeito fotoelétrico">
+<h2>A luz que arranca elétrons</h2>
+<p>Voltemos à placa. A saída de elétrons de um metal iluminado é o <b>efeito fotoelétrico</b>. Se a luz fosse só uma onda, bastaria aumentar a intensidade ou esperar. Mas a experiência mostra que:</p>
+<ul>
+<li>abaixo de certa frequência, nenhum elétron sai, por mais forte que seja a luz;</li>
+<li>acima dela, eles saem na hora, mesmo com luz fraca;</li>
+<li>mais intensidade arranca <b>mais</b> elétrons, mas não os deixa mais rápidos.</li>
+</ul>
+<div data-exp="luz-arrancando-eletrons" data-v="l=600,I=100,W=2.3" data-desafio="Arranque elétrons da placa de zinco." data-ok="v.W===4.3&&r.sai&&v.I>0"></div>
+<p>A explicação de Einstein é uma troca de um para um. Cada elétron absorve <b>um</b> fóton. Parte da energia paga a saída do metal, a <b>função trabalho</b> W. O que sobra vira energia cinética:</p>
+\[E_{c,\text{máx}} = h\,f - W\]
+<figure><svg viewBox="0 0 480 252" role="img" aria-label="Duas retas paralelas que partem de 5,6 e 10,4 vezes dez à décima quarta hertz"><rect width="480" height="252" fill="#f7f1ea"/><path d="M60 200L455.2 200.0" stroke="#1a1412" stroke-width="2.5" fill="none"/><path d="M464 200L454.3 194.7L454.3 205.3z" fill="#1a1412"/><path d="M60 200L60.0 22.8" stroke="#1a1412" stroke-width="2.5" fill="none"/><path d="M60 14L54.7 23.7L65.3 23.7z" fill="#1a1412"/><path d="M226.8 200.0L447.0 90.7" stroke="#f2b61c" stroke-width="5" fill="none" stroke-linejoin="round"/><path d="M371.9 200.0L447.0 162.7" stroke="#2c78b0" stroke-width="5" fill="none" stroke-linejoin="round"/><path d="M60.0 200.0L226.8 200.0" stroke="#1a1412" stroke-width="2.5" fill="none" stroke-linejoin="round"/><text x="226.79999999999998" y="222" font-size="17" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">5,6</text><text x="372.0" y="222" font-size="17" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">10,4</text><text x="464" y="244" font-size="17" text-anchor="end" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">frequência (10¹⁴ Hz)</text><text x="70" y="28" font-size="17" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">energia dos elétrons (eV)</text><text x="306.0" y="137.0" font-size="18" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">sódio</text><text x="429.0" y="187.4" font-size="18" text-anchor="start" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">zinco</text><text x="52" y="170" font-size="17" text-anchor="end" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">1</text><path d="M56.0 164.0L60.0 164.0" stroke="#1a1412" stroke-width="2" fill="none" stroke-linejoin="round"/><text x="52" y="134" font-size="17" text-anchor="end" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">2</text><path d="M56.0 128.0L60.0 128.0" stroke="#1a1412" stroke-width="2" fill="none" stroke-linejoin="round"/><text x="52" y="98" font-size="17" text-anchor="end" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">3</text><path d="M56.0 92.0L60.0 92.0" stroke="#1a1412" stroke-width="2" fill="none" stroke-linejoin="round"/><text x="52" y="62" font-size="17" text-anchor="end" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">4</text><path d="M56.0 56.0L60.0 56.0" stroke="#1a1412" stroke-width="2" fill="none" stroke-linejoin="round"/></svg><figcaption>Energia máxima dos elétrons arrancados. Abaixo da frequência de corte de cada metal, nenhum elétron sai. As retas são paralelas: a inclinação é sempre h.</figcaption></figure>
+<p>Um fóton de luz vermelha não paga a saída. Mil fótons vermelhos também não, porque cada elétron recebe um por vez. Um só violeta basta.</p>
+<div class="ex"><h3>Exemplo resolvido 2: violeta no sódio</h3>
+<p>Luz de 400 nm ilumina o sódio (W = 2,3 eV). Qual é a energia máxima dos elétrons? Qual é o maior comprimento de onda que ainda arranca elétrons?</p>
+<ol><li>Fóton: 1240/400 = 3,1 eV.</li><li>E<sub>c</sub> = 3,1 − 2,3 = <b>0,8 eV</b>.</li><li>No limite, o fóton tem só 2,3 eV: λ = 1240/2,3 ≈ <b>540 nm</b>, luz verde.</li></ol></div>
+<p>O mesmo vale para a pele. Os fótons do ultravioleta têm energia para danificar moléculas, como o DNA. Os do rádio, do Wi-Fi e do celular não têm, por mais numerosos que sejam: no máximo, aquecem.</p>
+</section>
+
+<section data-t="O átomo de Bohr">
+<h2>Degraus dentro do átomo</h2>
+<p>Passe por um prisma a luz de um gás em uma lâmpada. Em vez do arco-íris completo, aparecem só algumas linhas coloridas. Cada elemento tem as suas, como um código de barras.</p>
+<p>Em 1913, o dinamarquês <b>Niels Bohr</b> explicou as do hidrogênio. O elétron só pode ter certas energias, os <b>níveis</b>:</p>
+\[E_n = -\frac{13{,}6}{n^2}\ \text{eV}\]
+<p>O sinal negativo indica que o elétron está preso: é preciso dar energia para tirá-lo. Ele <b>sobe</b> de nível ao absorver exatamente a diferença. Ao <b>descer</b>, devolve essa diferença em um fóton.</p>
+<figure><svg viewBox="0 0 480 228" role="img" aria-label="Níveis de energia do hidrogênio com duas transições"><rect width="480" height="228" fill="#f7f1ea"/><path d="M60.0 212.0L330.0 212.0" stroke="#1a1412" stroke-width="3" fill="none" stroke-linejoin="round"/><path d="M60.0 75.3L330.0 75.3" stroke="#1a1412" stroke-width="3" fill="none" stroke-linejoin="round"/><path d="M60.0 50.0L330.0 50.0" stroke="#1a1412" stroke-width="3" fill="none" stroke-linejoin="round"/><path d="M60.0 41.2L330.0 41.2" stroke="#1a1412" stroke-width="3" fill="none" stroke-linejoin="round"/><path d="M60.0 37.0L330.0 37.0" stroke="#1a1412" stroke-width="3" fill="none" stroke-linejoin="round"/><path d="M60.0 29.8L330.0 29.8" stroke="#5b4f4a" stroke-width="2" fill="none" stroke-dasharray="6 5" stroke-linejoin="round"/><text x="50" y="218.0" font-size="17" text-anchor="end" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">n = 1</text><text x="50" y="81.32" font-size="17" text-anchor="end" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">2</text><text x="50" y="59.00888888888889" font-size="17" text-anchor="end" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">3</text><text x="340" y="218.0" font-size="17" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">−13,6 eV</text><text x="340" y="81.32" font-size="17" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">−3,40 eV</text><text x="340" y="60.00888888888889" font-size="17" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">−1,51 eV</text><text x="340" y="27.760182240000006" font-size="17" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">0: elétron livre</text><path d="M150 50.00888888888889L150.0 63.6" stroke="#b3101f" stroke-width="4" fill="none"/><path d="M150 74.32L156.4 62.6L143.6 62.6z" fill="#b3101f"/><text x="164" y="70.00888888888889" font-size="17" text-anchor="start" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">luz vermelha</text><path d="M270 75.32L270.0 200.3" stroke="#6a4c93" stroke-width="4" fill="none"/><path d="M270 211.0L276.4 199.2L263.6 199.2z" fill="#6a4c93"/><text x="260" y="152.0" font-size="17" text-anchor="end" fill="#6a4c93" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">ultravioleta</text></svg><figcaption>Níveis de energia do hidrogênio. O elétron só pode ocupar os degraus. Ao descer, emite um fóton com a energia da diferença.</figcaption></figure>
+<div data-exp="fogos-de-sao-joao" data-v="ni=3,nf=2" data-desafio="Faça o hidrogênio emitir luz azul-esverdeada, perto de 490 nm." data-ok="r.ok&&r.l>480&&r.l<495"></div>
+<div class="at">O experimento usa os níveis do hidrogênio, que têm fórmula simples. Nos fogos de verdade, a cor vem de sais de outros elementos, com níveis mais complicados. A ideia é a mesma: a cor revela a diferença entre os níveis.</div>
+<div class="ex"><h3>Exemplo resolvido 3: a linha vermelha</h3>
+<p>Qual é a energia do fóton emitido quando o elétron do hidrogênio desce do nível 3 para o 2? E o comprimento de onda?</p>
+<ol><li>E₃ = −13,6/9 ≈ −1,51 eV. E₂ = −13,6/4 = −3,40 eV.</li><li>Fóton: −1,51 − (−3,40) = <b>1,89 eV</b>.</li><li>λ = 1240/1,89 ≈ <b>656 nm</b>: vermelho.</li></ol></div>
+<p>É assim que sabemos do que são feitas as estrelas: pelas linhas na luz delas. O modelo de Bohr acerta o hidrogênio, mas falha com átomos de muitos elétrons. Hoje, em vez de órbitas, fala-se em <b>orbitais</b>, regiões onde é provável achar o elétron.</p>
+</section>
+
+<section data-t="Onda e partícula">
+<h2>Afinal, onda ou partícula?</h2>
+<p>A luz faz interferência, como onda. E entrega energia em pacotes, como partícula. O que acontece se os fótons chegarem a duas fendas um de cada vez?</p>
+<div data-exp="foton-a-foton" data-v="f=2,l=550,N=50" data-desafio="Com duas fendas e pelo menos 1 000 fótons, faça faixas separadas por mais de 6 mm." data-ok="v.f===2&&v.N>=1000&&r.fr>6"></div>
+<div class="at">As fendas têm 0,02 mm de largura, a 0,10 mm uma da outra, e a tela está a 1 m. Cada ponto é sorteado com a probabilidade prevista pela teoria. A figura das faixas foi calculada para luz de uma só cor.</div>
+<p>Cada fóton chega em <b>um</b> ponto, imprevisível. Mas os pontos se acumulam em faixas, onde a onda prevê. A onda dá a <b>probabilidade</b>; a detecção é sempre de um pacote inteiro. Esse comportamento duplo é a <b>dualidade onda-partícula</b>.</p>
+<p>Em 1924, o francês Louis de Broglie propôs que a matéria também é assim. A uma partícula de massa m e velocidade v corresponde o comprimento de onda:</p>
+\[\lambda = \frac{h}{m\,v}\]
+<p>Estava certo. Elétrons, mesmo disparados um a um, também formam faixas em duas fendas. O microscópio eletrônico usa essas ondas curtíssimas para mostrar vírus e detalhes que a luz não alcança.</p>
+<div class="ex"><h3>Exemplo resolvido 4: o elétron e a bola</h3>
+<p>Compare o comprimento de onda de um elétron (9,1 · 10⁻³¹ kg) a 1,0 · 10⁶ m/s com o de uma bola de 0,40 kg a 20 m/s.</p>
+<ol><li>Elétron: 6,63 · 10⁻³⁴/(9,1 · 10⁻³¹ · 1,0 · 10⁶) ≈ <b>7,3 · 10⁻¹⁰ m</b>, da ordem do tamanho de um átomo.</li><li>Bola: 6,63 · 10⁻³⁴/(0,40 · 20) ≈ <b>8,3 · 10⁻³⁵ m</b>, muito menor que um núcleo atômico.</li></ol>
+<p>Por isso a bola nunca faz interferência visível, e o elétron faz.</p></div>
+</section>
+
+<section data-t="Incerteza">
+<h2>Um limite da natureza</h2>
+<p>Se a partícula se comporta como onda, não tem posição e velocidade perfeitamente definidas ao mesmo tempo. É o <b>princípio da incerteza</b>, de Werner Heisenberg: quanto mais bem definida a posição, menos definida a quantidade de movimento. Não é falha do aparelho. Para objetos do dia a dia, o efeito é imperceptível.</p>
+<p>A teoria acerta as medidas com precisão enorme. O que ela <b>significa</b> ainda se discute. Para a interpretação mais ensinada, a de Copenhague, só faz sentido falar do resultado das medidas. Outras correntes propõem variáveis ainda desconhecidas ou muitos mundos. As previsões para as experiências comuns são as mesmas.</p>
+<div class="at">A física quântica trata de átomos, luz e partículas. Ela não prova que o pensamento muda a realidade, nem sustenta “cura quântica” ou “colchão quântico”. Quando a palavra aparecer em uma propaganda, desconfie.</div>
+<p>Laser, LED, célula solar, chip de celular e ressonância magnética só existem por causa dela.</p>
+</section>
+
+<section data-t="Resumo">
+<h2>Erros comuns e resumo</h2>
+<div class="erros"><h3>Erros comuns</h3><ul>
+<li>Achar que luz mais intensa tem fótons mais energéticos. Ela tem <b>mais</b> fótons.</li>
+<li>Pensar que o elétron acumula vários fótons até sair do metal.</li>
+<li>Dizer que o átomo emite luz quando o elétron sobe. Ele emite quando desce.</li>
+<li>Usar 1240/λ com λ em metros.</li>
+<li>Imaginar que o fóton se parte ao meio para passar pelas duas fendas.</li></ul></div>
+<div class="sintese"><h3>Resumo</h3><ul>
+<li>Fóton: E = hf ≈ 1240/λ, em eV, com λ em nm.</li>
+<li>Efeito fotoelétrico: E<sub>c,máx</sub> = hf − W.</li>
+<li>Hidrogênio: E<sub>n</sub> = −13,6/n² eV. A luz emitida tem a diferença entre os níveis.</li>
+<li>De Broglie: λ = h/(mv).</li>
+<li>Onda dá a probabilidade; a detecção é em pacotes.</li></ul></div>
+</section>
+
+<script type="application/json" data-j="questoes">
+[
+{"n": "Fixação", "p": "Uma luz arranca elétrons de um metal. Aumentando só a intensidade dela, aumenta", "o": ["a frequência de corte.", "a energia de cada fóton.", "a energia máxima dos elétrons.", "a função trabalho do metal.", "o número de elétrons arrancados por segundo."], "a": 4, "r": "Mais intensidade, na mesma cor, significa mais fótons iguais."},
+{"n": "Fixação", "p": "Um átomo emite luz quando um elétron", "o": ["é atraído por outro átomo.", "sobe para um nível de maior energia.", "fica parado em um nível.", "desce para um nível de menor energia.", "entra no núcleo."], "a": 3, "r": "A energia perdida na descida sai em um fóton."},
+{"n": "Fixação", "p": "Entre os fótons abaixo, o de maior energia é o de", "o": ["luz violeta.", "raios X.", "luz vermelha.", "micro-ondas.", "ondas de rádio."], "a": 1, "r": "E = hf: a maior frequência é a dos raios X."},
+{"n": "Fixação", "p": "No experimento das duas fendas com um fóton por vez, observa-se que", "o": ["cada fóton se divide em dois pontos.", "cada fóton forma sozinho uma faixa fraca.", "não há faixas, por mais fótons que cheguem.", "os fótons caem todos no mesmo ponto.", "cada fóton marca um ponto, e muitos pontos formam faixas."], "a": 4, "r": "A chegada é em pacotes; a distribuição segue a onda."},
+{"n": "Aprofundamento", "p": "A energia de um fóton de luz de 500 nm é de cerca de", "o": ["0,40 eV", "1,5 eV", "2,5 eV", "5,0 eV", "620 eV"], "a": 2, "r": "1240/500 ≈ 2,5 eV."},
+{"n": "Aprofundamento", "p": "Um metal tem função trabalho de 4,0 eV. Luz de 248 nm arranca elétrons com energia máxima de", "o": ["1,0 eV", "4,0 eV", "5,0 eV", "9,0 eV", "nenhuma: não há emissão"], "a": 0, "r": "Fóton: 1240/248 = 5,0 eV. Sobram 1,0 eV."},
+{"n": "Aprofundamento", "p": "O comprimento de onda máximo que arranca elétrons de um metal com W = 3,1 eV é de", "o": ["200 nm", "310 nm", "400 nm", "620 nm", "3 844 nm"], "a": 2, "r": "1240/3,1 = 400 nm."},
+{"n": "Aprofundamento", "p": "No hidrogênio, a transição do nível 2 para o 1 emite um fóton de", "o": ["3,4 eV", "6,8 eV", "10,2 eV", "13,6 eV", "17,0 eV"], "a": 2, "r": "−3,4 − (−13,6) = 10,2 eV, no ultravioleta."},
+{"n": "Aprofundamento", "p": "Se a velocidade de um elétron dobra (sem se aproximar de c), seu comprimento de onda de De Broglie", "o": ["quadruplica.", "cai a um quarto.", "não muda.", "dobra.", "cai à metade."], "a": 4, "r": "λ = h/(mv): inversamente proporcional a v."},
+{"n": "Desafio", "p": "Uma lâmpada verde (550 nm) e outra violeta (400 nm) têm a mesma potência luminosa. O número de fótons emitidos por segundo pela verde, dividido pelo da violeta, é de", "o": ["0,53", "0,73", "1,0", "1,4", "1,9"], "a": 3, "r": "Com a mesma potência, N é inversamente proporcional à energia, isto é, proporcional a λ. 550/400 ≈ 1,4."},
+{"n": "Desafio", "p": "Luz de frequência f arranca elétrons de um metal com energia máxima de 1,0 eV. Com frequência 2f, a energia máxima passa a 4,0 eV. A função trabalho do metal é de", "o": ["1,0 eV", "2,0 eV", "3,0 eV", "4,0 eV", "5,0 eV"], "a": 1, "r": "hf − W = 1,0 e 2hf − W = 4,0. Subtraindo, hf = 3,0 eV, e W = 2,0 eV."},
+{"n": "Desafio", "p": "Um átomo tem níveis de −10 eV, −6,0 eV, −3,0 eV e −1,0 eV. Com o elétron no nível mais baixo, chega um fóton de 7,0 eV. O átomo", "o": ["absorve o fóton e passa ao nível de −3,0 eV.", "absorve o fóton e passa ao nível de −1,0 eV.", "absorve parte do fóton e passa ao nível de −6,0 eV.", "perde o elétron.", "não absorve o fóton."], "a": 0, "r": "−10 + 7,0 = −3,0 eV, que é um nível permitido. O fóton é absorvido inteiro ou não é absorvido."}
+]
+</script>

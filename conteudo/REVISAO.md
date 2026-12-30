@@ -185,6 +185,20 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 - Farol de dínamo: a frequência mostrada era o dobro da que corresponde à rotação usada na conta da tensão; corrigida.
 - Enem 2017, questão 133: marcadores e maiúsculas do enunciado corrigidos.
 
+## Física: Física moderna (4 capítulos, revisados por IA em 30/12/2026)
+- **Fontes abertas**: University Physics v. 3 (caps. 5, 6, 7, 9 e 10), da OpenStax; constantes e massas atômicas do NIST; Resenha Energética Brasileira 2025, do Ministério de Minas e Energia; notícia do Ibama sobre o Projeto Santa Quitéria (fev. 2025); Wikipédia (eclipse de 1919, GPS, Einstein, interpretações da mecânica quântica, acidentes de Goiânia e de Fukushima, usinas de Angra, ITER, Sol, LED, célula solar, transístor).
+- **Contas**: 80 valores de exemplos, questões, desafios e experimentos recalculados por script. Todos os desafios têm solução e nenhum começa cumprido.
+- **Enem**: gabaritos de 2012-84, 2015-73, 2017-97, 2019-105, 2020-126, 2022-123 e 2023-93; da 2ª aplicação, 2022-115, 2023-102, 2023-103, 2023-123 e 2024-127; da 3ª aplicação de 2016, 84 e 87. Conferidos nos PDFs do Inep.
+- **Experimentos novos**: o relógio de luz; fóton a fóton; a curva que explica as estrelas e as usinas; a cor do LED; o painel ao sol.
+- **Corrigido**: frase sobre a pastilha de urânio e o carvão, sem fonte, trocada por comparação calculada com gasolina; fusão na Terra (mais de 100 milhões de graus, reator ITER); causa do acidente de Fukushima; exemplos de sensores; texto cortado na figura da reação em cadeia.
+- **Tema controverso**: energia nuclear e mineração em Santa Quitéria, com argumentos dos dois lados; interpretações da mecânica quântica, separadas do que a teoria prevê.
+- **Avisado no texto**: viagem dos gêmeos sem freada; níveis do hidrogênio nos fogos; barras de controle em modelo simples; LED que acende em um valor exato de tensão; painel sem aquecimento.
+- **Pendências**: só uma questão do Enem encontrada sobre relatividade; temperatura do centro do Sol e fatos históricos conferidos só na Wikipédia; situação atual da licença de Santa Quitéria não confirmada (o texto cita só as audiências de 2025).
+
+### No app
+- Efeito fotoelétrico e fogos de São João: a cor da luz não batia com o comprimento de onda (600 nm aparecia verde); corrigida. O painel de energia do fóton foi redesenhado.
+- Gêmeos: boneco cobria o nome. Usina nuclear: legenda escondida e barras chamadas de cinzas.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
