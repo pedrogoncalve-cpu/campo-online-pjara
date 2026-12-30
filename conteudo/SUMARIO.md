@@ -41,7 +41,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
-| Física | F | 15 | 63 | 75 | 49 |
+| Física | F | 15 | 63 | 75 | 51 |
 | Matemática | M | 13 | 45 | 39 | 22 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **200** |
+| **Total** | | **120** | **419** | **396** | **202** |
 
 ## Física
 
@@ -76,10 +76,10 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| F2.1 | As três leis de Newton | F1.3, F1.5 | trilho-de-ar, carroca-jumento, empurrao-nos-patins | – | CNT204, CNT301 | H20 | a fazer |
-| F2.2 | Peso, normal, tração e atrito | F2.1 | arrastar-saca, frenagem, roldanas | A balança dentro do elevador | CNT204, CNT306 | H20 | a fazer |
-| F2.3 | Plano inclinado | F2.2, M7.1 | rampa | – | CNT204 | H20 | a fazer |
-| F2.4 | Força nos movimentos curvos | F1.7, F2.2 | curva-estrada | – | CNT204, CNT306 | H20 | a fazer |
+| F2.1 | As três leis de Newton | F1.3, F1.5 | trilho-de-ar, carroca-jumento, empurrao-nos-patins | – | CNT204, CNT301 | H20 | revisado por IA |
+| F2.2 | Peso, normal, tração e atrito | F2.1 | arrastar-saca, frenagem, roldanas | A balança dentro do elevador | CNT204, CNT306 | H20 | revisado por IA |
+| F2.3 | Plano inclinado | F2.2, M7.1 | rampa | Vai escorregar? | CNT204 | H20 | revisado por IA |
+| F2.4 | Força nos movimentos curvos | F1.7, F2.2 | curva-estrada | O balde de cabeça para baixo | CNT204, CNT306 | H20 | revisado por IA |
 
 ### F3. Trabalho, energia e potência
 

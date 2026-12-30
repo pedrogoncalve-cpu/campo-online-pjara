@@ -8040,7 +8040,7 @@ WRD('arrastar-saca',(v,r,t,k)=>{k=k||0;const G=262;let s=HQBG(t,{G,cx:740,seed:7
  s+=HQP(hx+20,338,.8,{sk:KSK[2],sh:'#2d6a3a',pt:'#3a4a6a',ht:'palha',ex:lean>.5?3:1,lk:-1,f:1,p:[8,6,-80,-10]});
  const fs=.22;s+=HQVEC(sx+20,300,sx+20+v.F*fs,300,'#2d8a3a','F '+v.F+' N');if(r.at>0)s+=HQVEC(sx-10,345,sx-10-r.at*fs,345,'#c8102e','atrito '+br(r.at,0)+' N');
  s+=HQVEC(sx,330,sx,330-r.N*.1,'#1f5ea8','N')+HQVEC(sx+6,330,sx+6,Math.min(330+r.N*.1,405),'#5a4630','P');
- s+=HQBARS(24,24,280,[['seu puxão',v.F,'#2d8a3a'],['atrito estático máx.',r.Fe,'#e8a33a'],['atrito cinético',r.Fc,'#c8102e']],600);
+ s+=HQBARS(24,24,280,[['seu puxão',v.F,'#2d8a3a'],['estático máx.',r.Fe,'#e8a33a'],['atrito cinético',r.Fc,'#c8102e']],600);
  s+=HQTAG(330,392,r.mov?'puxão maior que o atrito estático: a saca desliza':'enquanto F < atrito estático máximo, o atrito iguala o puxão','#3a2a1a',11);
  s+=HQCARD(560,18,222,r.bl.toLowerCase(),r.big,HQCOL(r.st),r.st[1]);
  return s});
@@ -8080,7 +8080,7 @@ WRD('curva-estrada',(v,r,t,k)=>{k=k||0;let s=HQDEFS()+`<rect width="800" height=
  const T=4,u=(k%(T+1.5))/T,ok=r.ok;let px,py,hd;const th=Math.min(u,1)*Math.PI/2;
  if(ok||u<.45){const b=Math.PI+Math.min(th,Math.PI/2);px=cx+Math.cos(b)*R;py=cy+Math.sin(b)*R;hd=b+Math.PI/2}else{const b0=Math.PI+.45*Math.PI/2,x0=cx+Math.cos(b0)*R,y0=cy+Math.sin(b0)*R,hd0=b0+Math.PI/2,d=(Math.min(u,1)-.45)*R*1.6;px=x0+Math.cos(hd0)*d;py=y0+Math.sin(hd0)*d;hd=hd0+.5*(u-.45)}
  const deg=hd*180/Math.PI;s+=`<g transform="translate(${HQf(px)} ${HQf(py)}) rotate(${HQf(deg)})"><rect x="-22" y="-12" width="48" height="26" rx="7" fill="#000" opacity=".2"/><rect x="-24" y="-13" width="48" height="26" rx="8" fill="#c8102e" stroke="#7a0a1a" stroke-width="1.5"/><rect x="-8" y="-11" width="20" height="22" rx="4" fill="#3a4a5a"/><rect x="14" y="-10" width="6" height="20" rx="2" fill="#9ccbe8"/><rect x="-20" y="-10" width="5" height="20" rx="2" fill="#9ccbe8"/><rect x="22" y="-12" width="3" height="5" fill="#ffe9a8"/><rect x="22" y="7" width="3" height="5" fill="#ffe9a8"/></g>`;
- if(ok||u<.45){const ac=Math.min(v.v*v.v/12.96/v.R,12)*9;s+=HQVEC(px,py,px+(cx-px)/R*ac,py+(cy-py)/R*ac,'#c8102e','atrito → centro')+HQVEC(px,py,px+Math.cos(hd)*44,py+Math.sin(hd)*44,'#1f5ea8','v')}else s+=HQTAG(px,py-36,'derrapou: seguiu reto pela tangente','#c8102e',11);
+ if(ok||u<.45){const ac=Math.min(v.v*v.v/12.96/v.R,12)*9;s+=HQVEC(px,py,px+(cx-px)/R*ac,py+(cy-py)/R*ac,'#c8102e','atrito')+HQVEC(px,py,px+Math.cos(hd)*44,py+Math.sin(hd)*44,'#1f5ea8','v')}else s+=HQTAG(px,py-36,'derrapou: seguiu reto pela tangente','#c8102e',11);
  s+=HQBARS(24,24,280,[['atrito necessário',v.v*v.v/12.96/v.R,'#c8102e'],['atrito disponível',v.mu*9.8,'#2d8a3a']],Math.max(v.mu*9.8,v.v*v.v/12.96/v.R)*1.05);
  s+=HQTAG(160,112,`carro a ${v.v} km/h · ${v.mu<.3?'barro molhado':v.mu<.6?'terra seca':'asfalto seco'}`,'#3a2a1a',11);
  s+=HQCARD(560,18,222,'velocidade máxima na curva',r.big,HQCOL(r.st),'v máx = √(μ·g·R)');

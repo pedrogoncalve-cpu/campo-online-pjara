@@ -51,6 +51,17 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 - Fórmulas com “ · ” seguido de número eram partidas em duas linhas sem o sinal de vezes (moto, polias e outras): corrigido em `tex.js`.
 - “Do átomo ao Sistema Solar”: potências com expoente de verdade e escala legível no celular.
 
+## Física: Dinâmica (4 capítulos, revisados por IA em 30/12/2026)
+- **Fontes abertas**: OpenStax, *University Physics*, v. 1, caps. 5 e 6; anexo I da Resolução Contran 965/2022 (rampa de até 8,33%); provas e gabaritos do Enem (Inep).
+- **Contas**: resultados numéricos das questões e dos exemplos recalculados por script; questões só de texto relidas uma a uma; todo desafio tem solução nos controles e nenhum começa cumprido.
+- **Enem**: gabaritos de 2009-27, 2012-78, 2013-76, 2013-87, 2014-67, 2016-82, 2017-99, 2017-115, 2019-106, 2023-109 e 2023-114 conferidos nos PDFs do Inep. Na 2023-114, a alternativa C do banco de dados estava errada e foi copiada da prova.
+- **Experimentos novos**: balança no elevador, vai escorregar, balde de cabeça para baixo.
+- **Avisado no texto**: carroça com o mesmo atrito parada e andando; patins sem atrito; polias ideais; balde com rapidez constante e giro mais lento que o real; limite de derrapagem não considera tombamento.
+- **Pendências**: tempos de colisão do exemplo do cinto são valores ilustrativos (avisado); Aristóteles, Galileu e Newton sem consulta às obras originais; os capítulos 1, 3 e 4 têm só duas ou três questões do Enem; a 2022-112 (balanço) ficou para Energia, porque usa conservação.
+
+### No app
+- No celular, textos ampliados não cobrem mais barras e quadros vizinhos (`estudar.js`): trilho de ar e saca arrastada, entre outros.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

@@ -50,7 +50,8 @@ window.CENA = (() => {
         const m = el.getCTM(), e = m ? Math.hypot(m.a, m.b) : esc;
         const an = g ? 'middle' : getComputedStyle(el).textAnchor;
         const pai = g ? null : caixas.filter(c => c.left <= b.left + 1 && c.right >= b.right - 1 && c.top <= b.top + 2 && c.bottom >= b.bottom - 2).sort((x, y) => x.width * x.height - y.width * y.height)[0];
-        const alheias = caixas.filter(c => (c.right <= b.left + 1 || c.left >= b.right - 1 || c.bottom <= b.top + 1 || c.top >= b.bottom - 1));
+        const livre = (c, k) => c.right <= b.left + b.width * k || c.left >= b.right - b.width * k || c.bottom <= b.top + b.height * k || c.top >= b.bottom - b.height * k;
+        const alheias = caixas.filter(c => c.width > 30 && livre(c, .25) || livre(c, 0)); // caixas que o texto não ocupa (ou só encosta)
         return { alheias, b, fs, e, an, g: !!g, pai: pai || B, larg: pai ? pai.width : L, f: Math.max(1, Math.min(2.6, PX / (fs * e))), rot: m && Math.abs(m.b) > .05 };
       });
       const cx = m => { const { b, f, an } = m, w = b.width * f, h = b.height * f; const x = an === 'start' ? b.left : an === 'end' ? b.right - w : b.left + (b.width - w) / 2, y = m.g || m.rot ? b.top + (b.height - h) / 2 : b.bottom - b.height * .22 - h * .78; return [x, y, x + w, y + h] };
@@ -58,7 +59,7 @@ window.CENA = (() => {
         let mexeu = false; const C = M.map(cx), menos = new Set();
         M.forEach((m, i) => {
           const [a, b, c, d] = C[i], P = m.pai;
-          if (m.f > 1 && (m.g ? c - a > B.width - 4 : a < P.left - .5 || c > P.right + .5 || b < P.top - 1.5 || d > P.bottom + 1.5 || m.alheias.some(q => a < q.right && c > q.left && b + 2 < q.bottom && d - 2 > q.top))) menos.add(i);
+          if (m.f > 1 && (m.alheias.some(q => a < q.right && c > q.left && b + 2 < q.bottom && d - 2 > q.top) || (m.g ? c - a > B.width - 4 : a < P.left - .5 || c > P.right + .5 || b < P.top - 1.5 || d > P.bottom + 1.5))) menos.add(i);
           for (let j = i + 1; j < M.length; j++) { const q = C[j]; if (a < q[2] && c > q[0] && b + 1 < q[3] && d - 1 > q[1]) { if (m.f > 1 && m.f >= M[j].f * .9) menos.add(i); if (M[j].f > 1 && M[j].f >= m.f * .9) menos.add(j) } }
         });
         menos.forEach(i => { M[i].f = Math.max(1, M[i].f * .93); mexeu = true });

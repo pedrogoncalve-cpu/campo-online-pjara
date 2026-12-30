@@ -10,8 +10,8 @@ Movimento circular | F1.2 M6.5 | polias-forrageira | Velocidade e aceleração n
 ## dinamica Dinâmica: leis de Newton
 As três leis de Newton | F1.3 F1.5 | trilho-de-ar carroca-jumento empurrao-nos-patins | | CNT204 CNT301 | 20
 Peso, normal, tração e atrito | F2.1 | arrastar-saca frenagem roldanas | A balança dentro do elevador | CNT204 CNT306 | 20
-Plano inclinado | F2.2 M7.1 | rampa | | CNT204 | 20
-Força nos movimentos curvos | F1.7 F2.2 | curva-estrada | | CNT204 CNT306 | 20
+Plano inclinado | F2.2 M7.1 | rampa | Vai escorregar? | CNT204 | 20
+Força nos movimentos curvos | F1.7 F2.2 | curva-estrada | O balde de cabeça para baixo | CNT204 CNT306 | 20
 ## energia Trabalho, energia e potência
 Trabalho e energia cinética | F2.2 | bate-estaca | Área do gráfico força × deslocamento | CNT101 CNT204 | 20 23
 Energia potencial e conservação da energia | F3.1 | ladeira | Mola: lei de Hooke e energia elástica | CNT101 | 20 23
