@@ -5,7 +5,7 @@ Usuário: Pedro, professor de física em Jaguaretama (CE). Responder sempre em p
 ## O app
 - Site: https://labdocampo.com.br (GitHub Pages deste repo `pedrogoncalve-cpu/campo-online-pjara`).
 - `index.html` = página inicial (landing). `app.html` = o app (arquivo único, ~3,5 MB, HTML/JS/CSS). PWA com `sw.js`.
-- 356 experimentos em `SIMS` dentro de `app.html`, formato `{id:'...',d:'Disciplina',t:'Título',enem:'Conteúdo',ctx:'...',con:'...',c:[controles],run:v=>{...}}`; cenas desenhadas em SVG por funções `WRD('id',(v,r,t)=>...)`.
+- 389 experimentos em `SIMS` dentro de `app.html`, formato `{id:'...',d:'Disciplina',t:'Título',enem:'Conteúdo',ctx:'...',con:'...',c:[controles],run:v=>{...}}`; cenas desenhadas em SVG por funções `WRD('id',(v,r,t)=>...)`.
 - Conteúdo extra em `aprofunda/`:
   - `livro-<disc>.js` = texto "Entenda" estilo livro didático.
   - `<disc>.js` = questões e aprofundamento.
@@ -29,7 +29,6 @@ Usuário: Pedro, professor de física em Jaguaretama (CE). Responder sempre em p
 
 ## Pendências
 - Experimentos novos (cenário de laboratório/dia a dia) para conteúdos que só têm resumo em `CONC`:
-  - Física: vetores; 1ª e 3ª Leis de Newton; corrente e 1ª Lei de Ohm; campo elétrico.
   - Química: reação química e balanceamento; mol; gases.
   - Matemática: conceito de função; equações do 1º e 2º grau.
   - Biologia: moléculas da vida (biomoléculas).

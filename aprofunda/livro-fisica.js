@@ -1724,3 +1724,142 @@ LV('usina-nuclear',`<h3>Como o urânio vira eletricidade?</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Fissão: núcleo de U-235 atingido por nêutron se divide e libera energia.</li><li>E = Δm·c²: pequena perda de massa, energia enorme.</li><li>Reação em cadeia controlada pelo fator k e pelas barras de controle.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra fissão, fusão, radioatividade, rejeitos e a comparação entre fontes de energia, com debate sobre impactos ambientais. Os vestibulares pedem E = mc² e reações nucleares.</p>`);
+
+
+LV('mesa-de-forcas',`<h3>Seis mais oito pode dar dez?</h3>
+<p>No centro de uma mesa redonda há uma argola presa a fios. Um fio a puxa com 6 N, outro com 8 N. Se perguntarmos a força total, a resposta apressada é 14 N. A mesa mostra outra coisa: com os fios formando um ângulo reto, basta um terceiro fio com <b>10 N</b> para segurar a argola. A soma de forças depende da <b>direção</b> de cada uma.</p>
+[[fig:|Forças de 6 N e 8 N perpendiculares: a resultante, em vermelho, tem 10 N.]]
+<h3>Grandezas escalares e vetoriais</h3>
+<p>Algumas grandezas ficam completas com um número e uma unidade: 5 kg, 20 s, 37 °C. São as grandezas <b>escalares</b>. Outras exigem mais informação. Dizer que um carro anda a 60 km/h não diz para onde ele vai. Força, velocidade, aceleração e deslocamento são grandezas <b>vetoriais</b> e precisam de três informações:</p>
+<ul><li><b>módulo</b>: o valor com a unidade (8 N);</li><li><b>direção</b>: a reta em que atua (horizontal, vertical, inclinada);</li><li><b>sentido</b>: para que lado da reta aponta (direita ou esquerda).</li></ul>
+<p>Um vetor é representado por uma seta, com comprimento proporcional ao módulo.</p>
+<h3>Como somar dois vetores</h3>
+<p>Desenhe as duas setas saindo do mesmo ponto e complete um paralelogramo. A diagonal que parte desse ponto é o <b>vetor resultante</b>, que sozinho produz o mesmo efeito dos dois juntos. Três casos resolvem a maioria dos problemas:</p>
+<ul><li><b>mesmo sentido (0°)</b>: os módulos se somam;</li><li><b>sentidos opostos (180°)</b>: os módulos se subtraem, e vence o maior;</li><li><b>perpendiculares (90°)</b>: a resultante é a hipotenusa de um triângulo retângulo.</li></ul>
+<div class="lveq">R = √(a² + b²)<small>vetores perpendiculares (teorema de Pitágoras)</small></div>
+<p>[[exp:a=6,b=8,th=0|Mesmo sentido]] [[exp:a=6,b=8,th=90|Perpendiculares]] [[exp:a=6,b=8,th=180|Sentidos opostos]]</p>
+<p>Para um ângulo θ qualquer, usa-se a expressão geral:</p>
+<div class="lveq">R = √(a² + b² + 2 · a · b · cos θ)<small>θ é o ângulo entre os dois vetores</small></div>
+[[fig:a=5,b=5,th=120|Dois vetores de 5 N a 120° têm resultante também de 5 N.]]
+<div class="lva"><b>⚠ Atenção.</b> A resultante nunca passa de a + b nem fica abaixo de |a − b|. Se a sua conta saiu desse intervalo, há um erro.</div>
+<h3>A força equilibrante</h3>
+<p>Para a argola ficar parada, o terceiro fio deve puxar com força de mesmo módulo da resultante e sentido oposto. É a <b>equilibrante</b>, em cinza na mesa.</p>
+<h3>Exemplo resolvido</h3>
+<p>Sobre uma caixa atuam duas forças perpendiculares, de 3 N e 4 N. Qual é a resultante? E se as forças tivessem sentidos opostos?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Perpendiculares: R = √(3² + 4²) = √25 = <b>5 N</b>.</li><li>Sentidos opostos: R = 4 − 3 = <b>1 N</b>, no sentido da força de 4 N.</li></ul>
+<p>[[exp:a=3,b=4,th=90|Conferir: 90°]] [[exp:a=3,b=4,th=180|Conferir: 180°]]</p>
+<h3>No dia a dia</h3>
+<p>Ao dividir o peso de uma sacola com outra pessoa, mantenham os braços próximos da vertical. Com os braços abertos, parte da força de cada um só puxa a sacola para os lados, e os dois se cansam mais. É a soma de vetores decidindo o esforço.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Um varal cheio de roupa pode ficar perfeitamente reto na horizontal? Pense na soma das forças que os dois lados da corda fazem para sustentar o peso.</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Vetor tem módulo, direção e sentido.</li><li>A resultante é a diagonal do paralelogramo.</li><li>0°: soma. 180°: diferença. 90°: Pitágoras.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>No Enem, os vetores aparecem dentro de problemas de força, velocidade e deslocamento. Os vestibulares pedem a resultante para ângulos conhecidos e o equilíbrio de três forças.</p>`);
+
+LV('trilho-de-ar',`<h3>É preciso força para continuar andando?</h3>
+<p>Dê um empurrão num carrinho sobre a mesa. Ele anda um pouco e para. A experiência diária sugere que, sem força, o movimento acaba. No laboratório, porém, há um equipamento que desfaz essa impressão: o <b>trilho de ar</b>. O ar sai por furinhos e forma uma camada fina sob o carrinho, que flutua quase sem atrito. Um único empurrão, e ele segue.</p>
+[[fig:|No trilho de ar, as marcas feitas a cada 0,5 s ficam igualmente espaçadas: a velocidade não muda.]]
+<h3>De Aristóteles a Newton</h3>
+<p>Durante muitos séculos, seguindo Aristóteles, pensou-se que todo movimento horizontal precisava de uma força para se manter. No século XVII, <b>Galileu</b> estudou bolas em planos inclinados e concluiu que, sem atrito, elas não parariam. <b>Newton</b> transformou essa ideia na primeira das suas três leis:</p>
+<div class="lveq">F<sub>R</sub> = 0 ⟹ velocidade constante<small>repouso ou movimento retilíneo uniforme</small></div>
+<p>A tendência de um corpo a manter a sua velocidade chama-se <b>inércia</b>. A <b>massa</b> mede essa tendência: é mais difícil pôr em movimento, ou fazer parar, um caminhão do que uma bicicleta.</p>
+<h3>O papel do atrito</h3>
+<p>Na madeira, o carrinho para porque existe uma força contrária ao movimento: o atrito. Ele não mostra que a lei falha; mostra que a resultante não é nula.</p>
+[[fig:sup=.3,v0=3,F=0,m=1|Na madeira, o atrito de 3 N freia o carrinho: as marcas vão se aproximando até ele parar.]]
+<p>Agora aplique uma força igual ao atrito. As duas se equilibram, a resultante é zero e a velocidade fica constante, mesmo com forças atuando.</p>
+<p>[[exp:sup=.3,v0=1.5,F=3,m=1|Empurrão igual ao atrito]] [[exp:sup=.3,v0=0,F=2,m=1|Parado, com empurrão fraco]] [[exp:sup=.3,v0=1,F=5,m=1|Empurrão maior que o atrito]]</p>
+<div class="lva"><b>⚠ Atenção.</b> Resultante nula não significa corpo parado nem ausência de forças. Significa que a velocidade não muda. E a inércia não é uma força: é uma propriedade da matéria.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um bloco de 2 kg desliza sobre fórmica (μ = 0,1) a 2 m/s. Que força mantém a velocidade constante? Sem essa força, que distância ele percorre até parar? (g = 10 m/s²)</p>
+<p><b>Resolução:</b></p>
+<ul><li>Atrito: f = μ·m·g = 0,1 · 2 · 10 = 2 N. A força que mantém a velocidade é de <b>2 N</b>.</li><li>Sem ela, a desaceleração é a = 2/2 = 1 m/s². De v² = 2·a·d: d = 2²/(2 · 1) = <b>2 m</b>.</li></ul>
+<p>[[exp:sup=.1,v0=2,F=2,m=2|Conferir: com 2 N]] [[exp:sup=.1,v0=2,F=0,m=2|Conferir: sem força]]</p>
+<h3>No dia a dia</h3>
+<p>Quando o ônibus freia, o passageiro em pé continua com a velocidade que tinha e se desloca em relação ao ônibus. Numa batida acontece o mesmo, com muito mais perigo: o carro para, mas o corpo segue até que algo o detenha. O <b>cinto de segurança</b> aplica essa força de forma controlada, e por isso é obrigatório também no banco de trás.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Um carro faz uma curva com o velocímetro parado em 40 km/h. A resultante sobre ele é nula?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Resultante nula: repouso ou movimento retilíneo uniforme.</li><li>Força muda a velocidade; não é preciso força para mantê-la.</li><li>A massa mede a inércia.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra freadas, cinto de segurança e a história das ideias sobre o movimento. Os vestibulares pedem o valor do atrito em movimentos com velocidade constante.</p>`);
+
+LV('empurrao-nos-patins',`<h3>Quem empurra também é empurrado</h3>
+<p>Ana e Beto estão parados sobre patins, frente a frente. Ana apoia as mãos nas de Beto e empurra. Beto sai para um lado, e Ana, que ninguém parece ter empurrado, sai para o outro. Ela recebeu de Beto uma força, no mesmo instante em que o empurrou.</p>
+[[fig:|Ana (40 kg) e Beto (80 kg) recebem 120 N cada um; ela sai com o dobro da velocidade.]]
+<h3>A 3ª Lei de Newton</h3>
+<p>Força é sempre uma <b>interação</b> entre dois corpos. Não existe força isolada: elas aparecem aos pares, chamados de <b>ação e reação</b>.</p>
+<div class="lveq">F<sub>A em B</sub> = − F<sub>B em A</sub><small>mesmo módulo, mesma direção, sentidos opostos, corpos diferentes</small></div>
+<p>As duas forças surgem ao mesmo tempo. Tanto faz qual delas é chamada de ação, e tanto faz quem tomou a iniciativa.</p>
+<p>[[exp:q=0|Ana empurra]] [[exp:q=1|Beto empurra]] [[exp:q=2|Os dois empurram]]</p>
+<h3>Forças iguais, efeitos diferentes</h3>
+<p>Se as forças são iguais, por que as velocidades não são? Porque cada corpo responde segundo a 2ª Lei de Newton, a = F/m. Com a mesma força, quem tem metade da massa ganha o dobro da aceleração.</p>
+[[fig:ma=60,mb=60|Com massas iguais, os dois se afastam com a mesma velocidade.]]
+<div class="lva"><b>⚠ Atenção.</b> Ação e reação <b>não se anulam</b>, pois agem em corpos diferentes. Só faz sentido somar forças aplicadas no mesmo corpo. Por isso o peso e a normal de um livro sobre a mesa, que agem os dois no livro, não formam um par de ação e reação.</div>
+<h3>Exemplo resolvido</h3>
+<p>Dois patinadores, de 60 kg e 40 kg, empurram-se com 120 N durante 0,5 s. Com que velocidade cada um sai? Despreze o atrito.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Patinador de 60 kg: a = 120/60 = 2 m/s²; v = 2 · 0,5 = <b>1 m/s</b>.</li><li>Patinador de 40 kg: a = 120/40 = 3 m/s²; v = 3 · 0,5 = <b>1,5 m/s</b>, no sentido oposto.</li></ul>
+<p>[[exp:F=120,dt=.5,ma=60,mb=40|Conferir na simulação]]</p>
+<h3>No dia a dia</h3>
+<p>Para andar, o pé empurra o chão para trás, e o atrito do chão empurra o pé para a frente. Num piso molhado, o pé não consegue empurrar o chão, e a reação também falta: a gente escorrega. O remo empurra a água para trás e é empurrado para a frente. O foguete expele gases e é impulsionado por eles, sem precisar de ar do lado de fora.</p>
+<div class="lvq"><b>💭 Para refletir.</b> A Terra puxa uma maçã, e a maçã puxa a Terra com a mesma força. Por que só vemos a maçã se mover?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>As forças aparecem aos pares, com mesmo módulo e sentidos opostos.</li><li>Agem em corpos diferentes, por isso não se anulam.</li><li>Com forças iguais, a menor massa tem a maior aceleração.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra o atrito no caminhar e nas rodas e a propulsão de barcos e foguetes. Os vestibulares pedem a identificação dos pares e o cálculo de acelerações.</p>`);
+
+LV('bancada-de-ohm',`<h3>O que faz a corrente passar?</h3>
+<p>Na bancada há uma fonte de tensão ajustável, um resistor e dois medidores. Com a fonte em zero, nada acontece. Ao girar o botão, o amperímetro começa a marcar: surgiu uma <b>corrente elétrica</b>. Quanto maior a tensão, maior a corrente. Foi estudando essa relação que o alemão <b>Georg Simon Ohm</b> publicou, em 1827, a lei que leva o seu nome.</p>
+[[fig:|Com 6 V num resistor de 6 Ω, o amperímetro marca 1 A.]]
+<h3>Corrente elétrica</h3>
+<p>Nos metais há elétrons livres, que se movem em todas as direções. Quando a fonte é ligada, aparece um movimento organizado sobreposto a essa agitação. A <b>corrente</b> mede a carga que atravessa o fio a cada segundo:</p>
+<div class="lveq">i = Q / Δt<small>i em ampères (A) · Q em coulombs (C) · Δt em segundos (s)</small></div>
+<p>Por convenção, o sentido da corrente vai do polo positivo para o negativo, pelo lado de fora da fonte. Os elétrons andam no sentido contrário.</p>
+<h3>Tensão, resistência e a 1ª Lei de Ohm</h3>
+<p>A <b>tensão</b> U é a energia que a fonte fornece a cada coulomb de carga (1 V = 1 J/C). A <b>resistência</b> R mede a dificuldade à passagem das cargas. Nos resistores <b>ôhmicos</b>, mantida a temperatura, a tensão e a corrente são proporcionais:</p>
+<div class="lveq">U = R · i<small>U em volts (V) · R em ohms (Ω) · i em ampères (A)</small></div>
+<p>[[exp:c=0,U=3,R=6|3 V]] [[exp:c=0,U=6,R=6|6 V]] [[exp:c=0,U=12,R=6|12 V]]</p>
+<p>Dobrou a tensão, dobrou a corrente: o gráfico é uma reta que passa pela origem.</p>
+<h3>Quando a lei não vale</h3>
+<p>No filamento de uma lâmpada, a corrente aquece o metal, e o aquecimento aumenta a resistência. A corrente cresce cada vez menos, e o gráfico se curva: o filamento é <b>não ôhmico</b>. A simulação usa um modelo simplificado, em que a resistência aumenta de modo uniforme com a tensão.</p>
+[[fig:c=1,U=12,R=6|Na lâmpada, a 12 V, a resistência subiu de 6 Ω para 24 Ω, e a corrente é de apenas 0,5 A.]]
+<div class="lva"><b>⚠ Atenção.</b> O <b>voltímetro</b> é ligado em paralelo, e o <b>amperímetro</b>, em série. E a corrente não se gasta: ela é a mesma antes e depois da lâmpada. O que se transforma é a energia.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um resistor de 4 Ω é ligado a uma bateria de 12 V. Qual é a corrente? Quanta carga o atravessa em 1 minuto?</p>
+<p><b>Resolução:</b></p>
+<ul><li>i = U/R = 12/4 = <b>3 A</b>.</li><li>Q = i · Δt = 3 · 60 = <b>180 C</b>.</li></ul>
+<p>[[exp:c=0,U=12,R=4|Conferir na simulação]]</p>
+<h3>No dia a dia</h3>
+<p>O celular, o chuveiro e a geladeira trazem na etiqueta a tensão e a potência ou a corrente. Um aparelho feito para 127 V, ligado em 220 V, recebe corrente maior que a prevista e pode queimar. E o corpo humano também tem resistência, menor quando a pele está molhada: por isso, nunca mexa em aparelhos ligados com as mãos ou os pés molhados.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Lâmpadas de filamento costumam queimar no instante em que são acesas. O que a resistência do filamento frio tem a ver com isso?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Corrente é carga por tempo: i = Q/Δt.</li><li>Resistor ôhmico: U = R·i, com gráfico em linha reta.</li><li>Filamento de lâmpada: a resistência cresce com a temperatura.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra gráficos de tensão por corrente, a ligação de medidores e o modelo de corrente nos metais. Os vestibulares pedem contas com U = R·i e i = Q/Δt.</p>`);
+
+LV('mapa-do-campo-eletrico',`<h3>Uma força que atravessa o vazio</h3>
+<p>Duas esferas eletrizadas estão presas à bancada. Uma pequena carga, solta perto delas, é empurrada ou puxada sem que nada a toque. No século XIX, o inglês <b>Michael Faraday</b> propôs uma maneira de entender isso: cada carga modifica o espaço ao seu redor. Essa modificação é o <b>campo elétrico</b>.</p>
+[[fig:|Esferas de +4 nC e −4 nC: as linhas saem da positiva e chegam à negativa.]]
+<h3>Definição de campo elétrico</h3>
+<p>Para descobrir o campo num ponto, coloca-se ali uma pequena <b>carga de prova</b> q e mede-se a força F sobre ela:</p>
+<div class="lveq">E = F / q<small>E em N/C · F em newtons · q em coulombs</small></div>
+<p>O campo já estava lá antes: a carga de prova apenas o revela. Se q é positiva, a força tem o sentido do campo; se é negativa, tem o sentido contrário.</p>
+<p>[[exp:p=1|Carga de prova positiva]] [[exp:p=-1|Carga de prova negativa]]</p>
+<h3>O campo de uma carga puntiforme</h3>
+<p>Juntando a definição com a lei de Coulomb, obtém-se o campo criado por uma carga Q:</p>
+<div class="lveq">E = k · |Q| / d²<small>k = 9·10⁹ N·m²/C² · d em metros</small></div>
+<p>O campo <b>se afasta</b> das cargas positivas e <b>aponta para</b> as negativas. Como na força, dobrar a distância divide o campo por quatro.</p>
+[[fig:q1=4,q2=0,x=2,y=0|Uma só carga de +4 nC: linhas em todas as direções e, a 10 cm, campo de 3 600 N/C.]]
+<h3>Somando campos</h3>
+<p>Com mais de uma carga, calcula-se o campo de cada uma e faz-se a <b>soma vetorial</b>. Entre duas cargas iguais há um ponto em que os campos se anulam; entre cargas opostas, eles se reforçam.</p>
+<p>[[exp:q1=4,q2=4,x=0,y=0|Cargas iguais: ponto médio]] [[exp:q1=4,q2=-4,x=0,y=0|Cargas opostas: ponto médio]]</p>
+<h3>Linhas de campo</h3>
+<p>As <b>linhas de campo</b> são um desenho do campo. Elas saem das cargas positivas e chegam às negativas; em cada ponto, o campo é tangente à linha; onde estão mais juntas, o campo é mais intenso. Duas linhas nunca se cruzam, pois em cada ponto só existe um campo resultante.</p>
+<div class="lva"><b>⚠ Atenção.</b> A linha de campo não é a trajetória da carga. Ela mostra a direção da <b>força</b> em cada ponto.</div>
+<h3>Exemplo resolvido</h3>
+<p>Cargas de +4 nC e −4 nC estão a 16 cm uma da outra. Qual é o campo no ponto que fica 6 cm acima do ponto médio?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Distância do ponto a cada carga: d = √(8² + 6²) = 10 cm = 0,1 m.</li><li>Campo de cada carga: E = 9·10⁹ · 4·10⁻⁹ ÷ 0,1² = 3 600 N/C.</li><li>As componentes verticais se cancelam; as horizontais se somam: E = 2 · 3600 · 0,8 = <b>5 760 N/C</b>, no sentido da carga negativa.</li></ul>
+<p>[[exp:q1=4,q2=-4,x=0,y=6|Conferir na simulação]]</p>
+<h3>No dia a dia</h3>
+<p>Dentro de uma caixa de metal fechada, as cargas da superfície se arrumam de modo que o campo externo não chega ao interior. É a <b>gaiola de Faraday</b>, que protege os ocupantes de um carro durante uma tempestade e atrapalha o sinal do celular no elevador. Filtros eletrostáticos usam campos intensos para retirar o pó da fumaça de chaminés.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Embrulhe um celular em papel-alumínio e ligue para ele. Por que a chamada costuma falhar?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>E = F/q; para uma carga puntiforme, em módulo, E = k · Q / d².</li><li>O campo sai das cargas positivas e chega às negativas.</li><li>Campos de várias cargas se somam como vetores.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem cobra a blindagem eletrostática. Os vestibulares pedem o campo resultante de duas cargas, o ponto de campo nulo e a interpretação das linhas.</p>`);
