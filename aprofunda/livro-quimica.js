@@ -863,3 +863,90 @@ LV('refinaria-de-petroleo',`<h3>Do mesmo petróleo, o diesel, a gasolina e o gá
 <div class="lvr"><b>Em resumo</b><ul><li>Petróleo: mistura de hidrocarbonetos separada por destilação fracionada.</li><li>Moléculas maiores: maior ponto de ebulição, saem mais embaixo.</li><li>Biocombustíveis reduzem o CO₂ fóssil emitido.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra a destilação do petróleo, combustíveis fósseis e renováveis, biodiesel e etanol, com foco ambiental. Os vestibulares pedem a relação entre estrutura e ponto de ebulição e as reações de combustão.</p>`);
+
+
+LV('balanca-de-lavoisier',`<h3>Para onde vai a massa quando algo queima?</h3>
+<p>Uma folha de papel queima e resta um pouco de cinza. Parece que a matéria sumiu. No século XVIII, o francês <b>Antoine Lavoisier</b> fez reações em recipientes fechados, pesou tudo antes e depois e encontrou sempre a mesma massa. A parte que parecia perdida tinha virado gás.</p>
+<div class="lveq">massa dos reagentes = massa dos produtos<small>lei de Lavoisier, válida em sistema fechado</small></div>
+<h3>O que acontece numa reação química</h3>
+<p>Os <b>reagentes</b> são as substâncias do início, e os <b>produtos</b> são as que se formam. Durante a reação, ligações entre átomos se rompem e outras se formam. Os átomos são os mesmos, em nova arrumação. Por isso a massa não muda.</p>
+[[fig:rx=0,a=1,b=1,c=1|Sem balancear, há 2 átomos de O nos reagentes e só 1 no produto: a balança pende para a esquerda.]]
+<h3>Coeficiente e índice</h3>
+<p>Em 2 H₂O, aparecem dois números com papéis diferentes:</p>
+<ul><li>o <b>índice</b> (o 2 pequeno do H₂) diz quantos átomos há em cada molécula e define a substância;</li><li>o <b>coeficiente</b> (o 2 grande, na frente) diz quantas moléculas participam.</li></ul>
+<div class="lva"><b>⚠ Atenção.</b> Ao balancear, só os coeficientes mudam. Mexer no índice é trocar de substância: H₂O é água, H₂O₂ é água oxigenada.</div>
+<h3>Como balancear por tentativas</h3>
+<ul><li>Comece pelo elemento que aparece em uma só substância de cada lado, de preferência um metal ou o carbono.</li><li>Acerte depois o hidrogênio.</li><li>Deixe para o fim a substância simples, como O₂ ou H₂: mudar o coeficiente dela não desarruma os outros elementos.</li><li>Confira tudo e reduza aos menores números inteiros.</li></ul>
+[[fig:rx=0,a=2,b=1,c=2|2 H₂ + O₂ → 2 H₂O: 4 átomos de H e 2 de O de cada lado, 36 u em cada prato.]]
+<p>[[exp:rx=1,a=1,b=3,c=2|Síntese da amônia]] [[exp:rx=3,a=4,b=3,c=2|Oxidação do ferro]] [[exp:rx=0,a=4,b=2,c=4|Dá para simplificar?]]</p>
+<h3>Exemplo resolvido</h3>
+<p>Balanceie a combustão do metano, CH₄ + O₂ → CO₂ + H₂O, e confira a conservação da massa (C = 12 u, H = 1 u, O = 16 u).</p>
+<p><b>Resolução:</b></p>
+<ul><li>Carbono: 1 de cada lado. Já está certo.</li><li>Hidrogênio: 4 à esquerda, logo são 2 H₂O à direita.</li><li>Oxigênio: à direita há 2 + 2 = 4 átomos, logo são 2 O₂ à esquerda.</li></ul>
+<div class="lveq">CH₄ + 2 O₂ → CO₂ + 2 H₂O<small>equação balanceada</small></div>
+<ul><li>Massa: 16 + 64 = 80 u nos reagentes; 44 + 36 = 80 u nos produtos.</li></ul>
+<p>[[exp:rx=2,a=1,b=2,c=1,d=2|Conferir na balança]]</p>
+<h3>No dia a dia</h3>
+<p>A palha de aço ganha massa ao enferrujar, porque o oxigênio do ar se junta ao ferro. A vela perde massa ao queimar, porque o gás carbônico e o vapor de água vão para o ar. Se tudo ficasse num pote fechado, a balança não mudaria em nenhum dos dois casos.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Um comprimido efervescente é colocado num copo com água sobre a balança. A massa indicada vai diminuindo. Lavoisier estava errado?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Numa reação, os átomos se rearranjam e a massa se conserva.</li><li>Balancear é igualar os átomos de cada elemento usando coeficientes.</li><li>O índice não muda, e usam-se os menores inteiros.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem traz equações para balancear dentro de problemas de combustão, poluição e indústria. Os vestibulares pedem a soma dos menores coeficientes e cálculos com a lei de Lavoisier.</p>`);
+
+LV('bancada-do-mol',`<h3>Como contar o que não se vê?</h3>
+<p>Numa colher de água há mais moléculas do que estrelas na nossa galáxia. Contar uma por uma é impossível. A saída é a mesma de quem vende parafusos: em vez de contar, <b>pesar</b>. Se você sabe quanto pesa um pacote, a balança informa quantos pacotes há.</p>
+[[fig:s=0,m=36|36 g de água correspondem a 2 mol, ou seja, duas caixas cheias.]]
+<h3>O mol e a constante de Avogadro</h3>
+<p>O pacote da Química é o <b>mol</b>. Ele contém cerca de 6,02 × 10²³ partículas, que podem ser átomos, moléculas ou íons.</p>
+<div class="lveq">1 mol ≈ 6,02 × 10²³ partículas<small>constante de Avogadro</small></div>
+<p>Escrito por extenso, seria 602 seguido de 21 zeros.</p>
+<h3>Massa molar</h3>
+<p>O valor do mol foi escolhido de um jeito muito prático: a massa de 1 mol, em gramas, tem o mesmo número da massa da partícula em unidades de massa atômica (u). Um átomo de ferro tem 56 u; 1 mol de ferro tem 56 g. Para uma substância composta, somam-se as massas dos átomos da fórmula:</p>
+<ul><li>água, H₂O: 2·1 + 16 = <b>18 g/mol</b>;</li><li>sal de cozinha, NaCl: 23 + 35,5 = <b>58,5 g/mol</b>;</li><li>açúcar, C₁₂H₂₂O₁₁: 12·12 + 22·1 + 11·16 = <b>342 g/mol</b>.</li></ul>
+<p>[[exp:s=0,m=18|1 mol de água]] [[exp:s=3,m=56|1 mol de ferro]] [[exp:s=4,m=27|1 mol de alumínio]] [[exp:s=2,m=342|1 mol de açúcar]]</p>
+<h3>Da massa à quantidade</h3>
+<div class="lveq">n = m / M<small>n em mol, m em gramas, M em g/mol</small></div>
+<p>Com a mesma massa, quem tem menor massa molar tem mais partículas.</p>
+[[fig:s=3,m=36|36 g de ferro são só 0,64 mol: a mesma massa da água, com menos de um terço das partículas.]]
+<div class="lva"><b>⚠ Atenção.</b> 1 mol de moléculas não é 1 mol de átomos. Cada molécula de água tem 3 átomos; logo, 1 mol de água tem 3 mols de átomos.</div>
+<h3>Exemplo resolvido</h3>
+<p>Quantas moléculas há em 171 g de açúcar (342 g/mol)?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Quantidade: n = 171/342 = <b>0,5 mol</b>.</li><li>Moléculas: N = 0,5 · 6,02 × 10²³ = <b>3,01 × 10²³</b>.</li></ul>
+<p>[[exp:s=2,m=171|Conferir na balança]]</p>
+<h3>No dia a dia</h3>
+<p>O exame de sangue pode trazer o sódio em <b>mmol/L</b>, milésimos de mol por litro. Em farmácias, estações de tratamento de água e indústrias, as reações dependem do número de partículas, mas o que se mede é a massa. O mol faz a ponte entre as duas coisas.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Uma dúzia de ovos e uma dúzia de melancias têm o mesmo número de unidades. Por que as massas são tão diferentes? O que isso tem a ver com a massa molar?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>1 mol tem cerca de 6,02 × 10²³ partículas.</li><li>Massa molar é a massa de 1 mol, em g/mol.</li><li>n = m/M liga a balança ao número de partículas.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem pede a conversão entre massa, mol e número de partículas em contextos de saúde, alimentação e ambiente. Nos vestibulares, aparecem também o número de átomos e a massa de uma única molécula.</p>`);
+
+LV('pistao-dos-gases',`<h3>O que empurra as paredes?</h3>
+<p>Tampe a ponta de uma seringa cheia de ar e aperte o êmbolo. No começo é fácil, depois fica cada vez mais difícil. Há algo lá dentro empurrando de volta: são as partículas do ar, que batem nas paredes sem parar.</p>
+[[fig:|1 mol de gás a 27 °C num cilindro de 12,3 L: pressão de 2 atm.]]
+<h3>Pressão, volume e temperatura</h3>
+<p>Num gás, as partículas estão muito afastadas e se movem em todas as direções. Três grandezas descrevem seu estado:</p>
+<ul><li><b>volume</b>: o espaço do recipiente, pois o gás ocupa tudo;</li><li><b>pressão</b>: o efeito das batidas nas paredes, medido em atm ou pascal;</li><li><b>temperatura</b>: ligada à agitação das partículas, medida em kelvin.</li></ul>
+<div class="lveq">T(K) = T(°C) + 273<small>nas contas com gases, use sempre kelvin</small></div>
+<h3>As três transformações</h3>
+<p><b>Isotérmica (T constante).</b> Com metade do volume, as batidas ficam duas vezes mais frequentes e a pressão dobra. O produto P·V não muda, e o gráfico é uma hipérbole.</p>
+[[fig:V=6.1|Com cerca de metade do volume, a pressão praticamente dobra: 4 atm.]]
+<p><b>Isobárica (P constante).</b> Aquecido, o gás se expande: V/T é constante. É assim que o balão de ar quente sobe.</p>
+<p><b>Isocórica (V constante).</b> Aquecido num recipiente rígido, o gás aumenta de pressão: P/T é constante.</p>
+<p>[[exp:V=12.3,T=27,n=1|Ponto de partida]] [[exp:V=24.6,T=27,n=1|Dobrar o volume]] [[exp:V=12.3,T=327,n=1|Dobrar T: 600 K]] [[exp:V=12.3,T=27,n=2|Dobrar o gás]]</p>
+<h3>A equação de Clapeyron</h3>
+<div class="lveq">P · V = n · R · T<small>R = 0,082 atm·L/(mol·K)</small></div>
+<p>Ela vale para o <b>gás ideal</b>, um modelo em que as partículas não se atraem e têm volume desprezível. Os gases reais se aproximam dele em pressões baixas e temperaturas altas. Se a quantidade de gás não muda, pode-se comparar dois estados:</p>
+<div class="lveq">P₁ · V₁ / T₁ = P₂ · V₂ / T₂<small>mesma quantidade de gás</small></div>
+<div class="lva"><b>⚠ Atenção.</b> Passar de 20 °C para 40 °C não dobra a pressão. Em kelvin, a temperatura vai de 293 para 313, um aumento de apenas 7%.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um cilindro de 8,2 L contém 2 mol de gás a 127 °C. Qual é a pressão?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Temperatura: T = 127 + 273 = 400 K.</li><li>P = n·R·T/V = 2 · 0,082 · 400/8,2 = 65,6/8,2 = <b>8 atm</b>.</li></ul>
+<p>[[exp:V=8.2,T=127,n=2|Conferir no pistão]]</p>
+<h3>No dia a dia</h3>
+<p>A pressão do pneu deve ser medida com ele frio, porque rodar aquece o ar e aumenta a leitura. A garrafa plástica fechada murcha na geladeira porque o ar de dentro esfria e empurra menos. E a lata de aerossol não pode ir ao fogo: com volume fixo, a pressão sobe até ela estourar.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Por que os pacotes de salgadinho ficam estufados quando são levados para uma cidade no alto da serra?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>A pressão vem das batidas das partículas.</li><li>P·V = n·R·T, com T em kelvin.</li><li>T constante: P e V inversamente proporcionais. P constante: V proporcional a T. V constante: P proporcional a T.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem pede a explicação de situações com pneus, seringas, balões e panelas de pressão. Os vestibulares cobram cálculos com a equação de Clapeyron e a leitura de gráficos.</p>`);
