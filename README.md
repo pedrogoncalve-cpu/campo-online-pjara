@@ -2,7 +2,7 @@
 
 **Educação do campo, no campo e para o campo.**
 
-392 simulações interativas cobrindo todas as disciplinas do ensino médio que caem no Enem (65 de Física, 27 de Química, 29 de Biologia, 30 de Matemática, 22 de História, 21 de Geografia, 16 de Filosofia, 17 de Sociologia, 22 de Português, 10 de Inglês, 9 de Espanhol, 14 de Artes, 13 de Educação Física), ligadas à vida no campo: caixa d'água, cisterna, roçado, feira, reisado, cordel, açude, forró e muito mais.
+395 simulações interativas cobrindo todas as disciplinas do ensino médio que caem no Enem (65 de Física, 27 de Química, 29 de Biologia, 30 de Matemática, 22 de História, 21 de Geografia, 16 de Filosofia, 17 de Sociologia, 22 de Português, 10 de Inglês, 9 de Espanhol, 14 de Artes, 13 de Educação Física), ligadas à vida no campo: caixa d'água, cisterna, roçado, feira, reisado, cordel, açude, forró e muito mais.
 
 Cada experimento tem uma cena que reage aos controles, as contas passo a passo, um resumo do conteúdo, uma dica do mascote Campina e 5 questões no estilo Enem com correção.
 

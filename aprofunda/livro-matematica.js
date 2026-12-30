@@ -880,3 +880,90 @@ LV('angulos-e-poligonos',`<h3>O piso que encaixa sem buracos</h3>
 <div class="lvr"><b>Em resumo</b><ul><li>Soma dos ângulos internos: (n − 2)·180°.</li><li>Polígono regular: aᵢ = S/n; aₑ = 360°/n.</li><li>Ladrilha o plano se os ângulos em cada vértice somam 360°.</li></ul></div>
 <h3>Como cai no Enem e nos vestibulares</h3>
 <p>O Enem cobra ângulos de polígonos em pisos, mosaicos, logotipos e estruturas. Os vestibulares pedem também diagonais, polígonos inscritos e circunscritos.</p>`);
+
+
+LV('equacao-na-balanca',`<h3>Quanto pesa cada caixa?</h3>
+<p>Num prato da balança há 3 caixas iguais e 5 bolinhas de 1 kg. No outro, 20 bolinhas. A balança está em equilíbrio. Sem abrir as caixas, dá para saber a massa de cada uma? Dá, e o raciocínio usado para isso é o que se chama <b>resolver uma equação</b>.</p>
+[[fig:a=3,b=5,c=0,d=20,k=5|Com x = 5, os dois pratos valem 20: a balança se equilibra.]]
+<h3>A linguagem das equações</h3>
+<p>Chamando de x a massa de uma caixa, a situação vira:</p>
+<div class="lveq">3x + 5 = 20<small>equação do 1º grau na incógnita x</small></div>
+<p>O valor desconhecido é a <b>incógnita</b>. O número que multiplica x é o <b>coeficiente</b>. A <b>solução</b> é o valor de x que torna a igualdade verdadeira.</p>
+<h3>A regra da balança</h3>
+<p>Para manter o equilíbrio, tudo o que se faz num prato deve ser feito no outro. Podemos somar, subtrair, multiplicar ou dividir os dois lados pelo mesmo número (na multiplicação e na divisão, diferente de zero).</p>
+<ul><li>Tire 5 dos dois lados: 3x = 15.</li><li>Divida os dois lados por 3: x = 5.</li></ul>
+<p>[[exp:a=3,b=5,c=0,d=20,k=5,p=0|Equação]] [[exp:a=3,b=5,c=0,d=20,k=5,p=2|Tirar 5]] [[exp:a=3,b=5,c=0,d=20,k=5,p=3|Dividir por 3]]</p>
+<div class="lva"><b>⚠ Atenção.</b> “Passar para o outro lado” é só um atalho para fazer a mesma operação nos dois lados. O que estava somando aparece subtraindo, e o que estava multiplicando aparece dividindo.</div>
+<h3>Quando há x dos dois lados</h3>
+<p>Comece tirando a mesma quantidade de x de cada prato, até que sobre x em um lado só.</p>
+[[fig:a=4,b=3,c=2,d=15,k=6,p=1|De 4x + 3 = 2x + 15, tirando 2x de cada lado, sobra 2x + 3 = 15.]]
+<h3>Nenhuma ou infinitas soluções</h3>
+<p>Às vezes, todos os x se cancelam. Em 2x + 3 = 2x + 8, sobra 3 = 8, que é falso: a equação <b>não tem solução</b>. Em 2x + 3 = 2x + 3, sobra 3 = 3, que é sempre verdadeiro: <b>qualquer valor</b> serve.</p>
+<p>[[exp:a=2,b=3,c=2,d=8,p=1|Sem solução]] [[exp:a=2,b=3,c=2,d=3,p=1|Infinitas soluções]]</p>
+<h3>Exemplo resolvido</h3>
+<p>Uma academia cobra matrícula de R$ 60 e mensalidade de R$ 70. Outra não cobra matrícula, e a mensalidade é de R$ 85. Depois de quantos meses o gasto total é o mesmo?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Seja x o número de meses. Os gastos são 60 + 70x e 85x.</li><li>Igualando: 60 + 70x = 85x.</li><li>Tirando 70x dos dois lados: 60 = 15x.</li><li>Dividindo por 15: x = <b>4 meses</b>.</li><li>Conferindo: 60 + 280 = 340 e 85 · 4 = 340.</li></ul>
+<h3>No dia a dia</h3>
+<p>Toda conta com uma parte fixa e uma parte que varia leva a uma equação do 1º grau: a corrida por aplicativo, o plano de celular, o aluguel de um salão com taxa de limpeza. Sabendo o total pago, você descobre a quantidade usada.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Ana pensou num número, somou 4, dobrou o resultado e encontrou 22. Que número era? Escreva a equação antes de responder.</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Equação é uma igualdade com incógnita.</li><li>Faça a mesma operação dos dois lados até isolar x.</li><li>Confira substituindo o valor na equação original.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>No Enem, o desafio costuma ser transformar o texto em equação. Os vestibulares cobram também equações com frações, com parênteses e com parâmetros.</p>`);
+
+LV('maquina-de-funcoes',`<h3>Uma máquina que segue uma regra</h3>
+<p>Imagine uma máquina que recebe um número, dobra e soma 1. Entra 3, sai 7. Entra 10, sai 21. Se você colocar 3 de novo amanhã, sairá 7 de novo. Essa certeza, de que <b>cada entrada tem uma única saída</b>, é a ideia central de função.</p>
+[[fig:f=0,a=2,b=1,x=3|Regra “dobrar e somar 1”: para a entrada 3, a saída é 7.|3]]
+<h3>Como se escreve</h3>
+<div class="lveq">f(x) = 2x + 1<small>lê-se “f de x é igual a 2x mais 1”</small></div>
+<p>A letra x é a <b>variável independente</b>, a entrada. O valor f(x), também chamado de y, é a <b>variável dependente</b>, a saída. Para calcular f(3), troque x por 3 em todos os lugares: f(3) = 2 · 3 + 1 = 7.</p>
+<div class="lva"><b>⚠ Atenção.</b> f(3) não é “f vezes 3”. E, ao trocar x por um número negativo, use parênteses: se f(x) = x², então f(−3) = (−3)² = 9.</div>
+<h3>Domínio e imagem</h3>
+<p>O <b>domínio</b> reúne as entradas permitidas, e a <b>imagem</b>, as saídas que aparecem. Trabalhando com números reais, dois cuidados resolvem quase tudo:</p>
+<ul><li>o denominador não pode ser zero: em f(x) = 1/x, x ≠ 0;</li><li>dentro da raiz quadrada não pode haver número negativo: em f(x) = √x, x ≥ 0.</li></ul>
+<p>[[exp:f=3,a=1,b=0,x=0|Dividir por zero?]] [[exp:f=2,a=1,b=0,x=-4|Raiz de negativo?]] [[exp:f=1,a=1,b=0,x=-2|Elevar ao quadrado]]</p>
+<h3>O gráfico e o teste da reta vertical</h3>
+<p>Cada entrada x e sua saída y formam um ponto (x; y) do plano cartesiano. Todos os pontos juntos desenham o gráfico. Para saber se uma curva é gráfico de função, imagine retas verticais: se alguma cortar a curva em dois pontos, a mesma entrada teria duas saídas.</p>
+[[fig:f=4,x=4|A regra y² = x devolve 2 e −2 para a entrada 4: não é função.|3]]
+<p>O contrário é permitido: entradas diferentes podem ter a mesma saída. Em f(x) = x², tanto 2 quanto −2 levam a 4.</p>
+<h3>Exemplo resolvido</h3>
+<p>Uma gráfica cobra R$ 5 pela encadernação e R$ 0,50 por página impressa. Escreva o preço em função do número de páginas e calcule o preço de uma apostila de 80 páginas.</p>
+<p><b>Resolução:</b></p>
+<ul><li>Entrada: x, o número de páginas. Saída: P(x), o preço em reais.</li><li>P(x) = 0,5x + 5.</li><li>P(80) = 0,5 · 80 + 5 = 45. O preço é <b>R$ 45,00</b>.</li><li>Neste problema, o domínio só tem números naturais: não existe meia página nem página negativa.</li></ul>
+<h3>No dia a dia</h3>
+<p>O preço da carne é função do peso. A altura de uma criança é função da idade. O tempo de uma viagem, com velocidade constante, é função da distância. Sempre que um valor fica determinado por outro, há uma função por trás.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Numa turma, associe cada estudante ao seu mês de nascimento. É função? E se associarmos cada mês aos estudantes que nasceram nele?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Função: cada entrada tem uma única saída.</li><li>Domínio são as entradas; imagem são as saídas.</li><li>Uma reta vertical corta o gráfico no máximo uma vez.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem pede para escolher a expressão que descreve uma situação, ler gráficos e calcular valores. Os vestibulares cobram domínio, imagem e a construção do gráfico.</p>`);
+
+LV('bola-na-altura-certa',`<h3>Uma bola, uma altura, dois instantes</h3>
+<p>No pátio da escola, uma bola é lançada para cima a 15 m/s. Na parede há uma marca a 10 m de altura. A bola passa pela marca subindo e, pouco depois, passa de novo descendo. O problema tem <b>duas respostas</b>, e isso é típico das equações do 2º grau.</p>
+[[fig:|Lançada a 15 m/s, a bola está a 10 m de altura em 1 s e em 2 s.|1]]
+<h3>Do problema à equação</h3>
+<p>Com g = 10 m/s² e sem a resistência do ar, a altura é h = 15t − 5t². Queremos h = 10:</p>
+<div class="lveq">−5t² + 15t − 10 = 0<small>equação do 2º grau com a = −5, b = 15 e c = −10</small></div>
+<p>A forma geral é a·x² + b·x + c = 0, com a ≠ 0. Se a fosse zero, o termo ao quadrado sumiria e a equação seria do 1º grau.</p>
+<h3>O discriminante e as raízes</h3>
+<div class="lveq">Δ = b² − 4 · a · c<small>discriminante</small></div>
+<div class="lveq">x = (−b ± √Δ) / (2 · a)<small>fórmula das raízes, conhecida no Brasil como fórmula de Bhaskara</small></div>
+<p>O sinal de Δ diz quantas raízes reais existem:</p>
+<ul><li><b>Δ &gt; 0</b>: duas raízes diferentes. A bola passa duas vezes pela marca.</li><li><b>Δ = 0</b>: uma raiz dupla. A bola só toca a marca, no ponto mais alto.</li><li><b>Δ &lt; 0</b>: nenhuma raiz real. A bola não chega lá.</li></ul>
+<p>[[exp:v0=10,h0=0,H=3|Δ positivo]] [[exp:v0=10,h0=0,H=5|Δ igual a zero]] [[exp:v0=10,h0=0,H=8|Δ negativo]]</p>
+[[fig:v0=10,h0=0,H=5|Com 10 m/s, a altura máxima é 5 m: Δ = 0 e um único instante, 1 s.|1]]
+<h3>Raízes que não servem</h3>
+<p>A equação não sabe que t é tempo. Se a bola sai de 1,5 m de altura e queremos saber quando ela chega ao chão, uma das raízes é negativa. Ela resolve a equação, mas não o problema, e deve ser descartada.</p>
+<p>[[exp:v0=5,h0=1.5,H=0|Ver a raiz descartada]]</p>
+<h3>Atalhos úteis</h3>
+<ul><li><b>Sem o termo b</b>: em x² − 49 = 0, isole x² e lembre das duas raízes: x = 7 ou x = −7.</li><li><b>Sem o termo c</b>: em x² − 4x = 0, ponha x em evidência: x(x − 4) = 0, logo x = 0 ou x = 4.</li><li><b>Soma e produto</b>: a soma das raízes é −b/a e o produto é c/a. Em x² − 5x + 6 = 0, dois números que somam 5 e multiplicam 6 são 2 e 3.</li></ul>
+<div class="lva"><b>⚠ Atenção.</b> Em x² = 4x, não divida os dois lados por x: você perderia a raiz zero.</div>
+<h3>Exemplo resolvido</h3>
+<p>Um canteiro retangular tem 40 m² e o comprimento tem 3 m a mais que a largura. Quais são as medidas?</p>
+<p><b>Resolução:</b></p>
+<ul><li>Largura x e comprimento x + 3. A área é x(x + 3) = 40.</li><li>Organizando: x² + 3x − 40 = 0.</li><li>Δ = 9 + 160 = 169.</li><li>x = (−3 ± 13)/2, ou seja, x = 5 ou x = −8.</li><li>Uma medida não pode ser negativa: a largura é <b>5 m</b> e o comprimento é <b>8 m</b>.</li></ul>
+<h3>No dia a dia</h3>
+<p>Áreas, lançamentos, lucro de vendas e distância de frenagem dependem de uma grandeza ao quadrado. Por isso as equações do 2º grau aparecem na construção, no esporte, no comércio e no trânsito.</p>
+<div class="lvq"><b>💭 Para refletir.</b> Se a mesma bola fosse lançada na Lua, onde a gravidade é bem menor, os dois instantes ficariam mais próximos ou mais afastados?</div>
+<div class="lvr"><b>Em resumo</b><ul><li>Forma geral: a·x² + b·x + c = 0, com a ≠ 0.</li><li>O sinal de Δ informa quantas raízes reais há.</li><li>Confira se cada raiz faz sentido no problema.</li></ul></div>
+<h3>Como cai no Enem e nos vestibulares</h3>
+<p>O Enem usa o 2º grau em problemas de área, arrecadação e trajetória. Os vestibulares cobram o estudo de Δ, a soma e o produto das raízes e equações com parâmetros.</p>`);
