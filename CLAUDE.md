@@ -9,7 +9,7 @@ Usuário: Pedro, professor de física em Jaguaretama (CE). Responder sempre em p
 - Conteúdo extra em `aprofunda/`:
   - `livro-<disc>.js` = texto "Entenda" estilo livro didático.
   - `<disc>.js` = questões e aprofundamento.
-  - `enem.js` = questões oficiais do Enem (`ENQD` dados por chave, `ENQM` sim → chaves).
+  - `enem.js` = questões oficiais do Enem (`ENQD` dados por chave, `ENQM` sim → chaves, `ENQA` sims cuja questão é só de assunto próximo; figuras em `enem-img/`). Todo experimento deve ter pelo menos uma.
   - `trilha.js` = sequência didática: `TRILHA` (disciplina → unidades → ids em ordem), `PRE` (pré-requisitos de cada experimento: id de outro experimento ou `c:chave`), `CONC` (resumos de conteúdos sem experimento próprio).
 - `tex.js` = formatação de fórmulas (KaTeX, estilo LaTeX); `FR()` no app formata texto com fórmulas.
 - Tema claro/escuro via `light-dark()`; cenas (`.scene`, `.lvf`) sempre em tema claro.
