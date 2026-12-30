@@ -73,6 +73,17 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 ### No app
 - Barras comparativas de 43 cenas antigas: o nome agora fica dentro da barra, quase duas vezes maior. Na matriz energética, as fontes viraram legenda abaixo da barra.
 
+## Física: Impulso e quantidade de movimento (2 capítulos, revisados por IA em 30/12/2026)
+- **Fontes abertas**: OpenStax, *University Physics*, v. 1, cap. 9; provas e gabaritos do Enem (Inep), inclusive a 2ª aplicação de 2014.
+- **Contas**: questões numéricas e exemplos recalculados por script; questões só de texto relidas; todo desafio tem solução nos controles e nenhum começa cumprido.
+- **Enem**: gabaritos de 2014-64, 2014-79 (2ª aplicação), 2016-77 e 2022-105 conferidos nos PDFs do Inep.
+- **Experimentos novos**: a mesma parada, forças diferentes; recuo.
+- **Avisado no texto**: pulso de força triangular; limite de 25 N e tempos de parada do ovo são valores de modelo; ovo sem quique e sem peso durante a batida; carrinhos sem atrito e só nos dois casos extremos de colisão.
+- **Pendências**: o capítulo 1 tem só uma questão do Enem, porque o tema aparece pouco nas provas.
+
+### No app
+- “O ovo que cai no capim”: nomes dos pisos maiores no gráfico. “Colisão de carrinhos”: a legenda agora diz que é a energia cinética que não se conserva.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

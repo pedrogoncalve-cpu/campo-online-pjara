@@ -18,8 +18,8 @@ Energia potencial e conservação da energia | F3.1 | ladeira | A mola que lanç
 Potência e rendimento | F3.2 | bomba-solar | | CNT101 CNT106 | 23
 Fontes de energia e geração de eletricidade | F3.3 | catavento roda-dagua *matriz-energetica | | CNT106 CNT107 CNT309 | 8 23 26
 ## impulso Impulso e quantidade de movimento
-Impulso e quantidade de movimento | F2.1 | ovo-no-capim | | CNT204 CNT306 | 20
-Conservação e colisões | F4.1 F3.2 | carrinho-de-mao | Recuo: a explosão que separa dois carrinhos | CNT204 | 20
+Impulso e quantidade de movimento | F2.1 | ovo-no-capim | A mesma parada, forças diferentes | CNT204 CNT306 | 20
+Conservação e colisões | F4.1 F3.2 | carrinho-de-mao | Recuo: a mola que separa dois carrinhos | CNT204 | 20
 ## gravitacao Gravitação e Universo
 Do geocentrismo às leis de Kepler | F1.7 | | Órbita elíptica e as áreas de Kepler | CNT201 CNT204 | 3 20
 Gravitação universal e satélites | F2.4 F5.1 | saca-em-outro-planeta parabolica-satelite | | CNT204 | 20

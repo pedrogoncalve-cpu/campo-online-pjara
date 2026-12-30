@@ -41,7 +41,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
-| Física | F | 15 | 63 | 75 | 51 |
+| Física | F | 15 | 63 | 75 | 52 |
 | Matemática | M | 13 | 45 | 39 | 22 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **202** |
+| **Total** | | **120** | **419** | **396** | **203** |
 
 ## Física
 
@@ -94,8 +94,8 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| F4.1 | Impulso e quantidade de movimento | F2.1 | ovo-no-capim | – | CNT204, CNT306 | H20 | a fazer |
-| F4.2 | Conservação e colisões | F4.1, F3.2 | carrinho-de-mao | Recuo: a explosão que separa dois carrinhos | CNT204 | H20 | a fazer |
+| F4.1 | Impulso e quantidade de movimento | F2.1 | ovo-no-capim | A mesma parada, forças diferentes | CNT204, CNT306 | H20 | revisado por IA |
+| F4.2 | Conservação e colisões | F4.1, F3.2 | carrinho-de-mao | Recuo: a mola que separa dois carrinhos | CNT204 | H20 | revisado por IA |
 
 ### F5. Gravitação e Universo
 
