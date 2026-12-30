@@ -11591,7 +11591,7 @@ const TM={"irrigacao": "Hidrostática", "canoa-no-acude": "Hidrostática", "bomb
 const TRI=window.TRILHA||{},SEQI={},SEQU={},SEQL={};for(const d in TRI){SEQL[d]=[];TRI[d].forEach(([u,l],ui)=>l.forEach(id=>{SEQI[id]=SEQL[d].length;SEQU[id]=[ui+1,u];SEQL[d].push(id)}))}
 const UN=id=>SEQU[id]?SEQU[id][1]:TM[id];
 const TEMAS=d=>d!=='Todas'&&TRI[d]?TRI[d].map(x=>x[0]):[...new Set(SIMS.filter(s=>d==='Todas'||s.d===d).map(s=>UN(s.id)))];
-const SEQNB=s=>{const L=SEQL[s.d];if(!L)return null;const k=SEQI[s.id],f=id=>SIMS.find(x=>x.id===id);return{k,n:L.length,pv:k>0?f(L[k-1]):null,nx:k<L.length-1?f(L[k+1]):null}};
+const SEQNB=s=>{const L=SEQL[s.d];if(!L||SEQI[s.id]===undefined)return null;const k=SEQI[s.id],f=id=>SIMS.find(x=>x.id===id);return{k,n:L.length,pv:k>0?f(L[k-1]):null,nx:k<L.length-1?f(L[k+1]):null}};
 const PREBOX=s=>{const P=(window.PRE||{})[s.id]||[],C=window.CONC||{},LI=x=>FR(x);if(!P.length)return '';
  const it=P.map(p=>{if(p.startsWith('c:')){const c=C[p.slice(2)];if(!c)return '';return `<div class="prei"><b>${c[0]}</b><p>${LI(c[1])}</p></div>`}
   const o=SIMS.find(x=>x.id===p);if(!o)return '';let t=(o.con||'').replace(/<(?!\/?b>)[^>]+>/g,'');const m=t.slice(40).search(/[.!?](\s|$)/);if(m>=0)t=t.slice(0,40+m+1);
