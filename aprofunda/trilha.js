@@ -115,17 +115,25 @@ window.TRILHA={
 'Artes':[
  ['Cor, forma e imagem',['circulo-cromatico','cor-luz-rgb','perspectiva-ponto-de-fuga','proporcao-aurea','simetria-e-padroes']],
  ['Técnicas e linguagens',['xilogravura-espelhada','fotografia-exposicao','cinema-linguagem']],
- ['Música',['ritmo-e-andamento','notas-e-frequencias','tropicalia-e-mpb']],
- ['História da arte',['arte-afro-indigena','vanguardas-europeias','pop-art','arte-urbana']]],
+ ['Música',['ritmo-e-andamento','notas-e-frequencias','trio-pe-de-serra','tropicalia-e-mpb']],
+ ['História da arte',['linha-do-tempo-da-arte','arte-afro-indigena','vanguardas-europeias','pop-art','arte-urbana']],
+ ['Cultura popular e teatro',['patrimonio-cultural','manifestacoes-populares','teatro-do-oprimido']]],
 'Educação Física':[
- ['Corpo e exercício',['frequencia-cardiaca','sistemas-energeticos','principios-do-treinamento','hidratacao-no-calor']],
+ ['Jogos, danças e lutas',['jogos-populares','jogos-indigenas','dancas-populares','capoeira','lutas-e-capoeira']],
+ ['Corpo e exercício',['capacidades-fisicas','frequencia-cardiaca','sistemas-energeticos','principios-do-treinamento','hidratacao-no-calor']],
  ['Saúde',['atividade-fisica-oms','ergonomia-da-carga','postura-no-celular']],
- ['Práticas corporais e sociedade',['lutas-e-capoeira','praticas-de-aventura','esporte-espetaculo-doping','corpo-e-midia']]],
+ ['Esportes e aventura',['esportes-coletivos','esportes-paralimpicos','praticas-de-aventura']],
+ ['Corpo, esporte e sociedade',['esporte-espetaculo-doping','corpo-e-midia']]],
 'Espanhol':[
- ['Primeiros passos',['numeros-en-espanol','que-hora-es','conjugacion-presente']],
+ ['O espanhol no mundo',['paises-hispanos']],
+ ['Primeiros passos',['numeros-en-espanol','que-hora-es','articulos-contracciones','conjugacion-presente','muy-mucho']],
+ ['Português e espanhol: diferenças',['heterosemanticos','heterogenericos','heterotonicos']],
  ['Leitura em espanhol',['marcadores-del-discurso','generos-en-espanol','america-latina-temas']]],
 'Inglês':[
- ['Leitura em inglês',['skimming-scanning','cartoons-and-campaigns','global-issues']]]
+ ['Estratégias e vocabulário',['skimming-scanning','false-friends','prefixes-suffixes']],
+ ['Gramática em contexto',['simple-tenses','modal-verbs','reference-pronouns','phrasal-verbs']],
+ ['Gêneros textuais em inglês',['english-genres','cartoons-and-campaigns','pesticide-label','water-infographic']],
+ ['Inglês e sociedade',['anglicisms','global-issues']]]
 };
 
 window.CONC={
@@ -470,19 +478,42 @@ window.PRE={
 'fotografia-exposicao':['cor-luz-rgb','camara-escura'],
 'cinema-linguagem':['fotografia-exposicao'],
 'notas-e-frequencias':['ritmo-e-andamento','viola'],
-'tropicalia-e-mpb':['ritmo-e-andamento'],
-'vanguardas-europeias':['perspectiva-ponto-de-fuga'],
+'trio-pe-de-serra':['notas-e-frequencias'],
+'tropicalia-e-mpb':['ritmo-e-andamento','trio-pe-de-serra'],
+'arte-afro-indigena':['linha-do-tempo-da-arte'],
+'vanguardas-europeias':['linha-do-tempo-da-arte','perspectiva-ponto-de-fuga'],
 'pop-art':['vanguardas-europeias'],
 'arte-urbana':['pop-art'],
+'manifestacoes-populares':['patrimonio-cultural','arte-afro-indigena'],
 /* Educação Física */
+'jogos-indigenas':['jogos-populares'],
+'dancas-populares':['ritmo-e-andamento'],
+'capoeira':['abolicao-e-o-ceara'],
+'lutas-e-capoeira':['capoeira'],
+'esportes-coletivos':['jogos-populares'],
+'esportes-paralimpicos':['esportes-coletivos'],
 'sistemas-energeticos':['frequencia-cardiaca','respiracao-no-rocado'],
-'principios-do-treinamento':['sistemas-energeticos'],
+'principios-do-treinamento':['capacidades-fisicas','sistemas-energeticos'],
 'hidratacao-no-calor':['frequencia-cardiaca'],
 'postura-no-celular':['ergonomia-da-carga'],
-'esporte-espetaculo-doping':['principios-do-treinamento'],
+'esporte-espetaculo-doping':['esportes-coletivos','principios-do-treinamento'],
 /* Línguas */
 'que-hora-es':['numeros-en-espanol'],
+'muy-mucho':['classes-de-palavras'],
+'heterogenericos':['articulos-contracciones'],
+'heterotonicos':['acentuacao-grafica'],
+'marcadores-del-discurso':['heterosemanticos'],
 'generos-en-espanol':['marcadores-del-discurso'],
-'cartoons-and-campaigns':['skimming-scanning'],
-'global-issues':['skimming-scanning']
+'america-latina-temas':['paises-hispanos'],
+'false-friends':['skimming-scanning'],
+'prefixes-suffixes':['false-friends'],
+'modal-verbs':['simple-tenses'],
+'reference-pronouns':['skimming-scanning'],
+'phrasal-verbs':['simple-tenses'],
+'english-genres':['skimming-scanning'],
+'cartoons-and-campaigns':['english-genres'],
+'pesticide-label':['english-genres','modal-verbs'],
+'water-infographic':['english-genres','leitura-de-graficos'],
+'anglicisms':['false-friends'],
+'global-issues':['skimming-scanning','english-genres']
 };
