@@ -47,12 +47,12 @@ Refração da luz | F9.1 M7.1 | pesca-de-zagaia arco-iris | Reflexão total | CN
 Lentes | F9.4 | lupa-na-folha | Construa a imagem na lente | CNT301 | 1 18
 O olho humano e os instrumentos ópticos | F9.5 | oculos-da-vovo | O olho que focaliza | CNT301 CNT308 | 1 2
 ## ondas Ondulatória e acústica
-Oscilações e movimento harmônico | F3.2 F1.7 | balanco | O pêndulo e o que muda o seu período | CNT204 CNT301 | 1
-Ondas: tipos e equação fundamental | F10.1 | ondas-no-acude | Pulso na corda: transversal e longitudinal | CNT301 | 1
-Reflexão, difração e interferência | F10.2 | duas-pedras difracao | | CNT301 | 1
+Oscilações e movimento harmônico | F3.2 F1.7 | balanco | O que muda o período do pêndulo; Massa, mola e o gráfico da oscilação | CNT204 CNT301 | 1
+Ondas: tipos e equação fundamental | F10.1 | ondas-no-acude | A onda passa, a matéria fica; O pulso na corda esticada | CNT301 | 1
+Reflexão, difração e interferência | F10.2 | duas-pedras difracao | A onda chega ao raso; Duas ondas no mesmo lugar | CNT301 | 1
 O som | F10.2 | trovao eco-na-serra barulho-do-trator | | CNT301 CNT306 | 1 2
-Cordas, tubos e instrumentos musicais | F10.3 F10.4 | viola pifano batimento *notas-e-frequencias | | CNT301 | 1
-Efeito Doppler | F10.4 | doppler | | CNT301 | 1
+Cordas, tubos e instrumentos musicais | F10.3 F10.4 | viola pifano batimento *notas-e-frequencias | A receita do timbre | CNT301 | 1
+Efeito Doppler | F10.4 | doppler | As frentes de onda espremidas | CNT301 | 1
 ## ondas-eletromagneticas Ondas eletromagnéticas
 O espectro eletromagnético | F10.2 | radio-do-sitio espectro-sol | | CNT103 CNT308 | 1 2 22
 Luz como onda: interferência e polarização | F10.3 F11.1 | oculos-polarizados | A dupla fenda de Young | CNT301 CNT201 | 1 22

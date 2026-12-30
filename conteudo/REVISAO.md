@@ -130,6 +130,18 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 - “O arco-íris depois da chuva”: o caminho da luz na gota foi recalculado, pois o vermelho saía menos inclinado que o violeta. Letreiro do Sol sem sobreposição. “A lupa”: letra F e medidas separadas.
 - Unidade 7: a questão 46 de 2016 estava como 2ª aplicação; é da 3ª.
 
+## Física: Ondulatória e acústica (6 capítulos, revisados por IA em 30/12/2026)
+- **Fontes abertas**: OpenStax, *University Physics*, v. 1, caps. 15 a 17, e v. 3, cap. 1; *Astronomy 2e* (efeito Doppler e expansão do Universo); NR 15, anexo 1 (Ministério do Trabalho); provas e gabaritos do Enem (Inep).
+- **Contas**: 101 resultados (exemplos, questões, desafios e Enem) recalculados por script; questões só de texto relidas; todo desafio tem solução nos controles e nenhum começa cumprido.
+- **Enem**: gabaritos de 1ª, 2ª e 3ª aplicação conferidos nos PDFs do Inep. A ilustração da questão 65 de 2013 foi omitida, com aviso.
+- **Experimentos novos**: pêndulo; massa e mola; a onda que passa; pulso na corda; a onda chega ao raso; soma de duas ondas; a receita do timbre; as frentes de onda (Doppler e onda de choque).
+- **Corrigido**: rótulos sobrepostos em seis figuras; duas fórmulas largas divididas; exemplo da estrela refeito com outra linha do hidrogênio; na questão 87 de 2013, a resolução avisa que a explicação do micro-ondas no enunciado é simplificada.
+- **Avisado no texto**: pêndulo só até cerca de 15°; mola sem massa e sem atrito; v = √(gh) só em água rasa para a onda; reflexão parcial não desenhada; som em campo aberto; ventre na ponta do tubo; frentes exageradas no carro de som; som sempre a 340 m/s no cone de choque.
+- **Pendências**: só uma questão do Enem em Efeito Doppler, sobre a lei de Hubble (a busca por palavras nas provas não achou outra); intervalo de 0,1 s do eco e níveis das máquinas são valores usuais, sem fonte específica.
+
+### No app
+- Questão 135 de 2023: ponto a mais no enunciado retirado.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

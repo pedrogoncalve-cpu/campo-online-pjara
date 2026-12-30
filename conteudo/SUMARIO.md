@@ -41,7 +41,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
-| Física | F | 15 | 63 | 75 | 61 |
+| Física | F | 15 | 63 | 75 | 67 |
 | Matemática | M | 13 | 45 | 39 | 22 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **212** |
+| **Total** | | **120** | **419** | **396** | **218** |
 
 ## Física
 
@@ -147,12 +147,12 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| F10.1 | Oscilações e movimento harmônico | F3.2, F1.7 | balanco | O pêndulo e o que muda o seu período | CNT204, CNT301 | H1 | a fazer |
-| F10.2 | Ondas: tipos e equação fundamental | F10.1 | ondas-no-acude | Pulso na corda: transversal e longitudinal | CNT301 | H1 | a fazer |
-| F10.3 | Reflexão, difração e interferência | F10.2 | duas-pedras, difracao | – | CNT301 | H1 | a fazer |
-| F10.4 | O som | F10.2 | trovao, eco-na-serra, barulho-do-trator | – | CNT301, CNT306 | H1, H2 | a fazer |
-| F10.5 | Cordas, tubos e instrumentos musicais | F10.3, F10.4 | viola, pifano, batimento, notas-e-frequencias\* | – | CNT301 | H1 | a fazer |
-| F10.6 | Efeito Doppler | F10.4 | doppler | – | CNT301 | H1 | a fazer |
+| F10.1 | Oscilações e movimento harmônico | F3.2, F1.7 | balanco | O que muda o período do pêndulo; Massa, mola e o gráfico da oscilação | CNT204, CNT301 | H1 | revisado por IA |
+| F10.2 | Ondas: tipos e equação fundamental | F10.1 | ondas-no-acude | A onda passa, a matéria fica; O pulso na corda esticada | CNT301 | H1 | revisado por IA |
+| F10.3 | Reflexão, difração e interferência | F10.2 | duas-pedras, difracao | A onda chega ao raso; Duas ondas no mesmo lugar | CNT301 | H1 | revisado por IA |
+| F10.4 | O som | F10.2 | trovao, eco-na-serra, barulho-do-trator | – | CNT301, CNT306 | H1, H2 | revisado por IA |
+| F10.5 | Cordas, tubos e instrumentos musicais | F10.3, F10.4 | viola, pifano, batimento, notas-e-frequencias\* | A receita do timbre | CNT301 | H1 | revisado por IA |
+| F10.6 | Efeito Doppler | F10.4 | doppler | As frentes de onda espremidas | CNT301 | H1 | revisado por IA |
 
 ### F11. Ondas eletromagnéticas
 
