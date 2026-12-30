@@ -287,7 +287,7 @@ function parts(s){const out=[];s.split(SEP).map(x=>x.trim()).filter(Boolean).for
   const p=decode(x.replace(/<[^>]+>/g,''));
   if(/\s·\s/.test(p)){const segs=x.split(/\s·\s/);const pl=segs.map(y=>decode(y.replace(/<[^>]+>/g,'')));
    const hasRel=y=>/[=≈→:≤≥⇒]/.test(y),pure=y=>!/[=≈≤≥∝×÷+−\/√^→⇒0-9]/.test(y);
-   if(pl.every(y=>hasRel(y))||pl.every(pure)){segs.forEach(y=>out.push(y.trim()));return}}
+   if((pl.every(y=>hasRel(y))&&pl.slice(1).every(y=>!/^\s*[\d(√−-]/.test(y)))||pl.every(pure)){segs.forEach(y=>out.push(y.trim()));return}}
   out.push(x)});return out}
 // equação de livro: .lveq
 function eq(inner){

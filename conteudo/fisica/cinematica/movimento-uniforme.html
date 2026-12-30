@@ -1,0 +1,131 @@
+<script type="application/json" data-j="meta">
+{"capa": {"exp": "grafico-posicao", "v": "t=1.5"}, "pre": ["fisica/cinematica/grandezas-unidades-e-medidas|Grandezas, unidades e medidas", "Função afim e seu gráfico"], "bncc": ["EM13CNT204", "EM13CNT301"], "enem": ["2012-72", {"y": 2023, "n": 124, "c": ["Uma concessionária é responsável por um trecho de 480 quilômetros de uma rodovia. Nesse trecho, foram construídas 10 praças de pedágio, onde funcionários recebem os pagamentos nas cabines de cobrança. Também existe o serviço automático, em que os veículos providos de um dispositivo passam por uma cancela, que se abre automaticamente, evitando filas e diminuindo o tempo de viagem. Segundo a concessionária, o tempo médio para efetuar a passagem em uma cabine é de 3 minutos, e as velocidades máximas permitidas na rodovia são 100 km/h, para veículos leves, e 80 km/h, para veículos de grande porte."], "f": [], "i": "Considere um carro e um caminhão viajando, ambos com velocidades constantes e iguais às máximas permitidas, e que somente o caminhão tenha o serviço automático de cobrança. Comparado ao caminhão, quantos minutos a menos o carro leva para percorrer toda a rodovia?", "o": ["30", "42", "72", "288", "360"], "a": 1, "r": "Carro: 480 / 100 = 4,8 h = 288 min, mais 10 paradas de 3 min: 318 min. Caminhão: 480 / 80 = 6 h = 360 min, sem paradas. Diferença: 360 − 318 = 42 min. Resposta: B."}, {"y": 2017, "n": 164, "c": ["A mensagem digitada no celular, enquanto você dirige, tira a sua atenção e, por isso, deve ser evitada. Pesquisas mostram que um motorista que dirige um carro a uma velocidade constante percorre “às cegas” (isto é, sem ter visão da pista) uma distância proporcional ao tempo gasto ao olhar para o celular durante a digitação da mensagem. Considere que isso de fato aconteça. Suponha que dois motoristas (X e Y) dirigem com a mesma velocidade constante e digitam a mesma mensagem em seus celulares. Suponha, ainda, que o tempo gasto pelo motorista X olhando para seu celular enquanto digita a mensagem corresponde a 25% do tempo gasto pelo motorista Y para executar a mesma tarefa."], "f": ["Disponível em: http://g1.globo.com. Acesso em: 21 jul. 2012 (adaptado)."], "i": "A razão entre as distâncias percorridas às cegas por X e Y, nessa ordem, é igual a", "o": ["5/4", "1/4", "4/3", "4/1", "3/4"], "a": 1, "r": "Com a mesma velocidade constante, a distância é proporcional ao tempo: d = v·t. Se o tempo de X é 25% do tempo de Y, a distância também é 25%, ou seja, 1/4. Resposta: B."}, "2018-103"], "ref": ["LING, S. J.; SANNY, J.; MOEBS, W. <i>University Physics</i>, v. 1. Houston: OpenStax, 2016. Capítulo 3, “Motion Along a Straight Line”. Texto de licença livre (CC BY 4.0).", "INEP. <i>Enem</i>: provas de 2012, 2017, 2018 e 2023."]}
+</script>
+<header>
+<p>O ônibus escolar sai às 6h20 e a aula começa às 7h. A estrada é de terra, e o motorista já sabe, sem calculadora, a que velocidade precisa andar. Quem faz essa conta de cabeça todo dia está usando a primeira ferramenta da Cinemática, a parte da Física que descreve os movimentos.</p>
+</header>
+
+<section data-t="Onde e quando">
+<h2>Em relação a quê?</h2>
+<p>Você está sentado no ônibus em movimento. Está parado ou se movendo? Em relação ao banco, parado. Em relação a uma árvore da estrada, em movimento. As duas respostas são corretas, porque repouso e movimento dependem do <b>referencial</b>, o corpo escolhido como base para medir as posições. Quando nada é dito, o referencial é o solo.</p>
+<p>O caminho desenhado pelo corpo é a <b>trajetória</b>, e ela também depende do referencial. Uma moeda que cai dentro do ônibus com velocidade constante desce em linha reta para o passageiro e descreve uma curva para quem olha da calçada.</p>
+<p>Se o tamanho do corpo não importa para o problema, podemos tratá-lo como um <b>ponto material</b>. Um ônibus de 12 m em uma viagem de 50 km é um ponto. O mesmo ônibus manobrando na garagem, não.</p>
+<h3>Posição e deslocamento</h3>
+<p>Em uma estrada, escolhemos um marco zero e um sentido positivo. A <b>posição</b> (s) é o número que localiza o corpo nessa reta.</p>
+<figure><svg viewBox="0 0 480 150" role="img" aria-label="Reta com sítio em −10 km, escola em 0 e posto em 40 km"><rect width="480" height="150" fill="#f7f1ea"/><path d="M5.0 82.0L455.0 82.0" stroke="#1a1412" stroke-width="3" fill="none" stroke-linejoin="round"/><path d="M60 82v10" stroke="#1a1412" stroke-width="2"/><text x="60" y="112" font-size="15" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">−10</text><path d="M110 82v10" stroke="#1a1412" stroke-width="2"/><text x="110" y="112" font-size="15" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">0</text><path d="M160 82v10" stroke="#1a1412" stroke-width="2"/><text x="160" y="112" font-size="15" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">10</text><path d="M210 82v10" stroke="#1a1412" stroke-width="2"/><text x="210" y="112" font-size="15" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">20</text><path d="M260 82v10" stroke="#1a1412" stroke-width="2"/><text x="260" y="112" font-size="15" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">30</text><path d="M310 82v10" stroke="#1a1412" stroke-width="2"/><text x="310" y="112" font-size="15" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">40</text><path d="M360 82v10" stroke="#1a1412" stroke-width="2"/><text x="360" y="112" font-size="15" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">50</text><path d="M410 82v10" stroke="#1a1412" stroke-width="2"/><text x="410" y="112" font-size="15" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">60</text><text x="462" y="68" font-size="15" text-anchor="end" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">km</text><circle cx="110.0" cy="82.0" r="8" fill="#f2b61c" stroke="#1a1412" stroke-width="1.5"/><text x="110" y="136" font-size="15" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">marco zero</text><text x="110" y="62" font-size="16" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">escola</text><text x="310" y="62" font-size="16" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">posto</text><text x="60" y="62" font-size="16" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">sítio</text><circle cx="310.0" cy="82.0" r="7" fill="#b3101f" stroke="#1a1412" stroke-width="1.5"/><circle cx="60.0" cy="82.0" r="7" fill="#2c78b0" stroke="#1a1412" stroke-width="1.5"/></svg><figcaption>A estrada como reta orientada. A posição do sítio é −10 km; a do posto, 40 km. O sinal só diz de que lado do marco zero o lugar fica.</figcaption></figure>
+<p>O <b>deslocamento</b> é a variação da posição: a final menos a inicial. O símbolo Δ (delta) significa “variação de”.</p>
+\[\Delta s = s - s_0\]
+<p>Quem vai do sítio (−10 km) ao posto (40 km) tem deslocamento de 40 − (−10) = 50 km. Na volta, o deslocamento é −50 km. Na viagem completa, ele é zero, embora o carro tenha rodado 100 km. Esses 100 km são a <b>distância percorrida</b>, a que o hodômetro do painel registra, sempre positiva.</p>
+</section>
+
+<section data-t="Velocidade média">
+<h2>Velocidade média</h2>
+<p>A <b>velocidade média</b> compara o deslocamento com o tempo gasto:</p>
+\[v_m = \frac{\Delta s}{\Delta t}\]
+<p>No SI ela é medida em m/s; nas estradas, em km/h. Quando um trajeto é percorrido sempre no mesmo sentido, o deslocamento coincide com a distância rodada, e é assim que usamos a fórmula nas viagens. Em um percurso de ida e volta é preciso dizer qual das duas grandezas está em jogo.</p>
+<p>A velocidade média resume a viagem inteira em um só número. Ela não conta que o ônibus parou nas porteiras nem que correu no asfalto. O velocímetro mostra outra coisa: o valor da <b>velocidade instantânea</b>, a daquele momento.</p>
+<div data-exp="onibus-escolar" data-desafio="A escola fica a 30 km. Ajuste a velocidade para a viagem durar 30 minutos." data-ok="v.d===30&&Math.abs(r.mi-30)<.3"></div>
+<p>Cumpriu o desafio? A 60 km/h, o ônibus anda 1 km por minuto. Guardar essa relação ajuda muito nas contas de cabeça.</p>
+<div class="tab"><table><caption>Algumas velocidades típicas. Fonte: OpenStax, <i>University Physics</i>, v. 1 (valores arredondados).</caption><thead><tr><th>Movimento</th><th>m/s</th><th>km/h</th></tr></thead><tbody>
+<tr><td>Caminhada rápida</td><td>1,7</td><td>6</td></tr>
+<tr><td>Ciclista</td><td>4,4</td><td>16</td></tr>
+<tr><td>Velocista</td><td>12</td><td>44</td></tr>
+<tr><td>Som no ar, ao nível do mar</td><td>343</td><td>1 235</td></tr>
+<tr><td>Terra em torno do Sol</td><td>29 800</td><td>107 000</td></tr>
+<tr><td>Luz no vácuo</td><td>300 000 000</td><td>1 080 000 000</td></tr></tbody></table></div>
+<div class="ex"><h3>Exemplo resolvido 1: a média que engana</h3>
+<p>Uma caminhonete percorre 60 km de asfalto a 90 km/h e, em seguida, 60 km de estrada de terra a 45 km/h. Qual é a velocidade média na viagem toda?</p>
+<ol><li>Tempo no asfalto: 60 / 90 = 2/3 h (40 min).</li><li>Tempo na terra: 60 / 45 = 4/3 h (80 min).</li><li>Total: 120 km em 2 h.</li><li>Velocidade média: 120 / 2 = <b>60 km/h</b>.</li></ol>
+<p>Não é 67,5 km/h, a média entre 90 e 45. A caminhonete passou o dobro do tempo no trecho lento, e ele pesa mais. A média aritmética só valeria se os <em>tempos</em> fossem iguais.</p></div>
+<h3>Um atalho muito usado</h3>
+<p>Se dois trechos têm o mesmo comprimento e velocidades v₁ e v₂, a conta anterior dá sempre \(v_m = \dfrac{2v_1v_2}{v_1+v_2}\). Confira: 2 · 90 · 45 / 135 = 60 km/h. Não precisa decorar: refazer o raciocínio dos tempos é mais seguro.</p>
+</section>
+
+<section data-t="Movimento uniforme">
+<h2>Quando a velocidade não muda</h2>
+<p>No <b>movimento uniforme</b> (MU), a velocidade é constante e diferente de zero: em tempos iguais, o corpo percorre distâncias iguais. Se a trajetória é reta, ele se chama movimento retilíneo uniforme.</p>
+<p>Um carro na estrada só anda assim por alguns trechos. Já o som no ar parado e a luz no vácuo seguem esse modelo muito bem.</p>
+<p>Como a velocidade instantânea é igual à média, podemos escrever v = (s − s₀) / t, contando o tempo a partir de zero. Isolando a posição:</p>
+\[s = s_0 + v\,t\]
+<p>Essa é a <b>função horária da posição</b>. Com ela, a posição em qualquer instante fica conhecida. Em Matemática, é uma função afim: s₀ é o valor inicial, e v, o quanto s muda a cada unidade de tempo.</p>
+<ul>
+<li>Se v é positiva, o corpo anda no sentido escolhido como positivo: <b>movimento progressivo</b>.</li>
+<li>Se v é negativa, ele anda no sentido contrário: <b>movimento retrógrado</b>. O sinal indica sentido, e não marcha a ré.</li>
+</ul>
+<div class="ex"><h3>Exemplo resolvido 2: lendo a função</h3>
+<p>A posição de um caminhão em uma rodovia é s = 180 − 60t, com s em km e t em horas. De onde ele parte, para que lado vai, e quando passa pelo marco zero?</p>
+<ol><li>Comparando com s = s₀ + v·t: s₀ = 180 km e v = −60 km/h.</li><li>Ele parte do km 180 e anda a 60 km/h no sentido em que os marcos diminuem.</li><li>No marco zero, s = 0: 0 = 180 − 60t, logo t = 180 / 60 = <b>3 h</b>.</li></ol></div>
+</section>
+
+<section data-t="Gráficos">
+<h2>O movimento desenhado</h2>
+<p>O gráfico de posição por tempo do MU é uma reta. Quanto mais inclinada, maior a rapidez. Reta que sobe: velocidade positiva. Reta que desce: negativa. Reta horizontal: a posição não muda, o corpo está parado.</p>
+<figure><svg viewBox="0 0 480 222" role="img" aria-label="Gráficos de posição por tempo e de velocidade por tempo no movimento uniforme"><rect width="480" height="222" fill="#f7f1ea"/><path d="M50 190L211.8 190.0" stroke="#1a1412" stroke-width="2" fill="none"/><path d="M220 190L211.0 185.1L211.0 194.9z" fill="#1a1412"/><path d="M50 190L50.0 48.2" stroke="#1a1412" stroke-width="2" fill="none"/><path d="M50 40L45.1 49.0L54.9 49.0z" fill="#1a1412"/><text x="220" y="214" font-size="16" text-anchor="end" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">t (h)</text><text x="58" y="48" font-size="16" text-anchor="start" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">s (km)</text><path d="M50.0 150.0L190.0 60.0" stroke="#b3101f" stroke-width="4" fill="none" stroke-linejoin="round"/><path d="M50.0 70.0L190.0 175.0" stroke="#2c78b0" stroke-width="4" fill="none" stroke-linejoin="round"/><text x="200" y="58" font-size="15" text-anchor="start" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">v > 0</text><text x="200" y="172" font-size="15" text-anchor="start" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">v < 0</text><path d="M290 190L451.8 190.0" stroke="#1a1412" stroke-width="2" fill="none"/><path d="M460 190L451.0 185.1L451.0 194.9z" fill="#1a1412"/><path d="M290 190L290.0 48.2" stroke="#1a1412" stroke-width="2" fill="none"/><path d="M290 40L285.1 49.0L294.9 49.0z" fill="#1a1412"/><text x="460" y="214" font-size="16" text-anchor="end" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">t (h)</text><text x="298" y="48" font-size="16" text-anchor="start" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">v (km/h)</text><rect x="290" y="100" width="120" height="90" fill="#f2b61c" opacity=".6"/><path d="M290.0 100.0L410.0 100.0" stroke="#b3101f" stroke-width="4" fill="none" stroke-linejoin="round"/><text x="350" y="152" font-size="16" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">área = Δs</text></svg><figcaption>À esquerda, posição por tempo: a inclinação da reta é a velocidade. À direita, velocidade por tempo: a área sob a reta é o deslocamento.</figcaption></figure>
+<p>Para achar a velocidade no gráfico s × t, tome dois pontos da reta e divida a variação de s pela variação de t.</p>
+<p>No gráfico de velocidade por tempo, a reta é horizontal, porque v não muda. A altura do retângulo é v e a base é Δt. Sua área, v · Δt, é o deslocamento. Guarde essa ideia: ela vai valer mesmo quando a velocidade variar.</p>
+<h3>Uma viagem em trechos</h3>
+<p>Poucas viagens têm uma só velocidade. O gráfico, então, é uma sequência de segmentos, e cada um se lê separadamente. Veja a manhã de uma vendedora que sai de casa de moto:</p>
+<div class="tab"><table><caption>Posição da vendedora em relação à casa.</caption><thead><tr><th>Intervalo</th><th>Posição</th><th>Leitura</th></tr></thead><tbody>
+<tr><td>7h00 a 7h30</td><td>de 0 a 20 km</td><td>vai a 40 km/h</td></tr>
+<tr><td>7h30 a 8h30</td><td>20 km</td><td>parada na feira</td></tr>
+<tr><td>8h30 a 9h15</td><td>de 20 km a 0</td><td>volta; v ≈ −27 km/h</td></tr></tbody></table></div>
+<p>No gráfico, a ida seria uma reta que sobe, a parada, um trecho horizontal, e a volta, uma reta que desce menos inclinada, pois ela voltou mais devagar.</p>
+<div class="at"><b>O gráfico não é o caminho.</b> Uma reta inclinada em s × t não significa que o carro subiu uma ladeira. Significa que sua posição aumentou com o tempo, mesmo em uma estrada plana.</div>
+</section>
+
+<section data-t="Encontros">
+<h2>Encontros e velocidade relativa</h2>
+<p>Dois corpos se encontram quando estão na <b>mesma posição no mesmo instante</b>. Basta escrever a função de cada um e igualar as posições. No gráfico, o encontro é o cruzamento das retas.</p>
+<div data-exp="grafico-posicao" data-nome="Dois carros e o gráfico de posição" data-desafio="Faça os dois carros se encontrarem depois de exatamente 2 horas." data-ok="Math.abs(v.t-2)<.01&&Math.abs(r.D)<.01"></div>
+<div class="at"><b>Simplificação.</b> No experimento, os carros já aparecem com a velocidade escolhida e passam um pelo outro sem reduzir. Na estrada real, há aceleração, freadas e paradas.</div>
+<p>Há um caminho mais curto. A <b>velocidade relativa</b> diz com que rapidez a distância entre dois corpos muda:</p>
+<ul>
+<li>em sentidos opostos, somam-se os valores: 60 km/h e 40 km/h se aproximam a 100 km/h;</li>
+<li>no mesmo sentido, subtraem-se: 60 km/h atrás de 40 km/h tira a diferença a 20 km/h.</li>
+</ul>
+<div class="ex"><h3>Exemplo resolvido 3: a perseguição</h3>
+<p>Um caminhão passa por um posto a 60 km/h. Meia hora depois, um carro passa pelo mesmo posto, no mesmo sentido, a 80 km/h. A que distância do posto o carro alcança o caminhão?</p>
+<ol><li>Quando o carro passa, o caminhão já está 60 · 0,5 = 30 km adiante.</li><li>Velocidade relativa: 80 − 60 = 20 km/h.</li><li>Tempo para tirar 30 km: 30 / 20 = 1,5 h.</li><li>Nesse tempo, o carro anda 80 · 1,5 = <b>120 km</b>.</li><li>Conferindo pelo caminhão: 30 + 60 · 1,5 = 120 km. Confere.</li></ol></div>
+<h3>Corpos compridos</h3>
+<p>Para atravessar uma ponte por completo, um trem não percorre apenas o comprimento da ponte. A travessia começa quando a frente entra e só termina quando o último vagão sai. A distância é a soma do comprimento da ponte com o do trem.</p>
+<div class="ex"><h3>Exemplo resolvido 4: o caminhão na ponte</h3>
+<p>Uma carreta de 20 m atravessa uma ponte de 280 m com velocidade constante de 54 km/h. Quanto tempo alguma parte dela permanece sobre a ponte?</p>
+<ol><li>54 / 3,6 = 15 m/s.</li><li>Distância: 280 + 20 = 300 m.</li><li>Tempo: 300 / 15 = <b>20 s</b>.</li></ol></div>
+<h3>O eco</h3>
+<p>No ar a cerca de 20 °C, o som se propaga a uns 340 m/s. Se você grita diante de um paredão e ouve o eco 2 s depois, o som andou 680 m, contando ida e volta. O paredão está a 340 m. O mesmo princípio está no sonar e no ultrassom: mede-se o tempo de ida e volta e calcula-se a distância.</p>
+</section>
+
+<section data-t="Resumo">
+<h2>Erros comuns e resumo</h2>
+<ul class="erros">
+<li><b>Tirar a média das velocidades.</b> Some as distâncias, some os tempos e só então divida.</li>
+<li><b>Confundir posição com distância percorrida.</b> Passar pelo km 40 não significa ter rodado 40 km.</li>
+<li><b>Misturar unidades.</b> Metros com km/h dão resultado sem sentido. Converta antes.</li>
+<li><b>Achar que velocidade negativa é velocidade pequena.</b> O sinal mostra só o sentido: −80 km/h é mais rápido que 50 km/h.</li>
+<li><b>Esquecer a volta do som no eco.</b> A distância até o obstáculo é a metade do caminho.</li>
+</ul>
+<div class="sintese"><h3>Em resumo</h3><ol>
+<li>Repouso, movimento e trajetória dependem do referencial.</li>
+<li>Deslocamento: Δs = s − s₀. Pode ser negativo ou nulo.</li>
+<li>Velocidade média: Δs dividido por Δt.</li>
+<li>No MU, a velocidade é constante e s = s₀ + v·t.</li>
+<li>No gráfico s × t, a inclinação é a velocidade; no v × t, a área é o deslocamento.</li>
+<li>Encontro: mesma posição no mesmo instante.</li></ol></div>
+</section>
+
+<script type="application/json" data-j="questoes">
+[
+{"n": "Fixação", "p": "Dentro de um ônibus em movimento, um passageiro dorme na poltrona. Ele está", "o": ["em repouso em relação ao ônibus e em movimento em relação à estrada.", "em movimento em relação à poltrona.", "em repouso em relação à estrada.", "em repouso em relação a qualquer referencial.", "em movimento em relação ao motorista."], "a": 0, "r": "Sua posição não muda em relação ao ônibus, à poltrona e ao motorista sentado, mas muda em relação à estrada."},
+{"n": "Fixação", "p": "Um carro sai do km 70 de uma rodovia, vai até o km 100 e volta ao km 80. O deslocamento e a distância percorrida são, nessa ordem,", "o": ["10 km e 10 km", "10 km e 50 km", "30 km e 50 km", "50 km e 10 km", "80 km e 180 km"], "a": 1, "r": "Deslocamento: 80 − 70 = 10 km. Distância: 30 km na ida mais 20 km na volta, 50 km."},
+{"n": "Fixação", "p": "Uma moto percorre 36 km em 40 minutos. Sua velocidade média é", "o": ["0,9 km/h", "24 km/h", "48 km/h", "54 km/h", "90 km/h"], "a": 3, "r": "40 min = 2/3 h. Então v = 36 / (2/3) = 54 km/h. Dividir 36 por 40 dá 0,9, mas em km por minuto."},
+{"n": "Fixação", "p": "A posição de um corpo é s = 20 + 5t, no SI. No instante t = 8 s, ele está na posição", "o": ["33 m", "40 m", "60 m", "100 m", "200 m"], "a": 2, "r": "s = 20 + 5 · 8 = 60 m. Quem esquece a posição inicial marca 40 m."},
+{"n": "Aprofundamento", "p": "Em um gráfico de posição por tempo, um trecho horizontal indica que o corpo", "o": ["voltou ao marco zero.", "anda com velocidade constante e não nula.", "está acelerando.", "anda em uma pista plana.", "está parado."], "a": 4, "r": "Se a posição não muda enquanto o tempo passa, a velocidade é zero. O gráfico não informa se a pista é plana."},
+{"n": "Aprofundamento", "p": "Uma ciclista faz metade de um percurso a 10 km/h e a outra metade a 15 km/h. Sua velocidade média no percurso é", "o": ["11 km/h", "12 km/h", "12,5 km/h", "13 km/h", "25 km/h"], "a": 1, "r": "Tome 30 km em cada metade: 3 h e 2 h. São 60 km em 5 h: 12 km/h. O valor 12,5 é a média aritmética, que não se aplica aqui."},
+{"n": "Aprofundamento", "p": "Um gráfico de posição por tempo é uma reta que passa por (0 h; 200 km) e (4 h; 40 km). A velocidade do corpo é", "o": ["−160 km/h", "−50 km/h", "−40 km/h", "40 km/h", "50 km/h"], "a": 2, "r": "v = (40 − 200) / 4 = −40 km/h. O sinal negativo mostra que a posição diminui."},
+{"n": "Aprofundamento", "p": "Um trem de 150 m leva 25 s para atravessar por completo um túnel de 350 m, com velocidade constante. Sua velocidade é", "o": ["6 m/s", "8 m/s", "14 m/s", "20 m/s", "50 m/s"], "a": 3, "r": "Distância: 350 + 150 = 500 m. v = 500 / 25 = 20 m/s. Usar só o túnel daria 14 m/s; só o trem, 6 m/s; a diferença, 8 m/s."},
+{"n": "Aprofundamento", "p": "Uma pessoa vê o clarão de um raio e ouve o trovão 6 s depois. Considere a velocidade do som 340 m/s e a chegada da luz imediata. O raio caiu a cerca de", "o": ["57 m", "340 m", "1 km", "2 km", "6 km"], "a": 3, "r": "340 · 6 = 2 040 m, cerca de 2 km. Aqui não há ida e volta: o som só veio."},
+{"n": "Desafio", "p": "Duas cidades distam 300 km. Às 8 h, um carro sai de A para B a 90 km/h; às 9 h, outro sai de B para A a 60 km/h. Eles se encontram às", "o": ["10h00", "10h24", "10h30", "11h00", "11h20"], "a": 1, "r": "Às 9 h, o primeiro já andou 90 km. Restam 210 km, vencidos a 90 + 60 = 150 km/h em 1,4 h = 1 h 24 min. Encontro às 10h24. Quem ignora a hora de atraso acha 2 h."},
+{"n": "Desafio", "p": "Um motorista quer fazer 120 km com velocidade média de 80 km/h. Nos primeiros 60 km, por causa de obras, sua média foi de 60 km/h. No restante, a média precisará ser de", "o": ["80 km/h", "90 km/h", "100 km/h", "120 km/h", "140 km/h"], "a": 3, "r": "Tempo total desejado: 120 / 80 = 1,5 h. Já gastou 60 / 60 = 1 h. Resta 0,5 h para 60 km: 120 km/h. Em rodovia de pista simples, esse valor costuma passar do limite: na prática, é melhor chegar mais tarde."},
+{"n": "Desafio", "p": "Dois tratores andam na mesma estrada, no mesmo sentido, a 18 km/h e 12 km/h. O mais rápido está 100 m atrás. Para alcançar o outro, ele gastará", "o": ["20 s", "30 s", "60 s", "100 s", "600 s"], "a": 2, "r": "Velocidade relativa: 6 km/h = 6 / 3,6 m/s ≈ 1,67 m/s. Tempo: 100 / 1,67 = 60 s. Somar as velocidades, erro comum, daria 12 s; usar só os 18 km/h (5 m/s), 20 s; só os 12 km/h, 30 s."}
+]
+</script>

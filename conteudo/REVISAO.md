@@ -38,6 +38,19 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 - Enem 2009, questão 38: expoentes do coeficiente estavam escritos como números comuns.
 - Leitor: número e unidade não se separam mais no fim da linha.
 
+## Física: Cinemática (7 capítulos, revisados por IA em 30/12/2026)
+- **Fontes abertas**: OpenStax, *University Physics*, v. 1, caps. 1 a 4 e 10; Soares e Borges, *O plano inclinado de Galileu* (RBEF, 2010, resumo e trechos); provas e gabaritos do Enem (Inep).
+- **Contas**: 58 resultados de questões e os dos exemplos recalculados por script. As questões só de texto foram relidas uma a uma.
+- **Enem**: gabaritos de 2011-77, 2011-139, 2012-74, 2016-66, 2017-164, 2019-145, 2020-99, 2020-113, 2020-154, 2021-100, 2022-100, 2023-100 e 2023-124 conferidos nos PDFs do Inep.
+- **Experimentos novos**: paquímetro, dois carros, área do gráfico, lançamento vertical, componentes, duas esferas, roda girando.
+- **Corrigido na revisão**: a definição do quilograma mudou em 2019 (o rascunho dizia 2018); “quatro vezes mais” virou “quatro vezes o espaço”; instrução do ângulo complementar na baladeira; figura da freada e reta das posições cortadas na borda.
+- **Avisado no texto**: carros do experimento sem arrancada nem freada; correnteza igual em toda a largura do rio; lançamentos sem ar; setas da roda fora de escala.
+- **Pendências**: tempo de reação “cerca de 1 s” e som a “uns 340 m/s” são valores de uso corrente; Galileu e Aristóteles sem consulta às obras originais; os capítulos 3, 5 e 6 têm só duas questões do Enem cada.
+
+### No app
+- Fórmulas com “ · ” seguido de número eram partidas em duas linhas sem o sinal de vezes (moto, polias e outras): corrigido em `tex.js`.
+- “Do átomo ao Sistema Solar”: potências com expoente de verdade e escala legível no celular.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

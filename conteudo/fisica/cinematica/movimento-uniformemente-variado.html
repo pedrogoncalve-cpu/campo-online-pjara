@@ -1,0 +1,128 @@
+<script type="application/json" data-j="meta">
+{"capa": {"exp": "area-da-velocidade", "v": "o=5,a=2,t=8"}, "pre": ["fisica/cinematica/movimento-uniforme|Movimento uniforme", "Função quadrática e seu gráfico"], "bncc": ["EM13CNT204", "EM13CNT301"], "enem": ["2017-131", {"y": 2020, "n": 99, "c": ["Você foi contratado para sincronizar os quatro semáforos de uma avenida, indicados pelas letras O, A, B e C, conforme a figura.", "<img class=\"enim\" src=\"./aprofunda/enem-img/2020-99-0.webp\" width=\"283\" height=\"46\" alt=\"Avenida com os pontos O, A, B e C igualmente espaçados\" loading=\"lazy\">", "Os semáforos estão separados por uma distância de 500 m. Segundo os dados estatísticos da companhia controladora de trânsito, um veículo, que está inicialmente parado no semáforo O, tipicamente parte com aceleração constante de 1 m s⁻² até atingir a velocidade de 72 km h⁻¹ e, a partir daí, prossegue com velocidade constante. Você deve ajustar os semáforos A, B e C de modo que eles mudem para a cor verde quando o veículo estiver a 100 m de cruzá-los, para que ele não tenha que reduzir a velocidade em nenhum momento."], "f": [], "i": "Considerando essas condições, aproximadamente quanto tempo depois da abertura do semáforo O os semáforos A, B e C devem abrir, respectivamente?", "o": ["20 s, 45 s e 70 s.", "25 s, 50 s e 75 s.", "28 s, 42 s e 53 s.", "30 s, 55 s e 80 s.", "35 s, 60 s e 85 s."], "a": 3, "r": "72 km/h = 20 m/s, atingidos em 20 s, depois de 1 · 20² / 2 = 200 m. O semáforo A deve abrir com o veículo a 400 m de O: faltam 200 m a 20 m/s, mais 10 s. Total: 30 s. Cada semáforo seguinte está 500 m adiante: mais 25 s. Resultado: 30 s, 55 s e 80 s. Resposta: D."}], "ref": ["LING, S. J.; SANNY, J.; MOEBS, W. <i>University Physics</i>, v. 1. Houston: OpenStax, 2016. Capítulo 3, “Motion Along a Straight Line”. Texto de licença livre (CC BY 4.0).", "INEP. <i>Enem</i>: provas de 2017 e 2020."]}
+</script>
+<header>
+<p>Uma vaca atravessa a pista. O motorista vê, pisa no freio e torce. Vai dar tempo? A resposta depende da velocidade, mas não do jeito que a maioria imagina: a 80 km/h, a freada não ocupa o dobro do espaço que ocuparia a 40 km/h. Ocupa quatro vezes o espaço. Este capítulo mostra de onde vem esse número.</p>
+</header>
+
+<section data-t="Aceleração">
+<h2>O que é aceleração?</h2>
+<p>Quase nenhum movimento real mantém a velocidade. A moto arranca, o ônibus freia, a manga cai cada vez mais rápido. A grandeza que mede a rapidez dessa mudança é a <b>aceleração</b>:</p>
+\[a = \frac{\Delta v}{\Delta t}\]
+<p>Uma moto que sai do repouso e chega a 20 m/s em 5 s tem aceleração média de 20 / 5 = 4 m/s a cada segundo. Escrevemos 4 m/s², e lê-se “metros por segundo ao quadrado”. O “segundo ao quadrado” não tem mistério: é a velocidade (m/s) dividida outra vez por segundo.</p>
+<p>Não confunda aceleração com velocidade. Um avião em cruzeiro pode voar a 250 m/s com aceleração quase nula. Um carro que acabou de arrancar tem velocidade pequena e aceleração grande.</p>
+<h3>O sinal da aceleração</h3>
+<p>O sinal mostra o sentido, como na velocidade. O que decide se o corpo fica mais rápido ou mais lento é a comparação entre os dois sinais:</p>
+<ul>
+<li>v e a com <b>sinais iguais</b>: a rapidez aumenta. O movimento é <b>acelerado</b>;</li>
+<li>v e a com <b>sinais contrários</b>: a rapidez diminui. O movimento é <b>retardado</b>.</li>
+</ul>
+<p>Portanto, aceleração negativa nem sempre é freada. Um carro que anda no sentido negativo da estrada e pisa no acelerador tem v e a negativas, e corre cada vez mais.</p>
+<div class="tab"><table><caption>Acelerações típicas. Fonte: OpenStax, <i>University Physics</i>, v. 1.</caption><thead><tr><th>Situação</th><th>m/s²</th></tr></thead><tbody>
+<tr><td>Trem de alta velocidade arrancando</td><td>0,25</td></tr>
+<tr><td>Elevador</td><td>2</td></tr>
+<tr><td>Guepardo</td><td>5</td></tr>
+<tr><td>Queda sem ar, perto da superfície da Terra</td><td>9,8</td></tr>
+<tr><td>Abertura normal de um paraquedas (pico)</td><td>59</td></tr></tbody></table></div>
+<h3>O caso mais simples: aceleração constante</h3>
+<p>Quando a aceleração não muda, temos o <b>movimento uniformemente variado</b> (MUV). A velocidade varia sempre o mesmo tanto a cada segundo. É um modelo: em um carro real, o motorista troca de marcha e o ar resiste mais nas altas velocidades. Mesmo assim, ele descreve bem trechos curtos, freadas e quedas.</p>
+</section>
+
+<section data-t="Velocidade no tempo">
+<h2>A velocidade muda em linha reta</h2>
+<p>Se a cada segundo a velocidade ganha a, depois de t segundos ganhou a · t. Somando a velocidade inicial v₀:</p>
+\[v = v_0 + a\,t\]
+<div data-exp="moto-arrancando" data-desafio="Chegue a 72 km/h em 5 segundos, saindo do repouso." data-ok="v.tt===5&&Math.abs(r.vf-20)<.1"></div>
+<p>Repare nas marcas deixadas na estrada a cada segundo: elas ficam cada vez mais afastadas. Em tempos iguais, a moto percorre distâncias maiores, porque está mais rápida.</p>
+<div class="ex"><h3>Exemplo resolvido 1: do repouso a 108 km/h</h3>
+<p>Um guepardo em perseguição pode ir do repouso a 30 m/s (108 km/h) em 7,0 s. Qual é sua aceleração média? Mantida essa aceleração, qual era a velocidade aos 3,0 s?</p>
+<ol><li>a = 30 / 7,0 ≈ <b>4,3 m/s²</b>.</li><li>Aos 3,0 s: v = 0 + 4,3 · 3,0 ≈ <b>13 m/s</b>, ou cerca de 46 km/h.</li></ol></div>
+</section>
+
+<section data-t="Deslocamento">
+<h2>Que distância ele percorre?</h2>
+<p>No capítulo anterior, a área do gráfico de velocidade por tempo dava o deslocamento. A ideia continua valendo. Imagine o tempo dividido em intervalos tão curtos que, em cada um, a velocidade quase não muda. Cada fatia é um retângulo fino, cuja área é o deslocamento naquele instante. Somadas, elas preenchem toda a região sob a reta.</p>
+<p>No MUV, essa região é um trapézio, com bases v₀ e v e altura t:</p>
+\[\Delta s = \frac{v_0 + v}{2}\cdot t\]
+<p>O fator (v₀ + v)/2 é a velocidade média. Atenção: isso só vale quando a aceleração é constante. Agora troque v por v₀ + a·t:</p>
+\[s = s_0 + v_0\,t + \frac{a\,t^2}{2}\]
+<p>A parcela v₀·t é o que o corpo andaria sem acelerar: a parte retangular da área. A parcela a·t²/2 é o acréscimo da aceleração: o triângulo de cima.</p>
+<div data-exp="area-da-velocidade" data-nome="A área do gráfico de velocidade" data-desafio="Um carro a 20 m/s freia. Ache uma aceleração e um tempo com que ele pare em exatos 40 m." data-ok="v.o===20&&Math.abs(r.w)<.01&&Math.abs(r.d-40)<.1"></div>
+<p>Se a aceleração for negativa e o tempo passar do ponto de parada, a reta cruza o eixo. A área abaixo dele conta como negativa: o corpo está voltando.</p>
+<div class="ex"><h3>Exemplo resolvido 2: entrando na rodovia</h3>
+<p>Um carro entra na pista de acesso a 10 m/s e acelera a 2,0 m/s² durante 6,0 s. Que velocidade atinge e que distância percorre?</p>
+<ol><li>Velocidade: 10 + 2,0 · 6,0 = <b>22 m/s</b> (cerca de 79 km/h).</li><li>Deslocamento: 10 · 6,0 + 2,0 · 6,0² / 2 = 60 + 36 = <b>96 m</b>.</li><li>Pela velocidade média: (10 + 22) / 2 · 6,0 = 96 m. Os dois caminhos concordam.</li></ol></div>
+<figure><svg viewBox="0 0 480 228" role="img" aria-label="Gráficos de posição, velocidade e aceleração por tempo"><rect width="480" height="228" fill="#f7f1ea"/><path d="M22 150L141.8 150.0" stroke="#1a1412" stroke-width="2" fill="none"/><path d="M150 150L141.0 145.1L141.0 154.9z" fill="#1a1412"/><path d="M22 150L22.0 46.2" stroke="#1a1412" stroke-width="2" fill="none"/><path d="M22 38L17.1 47.0L26.9 47.0z" fill="#1a1412"/><text x="150" y="174" font-size="16" text-anchor="end" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">t</text><text x="30" y="46" font-size="16" text-anchor="start" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">s</text><path d="M22.0 142.0L27.0 141.8L32.0 141.2L37.0 140.1L42.0 138.6L47.0 136.7L52.0 134.3L57.0 131.6L62.0 128.4L67.0 124.8L72.0 120.8L77.0 116.3L82.0 111.4L87.0 106.1L92.0 100.3L97.0 94.2L102.0 87.6L107.0 80.6L112.0 73.1L117.0 65.3L122.0 57.0" stroke="#b3101f" stroke-width="4" fill="none" stroke-linejoin="round"/><text x="84" y="198" font-size="15" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">posição</text><text x="84" y="216" font-size="15" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">parábola</text><path d="M178 150L297.8 150.0" stroke="#1a1412" stroke-width="2" fill="none"/><path d="M306 150L297.0 145.1L297.0 154.9z" fill="#1a1412"/><path d="M178 150L178.0 46.2" stroke="#1a1412" stroke-width="2" fill="none"/><path d="M178 38L173.1 47.0L182.9 47.0z" fill="#1a1412"/><text x="306" y="174" font-size="16" text-anchor="end" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">t</text><text x="186" y="46" font-size="16" text-anchor="start" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">v</text><path d="M178.0 135.0L283.0 60.0" stroke="#b3101f" stroke-width="4" fill="none" stroke-linejoin="round"/><text x="240" y="198" font-size="15" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">velocidade</text><text x="240" y="216" font-size="15" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">reta</text><path d="M334 150L453.8 150.0" stroke="#1a1412" stroke-width="2" fill="none"/><path d="M462 150L453.0 145.1L453.0 154.9z" fill="#1a1412"/><path d="M334 150L334.0 46.2" stroke="#1a1412" stroke-width="2" fill="none"/><path d="M334 38L329.1 47.0L338.9 47.0z" fill="#1a1412"/><text x="462" y="174" font-size="16" text-anchor="end" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">t</text><text x="342" y="46" font-size="16" text-anchor="start" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">a</text><path d="M334.0 95.0L439.0 95.0" stroke="#b3101f" stroke-width="4" fill="none" stroke-linejoin="round"/><text x="396" y="198" font-size="15" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">aceleração</text><text x="396" y="216" font-size="15" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">constante</text></svg><figcaption>Os três gráficos de um mesmo movimento variado, com aceleração positiva. A inclinação de um é o valor do seguinte.</figcaption></figure>
+<p>Em Matemática, a função da posição é do segundo grau, e seu gráfico é uma parábola. A concavidade segue o sinal da aceleração: para cima se a for positiva, para baixo se for negativa. No vértice, a velocidade é zero e o corpo inverte o sentido.</p>
+</section>
+
+<section data-t="Ler o gráfico">
+<h2>Um gráfico, a viagem inteira</h2>
+<p>O gráfico de velocidade por tempo é o mais informativo da Cinemática. Nele se leem três coisas: a velocidade, na altura da linha; a aceleração, na inclinação; o deslocamento, na área.</p>
+<div class="ex"><h3>Exemplo resolvido 3: entre duas paradas</h3>
+<p>Um ônibus sai de uma parada, acelera de 0 a 15 m/s em 10 s, mantém essa velocidade por 40 s e freia até parar em 6 s. Quais são a aceleração em cada etapa, a distância entre as paradas e a velocidade média?</p>
+<ol><li>Aceleração na saída: 15 / 10 = <b>1,5 m/s²</b>. No meio: <b>zero</b>. Na freada: (0 − 15) / 6 = <b>−2,5 m/s²</b>.</li><li>Áreas: triângulo, 10 · 15 / 2 = 75 m; retângulo, 40 · 15 = 600 m; triângulo, 6 · 15 / 2 = 45 m.</li><li>Distância: 75 + 600 + 45 = <b>720 m</b>.</li><li>Tempo total: 56 s. Velocidade média: 720 / 56 ≈ <b>13 m/s</b> (46 km/h).</li></ol>
+<p>Não existe uma fórmula única para o percurso todo, porque a aceleração mudou. Cada etapa tem a sua conta, e as áreas se somam.</p></div>
+</section>
+
+<section data-t="Torricelli">
+<h2>Quando o tempo não interessa</h2>
+<p>Às vezes o problema não dá o tempo nem pergunta por ele. Isolando t em v = v₀ + a·t e substituindo na fórmula do trapézio, chega-se à <b>equação de Torricelli</b>:</p>
+\[v^2 = v_0^2 + 2\,a\,\Delta s\]
+<p>O passo a passo é curto. De \(t = \dfrac{v - v_0}{a}\) e \(\Delta s = \dfrac{v + v_0}{2}\cdot t\), temos \(2a\Delta s = (v+v_0)(v-v_0) = v^2 - v_0^2\).</p>
+<div class="ex"><h3>Exemplo resolvido 4: a pista do aviãozinho</h3>
+<p>Um avião agrícola precisa atingir 40 m/s para decolar e acelera a 2,5 m/s² desde o repouso. Qual é o menor comprimento de pista? A corrida leva quanto tempo?</p>
+<ol><li>Sem o tempo: 40² = 0² + 2 · 2,5 · Δs.</li><li>1 600 = 5 Δs, logo Δs = <b>320 m</b>.</li><li>Tempo: v = a·t, t = 40 / 2,5 = <b>16 s</b>.</li></ol>
+<p>Na prática, a pista tem de ser bem maior, para permitir abortar a decolagem.</p></div>
+</section>
+
+<section data-t="Freadas">
+<h2>A Física da freada</h2>
+<p>Voltemos à vaca na pista. Parar um carro tem duas etapas:</p>
+<ol>
+<li><b>Reação.</b> Entre ver o perigo e pisar no freio passa cerca de 1 segundo, às vezes mais. Nesse tempo o carro segue em movimento uniforme: a distância é v · t.</li>
+<li><b>Freada.</b> O carro reduz até zero. Por Torricelli, 0 = v² − 2·a·d, com a em valor absoluto, e a distância é d = v² / (2a).</li>
+</ol>
+<figure><svg viewBox="0 0 480 214" role="img" aria-label="Barras com 20 m a 36 km/h, 60 m a 72 km/h e 120 m a 108 km/h"><rect width="480" height="214" fill="#f7f1ea"/><text x="92" y="48" font-size="16" text-anchor="end" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">36 km/h</text><rect x="102" y="26" width="24.5" height="32" fill="#f2b61c"/><rect x="126.5" y="26" width="24.5" height="32" fill="#b3101f"/><text x="159.0" y="48" font-size="17" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">20 m</text><text x="92" y="100" font-size="16" text-anchor="end" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">72 km/h</text><rect x="102" y="78" width="49.0" height="32" fill="#f2b61c"/><rect x="151.0" y="78" width="98.0" height="32" fill="#b3101f"/><text x="257.0" y="100" font-size="17" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">60 m</text><text x="92" y="152" font-size="16" text-anchor="end" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">108 km/h</text><rect x="102" y="130" width="73.5" height="32" fill="#f2b61c"/><rect x="175.5" y="130" width="220.50000000000003" height="32" fill="#b3101f"/><text x="404.0" y="152" font-size="17" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">120 m</text><rect x="102" y="184" width="16" height="16" fill="#f2b61c"/><text x="124" y="198" font-size="15" text-anchor="start" fill="#5b4f4a" font-weight="400" font-family="Source Sans 3,Segoe UI,sans-serif">reação (1 s)</text><rect x="232" y="184" width="16" height="16" fill="#b3101f"/><text x="254" y="198" font-size="15" text-anchor="start" fill="#5b4f4a" font-weight="400" font-family="Source Sans 3,Segoe UI,sans-serif">freada (5 m/s²)</text></svg><figcaption>Distância total até parar, com 1 s de reação e freada de 5 m/s². Ao triplicar a velocidade, a parte da freada fica nove vezes maior.</figcaption></figure>
+<p>A distância de reação cresce na mesma proporção da velocidade. A de freada cresce com o <b>quadrado</b> dela. É por isso que dobrar a velocidade quadruplica a freada. Em pista molhada ou com pneus gastos, a aceleração de freada diminui, e a distância aumenta ainda mais.</p>
+<div class="at"><b>Celular ao volante.</b> Olhar a tela por 3 s a 90 km/h (25 m/s) é percorrer 75 m sem ver a estrada, antes mesmo de começar a reagir.</div>
+<div class="ex"><h3>Exemplo resolvido 5: deu para parar?</h3>
+<p>Um motorista a 72 km/h vê uma vaca 55 m à frente. Ele demora 0,80 s para reagir e freia a 5,0 m/s². O carro para antes? E se estivesse a 90 km/h?</p>
+<ol><li>72 km/h = 20 m/s. Reação: 20 · 0,80 = 16 m.</li><li>Freada: 20² / (2 · 5,0) = 40 m. Total: 56 m. <b>Atinge a vaca por 1 m</b>, já bem devagar.</li><li>Com que velocidade? Restavam 55 − 16 = 39 m de freada: v² = 400 − 2 · 5,0 · 39 = 10, v ≈ 3,2 m/s (11 km/h).</li><li>A 90 km/h (25 m/s): reação de 20 m; sobram 35 m. v² = 625 − 350 = 275, v ≈ <b>16,6 m/s (60 km/h)</b>.</li></ol>
+<p>Só 18 km/h a mais na estrada transformam um encostão em uma batida a 60 km/h.</p></div>
+</section>
+
+<section data-t="Resumo">
+<h2>Erros comuns e resumo</h2>
+<ul class="erros">
+<li><b>Usar Δs = v·t no movimento acelerado.</b> Essa conta só vale com velocidade constante ou com a velocidade média.</li>
+<li><b>Achar que aceleração negativa é sempre freada.</b> Compare o sinal dela com o da velocidade.</li>
+<li><b>Esquecer de elevar o tempo ao quadrado,</b> ou de dividir por 2, em a·t²/2.</li>
+<li><b>Usar km/h com m/s².</b> Converta a velocidade para m/s antes de tudo.</li>
+<li><b>Ignorar o tempo de reação.</b> O carro não começa a frear no instante em que o perigo aparece.</li>
+</ul>
+<div class="sintese"><h3>Em resumo</h3><ol>
+<li>Aceleração: variação da velocidade por unidade de tempo, em m/s².</li>
+<li>No MUV, a aceleração é constante e v = v₀ + a·t.</li>
+<li>Posição: s = s₀ + v₀·t + a·t²/2. O gráfico é uma parábola.</li>
+<li>Sem o tempo: v² = v₀² + 2·a·Δs.</li>
+<li>A área do gráfico v × t é o deslocamento.</li>
+<li>A distância de freada cresce com o quadrado da velocidade.</li></ol></div>
+</section>
+
+<script type="application/json" data-j="questoes">
+[
+{"n": "Fixação", "p": "Um carro tem aceleração constante de 3 m/s². Isso significa que", "o": ["ele percorre 3 m a cada segundo.", "sua velocidade é sempre 3 m/s.", "sua velocidade aumenta 3 m/s a cada segundo.", "sua posição aumenta 3 m a cada segundo ao quadrado.", "ele leva 3 s para parar."], "a": 2, "r": "Aceleração é variação de velocidade por tempo: 3 m/s a mais a cada segundo."},
+{"n": "Fixação", "p": "Um ônibus passa de 5 m/s para 17 m/s em 8 s. Sua aceleração média é", "o": ["1,5 m/s²", "2,1 m/s²", "2,75 m/s²", "8 m/s²", "12 m/s²"], "a": 0, "r": "(17 − 5) / 8 = 12 / 8 = 1,5 m/s²."},
+{"n": "Fixação", "p": "Um corpo parte do repouso com aceleração de 4 m/s². Em 5 s, ele percorre", "o": ["10 m", "20 m", "50 m", "100 m", "200 m"], "a": 2, "r": "4 · 5² / 2 = 50 m. Esquecer de dividir por 2 dá 100 m; calcular a·t dá 20, que é a velocidade em m/s."},
+{"n": "Fixação", "p": "Um carro anda no sentido negativo de uma estrada, cada vez mais rápido. Os sinais de sua velocidade e de sua aceleração são, nessa ordem,", "o": ["positivo e positivo.", "positivo e negativo.", "negativo e positivo.", "negativo e nulo.", "negativo e negativo."], "a": 4, "r": "O sentido negativo dá v < 0. Como a rapidez aumenta, a aceleração tem o mesmo sinal da velocidade."},
+{"n": "Aprofundamento", "p": "A velocidade de uma moto é v = 6 + 2t, no SI. Entre t = 0 e t = 4 s, ela se desloca", "o": ["14 m", "24 m", "32 m", "40 m", "56 m"], "a": 3, "r": "No início, 6 m/s; aos 4 s, 14 m/s. Média: 10 m/s. Em 4 s: 40 m. Usar só a velocidade final daria 56 m; só a inicial, 24 m."},
+{"n": "Aprofundamento", "p": "Um carro a 30 m/s freia com aceleração constante e para em 90 m. O módulo da aceleração é", "o": ["0,33 m/s²", "3 m/s²", "5 m/s²", "10 m/s²", "15 m/s²"], "a": 2, "r": "0 = 30² − 2 · a · 90, logo a = 900 / 180 = 5 m/s². Esquecer o 2 dá 10."},
+{"n": "Aprofundamento", "p": "Se a distância de freada de um carro é 12 m a 40 km/h, a 120 km/h, nas mesmas condições, ela será", "o": ["24 m", "36 m", "72 m", "108 m", "144 m"], "a": 3, "r": "A velocidade triplicou, então a distância fica 3² = 9 vezes maior: 108 m."},
+{"n": "Aprofundamento", "p": "No gráfico de velocidade por tempo de um carro, a reta desce de 20 m/s em t = 0 até 0 em t = 10 s. O deslocamento nesse intervalo é", "o": ["2 m", "20 m", "50 m", "100 m", "200 m"], "a": 3, "r": "Área do triângulo: 10 · 20 / 2 = 100 m."},
+{"n": "Aprofundamento", "p": "A posição de um corpo é s = 12 − 8t + t², no SI. Ele inverte o sentido do movimento no instante", "o": ["2 s", "4 s", "6 s", "8 s", "12 s"], "a": 1, "r": "Comparando: v₀ = −8 m/s e a = 2 m/s². v = −8 + 2t = 0 em t = 4 s. Em 2 s e 6 s ele passa pela origem, o que é outra coisa."},
+{"n": "Desafio", "p": "Um carro parado em um semáforo arranca a 2 m/s² no instante em que uma moto o ultrapassa a 14 m/s, constantes. O carro alcança a moto depois de percorrer", "o": ["49 m", "98 m", "147 m", "196 m", "392 m"], "a": 3, "r": "Mesma posição: 2t²/2 = 14t, logo t = 14 s. Distância: 14 · 14 = 196 m. Em t = 7 s as velocidades se igualam, mas as posições ainda não."},
+{"n": "Desafio", "p": "Um trem parte do repouso, acelera a 0,5 m/s² por 40 s, segue com velocidade constante por 60 s e freia até parar em 20 s. A distância total percorrida é", "o": ["1 200 m", "1 600 m", "1 800 m", "2 000 m", "2 400 m"], "a": 2, "r": "Velocidade atingida: 0,5 · 40 = 20 m/s. Áreas: 40 · 20 / 2 = 400; 60 · 20 = 1 200; 20 · 20 / 2 = 200. Total: 1 800 m. Tratar tudo como velocidade constante daria 2 400 m."},
+{"n": "Desafio", "p": "Um motorista a 20 m/s vê um obstáculo a 50 m. Seu tempo de reação é de 0,5 s. Para não bater, a aceleração de freada deve ter módulo mínimo de", "o": ["4,0 m/s²", "5,0 m/s²", "8,0 m/s²", "10 m/s²", "20 m/s²"], "a": 1, "r": "Na reação, anda 20 · 0,5 = 10 m. Restam 40 m: a = 20² / (2 · 40) = 5,0 m/s². Quem ignora a reação encontra 4,0 m/s² e bate."}
+]
+</script>

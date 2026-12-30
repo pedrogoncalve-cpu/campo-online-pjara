@@ -2,11 +2,11 @@
 ## cinematica Cinemática
 Grandezas, unidades e medidas | M1.2 | *ordem-de-grandeza | Paquímetro e algarismos significativos | CNT301 MAT313 | 17
 Movimento uniforme | F1.1 M3.2 | onibus-escolar | Gráfico de posição em tempo real | CNT204 CNT301 | 17 20
-Movimento uniformemente variado | F1.2 M3.3 | moto-arrancando | | CNT204 CNT301 | 17 20
-Queda livre e lançamento vertical | F1.3 | manga-caindo | | CNT204 | 20
-Vetores e composição de movimentos | F1.2 M7.1 | mesa-de-forcas canoa-no-rio | | CNT204 | 20
+Movimento uniformemente variado | F1.2 M3.3 | moto-arrancando | A área do gráfico de velocidade | CNT204 CNT301 | 17 20
+Queda livre e lançamento vertical | F1.3 | manga-caindo | Lançamento vertical: para cima e de volta | CNT204 | 20
+Vetores e composição de movimentos | F1.2 M7.1 | mesa-de-forcas canoa-no-rio | As componentes de um vetor | CNT204 | 20
 Lançamento horizontal e oblíquo | F1.4 F1.5 | baladeira | Duas esferas: uma cai, outra é lançada | CNT204 | 20
-Movimento circular | F1.2 M6.5 | polias-forrageira | | CNT204 | 20
+Movimento circular | F1.2 M6.5 | polias-forrageira | Velocidade e aceleração no círculo | CNT204 | 20
 ## dinamica Dinâmica: leis de Newton
 As três leis de Newton | F1.3 F1.5 | trilho-de-ar carroca-jumento empurrao-nos-patins | | CNT204 CNT301 | 20
 Peso, normal, tração e atrito | F2.1 | arrastar-saca frenagem roldanas | A balança dentro do elevador | CNT204 CNT306 | 20

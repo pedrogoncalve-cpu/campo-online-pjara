@@ -41,7 +41,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
-| Física | F | 15 | 63 | 75 | 45 |
+| Física | F | 15 | 63 | 75 | 49 |
 | Matemática | M | 13 | 45 | 39 | 22 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **196** |
+| **Total** | | **120** | **419** | **396** | **200** |
 
 ## Física
 
@@ -64,13 +64,13 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| F1.1 | Grandezas, unidades e medidas | M1.2 | ordem-de-grandeza\* | Paquímetro e algarismos significativos | CNT301, MAT313 | H17 | a fazer |
-| F1.2 | Movimento uniforme | F1.1, M3.2 | onibus-escolar | Gráfico de posição em tempo real | CNT204, CNT301 | H17, H20 | a fazer |
-| F1.3 | Movimento uniformemente variado | F1.2, M3.3 | moto-arrancando | – | CNT204, CNT301 | H17, H20 | a fazer |
-| F1.4 | Queda livre e lançamento vertical | F1.3 | manga-caindo | – | CNT204 | H20 | a fazer |
-| F1.5 | Vetores e composição de movimentos | F1.2, M7.1 | mesa-de-forcas, canoa-no-rio | – | CNT204 | H20 | a fazer |
-| F1.6 | Lançamento horizontal e oblíquo | F1.4, F1.5 | baladeira | Duas esferas: uma cai, outra é lançada | CNT204 | H20 | a fazer |
-| F1.7 | Movimento circular | F1.2, M6.5 | polias-forrageira | – | CNT204 | H20 | a fazer |
+| F1.1 | Grandezas, unidades e medidas | M1.2 | ordem-de-grandeza\* | Paquímetro e algarismos significativos | CNT301, MAT313 | H17 | revisado por IA |
+| F1.2 | Movimento uniforme | F1.1, M3.2 | onibus-escolar | Gráfico de posição em tempo real | CNT204, CNT301 | H17, H20 | revisado por IA |
+| F1.3 | Movimento uniformemente variado | F1.2, M3.3 | moto-arrancando | A área do gráfico de velocidade | CNT204, CNT301 | H17, H20 | revisado por IA |
+| F1.4 | Queda livre e lançamento vertical | F1.3 | manga-caindo | Lançamento vertical: para cima e de volta | CNT204 | H20 | revisado por IA |
+| F1.5 | Vetores e composição de movimentos | F1.2, M7.1 | mesa-de-forcas, canoa-no-rio | As componentes de um vetor | CNT204 | H20 | revisado por IA |
+| F1.6 | Lançamento horizontal e oblíquo | F1.4, F1.5 | baladeira | Duas esferas: uma cai, outra é lançada | CNT204 | H20 | revisado por IA |
+| F1.7 | Movimento circular | F1.2, M6.5 | polias-forrageira | Velocidade e aceleração no círculo | CNT204 | H20 | revisado por IA |
 
 ### F2. Dinâmica: leis de Newton
 
