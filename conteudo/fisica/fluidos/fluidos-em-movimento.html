@@ -1,0 +1,122 @@
+<script type="application/json" data-j="meta">
+{"capa": {"exp": "vento-no-telhado", "v": "v=100,A=60,m=18"}, "pre": ["fisica/fluidos/densidade-pressao-e-lei-de-stevin|Densidade, pressão e lei de Stevin", "fisica/energia/energia-potencial-e-conservacao-da-energia|Energia potencial e conservação da energia"], "bncc": ["EM13CNT101", "EM13CNT306"], "enem": [{"y": 2014, "n": 55, "c": ["Uma pessoa, lendo o manual de uma ducha que acabou de adquirir para a sua casa, observa o gráfico, que relaciona a vazão na ducha com a pressão, medida em metros de coluna de água (mca).", "<img class=\"enim\" src=\"./aprofunda/enem-img/2014-55-0.webp\" width=\"520\" height=\"371\" alt=\"Gráfico da vazão, em litros por minuto, pela pressão estática, em mca: cerca de 5 para 1 mca, 10 para 4 mca, 12 para 6 mca e 14 para 8 mca\" loading=\"lazy\">", "Nessa casa residem quatro pessoas. Cada uma delas toma um banho por dia, com duração média de 8 minutos, permanecendo o registro aberto com vazão máxima durante esse tempo. A ducha é instalada em um ponto seis metros abaixo do nível da lâmina de água, que se mantém constante dentro do reservatório."], "f": [], "i": "Ao final de 30 dias, esses banhos consumirão um volume de água, em litros, igual a", "o": ["69 120.", "17 280.", "11 520.", "8 640.", "2 880."], "a": 2, "r": "Seis metros de água equivalem a 6 mca. No gráfico, a vazão é de 12 L/min. Cada banho gasta 12 · 8 = 96 L. São 4 banhos por dia durante 30 dias: 96 · 4 · 30 = 11 520 L."}, {"y": 2013, "n": 57, "c": ["Para realizar um experimento com uma garrafa PET cheia d’água, perfurou-se a lateral da garrafa em três posições a diferentes alturas. Com a garrafa tampada, a água não vazou por nenhum dos orifícios, e, com a garrafa destampada, observou-se o escoamento da água conforme ilustrado na figura.", "<img class=\"enim\" src=\"./aprofunda/enem-img/2013-57-0.webp\" width=\"380\" height=\"506\" alt=\"Garrafa em pé, sem tampa, com três furos na lateral; o jato do furo mais baixo cai mais longe\" loading=\"lazy\">"], "f": [], "i": "Como a pressão atmosférica interfere no escoamento da água, nas situações com a garrafa tampada e destampada, respectivamente?", "o": ["Impede a saída de água, por ser maior que a pressão interna; não muda a velocidade de escoamento, que só depende da pressão da coluna de água.", "Impede a saída de água, por ser maior que a pressão interna; altera a velocidade de escoamento, que é proporcional à pressão atmosférica na altura do furo.", "Impede a entrada de ar, por ser menor que a pressão interna; altera a velocidade de escoamento, que é proporcional à pressão atmosférica na altura do furo.", "Impede a saída de água, por ser maior que a pressão interna; regula a velocidade de escoamento, que só depende da pressão atmosférica.", "Impede a entrada de ar, por ser menor que a pressão interna; não muda a velocidade de escoamento, que só depende da pressão da coluna de água."], "a": 0, "r": "Com a tampa, o ar de fora empurra a água para dentro nos furos e a segura. Sem a tampa, o ar age igualmente na superfície e nos furos, e o efeito se cancela: a velocidade depende só da altura de água acima do furo, v = √(2gh). A figura da prova é esquemática: ela mostra bem que o jato de baixo é o mais veloz, mas, em uma garrafa apoiada no chão, ele não seria o de maior alcance, como você viu no experimento."}], "ref": ["LING, S. J.; SANNY, J.; MOEBS, W. <i>University Physics</i>, v. 1. Houston: OpenStax, 2016. Capítulo 14, “Fluid Mechanics”. Texto de licença livre (CC BY 4.0).", "INEP. <i>Enem</i>: provas de 2013 e 2014."]}
+</script>
+<header>
+<p>Depois da ventania, a casa está de pé, mas sem telhado. As telhas não foram empurradas para o lado: foram arrancadas para cima. Como um vento que sopra na horizontal consegue levantar um telhado?</p>
+</header>
+
+<section data-t="Vazão">
+<h2>Quanto passa a cada segundo</h2>
+<p>Até aqui, os fluidos estavam parados. Agora eles correm, em canos, rios e no vento. A primeira pergunta é quanto passa. A <b>vazão</b> (Q) é o volume que atravessa uma seção do cano, dividido pelo tempo:</p>
+\[Q = \frac{V}{\Delta t}\]
+<p>No Sistema Internacional, usa-se m³/s. Na prática, aparecem L/s, L/min e L/h. Lembre-se: 1 m³ = 1 000 L.</p>
+<p>A vazão se liga à velocidade da água. Veja a figura.</p>
+<figure><svg viewBox="0 0 480 214" role="img" aria-label="Trecho de cano com um cilindro de água de comprimento d e seção de área A"><rect width="480" height="214" fill="#f7f1ea"/><rect x="0" y="60" width="480" height="90" fill="#8fc3dc"/><path d="M0.0 60.0L480.0 60.0" stroke="#1a1412" stroke-width="4" fill="none" stroke-linejoin="round"/><path d="M0.0 150.0L480.0 150.0" stroke="#1a1412" stroke-width="4" fill="none" stroke-linejoin="round"/><path d="M150 60H310A16 45 0 0 1 310 150H150A16 45 0 0 1 150 60z" fill="#6fa9c9" stroke="#1a1412" stroke-width="2.5"/><ellipse cx="310" cy="105" rx="16" ry="45" fill="#f2b61c" stroke="#1a1412" stroke-width="2.5"/><text x="310" y="112" font-size="20" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">A</text><path d="M334 105L398.0 105.0" stroke="#b3101f" stroke-width="5" fill="none"/><path d="M410 105L396.8 97.8L396.8 112.2z" fill="#b3101f"/><text x="424" y="112" font-size="22" text-anchor="middle" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">v</text><path d="M150.0 164.0L150.0 184.0" stroke="#5b4f4a" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M310.0 164.0L310.0 184.0" stroke="#5b4f4a" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M150.0 174.0L310.0 174.0" stroke="#5b4f4a" stroke-width="2.5" fill="none" stroke-linejoin="round"/><text x="230" y="200" font-size="20" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">d = v · Δt</text><text x="222" y="112" font-size="19" text-anchor="middle" fill="#fff" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">V = A · d</text></svg><figcaption>Em um tempo Δt, a água avança d = v · Δt. O volume que atravessa a seção A é A · v · Δt.</figcaption></figure>
+<p>Dividindo o volume A · v · Δt pelo tempo, sobra</p>
+\[Q = A\cdot v\]
+<p>Aqui, v é a velocidade média na seção. Vazão e velocidade são coisas diferentes: um rio largo e lento pode ter vazão muito maior que a de um riacho rápido.</p>
+<div class="ex"><h3>Exemplo resolvido 1: medindo com um balde</h3>
+<p>Uma torneira enche um balde de 20 L em 50 s. (a) Qual é a vazão em L/min? (b) Quanto tempo ela leva para encher uma caixa de 1 000 L?</p>
+<ol><li>(a) Q = 20 / 50 = 0,40 L/s. Em um minuto: 0,40 · 60 = <b>24 L/min</b>.</li><li>(b) Δt = 1 000 / 0,40 = 2 500 s ≈ <b>42 min</b>.</li></ol>
+<p>Com balde e relógio, dá para medir a vazão de qualquer torneira ou de uma bica.</p></div>
+</section>
+
+<section data-t="Continuidade">
+<h2>Estreitou, acelerou</h2>
+<p>Tape parte da boca da mangueira com o polegar. A água sai mais depressa e vai mais longe. Por quê?</p>
+<p>A água não se acumula nem some no meio do cano, e quase não se comprime. O volume que entra a cada segundo é igual ao que sai. A vazão é, portanto, a mesma em todas as seções:</p>
+\[A_1\,v_1 = A_2\,v_2\]
+<p>É a <b>equação da continuidade</b>. Onde a área é menor, a velocidade é maior, na proporção inversa.</p>
+<div data-exp="cano-que-estreita" data-v="Q=40,D=40,d=25" data-desafio="Mantenha 40 L/min e 40 mm na parte larga. Faça a água correr 4 vezes mais rápido na parte estreita." data-ok="v.Q===40&&v.D===40&&v.d===20"></div>
+<p>Bastou reduzir o diâmetro à metade. A área depende do quadrado do diâmetro: metade do diâmetro, um quarto da área, quatro vezes a velocidade.</p>
+<figure><svg viewBox="0 0 480 228" role="img" aria-label="Jato de água saindo de uma torneira, mais largo em cima e mais fino embaixo"><rect width="480" height="228" fill="#f7f1ea"/><path d="M150 20H262V54H222V44H150z" fill="#8b949c" stroke="#1a1412" stroke-width="3"/><path d="M224 54C230 110 234 160 235 216H249C250 160 254 110 260 54z" fill="#8fc3dc" stroke="#2c78b0" stroke-width="2"/><path d="M242 66L242.0 81.3" stroke="#b3101f" stroke-width="4" fill="none"/><path d="M242 92L248.4 80.2L235.6 80.2z" fill="#b3101f"/><path d="M242 140L242.0 193.3" stroke="#b3101f" stroke-width="4" fill="none"/><path d="M242 204L248.4 192.2L235.6 192.2z" fill="#b3101f"/><text x="290" y="84" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">mais lenta, jato largo</text><text x="290" y="182" font-size="18" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">mais rápida, jato fino</text></svg><figcaption>A água acelera ao cair. Como a vazão é a mesma em todas as alturas, o jato afina.</figcaption></figure>
+<div class="ex"><h3>Exemplo resolvido 2: o bico da mangueira</h3>
+<p>Por uma mangueira de 2,0 cm² passam 24 L/min. O bico tem 0,50 cm². Calcule a velocidade da água na mangueira e no bico.</p>
+<ol><li>Vazão: 24 L/min = 0,40 L/s = 4,0 · 10⁻⁴ m³/s.</li><li>Mangueira: v₁ = 4,0 · 10⁻⁴ / 2,0 · 10⁻⁴ = <b>2,0 m/s</b>.</li><li>Bico: a área é 4 vezes menor, então v₂ = 4 · 2,0 = <b>8,0 m/s</b>.</li></ol></div>
+</section>
+
+<section data-t="Bernoulli">
+<h2>Mais rápido, menos pressão</h2>
+<p>Volte ao experimento e olhe os medidores vermelhos. A pressão na parte estreita é <b>menor</b> que na larga. Isso costuma surpreender: parece que a água "espremida" deveria estar mais apertada.</p>
+<p>Pense na segunda lei de Newton. Ao entrar no trecho estreito, a água acelera. Para acelerar, precisa de uma força resultante para a frente. Essa força só pode vir da pressão: maior atrás, menor adiante.</p>
+<p>A conta exata sai da conservação da energia. O trabalho da pressão se converte em energia cinética e em energia potencial. Para cada metro cúbico do fluido, o resultado é a <b>equação de Bernoulli</b>, em homenagem a Daniel Bernoulli, que publicou seus estudos em 1738:</p>
+\[p + \tfrac{1}{2}\rho v^2 + \rho g h = \text{constante}\]
+<p>Ela vale ao longo do caminho do fluido, desde que o escoamento seja constante no tempo, sem atrito importante e com densidade constante. Dois casos ajudam a entendê-la:</p>
+<ul>
+<li><b>Fluido parado</b> (v = 0): sobra p + ρgh = constante, que é a lei de Stevin.</li>
+<li><b>Cano horizontal</b> (h igual): sobra p + ½ρv² = constante. Onde v aumenta, p diminui.</li>
+</ul>
+<div class="ex"><h3>Exemplo resolvido 3: a queda de pressão no bico</h3>
+<p>Na mangueira do exemplo 2, na horizontal, a água passa de 2,0 m/s para 8,0 m/s. Qual é a diferença de pressão entre a mangueira e o bico, sem contar o atrito?</p>
+<ol><li>p₁ − p₂ = ½ · ρ · (v₂² − v₁²).</li><li>p₁ − p₂ = ½ · 1 000 · (64 − 4,0) = 500 · 60.</li><li>p₁ − p₂ = 30 000 Pa = <b>30 kPa</b>.</li></ol>
+<p>No bico, a água sai para o ar, onde a pressão é a atmosférica. Dentro da mangueira ela está, então, 30 kPa acima.</p></div>
+<p>Borrifadores e pulverizadores de tinta aproveitam essa queda: um jato de ar rápido passa sobre um tubinho, a pressão ali diminui, e o líquido do frasco é empurrado para cima e arrastado pelo jato.</p>
+</section>
+
+<section data-t="O telhado">
+<h2>O vento que levanta telhas</h2>
+<p>Agora a pergunta da abertura. A casa é um obstáculo. Para passar por cima dela, o ar se espreme em um espaço menor e ganha velocidade. Pela relação de Bernoulli, a pressão sobre o telhado cai. Dentro da casa, o ar está parado, com pressão próxima da normal.</p>
+<figure><svg viewBox="0 0 480 230" role="img" aria-label="Casa com linhas de vento mais próximas umas das outras sobre o telhado e uma seta para cima"><rect width="480" height="230" fill="#f7f1ea"/><rect x="0" y="206" width="480" height="24" fill="#cdbd9f"/><rect x="170" y="140" width="140" height="66" fill="#f3dfc0" stroke="#1a1412" stroke-width="3"/><path d="M150 140L240 92L330 140z" fill="#b5583a" stroke="#1a1412" stroke-width="3"/><path d="M10 128C130 128 170 78 240 78S350 128 470 128" fill="none" stroke="#2c78b0" stroke-width="3"/><path d="M10 96C130 96 170 62 240 62S350 96 470 96" fill="none" stroke="#2c78b0" stroke-width="3"/><path d="M10 60C130 60 170 46 240 46S350 60 470 60" fill="none" stroke="#2c78b0" stroke-width="3"/><path d="M240 136L240.0 115.3" stroke="#f2b61c" stroke-width="6" fill="none"/><path d="M240 102L232.0 116.6L248.0 116.6z" fill="#f2b61c"/><text x="240" y="30" font-size="19" text-anchor="middle" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">ar rápido: pressão menor</text><text x="240" y="180" font-size="18" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">ar parado:</text><text x="240" y="199" font-size="17" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">pressão normal</text><text x="50" y="150" font-size="19" text-anchor="middle" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">vento</text></svg><figcaption>O vento se espreme ao passar sobre a casa e ganha velocidade. A pressão ali cai, e o ar de dentro empurra o telhado para cima.</figcaption></figure>
+<p>O telhado fica entre uma pressão maior, embaixo, e uma menor, em cima. A diferença é, em primeira aproximação,</p>
+\[\Delta p = \tfrac{1}{2}\,\rho_{ar}\,v^2\]
+<div data-exp="vento-no-telhado" data-v="v=40,A=60,m=18" data-desafio="Com cobertura de fibrocimento, encontre o menor vento que levanta o telhado. Depois mude a área: o resultado muda?" data-ok="v.m===18&&v.v===65"></div>
+<p>A área não altera o resultado, porque aumenta na mesma medida a força do vento e o peso. Já a velocidade pesa muito: com o dobro do vento, a força é <b>quatro vezes maior</b>.</p>
+<p>Leia o modelo com cuidado. Ele supõe a mesma velocidade em todo o telhado e telhas soltas, sem parafusos nem amarração. Em uma casa real, a força muda de um ponto a outro, costuma ser maior nas beiradas e depende da inclinação e das aberturas. O vento que entra por uma porta aberta aumenta a pressão interna e piora a situação. As massas das coberturas são valores de exemplo.</p>
+<div class="ex"><h3>Exemplo resolvido 4: a força da ventania</h3>
+<p>O vento passa a 108 km/h sobre um telhado de 60 m². Estime a força para cima. Use ρ<sub>ar</sub> = 1,2 kg/m³.</p>
+<ol><li>108 km/h = 30 m/s.</li><li>Δp = ½ · 1,2 · 30² = 0,60 · 900 = 540 Pa.</li><li>F = 540 · 60 = 32 400 N ≈ <b>32 kN</b>.</li></ol>
+<p>É o peso de mais de 3 toneladas. Repare que 540 Pa é só 0,5% da pressão do ar. A força é grande porque a área é grande.</p></div>
+</section>
+
+<section data-t="Furo na caixa">
+<h2>A velocidade de um jato</h2>
+<p>Um furo na parede de um reservatório aberto solta um jato. Com que velocidade? Aplique Bernoulli entre a superfície da água, que desce tão devagar que quase não se move, e o furo. Nos dois pontos a pressão é a do ar, e ela se cancela. Sendo h a altura da superfície até o furo:</p>
+\[\rho g h = \tfrac{1}{2}\rho v^2 \;\Rightarrow\; v = \sqrt{2gh}\]
+<p>É a mesma velocidade de uma pedra que cai da altura h. O resultado é conhecido como equação de Torricelli para líquidos. Quanto mais fundo o furo, mais rápido o jato.</p>
+<div data-exp="furo-na-caixa" data-v="H=1.6,y=0.3" data-desafio="Com a água a 1,6 m de altura, descubra onde fazer o furo para o jato cair o mais longe possível." data-ok="Math.abs(v.H-1.6)<.01&&Math.abs(v.y-.8)<.01"></div>
+<p>O furo mais baixo dá o jato mais veloz, mas não o de maior alcance: a água tem pouco tempo para voar antes de tocar o chão. O melhor é furar na metade da altura da água. Ali se equilibram a velocidade e o tempo de queda, como você viu no lançamento horizontal.</p>
+<div class="ex"><h3>Exemplo resolvido 5: o tanque furado</h3>
+<p>Um tanque aberto tem um furo de 1,0 cm², 1,8 m abaixo da superfície da água e a 0,45 m do chão. Sem perdas e com g = 10 m/s², calcule (a) a velocidade do jato, (b) a vazão e (c) a distância em que ele toca o chão.</p>
+<ol><li>(a) v = √(2 · 10 · 1,8) = √36 = <b>6,0 m/s</b>.</li><li>(b) Q = A · v = 1,0 · 10⁻⁴ · 6,0 = 6,0 · 10⁻⁴ m³/s = <b>0,60 L/s</b>.</li><li>(c) Tempo de queda: 0,45 = 5 · t², logo t = 0,30 s. Alcance: 6,0 · 0,30 = <b>1,8 m</b>.</li></ol>
+<p>Na realidade a vazão é menor, porque o jato se estreita logo depois do furo e há atrito.</p></div>
+</section>
+
+<section data-t="Limites do modelo">
+<h2>Quando o atrito entra na conta</h2>
+<p>Usamos até aqui o <b>fluido ideal</b>, sem atrito interno. Os fluidos reais têm <b>viscosidade</b>, a resistência a escorrer: a do mel é muito maior que a da água. Por causa dela, a pressão cai ao longo de um cano comprido, mesmo que ele não estreite. É o que faz o último gotejador da linha receber menos água.</p>
+<p>A maneira de escoar também conta. No escoamento <b>laminar</b>, o fluido desliza em camadas organizadas. No <b>turbulento</b>, formam-se redemoinhos, como em um riacho com pedras. A turbulência gasta energia, e a equação de Bernoulli deixa de dar bons resultados.</p>
+</section>
+
+<section data-t="Resumo">
+<h2>Erros comuns e resumo</h2>
+<ul class="erros">
+<li><b>Confundir vazão com velocidade.</b> Vazão é volume por tempo e depende também da área.</li>
+<li><b>Achar que a pressão é maior onde o cano estreita.</b> Ali a velocidade aumenta e a pressão cai.</li>
+<li><b>Usar a razão dos diâmetros na continuidade.</b> A área varia com o quadrado do diâmetro.</li>
+<li><b>Usar km/h em ½ρv².</b> Converta para m/s antes.</li>
+<li><b>Aplicar Bernoulli com atrito ou turbulência fortes.</b> A equação supõe que não há perda de energia.</li>
+</ul>
+<div class="sintese"><h3>Em resumo</h3><ol>
+<li>Vazão: Q = V/Δt = A · v.</li>
+<li>Continuidade: A₁v₁ = A₂v₂. Estreitou, acelerou.</li>
+<li>Bernoulli: p + ½ρv² + ρgh = constante, sem atrito. Na mesma altura, mais velocidade significa menos pressão.</li>
+<li>Vento sobre o telhado: Δp ≈ ½ρv². A força cresce com o quadrado da velocidade.</li>
+<li>Jato em reservatório aberto: v = √(2gh).</li></ol></div>
+</section>
+
+<script type="application/json" data-j="questoes">
+[
+{"n": "Fixação", "p": "Uma bica enche um tambor de 200 L em 8,0 min. Sua vazão é de", "o": ["0,040 L/min", "1,6 L/min", "25 L/min", "208 L/min", "1 600 L/min"], "a": 2, "r": "Q = 200/8,0 = 25 L/min. O valor 0,040 vem de inverter a divisão."},
+{"n": "Fixação", "p": "A água passa de um cano largo para um estreito, sem vazamentos. Na parte estreita, em relação à larga,", "o": ["a vazão é igual e a velocidade é maior.", "a vazão é menor e a velocidade é maior.", "a vazão é igual e a velocidade é menor.", "a vazão é maior e a velocidade é igual.", "a vazão e a velocidade são iguais."], "a": 0, "r": "O mesmo volume passa por segundo nas duas partes. Com área menor, a velocidade precisa ser maior."},
+{"n": "Fixação", "p": "Em um cano horizontal, sem atrito, a pressão da água é menor", "o": ["no início do cano, sempre.", "onde a velocidade é menor.", "onde a área é maior.", "onde a velocidade é maior.", "em nenhum ponto, pois é constante."], "a": 3, "r": "Na mesma altura, p + ½ρv² é constante: se v aumenta, p diminui."},
+{"n": "Fixação", "p": "O jato de água que cai de uma torneira vai ficando mais fino porque a água", "o": ["evapora durante a queda.", "perde massa para o ar.", "é comprimida pelo peso do ar.", "fica mais densa ao cair.", "ganha velocidade, mantendo a vazão."], "a": 4, "r": "Q = A · v é igual em todas as alturas. Com v maior, A é menor."},
+{"n": "Aprofundamento", "p": "Por um cano de 5,0 cm² passam 0,60 L/s de água. A velocidade média é de", "o": ["0,12 m/s", "0,30 m/s", "1,2 m/s", "3,0 m/s", "8,3 m/s"], "a": 2, "r": "Q = 6,0 · 10⁻⁴ m³/s e A = 5,0 · 10⁻⁴ m², logo v = 1,2 m/s."},
+{"n": "Aprofundamento", "p": "A água corre a 0,50 m/s em um cano de 6,0 cm de diâmetro. Em um trecho de 2,0 cm de diâmetro, a velocidade é de", "o": ["0,17 m/s", "1,5 m/s", "2,0 m/s", "3,0 m/s", "4,5 m/s"], "a": 4, "r": "O diâmetro é 3 vezes menor e a área, 9 vezes: v = 9 · 0,50 = 4,5 m/s. Usar só o diâmetro daria 1,5 m/s."},
+{"n": "Aprofundamento", "p": "Um furo é feito 0,80 m abaixo da superfície da água de um tanque aberto. Com g = 10 m/s² e sem perdas, a água sai a", "o": ["2,8 m/s", "4,0 m/s", "8,0 m/s", "13 m/s", "16 m/s"], "a": 1, "r": "v = √(2 · 10 · 0,80) = √16 = 4,0 m/s. O valor 16 é o de quem esquece a raiz."},
+{"n": "Aprofundamento", "p": "O vento sobre um telhado passa de 40 km/h para 120 km/h. A força para cima fica multiplicada por", "o": ["1,7", "3", "6", "9", "27"], "a": 3, "r": "A força é proporcional a v². Velocidade 3 vezes maior, força 9 vezes maior."},
+{"n": "Aprofundamento", "p": "Na linha de um trem, há uma faixa que os passageiros não devem ultrapassar. Um dos motivos é que o trem rápido arrasta o ar, e", "o": ["a pressão do lado do trem fica menor, e o ar parado empurra a pessoa para perto dele.", "a pressão do lado do trem fica maior, e a pessoa é atraída por ela.", "o ar entre a pessoa e o trem para de se mover.", "a densidade do ar aumenta muito e puxa a pessoa.", "o peso da pessoa diminui quando o trem passa."], "a": 0, "r": "Perto do trem o ar corre depressa e a pressão tende a ser menor. Do outro lado, o ar está mais parado e com pressão maior. O próprio ar em movimento e a turbulência também desequilibram."},
+{"n": "Desafio", "p": "Em um cano horizontal, a água passa de 1,0 m/s para 5,0 m/s. No trecho largo, a pressão é de 150 kPa. Sem atrito, no trecho estreito ela é de", "o": ["30 kPa", "138 kPa", "142 kPa", "148 kPa", "162 kPa"], "a": 1, "r": "Queda: ½ · 1 000 · (25 − 1,0) = 12 000 Pa = 12 kPa. p = 150 − 12 = 138 kPa. O valor 142 vem de usar (5,0 − 1,0)² = 16."},
+{"n": "Desafio", "p": "Um cano de 12 cm² se divide em três canos iguais de 2,0 cm². No cano principal, a água corre a 1,5 m/s. Em cada ramo, a velocidade é de", "o": ["0,50 m/s", "1,5 m/s", "3,0 m/s", "4,5 m/s", "9,0 m/s"], "a": 2, "r": "12 · 1,5 = 3 · 2,0 · v, logo v = 3,0 m/s. O valor 9,0 aparece quando se esquece que são três ramos."},
+{"n": "Desafio", "p": "Uma telha de 0,50 m² e 7,5 kg está apenas apoiada, na horizontal. Com ρ<sub>ar</sub> = 1,2 kg/m³, g = 10 m/s² e ar parado embaixo, o vento que começa a levantá-la tem velocidade próxima de", "o": ["11 m/s", "16 m/s", "25 m/s", "75 m/s", "250 m/s"], "a": 1, "r": "É preciso Δp = 75/0,50 = 150 Pa. De 150 = 0,60 · v², v² = 250 e v ≈ 16 m/s, cerca de 57 km/h. O valor 250 é v², sem a raiz."}
+]
+</script>

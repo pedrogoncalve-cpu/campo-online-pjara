@@ -107,6 +107,17 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 ### No app
 - “Alavanca” e “Roldanas”: quadro de contas com letras maiores e fora da frente da pessoa.
 
+## Física: Hidrostática e fluidos (4 capítulos, revisados por IA em 30/12/2026)
+- **Fontes abertas**: OpenStax, *University Physics*, v. 1, cap. 14; provas e gabaritos do Enem (Inep).
+- **Contas**: 79 resultados (exemplos, questões, desafios e questões do Enem) recalculados por script; questões só de texto relidas; todo desafio tem solução nos controles e nenhum começa cumprido (o da irrigação começava e foi trocado).
+- **Enem**: gabaritos de 2011-73, 2012-47, 2012-67, 2013-57, 2014-55, 2020-106, 2020-107 e, da 2ª aplicação, 2015-58, 2016-46 e 2020-98 conferidos nos PDFs do Inep. A questão 2012-77 ficou de fora: a fração submersa do enunciado não combina com a densidade dada. Em 2013-57, a resolução avisa que a figura da prova é esquemática (o jato de baixo é o mais veloz, mas não o de maior alcance).
+- **Experimentos novos**: força e área; a pressão no mergulho; o êmbolo e os três medidores; o peso aparente; o cano que estreita; o furo na caixa-d’água; o vento no telhado.
+- **Avisado no texto**: limite do solo ilustrativo; êmbolo leve e sem atrito; canoa só com peso e empuxo; telhado com vento uniforme e telhas soltas; Bernoulli só sem atrito e sem turbulência forte; vazão real do furo menor que a calculada.
+- **Pendências**: massas por área das coberturas, densidade do gelo e do óleo de prensa e medidas de freio e elevador são valores típicos, sem fonte específica; o tratado de Pascal e a obra de Bernoulli não foram consultados no original; só uma questão do Enem sobre o princípio de Pascal.
+
+### No app
+- “O macaco hidráulico da oficina”: o quadro de contas não estoura mais no celular. “Gotejamento e a caixa d’água”: letreiro fora das plantas.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

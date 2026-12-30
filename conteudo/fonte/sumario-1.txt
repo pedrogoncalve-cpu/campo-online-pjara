@@ -28,10 +28,10 @@ A vida das estrelas e a origem do Universo | F5.2 | | O mapa das estrelas: cor e
 Equilíbrio e centro de gravidade | F1.5 F2.2 | | Encontre o centro de gravidade; O caminhão na pista inclinada | CNT204 | 20
 Momento de uma força e máquinas simples | F6.1 | alavanca *roldanas | A tábua sobre o riacho | CNT204 CNT101 | 18 20
 ## fluidos Hidrostática e fluidos
-Densidade, pressão e lei de Stevin | F2.2 | irrigacao | Do que depende a pressão: força e área | CNT101 CNT310 | 18 20
-Princípio de Pascal | F7.1 | prensa-hidraulica | | CNT101 CNT204 | 18
-Empuxo e flutuação | F7.1 | canoa-no-acude *ovo-que-boia | | CNT204 CNT307 | 18 20
-Fluidos em movimento | F7.1 F3.2 | | Vazão e o cano que estreita; Bernoulli no telhado com vento | CNT101 CNT306 | 20
+Densidade, pressão e lei de Stevin | F2.2 | irrigacao | Do que depende a pressão: força e área; A pressão no mergulho | CNT101 CNT310 | 18 20
+Princípio de Pascal | F7.1 | prensa-hidraulica | O êmbolo e os três medidores | CNT101 CNT204 | 18
+Empuxo e flutuação | F7.1 | canoa-no-acude *ovo-que-boia | O peso aparente dentro da água | CNT204 CNT307 | 18 20
+Fluidos em movimento | F7.1 F3.2 | | O cano que estreita; O vento no telhado; O furo na caixa-d’água | CNT101 CNT306 | 20
 ## termologia Termologia
 Temperatura e escalas | M3.2 | escalas-termometricas | Construa um termômetro; Em busca do zero absoluto | CNT102 | 17 21
 Dilatação térmica | F8.1 | arame-da-cerca | Lâmina bimetálica; Junta de dilatação da ponte; Dilatação dos líquidos | CNT102 CNT307 | 18 21

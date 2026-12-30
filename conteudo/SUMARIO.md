@@ -41,7 +41,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
-| Física | F | 15 | 63 | 75 | 54 |
+| Física | F | 15 | 63 | 75 | 58 |
 | Matemática | M | 13 | 45 | 39 | 22 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **205** |
+| **Total** | | **120** | **419** | **396** | **209** |
 
 ## Física
 
@@ -116,10 +116,10 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| F7.1 | Densidade, pressão e lei de Stevin | F2.2 | irrigacao | Do que depende a pressão: força e área | CNT101, CNT310 | H18, H20 | a fazer |
-| F7.2 | Princípio de Pascal | F7.1 | prensa-hidraulica | – | CNT101, CNT204 | H18 | a fazer |
-| F7.3 | Empuxo e flutuação | F7.1 | canoa-no-acude, ovo-que-boia\* | – | CNT204, CNT307 | H18, H20 | a fazer |
-| F7.4 | Fluidos em movimento | F7.1, F3.2 | – | Vazão e o cano que estreita; Bernoulli no telhado com vento | CNT101, CNT306 | H20 | a fazer |
+| F7.1 | Densidade, pressão e lei de Stevin | F2.2 | irrigacao | Do que depende a pressão: força e área; A pressão no mergulho | CNT101, CNT310 | H18, H20 | revisado por IA |
+| F7.2 | Princípio de Pascal | F7.1 | prensa-hidraulica | O êmbolo e os três medidores | CNT101, CNT204 | H18 | revisado por IA |
+| F7.3 | Empuxo e flutuação | F7.1 | canoa-no-acude, ovo-que-boia\* | O peso aparente dentro da água | CNT204, CNT307 | H18, H20 | revisado por IA |
+| F7.4 | Fluidos em movimento | F7.1, F3.2 | – | O cano que estreita; O vento no telhado; O furo na caixa-d’água | CNT101, CNT306 | H20 | revisado por IA |
 
 ### F8. Termologia
 

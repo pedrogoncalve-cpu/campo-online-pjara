@@ -1,0 +1,109 @@
+<script type="application/json" data-j="meta">
+{"capa": {"exp": "prensa-hidraulica", "v": "F=300,A=50,m=1500"}, "pre": ["fisica/fluidos/densidade-pressao-e-lei-de-stevin|Densidade, pressão e lei de Stevin"], "bncc": ["EM13CNT101", "EM13CNT204"], "enem": ["2013-61"], "ref": ["LING, S. J.; SANNY, J.; MOEBS, W. <i>University Physics</i>, v. 1. Houston: OpenStax, 2016. Capítulo 14, “Fluid Mechanics”. Texto de licença livre (CC BY 4.0).", "INEP. <i>Enem</i>: prova de 2013."]}
+</script>
+<header>
+<p>Na oficina, uma pessoa ergue uma caminhonete inteira bombeando uma alavanca com uma das mãos. Não há motor. Entre a mão e a caminhonete há apenas um pouco de óleo. De onde vem tanta força?</p>
+</header>
+
+<section data-t="O princípio">
+<h2>Apertou aqui, apertou em todo lugar</h2>
+<p>Encha uma garrafa plástica com água até a boca e aperte a rolha. A garrafa inteira fica dura, no fundo e nos lados, e não só perto da rolha. Se houver um furinho, a água esguicha, esteja ele onde estiver.</p>
+<p>Isso acontece porque o líquido quase não se comprime. As partículas empurradas no alto empurram as vizinhas, e o aperto chega a toda parte. O francês Blaise Pascal descreveu esse comportamento em um tratado publicado em 1653:</p>
+<div class="at"><b>Princípio de Pascal.</b> Um aumento de pressão aplicado a um fluido em equilíbrio, dentro de um recipiente fechado, é transmitido por igual a todos os pontos do fluido e às paredes.</div>
+<figure><svg viewBox="0 0 480 240" role="img" aria-label="Garrafa cheia de água com a rolha empurrada para dentro e setas para fora em todas as paredes"><rect width="480" height="240" fill="#f7f1ea"/><path d="M190 96Q190 74 222 66V30H258V66Q290 74 290 96V214H190z" fill="#8fc3dc" stroke="#1a1412" stroke-width="3.5"/><rect x="224" y="24" width="32" height="22" fill="#c79a5b" stroke="#1a1412" stroke-width="2.5"/><path d="M240 2L240.0 11.3" stroke="#b3101f" stroke-width="4" fill="none"/><path d="M240 22L246.4 10.2L233.6 10.2z" fill="#b3101f"/><text x="254" y="18" font-size="18" text-anchor="start" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">aperto</text><path d="M190 120L156.7 120.0" stroke="#2c78b0" stroke-width="4" fill="none"/><path d="M146 120L157.8 126.4L157.8 113.6z" fill="#2c78b0"/><path d="M190 190L156.7 190.0" stroke="#2c78b0" stroke-width="4" fill="none"/><path d="M146 190L157.8 196.4L157.8 183.6z" fill="#2c78b0"/><path d="M290 120L323.3 120.0" stroke="#2c78b0" stroke-width="4" fill="none"/><path d="M334 120L322.2 113.6L322.2 126.4z" fill="#2c78b0"/><path d="M290 190L323.3 190.0" stroke="#2c78b0" stroke-width="4" fill="none"/><path d="M334 190L322.2 183.6L322.2 196.4z" fill="#2c78b0"/><path d="M240 214L240.0 225.3" stroke="#2c78b0" stroke-width="4" fill="none"/><path d="M240 236L246.4 224.2L233.6 224.2z" fill="#2c78b0"/><path d="M198 82L174.1 61.1" stroke="#2c78b0" stroke-width="4" fill="none"/><path d="M166 54L170.6 66.6L179.1 56.9z" fill="#2c78b0"/><path d="M282 82L305.9 61.1" stroke="#2c78b0" stroke-width="4" fill="none"/><path d="M314 54L300.9 56.9L309.4 66.6z" fill="#2c78b0"/><text x="136" y="126" font-size="19" text-anchor="end" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">+Δp</text><text x="136" y="196" font-size="19" text-anchor="end" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">+Δp</text><text x="344" y="126" font-size="19" text-anchor="start" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">+Δp</text><text x="344" y="196" font-size="19" text-anchor="start" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">+Δp</text></svg><figcaption>O aperto na rolha aumenta a pressão em toda a água. Nas paredes, a força é sempre perpendicular à superfície.</figcaption></figure>
+<p>Atenção à palavra <b>aumento</b>. O princípio não diz que a pressão é a mesma em todos os pontos. No fundo, ela continua maior que no alto, como manda a lei de Stevin. O que é igual é o <i>acréscimo</i>. Veja nos três medidores.</p>
+<div data-exp="embolo-e-medidores" data-v="F=0,A=100" data-desafio="Aperte o êmbolo até o medidor do fundo marcar cerca de 40 kPa. Quanto subiu o medidor de cima?" data-ok="Math.abs(r.c-40)<=1"></div>
+<p>Os medidores mostram a pressão acima da atmosférica. A diferença entre o de cima e o do fundo é sempre de 19,6 kPa, com ou sem a força: são os 2 m de água entre eles. O êmbolo do modelo é leve e desliza sem atrito.</p>
+<div class="ex"><h3>Exemplo resolvido 1: a rolha e o fundo da garrafa</h3>
+<p>Uma garrafa cheia, sem ar, é fechada por uma rolha de 4,0 cm². O fundo tem 80 cm². Alguém empurra a rolha com 20 N. (a) De quanto aumenta a pressão na água? (b) De quanto aumenta a força sobre o fundo?</p>
+<ol><li>(a) Δp = 20 / (4,0 · 10⁻⁴ m²) = 50 000 Pa = <b>50 kPa</b>.</li><li>O fundo recebe o mesmo acréscimo de pressão.</li><li>(b) ΔF = 50 000 · 80 · 10⁻⁴ = <b>400 N</b>.</li></ol>
+<p>Vinte newtons na rolha viram 400 N no fundo, porque a área do fundo é 20 vezes maior. Por isso, bater com força na rolha de uma garrafa de vidro bem cheia pode soltar o fundo dela.</p></div>
+</section>
+
+<section data-t="Prensa hidráulica">
+<h2>Multiplicar a força</h2>
+<p>O exemplo da garrafa já contém o segredo do macaco hidráulico. Ligue dois cilindros de larguras diferentes, encha-os de óleo e feche cada um com um êmbolo, também chamado de pistão. Está pronta a <b>prensa hidráulica</b>.</p>
+<figure><svg viewBox="0 0 480 222" role="img" aria-label="Dois cilindros ligados, com êmbolo pequeno à esquerda e êmbolo grande à direita"><rect width="480" height="222" fill="#f7f1ea"/><path d="M60 96V206H420V70H270V160H110V96z" fill="#e3c36a"/><path d="M60 40V206H420V40M110 40V160H270V40" fill="none" stroke="#1a1412" stroke-width="4"/><rect x="62" y="84" width="46" height="13" fill="#8b949c" stroke="#1a1412" stroke-width="2"/><rect x="272" y="58" width="146" height="13" fill="#8b949c" stroke="#1a1412" stroke-width="2"/><path d="M85 36L85.0 71.3" stroke="#b3101f" stroke-width="4" fill="none"/><path d="M85 82L91.4 70.2L78.6 70.2z" fill="#b3101f"/><text x="100" y="32" font-size="22" text-anchor="start" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">F₁</text><path d="M345 56L345.0 29.8" stroke="#b3101f" stroke-width="8" fill="none"/><path d="M345 14L335.5 31.4L354.5 31.4z" fill="#b3101f"/><text x="362" y="34" font-size="22" text-anchor="start" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">F₂</text><text x="85" y="130" font-size="20" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">A₁</text><text x="345" y="120" font-size="20" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">A₂</text><text x="240" y="190" font-size="18" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">mesma pressão no óleo</text></svg><figcaption>Prensa hidráulica: a pressão é igual nos dois êmbolos, e a força é maior onde a área é maior.</figcaption></figure>
+<p>A força F₁ no êmbolo pequeno aumenta a pressão do óleo em F₁/A₁. O mesmo acréscimo chega ao êmbolo grande, onde vale F₂/A₂. Com os êmbolos na mesma altura e sem atrito:</p>
+\[\frac{F_1}{A_1} = \frac{F_2}{A_2} \quad\Rightarrow\quad F_2 = F_1\cdot\frac{A_2}{A_1}\]
+<p>A pressão é a mesma. A <b>força</b> é multiplicada pela razão entre as áreas.</p>
+<div data-exp="prensa-hidraulica" data-v="F=150,A=20,m=1000" data-desafio="Erga um carro de 1 000 kg fazendo só 250 N, com a menor razão entre as áreas que resolva." data-ok="v.m===1000&&v.F===250&&v.A===40"></div>
+<div class="ex"><h3>Exemplo resolvido 2: o elevador do posto</h3>
+<p>Em um elevador de carros, o êmbolo menor tem 5,0 cm² e o maior, 300 cm². Que força no menor equilibra um conjunto de 1 800 kg sobre o maior? Use g = 10 m/s².</p>
+<ol><li>Peso: 1 800 · 10 = 18 000 N.</li><li>Razão entre as áreas: 300 / 5,0 = 60. As áreas podem ficar em cm², porque a unidade se cancela.</li><li>F₁ = 18 000 / 60 = <b>300 N</b>.</li></ol>
+<p>Trezentos newtons equivalem ao peso de 30 kg.</p></div>
+<div class="at"><b>Área, e não diâmetro.</b> A área do círculo depende do quadrado do diâmetro. Se o êmbolo grande tem o dobro do diâmetro, a área é 4 vezes maior, e a força também.</div>
+</section>
+
+<section data-t="A conta da energia">
+<h2>A força aumenta, o trabalho não</h2>
+<p>Se a força cresce tanto, a prensa cria energia? Não. O óleo que sai de um lado entra no outro, e o volume é o mesmo. Se o êmbolo pequeno desce d₁, o grande sobe d₂:</p>
+\[A_1\,d_1 = A_2\,d_2\]
+<p>Onde a área é 60 vezes maior, o deslocamento é 60 vezes menor. Multiplicando força por deslocamento, o trabalho dá igual dos dois lados:</p>
+\[F_1\,d_1 = F_2\,d_2\]
+<p>É a mesma troca da alavanca e da roldana: <b>ganha-se em força, perde-se em distância</b>. Na prática, o atrito faz com que o trabalho entregue seja um pouco menor que o recebido.</p>
+<div class="ex"><h3>Exemplo resolvido 3: quantas bombadas?</h3>
+<p>No elevador do exemplo 2, cada bombada desce o êmbolo menor em 24 cm. Quantas são necessárias para erguer o carro 1,2 m?</p>
+<ol><li>A cada bombada, o carro sobe 24 / 60 = 0,40 cm.</li><li>1,2 m = 120 cm. Então n = 120 / 0,40 = <b>300 bombadas</b>.</li><li>Conferindo o trabalho: 300 N · (300 · 0,24 m) = 21 600 J; e 18 000 N · 1,2 m = 21 600 J.</li></ol>
+<p>À mão, seria cansativo. Por isso, nos postos, quem bombeia o óleo é um motor. Uma válvula impede que o óleo volte entre uma bombada e outra.</p></div>
+</section>
+
+<section data-t="Na prática">
+<h2>Freios, tratores e dentistas</h2>
+<p>O óleo passa por tubos curvos e mangueiras, e leva a pressão a lugares onde uma alavanca não chegaria. Daí o uso em tanta máquina.</p>
+<ul>
+<li><b>Freio de carro.</b> O pedal empurra o fluido, que aperta as pastilhas nas quatro rodas ao mesmo tempo.</li>
+<li><b>Trator e retroescavadeira.</b> Os braços se movem com cilindros a óleo, alimentados por uma bomba no motor.</li>
+<li><b>Cadeira de dentista e plataforma de ônibus.</b> Sobem devagar, com força grande e movimento suave.</li>
+<li><b>Prensa de queijo ou de mandioca hidráulica.</b> Faz com pouco esforço o que o parafuso faria com muitas voltas.</li>
+</ul>
+<figure><svg viewBox="0 0 480 220" role="img" aria-label="Pedal de freio ligado a um cilindro, um tubo com fluido e uma pastilha encostada no disco da roda"><rect width="480" height="220" fill="#f7f1ea"/><path d="M24.0 24.0L70.0 150.0" stroke="#1a1412" stroke-width="7" fill="none" stroke-linejoin="round"/><circle cx="24" cy="24" r="6" fill="#f2b61c" stroke="#1a1412" stroke-width="2"/><text x="38" y="30" font-size="17" text-anchor="start" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">apoio</text><rect x="58" y="146" width="34" height="12" rx="4" fill="#1a1412"/><path d="M20 152L43.3 152.0" stroke="#b3101f" stroke-width="4" fill="none"/><path d="M54 152L42.2 145.6L42.2 158.4z" fill="#b3101f"/><text x="50" y="184" font-size="19" text-anchor="middle" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">pé</text><path d="M49.0 90.0L112.0 90.0" stroke="#1a1412" stroke-width="5" fill="none" stroke-linejoin="round"/><rect x="112" y="70" width="80" height="40" fill="#e3c36a" stroke="#1a1412" stroke-width="3"/><rect x="112" y="70" width="12" height="40" fill="#8b949c" stroke="#1a1412" stroke-width="2"/><text x="152" y="58" font-size="17" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">cilindro mestre</text><path d="M192.0 90.0L290.0 90.0" stroke="#e3c36a" stroke-width="9" fill="none" stroke-linejoin="round"/><path d="M192.0 85.0L290.0 85.0" stroke="#1a1412" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M192.0 95.0L290.0 95.0" stroke="#1a1412" stroke-width="2" fill="none" stroke-linejoin="round"/><text x="242" y="122" font-size="17" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">fluido</text><rect x="290" y="56" width="52" height="68" fill="#e3c36a" stroke="#1a1412" stroke-width="3"/><rect x="342" y="56" width="16" height="68" fill="#8b949c" stroke="#1a1412" stroke-width="2"/><rect x="360" y="60" width="12" height="60" fill="#c79a5b" stroke="#1a1412" stroke-width="2"/><rect x="376" y="20" width="16" height="150" fill="#cfd4d8" stroke="#1a1412" stroke-width="2.5"/><text x="320" y="46" font-size="17" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">pinça</text><text x="402" y="60" font-size="17" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">disco</text><text x="402" y="80" font-size="17" text-anchor="start" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">da roda</text><path d="M366.0 122.0L350.0 192.0" stroke="#5b4f4a" stroke-width="2" fill="none" stroke-linejoin="round"/><text x="340" y="208" font-size="17" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">pastilha</text></svg><figcaption>Freio a disco, simplificado. O pedal é uma alavanca; o fluido leva a pressão até a pinça, que aperta a pastilha contra o disco.</figcaption></figure>
+<div class="ex"><h3>Exemplo resolvido 4: do pé até a roda</h3>
+<p>O motorista faz 100 N no pedal, que funciona como uma alavanca e multiplica a força por 4. Ela age em um cilindro de 4,0 cm². Na roda, o êmbolo tem 20 cm². (a) Qual é o aumento de pressão no fluido? (b) Que força aperta a pastilha?</p>
+<ol><li>Força no cilindro mestre: 4 · 100 = 400 N.</li><li>(a) Δp = 400 / (4,0 · 10⁻⁴) = 1 000 000 Pa = <b>1,0 · 10⁶ Pa</b>, cerca de dez vezes a pressão do ar.</li><li>(b) F = 1,0 · 10⁶ · 20 · 10⁻⁴ = <b>2 000 N</b>.</li></ol>
+<p>O pé fez 100 N, e a pastilha recebe 20 vezes mais.</p></div>
+<h3>Por que uma bolha de ar é perigosa</h3>
+<p>O princípio também vale para gases, mas o gás se comprime. Se entrar ar no tubo do freio, o pedal desce apertando a bolha, em vez de empurrar a pastilha. A pressão demora a subir, e o pedal fica "mole". Por isso o mecânico "sangra" o freio, deixando sair o ar.</p>
+</section>
+
+<section data-t="Em alturas diferentes">
+<h2>Quando os êmbolos não estão na mesma altura</h2>
+<p>A relação F₁/A₁ = F₂/A₂ compara êmbolos no mesmo nível. Havendo desnível h, a lei de Stevin entra na conta. O êmbolo mais baixo tem a pressão do outro mais ρgh.</p>
+<div class="ex"><h3>Exemplo resolvido 5: o desnível importa?</h3>
+<p>No elevador do posto, com óleo de 850 kg/m³, o êmbolo maior sustenta 18 000 N e subiu até ficar 2,0 m acima do menor. Que força no êmbolo de 5,0 cm² mantém o equilíbrio? Use g = 10 m/s².</p>
+<ol><li>Pressão no êmbolo grande: 18 000 / (300 · 10⁻⁴) = 600 000 Pa = 600 kPa.</li><li>Desnível: 850 · 10 · 2,0 = 17 000 Pa = 17 kPa.</li><li>Pressão no pequeno, que está mais baixo: 600 + 17 = 617 kPa.</li><li>F₁ = 617 000 · 5,0 · 10⁻⁴ = 308,5 N ≈ <b>309 N</b>.</li></ol>
+<p>A diferença é de 3% em relação aos 300 N. Em sistemas que trabalham com pressões altas, o desnível costuma ser desprezado.</p></div>
+</section>
+
+<section data-t="Resumo">
+<h2>Erros comuns e resumo</h2>
+<ul class="erros">
+<li><b>Dizer que a pressão é igual em todo o líquido.</b> Igual é o <i>acréscimo</i>. No fundo, a pressão continua maior.</li>
+<li><b>Dizer que a prensa multiplica a pressão.</b> Ela multiplica a força.</li>
+<li><b>Usar a razão dos diâmetros.</b> Vale a razão das áreas, que é o quadrado da razão dos diâmetros.</li>
+<li><b>Achar que se ganha energia.</b> A distância diminui na mesma proporção em que a força aumenta.</li>
+</ul>
+<div class="sintese"><h3>Em resumo</h3><ol>
+<li>Princípio de Pascal: o acréscimo de pressão se transmite por igual a todo o fluido fechado e em equilíbrio.</li>
+<li>Prensa hidráulica: F₁/A₁ = F₂/A₂, com os êmbolos no mesmo nível.</li>
+<li>Volume deslocado: A₁d₁ = A₂d₂.</li>
+<li>Trabalho, sem atrito: F₁d₁ = F₂d₂.</li>
+<li>Líquidos servem melhor que gases para transmitir força, porque quase não se comprimem.</li></ol></div>
+</section>
+
+<script type="application/json" data-j="questoes">
+[
+{"n": "Fixação", "p": "Uma pessoa aperta a rolha de uma garrafa cheia de água. O aumento de pressão causado por ela", "o": ["é igual em toda a água.", "é maior no fundo que no gargalo.", "existe só perto da rolha.", "é maior nas paredes laterais.", "só existe se houver um furo."], "a": 0, "r": "É o princípio de Pascal: o acréscimo se transmite por igual."},
+{"n": "Fixação", "p": "Em uma prensa hidráulica ideal, com os êmbolos no mesmo nível, é igual dos dois lados", "o": ["a força.", "a área.", "o deslocamento.", "a velocidade dos êmbolos.", "a pressão."], "a": 4, "r": "A pressão do óleo é a mesma. Força, deslocamento e velocidade mudam com a área."},
+{"n": "Fixação", "p": "O êmbolo grande de uma prensa tem área 25 vezes maior que a do pequeno. Uma força de 40 N no pequeno equilibra, no grande,", "o": ["1,6 N", "40 N", "65 N", "1 000 N", "25 000 N"], "a": 3, "r": "F₂ = 40 · 25 = 1 000 N. O valor 1,6 N vem de dividir em vez de multiplicar."},
+{"n": "Fixação", "p": "Nos freios hidráulicos, usa-se um líquido, e não ar, principalmente porque o líquido", "o": ["é mais barato que o ar.", "aumenta a energia do pedal.", "esfria melhor as rodas.", "é mais leve que o ar.", "quase não se comprime."], "a": 4, "r": "Com ar, parte do movimento do pedal seria gasta em comprimir o gás."},
+{"n": "Aprofundamento", "p": "Uma prensa tem êmbolos de 6,0 cm² e 240 cm². Para sustentar um peso de 8 000 N no maior, a força no menor deve ser de", "o": ["33 N", "200 N", "320 N", "1 300 N", "320 000 N"], "a": 1, "r": "Razão das áreas: 40. F = 8 000/40 = 200 N. O valor 33 vem de dividir pela área grande."},
+{"n": "Aprofundamento", "p": "O êmbolo maior tem o triplo do diâmetro do menor. A força aplicada no menor é multiplicada por", "o": ["1,5", "3", "6", "9", "27"], "a": 3, "r": "A área cresce com o quadrado do diâmetro: 3² = 9."},
+{"n": "Aprofundamento", "p": "Em um macaco hidráulico, o êmbolo menor desce 30 cm e o maior sobe 0,50 cm. A razão entre a área maior e a menor é", "o": ["0,017", "15", "30", "60", "600"], "a": 3, "r": "A₁ · 30 = A₂ · 0,50, logo A₂/A₁ = 60."},
+{"n": "Aprofundamento", "p": "Uma seringa cheia de água, com êmbolo de 3,0 cm², está ligada por um tubinho a outra, com êmbolo de 12 cm². Aplicam-se 5,0 N na menor. O aumento de pressão na maior e a força sobre seu êmbolo são, aproximadamente,", "o": ["17 kPa e 5,0 N", "17 kPa e 20 N", "67 kPa e 20 N", "4,2 kPa e 5,0 N", "4,2 kPa e 20 N"], "a": 1, "r": "Δp = 5,0/(3,0 · 10⁻⁴) ≈ 17 kPa. F = 17 kPa · 12 · 10⁻⁴ ≈ 20 N, quatro vezes a força inicial."},
+{"n": "Aprofundamento", "p": "Uma prensa hidráulica ideal multiplica a força por 50. O trabalho realizado sobre a carga, comparado ao trabalho feito no êmbolo menor, é", "o": ["50 vezes maior, porque a força é maior.", "50 vezes menor, porque o deslocamento é menor.", "igual, porque o deslocamento diminui na mesma proporção.", "2 500 vezes maior, porque a área também aumenta.", "nulo, porque o óleo está em equilíbrio."], "a": 2, "r": "F fica 50 vezes maior e d, 50 vezes menor: o produto não muda."},
+{"n": "Desafio", "p": "Uma prensa tem êmbolos de 10 cm² e 500 cm² e perde, por atrito, 20% do trabalho recebido. Para erguer 20 000 N bem devagar, a força no êmbolo menor deve ser de", "o": ["320 N", "400 N", "480 N", "500 N", "2 000 N"], "a": 3, "r": "Sem atrito: 20 000/50 = 400 N. Só 80% do trabalho chega à carga, então F = 400/0,80 = 500 N. Somar 20% a 400 N daria 480 N, que não basta: 80% de 480 é 384."},
+{"n": "Desafio", "p": "Um recipiente cilíndrico fechado, com 1,5 m de água, tem no topo um êmbolo leve de 50 cm². Coloca-se sobre ele um peso de 100 N. Com g = 10 m/s², a pressão no fundo, acima da atmosférica, passa a ser de", "o": ["15 kPa", "17 kPa", "20 kPa", "35 kPa", "215 kPa"], "a": 3, "r": "Água: 1 000 · 10 · 1,5 = 15 kPa. Êmbolo: 100/(50 · 10⁻⁴) = 20 kPa. Total: 35 kPa."},
+{"n": "Desafio", "p": "No freio de um carro, o pedal multiplica por 5 a força do pé. O cilindro mestre tem 2,5 cm² e o êmbolo da roda, 30 cm². Para que a pastilha receba 3 000 N, o pé deve fazer", "o": ["10 N", "50 N", "250 N", "600 N", "1 250 N"], "a": 1, "r": "No cilindro mestre: 3 000 · 2,5/30 = 250 N. No pé: 250/5 = 50 N."}
+]
+</script>
