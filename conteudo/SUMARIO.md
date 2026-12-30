@@ -41,7 +41,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
-| Física | F | 15 | 63 | 75 | 67 |
+| Física | F | 15 | 63 | 75 | 70 |
 | Matemática | M | 13 | 45 | 39 | 22 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **218** |
+| **Total** | | **120** | **419** | **396** | **221** |
 
 ## Física
 
@@ -158,8 +158,8 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| F11.1 | O espectro eletromagnético | F10.2 | radio-do-sitio, espectro-sol | – | CNT103, CNT308 | H1, H2, H22 | a fazer |
-| F11.2 | Luz como onda: interferência e polarização | F10.3, F11.1 | oculos-polarizados | A dupla fenda de Young | CNT301, CNT201 | H1, H22 | a fazer |
+| F11.1 | O espectro eletromagnético | F10.2 | radio-do-sitio, espectro-sol | A régua do espectro | CNT103, CNT308 | H1, H2, H22 | revisado por IA |
+| F11.2 | Luz como onda: interferência e polarização | F10.3, F11.1 | oculos-polarizados | A dupla fenda de Young; As cores da bolha de sabão; O reflexo que o filtro apaga | CNT301, CNT201 | H1, H22 | revisado por IA |
 
 ### F12. Eletrostática
 

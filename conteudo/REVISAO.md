@@ -142,6 +142,18 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 ### No app
 - Questão 135 de 2023: ponto a mais no enunciado retirado.
 
+## Física: Ondas eletromagnéticas (2 capítulos, revisados por IA em 30/12/2026)
+- **Fontes abertas**: University Physics v. 2 (cap. 16) e v. 3 (caps. 1, 3 e 4), da OpenStax; NIST (velocidade da luz e constante de Planck); página "Exposição solar" do Inca; escala do índice UV na Wikipédia.
+- **Contas**: exemplos, questões, desafios e resultados dos experimentos recalculados por script. Todos os desafios têm solução e nenhum começa cumprido.
+- **Enem**: gabaritos de 2012-88, 2014-76, 2014-84, 2015-50, 2017-107 e 2023-112 e, da 2ª aplicação, 2015-90, 2019-132, 2020-120 e 2023-102, e 2016-54 (3ª aplicação) conferidos nos PDFs do Inep.
+- **Experimentos novos**: a régua do espectro; a dupla fenda de Young; as cores da bolha de sabão; o reflexo que o filtro apaga.
+- **Corrigido**: rótulo cortado na figura da onda; fórmula larga dividida; frase ambígua no exemplo da película (“e e”).
+- **Avisado no texto**: fronteiras do espectro aproximadas; franjas de mesmo brilho; cores de tela aproximadas; filtros ideais; superfície lisa; índice UV do experimento é um modelo simples.
+- **Pendências**: a escala do índice UV foi conferida só na Wikipédia; falta abrir o documento da OMS. As datas de Newton e Huygens foram evitadas por falta de fonte aberta.
+
+### No app
+- O sol na roça: o índice UV do mostrador aparecia com muitas casas decimais; agora é arredondado.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

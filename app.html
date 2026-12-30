@@ -8707,7 +8707,7 @@ WRD('espectro-sol',(v,r,t,k)=>{k=k||0;const G=330,sun=Math.sin((v.h-6)/12*Math.P
  for(let l=200;l<=1200;l+=200)s+=`<text x="${HQf(x(l))}" y="${by+38}" font-size="10" font-weight="800" text-anchor="middle" fill="#3a2a1a">${l} nm</text>`;s+=`<path d="M${HQf(x(v.l))} ${by-4} v30" stroke="#1a1a1a" stroke-width="3"/><path d="M${HQf(x(v.l))} ${by-6} l-7 -10 h14z" fill="#1a1a1a"/>`;
  /* onda do fóton */
  const lamv=8+(v.l-200)/1000*70;let d='';for(let i=0;i<=260;i++)d+=(i?' L':'M')+(470+i)+' '+HQf(200+14*Math.sin(2*Math.PI*i/lamv-t*6));const pc=v.l<400?'#8a3ac8':v.l>700?'#8a2a1a':`hsl(${HQf(270-(v.l-400)/300*270,0)},80%,45%)`;s+=`<rect x="456" y="160" width="290" height="80" rx="12" fill="#fffaf0" opacity=".9"/><path d="${d}" stroke="${pc}" stroke-width="3" fill="none"/><text x="600" y="232" font-size="10.5" font-weight="800" text-anchor="middle" fill="#3a2a1a">λ = ${v.l} nm · onda menor = fóton mais forte</text>`;
- s+=HQDIAL(110,150,44,Math.min(r.uv/14,1),'UV '+r.uv,'índice UV agora',{red:.55,ticks:[0,3,6,8,11,14]});
+ s+=HQDIAL(110,150,44,Math.min(r.uv/14,1),'UV '+br(r.uv,0),'índice UV agora',{red:.55,ticks:[0,3,6,8,11,14]});
  s+=HQCARD(560,18,222,'energia de cada fóton',r.big,HQCOL(r.st),r.rg[0]);
  return s});
 
