@@ -36,6 +36,7 @@ Usuário: Pedro, professor de física em Jaguaretama (CE). Responder sempre em p
 ## Preferências do Pedro
 - Qualidade de livro didático; fórmulas bem escritas; nada de erro.
 - Cores vermelho, dourado e preto nos designs.
+- Textos justificados com hifenização (regras em `estudar.css` e em `.lv` no `app.html`); contas passo a passo, alternativas e controles ficam à esquerda.
 - Contexto do campo só onde for pertinente; seguir a sequência didática tradicional e mostrar os pré-requisitos.
 - Não precisa ficar perguntando; deixar reserva de uso para a semana dele.
 

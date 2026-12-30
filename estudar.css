@@ -62,3 +62,8 @@
 @media(max-width:760px){.cg,.cg.so{grid-template-columns:minmax(0,1fr);gap:18px}.cap main>section{padding:36px 18px}.lg,.lres{grid-template-columns:minmax(0,1fr)}.lab-l[data-exp]:not([data-fig]){margin-left:-10px;margin-right:-10px}.cena .hqp{display:none}.cviz{flex-direction:column}.cviz a:last-child{text-align:left}#cnav{justify-content:space-between}}
 #leg{border-radius:10px;grid-area:leg}@media(min-width:861px){#leg{display:none}}
 @media(prefers-reduced-motion:reduce){.cap *{animation:none!important;transition:none!important}}
+
+/* Textos justificados, com hifenização para não abrir buracos no celular. Contas passo a passo e textos dos experimentos ficam como estão. */
+.cap p,.cap li,.cap figcaption,.cap .at{text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:5 2 3}
+.cap .ex ol li,.cap .cpre p,.cap .cviz p,.cap td p,.cap .lres p{text-align:left;-webkit-hyphens:manual;hyphens:manual}
+.cap .leg,.cap .leg *{text-align:center}
