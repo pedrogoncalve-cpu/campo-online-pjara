@@ -49,12 +49,12 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
-| Português e Literatura | P | 8 | 44 | 28 | 70 |
+| Português e Literatura | P | 8 | 44 | 28 | 76 |
 | Inglês | N | 4 | 16 | 13 | 5 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **369** |
+| **Total** | | **120** | **419** | **396** | **375** |
 
 ## Física
 
@@ -936,9 +936,9 @@ Matriz do Enem: Linguagens.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| P7.1 | O que é literatura? Gêneros literários | P2.2 | – | Um enredo em três gêneros | LP46, LP49 | H15, H16 | a fazer |
-| P7.2 | Poesia: verso, ritmo e rima | P7.1 | metrica-do-cordel, rimas-do-cordel | – | LP49, LGG601 | H16, H17 | a fazer |
-| P7.3 | Cordel e poesia popular do Nordeste | P7.2 | xilogravura-espelhada\* | Patativa do Assaré: a voz do sertão | LP10, LP52, LGG601 | H16, H17, H26 | a fazer |
+| P7.1 | O que é literatura? Gêneros literários | P2.2 | – | Um enredo em três gêneros; Da notícia ao poema | LP46, LP49 | H15, H16 | revisado por IA |
+| P7.2 | Poesia: verso, ritmo e rima | P7.1 | metrica-do-cordel, rimas-do-cordel | Conte com o ouvido; A batida do verso; Que rima é essa? | LP49, LGG601 | H16, H17 | revisado por IA |
+| P7.3 | Cordel e poesia popular do Nordeste | P7.2 | xilogravura-espelhada\* | Patativa do Assaré: a voz do sertão; Feche a sextilha; Da folha ao folheto | LP10, LP52, LGG601 | H16, H17, H26 | revisado por IA |
 
 ### P8. Literatura brasileira e portuguesa
 

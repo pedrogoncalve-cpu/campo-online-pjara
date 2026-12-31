@@ -68,4 +68,4 @@
 .cap .ex ol li,.cap .cfon,.cap .cpre p,.cap .cviz p,.cap td p,.cap .lres p{text-align:left;-webkit-hyphens:manual;hyphens:manual}
 .cap .leg,.cap .leg *{text-align:center}
 .cap pre{background:var(--cz);border-left:4px solid var(--gold);border-radius:6px;padding:12px 14px;margin:14px 0;overflow-x:auto;text-align:left;font:15px/1.55 ui-monospace,Consolas,Menlo,monospace;color:var(--ink)}.cap code{font:.92em ui-monospace,Consolas,Menlo,monospace}
-.cap .txt{margin:18px 0;padding:14px 18px;background:var(--cz);border-left:5px solid var(--gold)}.cap .txt p{text-align:left;hyphens:manual;-webkit-hyphens:manual;margin:0 0 8px}.cap .txt cite{display:block;font-style:normal;font-size:14px;line-height:1.4;opacity:.85}
+.cap .txt{margin:18px 0;padding:14px 18px;background:var(--cz);border-left:5px solid var(--gold)}.cap .txt p{text-align:left;hyphens:manual;-webkit-hyphens:manual;margin:0 0 8px}.cap .txt .v{display:block;padding-left:1.4em;text-indent:-1.4em}.cap .txt cite{display:block;font-style:normal;font-size:14px;line-height:1.4;opacity:.85}

@@ -467,6 +467,16 @@ Estado: revisado por IA. Três capítulos, 6 experimentos novos (`dentro-do-tema
 - **Simplificações avisadas:** os simuladores usam as grades de 2020, e o texto diz que as regras citadas são da cartilha de 2025 e devem ser conferidas na do ano.
 - **Pendências:** cartilha de 2026 não localizada no portal do Inep; tema de 2025 confirmado só pela reprodução da nota do Inep em buscadores (a página não abre nesta rede); texto integral da Lei 9.433 e da Constituição não lido no Planalto (fora da rede liberada).
 
+## Português: O texto literário (Unidade 7)
+
+Estado: revisado por IA. Três capítulos, 8 experimentos novos (`da-noticia-ao-poema`, `um-enredo-em-tres-generos`, `conte-as-silabas`, `a-batida-do-verso`, `que-rima-e-essa`, `feche-a-sextilha`, `da-folha-ao-folheto`, `patativa-a-voz-do-sertao`) e 3 antigos (`metrica-do-cordel`, `rimas-do-cordel`, `xilogravura-espelhada`).
+
+- **Fontes conferidas:** dossiê de registro e página do cordel no Iphan (registro de 19/9/2018, forma, história, Leandro, Silvino Pirauá, José Bernardo, xilogravura, Maria das Neves Pimentel); dissertação de M. S. Pinheiro (UFC, 2006) e Pesquisa Fapesp (Patativa do Assaré); textos em domínio público lidos em edição digital: Gonçalves Dias, Camões, Machado de Assis, Camilo Castelo Branco e Leandro Gomes de Barros. Os trechos citados foram comparados por script com essas edições; só a ortografia e a pontuação mudaram, e isso está avisado. De Patativa (não está em domínio público) há só uma estrofe, para estudo.
+- **Corrigido na revisão:** quatro explicações que dependiam da ordem das alternativas; escansão de duas opções; figura da quadra com texto fora da caixa; linha do tempo cortada na borda; versos quebrados no celular agora têm recuo; erro de cópia na questão 6 de 2020 (“num a autor”). No `app.html`: `metrica-do-cordel` chamava de redondilha maior verso de qualquer medida, e o texto contava o paraibano Leandro entre os poetas cearenses.
+- **Divergências avisadas no texto:** se Patativa deve ser chamado de cordelista; a marcação das batidas segue uma leitura habitual, e outra é possível.
+- **Simplificações avisadas:** folheto com capa e contracapa sem versos.
+- **Pendências:** as fontes discordam sobre onde Luiz Gonzaga ouviu “A triste partida”; o detalhe ficou fora do texto.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

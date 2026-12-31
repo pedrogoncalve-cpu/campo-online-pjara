@@ -35,9 +35,9 @@ A redação do Enem e as cinco competências | P5.2 | nota-da-redacao | Dentro d
 Repertório, projeto de texto e desenvolvimento | P6.1 | | O repertório trabalha?; Monte o projeto de texto | LP11 LP12 LP15 | 22 24
 A proposta de intervenção | P6.2 | proposta-de-intervencao | Isto é uma proposta?; A proposta responde ao texto? | LP27 LGG304 | 24
 ## teoria-literaria O texto literário
-O que é literatura? Gêneros literários | P2.2 | | Um enredo em três gêneros | LP46 LP49 | 15 16
-Poesia: verso, ritmo e rima | P7.1 | metrica-do-cordel rimas-do-cordel | | LP49 LGG601 | 16 17
-Cordel e poesia popular do Nordeste | P7.2 | *xilogravura-espelhada | Patativa do Assaré: a voz do sertão | LP10 LP52 LGG601 | 16 17 26
+O que é literatura? Gêneros literários | P2.2 | | Um enredo em três gêneros; Da notícia ao poema | LP46 LP49 | 15 16
+Poesia: verso, ritmo e rima | P7.1 | metrica-do-cordel rimas-do-cordel | Conte com o ouvido; A batida do verso; Que rima é essa? | LP49 LGG601 | 16 17
+Cordel e poesia popular do Nordeste | P7.2 | *xilogravura-espelhada | Patativa do Assaré: a voz do sertão; Feche a sextilha; Da folha ao folheto | LP10 LP52 LGG601 | 16 17 26
 ## literatura Literatura brasileira e portuguesa
 Trovadorismo, Humanismo e Classicismo | P7.2 H3.2 | | Cantigas de amor, amigo, escárnio e maldizer | LP48 LP52 | 15 16
 Literatura de informação e Barroco | P8.1 H6.2 | escolas-literarias | A antítese em Gregório de Matos | LP48 LP52 | 15 16
