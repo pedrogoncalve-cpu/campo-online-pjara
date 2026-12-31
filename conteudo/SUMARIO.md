@@ -44,7 +44,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Física | F | 15 | 63 | 75 | 86 |
 | Matemática | M | 13 | 45 | 39 | 105 |
 | Química | Q | 16 | 36 | 38 | 31 |
-| Biologia | B | 10 | 44 | 40 | 23 |
+| Biologia | B | 10 | 44 | 40 | 26 |
 | História | H | 12 | 44 | 33 | 28 |
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **402** |
+| **Total** | | **120** | **419** | **396** | **405** |
 
 ## Física
 
@@ -476,10 +476,10 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| B5.1 | Os grupos de plantas | B4.1, B2.5 | – | O ciclo de vida das plantas | CNT202 | H16, H28 | a fazer |
-| B5.2 | Flor, fruto, semente e polinização | B5.1 | abelhas-e-polinizacao | – | CNT203, CNT206 | H14, H28 | a fazer |
-| B5.3 | Transporte e transpiração | B5.1, B2.2 | folha-transpirando | – | CNT202 | H14, H28 | a fazer |
-| B5.4 | Hormônios e movimentos das plantas | B5.3 | hormonios-vegetais | – | CNT202 | H14, H29 | a fazer |
+| B5.1 | Os grupos de plantas | B4.1, B2.5 | – | O ciclo de vida das plantas | CNT202 | H16, H28 | revisado por IA |
+| B5.2 | Flor, fruto, semente e polinização | B5.1 | abelhas-e-polinizacao | Da flor ao fruto | CNT203, CNT206 | H14, H28 | revisado por IA |
+| B5.3 | Transporte e transpiração | B5.1, B2.2 | folha-transpirando | O anel na casca | CNT202 | H14, H28 | revisado por IA |
+| B5.4 | Hormônios e movimentos das plantas | B5.3 | hormonios-vegetais | A planta que procura a luz | CNT202 | H14, H29 | revisado por IA |
 
 ### B6. Fisiologia humana
 

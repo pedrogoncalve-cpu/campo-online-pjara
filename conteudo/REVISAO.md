@@ -708,6 +708,18 @@ Estado: revisado por IA. Cinco capítulos, 5 experimentos novos (`monte-o-cladog
 - **Temas com discussão:** se o vírus é vivo; a posição dos eucariontes em relação às arqueias; "protozoário", "alga", "invertebrado", "peixe" e "réptil" aparecem como apelidos, e não como clados.
 - **Avisos no texto:** características com o mesmo peso no cladograma; 100 vírus por célula; um só bolor; número de mudas e tempos simplificados; mistura no coração com números ilustrativos (95% e 60%), sem o controle que sapos e lagartos fazem.
 
+## Biologia: Botânica (Unidade 5)
+
+Capítulos: `os-grupos-de-plantas`, `flor-fruto-semente-e-polinizacao`, `transporte-e-transpiracao`, `hormonios-e-movimentos-das-plantas`. Estado: revisado por IA.
+
+- **Corrigido na passada separada**: número de pinhões por araucária retirado (sem fonte) e trocado por comparação; questão da água transpirada refeita com 90%, igual ao texto; enunciado do fruto comido por aves, que era ambíguo ("casca dura" é da semente); rótulos cortados ou sobrepostos na planta que procura a luz, no anel da casca, no vaso tombado e na coluna de água.
+- **Contas**: `ρgh`, curva do caju, transpiração do feijão e do mandacaru, anel na casca, ângulos, cromossomos e variação do dia no Ceará (menos de 1 h por ano, por cálculo) refeitas por script.
+- **Divergência de fonte**: o OpenStax traz 0,1 MPa por metro para a gravidade; o valor de ρgh é cerca de 0,01 MPa por metro, e foi este o usado.
+- **Avisos no texto**: números do caju, da transpiração, do anel na casca e da divisão da auxina são ilustrativos. O gasto da roça de feijão pelo modelo é alto demais, e o exemplo mostra isso ao aluno.
+- **Enem**: 2012-57, 2012-85, 2016-75, 2017-123, 2018-107, 2018-111, 2019-107, 2019-125, 2021-123, 2021-129, 2023-103 e 2023-105. Em 2019-107 a resolução avisa que, para animais, o termo preciso é fototaxia.
+- **Fontes**: OpenStax Biology 2e (caps. 25, 26, 30, 31 e 32), Wikipédia (páginas citadas em cada capítulo), provas do Inep. O risco do carbureto foi conferido em resumo de busca (Ministério da Saúde da Índia), sem leitura da página.
+- **Pendências**: frutos que amadurecem depois de colhidos (banana, manga, mamão, tomate, abacate) e os que não (laranja, uva) sem fonte aberta lida; gabaritos de 2012, 2017 e 2018 a comparar com os oficiais.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

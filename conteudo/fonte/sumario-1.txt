@@ -215,9 +215,9 @@ Animais invertebrados | B4.1 | bicho-do-sertao | Crescer trocando de casca | CNT
 Animais vertebrados | B4.4 | calango-e-cabra | Quantas câmaras tem o coração? | CNT202 | 16 28
 ## plantas Botânica
 Os grupos de plantas | B4.1 B2.5 | | O ciclo de vida das plantas | CNT202 | 16 28
-Flor, fruto, semente e polinização | B5.1 | abelhas-e-polinizacao | | CNT203 CNT206 | 14 28
-Transporte e transpiração | B5.1 B2.2 | folha-transpirando | | CNT202 | 14 28
-Hormônios e movimentos das plantas | B5.3 | hormonios-vegetais | | CNT202 | 14 29
+Flor, fruto, semente e polinização | B5.1 | abelhas-e-polinizacao | Da flor ao fruto | CNT203 CNT206 | 14 28
+Transporte e transpiração | B5.1 B2.2 | folha-transpirando | O anel na casca | CNT202 | 14 28
+Hormônios e movimentos das plantas | B5.3 | hormonios-vegetais | A planta que procura a luz | CNT202 | 14 29
 ## corpo Fisiologia humana
 Tecidos do corpo humano | B2.3 | | Identifique o tecido na lâmina | CNT202 | 14
 Digestão, nutrição e excreção | B6.1 B1.3 | caminho-do-alimento | | CNT202 CNT207 | 14 15
