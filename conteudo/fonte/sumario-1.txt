@@ -219,7 +219,7 @@ Flor, fruto, semente e polinização | B5.1 | abelhas-e-polinizacao | Da flor ao
 Transporte e transpiração | B5.1 B2.2 | folha-transpirando | O anel na casca | CNT202 | 14 28
 Hormônios e movimentos das plantas | B5.3 | hormonios-vegetais | A planta que procura a luz | CNT202 | 14 29
 ## corpo Fisiologia humana
-Tecidos do corpo humano | B2.3 | | Identifique o tecido na lâmina | CNT202 | 14
+Tecidos do corpo humano | B2.3 | | Que tecido é este? | CNT202 | 14
 Digestão, nutrição e excreção | B6.1 B1.3 | caminho-do-alimento | | CNT202 CNT207 | 14 15
 Respiração e circulação | B6.1 B2.4 | coracao-na-capina | A troca de gases no pulmão | CNT202 CNT207 | 14 15
 Sistema nervoso, sentidos e movimento | B6.1 | | O caminho do reflexo; Bíceps e tríceps | CNT202 CNT207 | 14 15

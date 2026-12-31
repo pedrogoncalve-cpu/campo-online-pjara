@@ -720,6 +720,18 @@ Capítulos: `os-grupos-de-plantas`, `flor-fruto-semente-e-polinizacao`, `transpo
 - **Fontes**: OpenStax Biology 2e (caps. 25, 26, 30, 31 e 32), Wikipédia (páginas citadas em cada capítulo), provas do Inep. O risco do carbureto foi conferido em resumo de busca (Ministério da Saúde da Índia), sem leitura da página.
 - **Pendências**: frutos que amadurecem depois de colhidos (banana, manga, mamão, tomate, abacate) e os que não (laranja, uva) sem fonte aberta lida; gabaritos de 2012, 2017 e 2018 a comparar com os oficiais.
 
+## Biologia, Unidade 6: Fisiologia humana (dezembro de 2026)
+
+Estado dos 7 capítulos: **revisado por IA**.
+
+- **Experimentos novos** (4): Que tecido é este?, A troca de gases no pulmão, O caminho do reflexo, Bíceps e tríceps. Modelos simplificados, com aviso no texto.
+- **Corrigido na revisão:** números do exemplo do baião de dois, que não mostravam a vantagem da mistura; rótulos sobrepostos em figuras do coração, do neurônio e da reprodução; seção própria para diabetes; frase sobre a febre aftosa, ajustada ao que diz a página do Ministério da Agricultura.
+- **Corrigido em experimentos antigos:** no ciclo menstrual, os dias férteis do desenho (11 a 17) não batiam com os do cálculo (10 a 15): agora são 9 a 15 nos dois, e no resumo em `aprofunda/biologia.js`; legenda sobreposta. Na vacina do rebanho, a porcentagem mínima aparecia com muitas casas e sumia da tela.
+- **Contas:** 39 resultados refeitos por script.
+- **Enem:** 2009-3, 7 e 11; 2010-46; 2011-48, 49, 53 e 69; 2013-55 e 56; 2015-67; 2016-87; 2017-135; 2018-94; 2019-101 e 133; 2020-108; 2021-114 e 131; 2022-104 e 118; 2023-101.
+- **Fontes lidas:** OpenStax, Biology 2e (capítulos 33 a 43); Ministério da Saúde (métodos contraceptivos no SUS; IST, sífilis, HIV e PEP; Nota Técnica 376/2023; Calendário Nacional de Vacinação 2026); Ministério da Agricultura (febre aftosa); provas do Inep.
+- **Pendências:** o Guia Alimentar para a População Brasileira não abriu em texto, por isso não foi citado; as taxas de falha dos métodos no experimento do ciclo são valores usuais, sem fonte aberta nesta revisão; meta de 95% para o sarampo e caso do estudo de 1998 sobre vacina e autismo, conhecidos, sem documento aberto nesta revisão; o calendário de vacinação deve ser conferido a cada ano.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

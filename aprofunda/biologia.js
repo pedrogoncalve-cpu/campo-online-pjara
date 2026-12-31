@@ -1839,7 +1839,7 @@ k:`FSH amadurece o óvulo → estrogênio engrossa o útero → pico de LH causa
 x:[`Uma mulher tem ciclos regulares de 28 dias, e a última menstruação começou no dia 1º do mês. Estime a ovulação e o período fértil.`,
 `Num ciclo de 28 dias, a ovulação ocorre por volta do 14º dia: dia 14 do mês.`,
 `Os espermatozoides sobrevivem alguns dias e o óvulo cerca de 1 dia: o período fértil vai de uns 4 a 5 dias antes até 1 dia depois.`,
-`Período fértil aproximado: dias 10 a 15. Como os ciclos variam, a tabelinha é pouco segura como método contraceptivo.`],
+`Período fértil aproximado: dias 9 a 15. Como os ciclos variam, a tabelinha é pouco segura como método contraceptivo.`],
 d:`Os postos de saúde e as escolas do programa Saúde na Escola oferecem informação, camisinhas, testes rápidos de HIV e sífilis e a vacina contra o HPV, que previne o câncer do colo do útero.`,
 r:[`Achar que a pílula protege contra ISTs.`,
 `Confundir o papel do LH (ovulação) com o do FSH (amadurecimento do folículo).`,

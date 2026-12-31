@@ -485,13 +485,13 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| B6.1 | Tecidos do corpo humano | B2.3 | – | Identifique o tecido na lâmina | CNT202 | H14 | a fazer |
-| B6.2 | Digestão, nutrição e excreção | B6.1, B1.3 | caminho-do-alimento | – | CNT202, CNT207 | H14, H15 | a fazer |
-| B6.3 | Respiração e circulação | B6.1, B2.4 | coracao-na-capina | A troca de gases no pulmão | CNT202, CNT207 | H14, H15 | a fazer |
-| B6.4 | Sistema nervoso, sentidos e movimento | B6.1 | – | O caminho do reflexo; Bíceps e tríceps | CNT202, CNT207 | H14, H15 | a fazer |
-| B6.5 | Sistema endócrino | B6.3 | glicemia-do-cuscuz | – | CNT202, CNT207 | H14, H15 | a fazer |
-| B6.6 | Reprodução humana e saúde sexual | B6.5, B3.3 | ciclo-menstrual | – | CNT207 | H14, H30 | a fazer |
-| B6.7 | Sistema imunitário e vacinas | B6.3, B4.2 | vacina-do-rebanho | – | CNT207, CNT310 | H14, H30 | a fazer |
+| B6.1 | Tecidos do corpo humano | B2.3 | – | Que tecido é este? | CNT202 | H14 | revisado por IA |
+| B6.2 | Digestão, nutrição e excreção | B6.1, B1.3 | caminho-do-alimento | – | CNT202, CNT207 | H14, H15 | revisado por IA |
+| B6.3 | Respiração e circulação | B6.1, B2.4 | coracao-na-capina | A troca de gases no pulmão | CNT202, CNT207 | H14, H15 | revisado por IA |
+| B6.4 | Sistema nervoso, sentidos e movimento | B6.1 | – | O caminho do reflexo; Bíceps e tríceps | CNT202, CNT207 | H14, H15 | revisado por IA |
+| B6.5 | Sistema endócrino | B6.3 | glicemia-do-cuscuz | – | CNT202, CNT207 | H14, H15 | revisado por IA |
+| B6.6 | Reprodução humana e saúde sexual | B6.5, B3.3 | ciclo-menstrual | – | CNT207 | H14, H30 | revisado por IA |
+| B6.7 | Sistema imunitário e vacinas | B6.3, B4.2 | vacina-do-rebanho | – | CNT207, CNT310 | H14, H30 | revisado por IA |
 
 ### B7. Saúde e ambiente
 
