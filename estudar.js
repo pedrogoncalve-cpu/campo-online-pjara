@@ -24,6 +24,7 @@ window.CENA = (() => {
     const esc = L / 800, its = [], fora = [];
     const T = [...svg.querySelectorAll('text')].filter(el => el.textContent.trim() && !el.closest('.hqp,defs')), some = new Set();
     const ehTag = el => { const p = el.parentNode, rc = el.previousElementSibling; return rc && rc.tagName === 'rect' && p.childElementCount === 2 && rc.getAttribute('rx') === '10.5' && /^translate/.test(p.getAttribute('transform') || '') };
+    const balao = el => { const p = el.parentNode, q = p.firstElementChild; return p !== svg && q.getAttribute('rx') === '20' && q.getAttribute('opacity') === '.14' ? p : el };
     const ler = el => { const t = [...el.children]; return (t.length > 1 ? t.map(x => x.textContent).join(' ') : el.textContent).replace(/\s+/g, ' ').trim() };
     T.forEach(el => {
       const tx = ler(el), p = el.parentNode;
@@ -34,7 +35,7 @@ window.CENA = (() => {
         // cartão de rodapé (grupo largo e baixo): vai inteiro para a legenda, sem deixar caixa vazia
         const b = p !== svg && p.getBoundingClientRect();
         if (b && b.width > L * .6 && b.height < svg.clientHeight * .36) { some.add(p); p.style.display = 'none'; for (let q = its.length - 1; q >= 0; q--) if (its[q].el.parentNode === p) { const [m] = its.splice(q, 1); if (m.tx.length > 14) fora.push(m.tx) } fora.push(tx) }
-        else { fora.push(tx); (p.firstElementChild.getAttribute('rx') === '20' && p.firstElementChild.getAttribute('opacity') === '.14' ? p : el).style.display = 'none' } // balão de fala some inteiro, sem ficar vazio
+        else { fora.push(tx); balao(el).style.display = 'none' } // balão de fala some inteiro, sem ficar vazio
         return
       }
       its.push({ el, g: null, tx });
@@ -68,10 +69,10 @@ window.CENA = (() => {
       return M.map(m => { let dx = 0; if (m.g) { const [a, , c] = cx(m); dx = a < B.left + 2 ? B.left + 2 - a : c > B.right - 2 ? B.right - 2 - c : 0 } return [m.f, m.fs * m.f, dx / esc, m.f * m.fs * m.e, m.larg] }) };
       // o que continuar miúdo e for frase também vai para a legenda, o que abre espaço para o resto
       let f = calc(its); const sai = new Set(); its.forEach((x, i) => { if (f[i][3] < 8.4 && x.tx.length >= 20 && f[i][4] > L * .33 && !/[→←↑↓]|^["“]/.test(x.tx)) sai.add(i) });
-      if (sai.size) { its.forEach((x, i) => { if (sai.has(i)) (x.g || x.el).style.display = 'none' }); const g = calc(its.filter((x, i) => !sai.has(i))); let n = 0; f = its.map((x, i) => sai.has(i) ? null : g[n++]) }
+      if (sai.size) { its.forEach((x, i) => { if (sai.has(i)) (x.g || balao(x.el)).style.display = 'none' }); const g = calc(its.filter((x, i) => !sai.has(i))); let n = 0; f = its.map((x, i) => sai.has(i) ? null : g[n++]) }
       host._fit = F = { k, f };
     }
-    its.forEach((x, i) => { if (F.f[i] === null) { fora.push(x.tx); (x.g || x.el).style.display = 'none' } });
+    its.forEach((x, i) => { if (F.f[i] === null) { fora.push(x.tx); (x.g || balao(x.el)).style.display = 'none' } });
     if (leg) { const h = [...new Set(fora)].join('\n'); if (leg._t !== h) { leg._t = h; leg.replaceChildren(...[...new Set(fora)].map(t => { const s = document.createElement('span'); s.textContent = t; return s })) } }
     its.forEach(({ el, g }, i) => {
       const [f, fs, dx] = F.f[i] || [1]; if (!(f > 1.02)) return;

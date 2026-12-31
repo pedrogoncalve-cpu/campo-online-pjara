@@ -16,16 +16,16 @@ Textos multimodais e publicidade | P3.1 | textos-multimodais | Onde colocar a c�
 Gêneros digitais | P3.1 | generos-digitais | A bolha na tela; O que a foto entrega | LP20 LP43 LGG701 | 28 29 30
 Divulgação científica e texto instrucional | P3.1 | | Do artigo à manchete: o que se perde?; Instrução à prova de leitor | LP31 LP32 LP34 | 18 23
 ## gramatica Gramática e norma-padrão
-Fonética, ortografia e acentuação | | acentuacao-grafica | | LP09 | 27
-Formação de palavras | P4.1 | | Monte a palavra: radical e afixos | LP08 LP10 | 18 27
-Classes de palavras | P4.2 | classes-de-palavras | | LP08 LP09 | 18 27
-Verbo: tempos, modos e efeitos de sentido | P4.3 | | O modo verbal muda a certeza | LP07 LP08 | 18 27
-Termos da oração | P4.3 | | Desmonte a oração | LP08 LP09 | 18
-Período composto | P4.5 | | Ligue as orações e veja o sentido | LP08 LP02 | 18
-Concordância verbal e nominal | P4.5 | concordancia-verbal | | LP08 LP09 | 27
-Regência e crase | P4.5 | uso-da-crase | | LP08 LP09 | 27
-Colocação pronominal | P4.5 | | Próclise, mesóclise ou ênclise? | LP08 LP09 | 25 27
-Pontuação | P4.6 | virgula-muda-sentido | | LP06 LP08 | 18 27
+Fonética, ortografia e acentuação | | acentuacao-grafica | Quantas letras, quantos sons?; Com hífen ou tudo junto? | LP09 | 27
+Formação de palavras | P4.1 | | Monte a palavra; O teste dos dois cortes | LP08 LP10 | 18 27
+Classes de palavras | P4.2 | classes-de-palavras | A classe muda com a frase; Esta, essa ou aquela? | LP08 LP09 | 18 27
+Verbo: tempos, modos e efeitos de sentido | P4.3 | | O verbo na linha do tempo; O modo do verbo muda a certeza | LP07 LP08 | 18 27
+Termos da oração | P4.3 | | Desmonte a oração; Quem fica escondido? | LP08 LP09 | 18
+Período composto | P4.5 | | Chove. Ana sai.; Duas vírgulas, oito livros | LP08 LP02 | 18
+Concordância verbal e nominal | P4.5 | concordancia-verbal | O núcleo manda; A placa da portaria | LP08 LP09 LP10 | 27
+Regência e crase | P4.5 | uso-da-crase | A fábrica da crase; Uma letra, outro verbo | LP08 LP09 | 27
+Colocação pronominal | P4.6 | | Antes, no meio ou depois?; Onde Machado punha o pronome? | LP08 LP09 LP10 | 25 27
+Pontuação | P4.5 P4.6 | virgula-muda-sentido | Onde cabe a vírgula?; O bilhete sem pontuação | LP06 LP08 | 18 27
 ## argumentacao Coesão e argumentação
 Coesão e coerência | P4.6 | conectivos-e-coesao | | LP02 LP08 | 18
 Argumentação: tese e tipos de argumento | P5.1 | tipos-de-argumento | | LP05 LP07 LGG302 | 22 24

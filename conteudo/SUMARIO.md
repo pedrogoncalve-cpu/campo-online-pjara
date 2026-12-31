@@ -49,12 +49,12 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
-| Português e Literatura | P | 8 | 44 | 28 | 44 |
+| Português e Literatura | P | 8 | 44 | 28 | 59 |
 | Inglês | N | 4 | 16 | 13 | 5 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **343** |
+| **Total** | | **120** | **419** | **396** | **358** |
 
 ## Física
 
@@ -905,16 +905,16 @@ Matriz do Enem: Linguagens.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| P4.1 | Fonética, ortografia e acentuação | – | acentuacao-grafica | – | LP09 | H27 | a fazer |
-| P4.2 | Formação de palavras | P4.1 | – | Monte a palavra: radical e afixos | LP08, LP10 | H18, H27 | a fazer |
-| P4.3 | Classes de palavras | P4.2 | classes-de-palavras | – | LP08, LP09 | H18, H27 | a fazer |
-| P4.4 | Verbo: tempos, modos e efeitos de sentido | P4.3 | – | O modo verbal muda a certeza | LP07, LP08 | H18, H27 | a fazer |
-| P4.5 | Termos da oração | P4.3 | – | Desmonte a oração | LP08, LP09 | H18 | a fazer |
-| P4.6 | Período composto | P4.5 | – | Ligue as orações e veja o sentido | LP08, LP02 | H18 | a fazer |
-| P4.7 | Concordância verbal e nominal | P4.5 | concordancia-verbal | – | LP08, LP09 | H27 | a fazer |
-| P4.8 | Regência e crase | P4.5 | uso-da-crase | – | LP08, LP09 | H27 | a fazer |
-| P4.9 | Colocação pronominal | P4.5 | – | Próclise, mesóclise ou ênclise? | LP08, LP09 | H25, H27 | a fazer |
-| P4.10 | Pontuação | P4.6 | virgula-muda-sentido | – | LP06, LP08 | H18, H27 | a fazer |
+| P4.1 | Fonética, ortografia e acentuação | – | acentuacao-grafica | Quantas letras, quantos sons?; Com hífen ou tudo junto? | LP09 | H27 | revisado por IA |
+| P4.2 | Formação de palavras | P4.1 | – | Monte a palavra; O teste dos dois cortes | LP08, LP10 | H18, H27 | revisado por IA |
+| P4.3 | Classes de palavras | P4.2 | classes-de-palavras | A classe muda com a frase; Esta, essa ou aquela? | LP08, LP09 | H18, H27 | revisado por IA |
+| P4.4 | Verbo: tempos, modos e efeitos de sentido | P4.3 | – | O verbo na linha do tempo; O modo do verbo muda a certeza | LP07, LP08 | H18, H27 | revisado por IA |
+| P4.5 | Termos da oração | P4.3 | – | Desmonte a oração; Quem fica escondido? | LP08, LP09 | H18 | revisado por IA |
+| P4.6 | Período composto | P4.5 | – | Chove. Ana sai.; Duas vírgulas, oito livros | LP08, LP02 | H18 | revisado por IA |
+| P4.7 | Concordância verbal e nominal | P4.5 | concordancia-verbal | O núcleo manda; A placa da portaria | LP08, LP09, LP10 | H27 | revisado por IA |
+| P4.8 | Regência e crase | P4.5 | uso-da-crase | A fábrica da crase; Uma letra, outro verbo | LP08, LP09 | H27 | revisado por IA |
+| P4.9 | Colocação pronominal | P4.6 | – | Antes, no meio ou depois?; Onde Machado punha o pronome? | LP08, LP09, LP10 | H25, H27 | revisado por IA |
+| P4.10 | Pontuação | P4.5, P4.6 | virgula-muda-sentido | Onde cabe a vírgula?; O bilhete sem pontuação | LP06, LP08 | H18, H27 | revisado por IA |
 
 ### P5. Coesão e argumentação
 

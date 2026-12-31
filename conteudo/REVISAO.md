@@ -432,6 +432,20 @@ Capítulos: gêneros e tipos textuais; narrativa e tipos de discurso; notícia, 
 - **Fontes**: Código de Defesa do Consumidor (edição do Ministério da Justiça, 2013), nota da Senacon (18/6/2025), Wikipédia (verbetes citados em cada capítulo), Wikisource e provas do Inep.
 - **Pendências**: Cereja e Magalhães e Bakhtin não consultados diretamente; o estudo da *Science* (2018) foi conferido só em resumos da busca, sem ler o artigo; a origem da pirâmide invertida varia entre as fontes; efeito de bolha e resultados de inteligência artificial sem artigo de referência; o texto do Código do Consumidor é de edição de 2013.
 
+## Português: Gramática e norma-padrão (10 capítulos, revisados por IA em 31/12/2026)
+
+Capítulos: fonética, ortografia e acentuação; formação de palavras; classes de palavras; verbo; termos da oração; período composto; concordância; regência e crase; colocação pronominal; pontuação.
+
+- **Corrigido na revisão**: resolução do Enem 2013-105, que não explicava a alternativa certa; questão de pontuação com duas leituras possíveis (vírgula do verbo omitido); desafio da vírgula, que pedia o contrário do que o experimento mostra; afirmações de que certas palavras "não existem", trocadas por "ninguém usa"; etimologias duvidosas retiradas; erros de transcrição em questões do Enem (2013-98, 2017-44, 2019-34, 2021-30, 2021-39 e 2022-17); textos encostados em três figuras. No leitor, balões de fala não ficam mais vazios quando o texto desce para a legenda.
+- **Questões oficiais (22)**: gabaritos conferidos com os do Inep e textos comparados com as provas, por script ou pela imagem da página (2017 e 2021).
+- **Textos literários**: trechos de *Dom Casmurro* e *Memórias póstumas de Brás Cubas* (domínio público), conferidos por script com a edição digital do Projeto Gutenberg. Só a grafia foi atualizada.
+- **Dados próprios**: a posição dos pronomes me, te, lhe e lhes nos dois romances foi contada por programa na edição digital; pode haver pequenas falhas, e o capítulo avisa.
+- **Experimentos novos (20)**: letras e sons, hífen, montagem de palavras, teste dos cortes, classe conforme a frase, demonstrativos, tempos, modos, termos da oração, vozes, conectivos, vírgula da adjetiva, núcleo, placa, crase, regência, colocação, Machado, vírgulas e bilhete. Todos os desafios têm solução nos controles e não começam cumpridos.
+- **Simplificações avisadas**: porcentagens de certeza do verbo só ilustrativas; sons com letras comuns, numa pronúncia brasileira frequente; teste dos cortes pelo uso atual.
+- **Divergências indicadas**: norma tradicional e uso brasileiro em *assistir*, *chegar em*, *aluga-se quartos*, próclise no início da frase, *este* e *esse*; acento em *à vista* e *à mão*; *posto que*; visão sobre estrangeirismos.
+- **Fontes**: Acordo Ortográfico de 1990 (Wikisource), material do Inep para avaliadores da redação (Competência I, 2020), Wikipédia (verbetes citados em cada capítulo), Projeto Gutenberg e provas do Inep.
+- **Pendências**: Cereja e Magalhães, Bechara e Cunha e Cintra não consultados; Manual de Redação da Presidência inacessível; origem tupi, árabe ou africana das palavras citadas (caju, açúcar, quiabo e outras) sem dicionário etimológico de apoio.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
