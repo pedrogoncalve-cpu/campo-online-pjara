@@ -145,7 +145,7 @@ Estados físicos, substâncias e misturas | Q1.1 | | Quantas fases? Quantas subs
 Separação de misturas e tratamento da água | Q1.2 | agua-barrenta-moringa dessalinizador | Qual separação usar?; A destilação fracionada | CNT104 CNT310 | 8 19 25
 ## atomo Estrutura atômica
 Dos filósofos gregos ao modelo de Bohr | Q1.2 | *fogos-de-sao-joao | O espalhamento de Rutherford | CNT201 | 3
-Número atômico, isótopos e íons | Q2.1 | monte-o-atomo | | CNT201 | 17 24
+Número atômico, isótopos e íons | Q2.1 | monte-o-atomo | A massa atômica é uma média | CNT201 | 17 24
 Configuração eletrônica | Q2.2 | | Distribua os elétrons nas camadas | CNT201 | 17
 ## tabela Tabela periódica
 Organização da tabela e propriedades periódicas | Q2.3 | tabela-periodica | | CNT201 CNT307 | 17 24

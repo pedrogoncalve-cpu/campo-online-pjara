@@ -500,6 +500,18 @@ Estado: revisado por IA. Três capítulos, 5 experimentos novos (`que-metal-e-es
 - **Simplificações avisadas:** curva de aquecimento sem escala de tempo; coluna com etapas ideais e refluxo total; dose de moringa como tendência; gelo contado antes de derreter.
 - **Pendências:** os dados de equilíbrio entre etanol e água usados em `destilacao-fracionada` (tabela clássica a 1 atm) não foram comparados linha a linha com uma fonte aberta. Só o ponto final, perto de 96%, foi confirmado. A queda diária da densidade do ovo, no experimento antigo, também é aproximada.
 
+## Química: Estrutura atômica (Unidade 2)
+
+Estado: revisado por IA. Três capítulos, 3 experimentos novos (`espalhamento-de-rutherford`, `a-massa-atomica-e-uma-media`, `distribua-os-eletrons-nas-camadas`) e 2 antigos (`fogos-de-sao-joao`, `monte-o-atomo`).
+
+- **Fontes conferidas em página aberta:** OpenStax *Chemistry 2e*, seções 2.1 a 2.3 e 6.2 a 6.4 (Dalton, Thomson, Rutherford, Chadwick, Bohr, massas das partículas, ordem dos subníveis, exceções do cromo e do cobre, perda do 4s antes do 3d); NIST (massas e abundâncias dos isótopos de H, B, Mg, Cl, K, Cu e Br).
+- **Confirmado só em busca:** “uma em cada poucos milhares” de partículas alfa com desvio maior que 90° (American Physical Society; outras fontes dão números diferentes, por isso não há valor exato no texto); regra de Madelung e o nome “diagrama de Linus Pauling” no Brasil.
+- **Corrigido na revisão:** definição do femtômetro (é a milionésima parte do nanômetro); rótulos sobrepostos na figura dos níveis do hidrogênio e no símbolo do cloro; resolução da questão do rádio-226, que explicava mal uma das alternativas; frase da abertura do capítulo 1 sobre as datas.
+- **Contas:** refeitas por script (saltos do hidrogênio, médias de massa atômica, distribuições eletrônicas, distância limite de 22,75 fm para desvio de 90° com 5 MeV e desvio máximo de 0,025° no modelo de Thomson).
+- **Enem:** 2020 digital 132, 2020 (2ª aplicação) 130, 2022 97 e 2019 108, lidas na prova do Inep; 2019 105 já estava no site.
+- **Simplificações avisadas:** núcleo de ouro parado e pontual, sem elétrons; círculos como esquema de contagem; massa atômica com 100 átomos; modelo de Bohr só para o hidrogênio.
+- **Pendências:** a densidade da água pesada (cerca de 11% maior) é valor conhecido, sem página aberta citada.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

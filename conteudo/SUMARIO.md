@@ -43,7 +43,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
 | Matemática | M | 13 | 45 | 39 | 105 |
-| Química | Q | 16 | 36 | 38 | 21 |
+| Química | Q | 16 | 36 | 38 | 22 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
 | Geografia | G | 12 | 31 | 33 | 15 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **390** |
+| **Total** | | **120** | **419** | **396** | **391** |
 
 ## Física
 
@@ -328,9 +328,9 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| Q2.1 | Dos filósofos gregos ao modelo de Bohr | Q1.2 | fogos-de-sao-joao\* | O espalhamento de Rutherford | CNT201 | H3 | a fazer |
-| Q2.2 | Número atômico, isótopos e íons | Q2.1 | monte-o-atomo | – | CNT201 | H17, H24 | a fazer |
-| Q2.3 | Configuração eletrônica | Q2.2 | – | Distribua os elétrons nas camadas | CNT201 | H17 | a fazer |
+| Q2.1 | Dos filósofos gregos ao modelo de Bohr | Q1.2 | fogos-de-sao-joao\* | O espalhamento de Rutherford | CNT201 | H3 | revisado por IA |
+| Q2.2 | Número atômico, isótopos e íons | Q2.1 | monte-o-atomo | A massa atômica é uma média | CNT201 | H17, H24 | revisado por IA |
+| Q2.3 | Configuração eletrônica | Q2.2 | – | Distribua os elétrons nas camadas | CNT201 | H17 | revisado por IA |
 
 ### Q3. Tabela periódica
 
