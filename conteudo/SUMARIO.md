@@ -49,12 +49,12 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
-| Português e Literatura | P | 8 | 44 | 28 | 76 |
+| Português e Literatura | P | 8 | 44 | 28 | 88 |
 | Inglês | N | 4 | 16 | 13 | 5 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **375** |
+| **Total** | | **120** | **419** | **396** | **387** |
 
 ## Física
 
@@ -320,9 +320,9 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| Q1.1 | Matéria, propriedades e densidade | – | ovo-que-boia | – | CNT307 | H17, H18 | a fazer |
-| Q1.2 | Estados físicos, substâncias e misturas | Q1.1 | – | Substância ou mistura? A curva de aquecimento conta | CNT307 | H17, H18 | a fazer |
-| Q1.3 | Separação de misturas e tratamento da água | Q1.2 | agua-barrenta-moringa, dessalinizador | A destilação fracionada | CNT104, CNT310 | H8, H19, H25 | a fazer |
+| Q1.1 | Matéria, propriedades e densidade | – | ovo-que-boia | – | CNT307 | H17, H18 | revisado por IA |
+| Q1.2 | Estados físicos, substâncias e misturas | Q1.1 | – | Substância ou mistura? A curva de aquecimento conta | CNT307 | H17, H18 | revisado por IA |
+| Q1.3 | Separação de misturas e tratamento da água | Q1.2 | agua-barrenta-moringa, dessalinizador | A destilação fracionada | CNT104, CNT310 | H8, H19, H25 | revisado por IA |
 
 ### Q2. Estrutura atômica
 
@@ -944,18 +944,18 @@ Matriz do Enem: Linguagens.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| P8.1 | Trovadorismo, Humanismo e Classicismo | P7.2, H3.2 | – | Cantigas de amor, amigo, escárnio e maldizer | LP48, LP52 | H15, H16 | a fazer |
-| P8.2 | Literatura de informação e Barroco | P8.1, H6.2 | escolas-literarias | A antítese em Gregório de Matos | LP48, LP52 | H15, H16 | a fazer |
-| P8.3 | Arcadismo | P8.2, H6.6 | – | O campo ideal e o campo real | LP48, LP52 | H15, H16 | a fazer |
-| P8.4 | Romantismo | P8.3, H8.1 | – | Três gerações de poetas; Iracema e a fundação do Ceará | LP48, LP49, LP52 | H15, H16, H17 | a fazer |
-| P8.5 | Realismo e Naturalismo | P8.4, H8.2 | – | Dom Casmurro: dá para confiar no narrador? | LP48, LP49, LP52 | H15, H16, H17 | a fazer |
-| P8.6 | Parnasianismo e Simbolismo | P8.5 | – | Forma ou música? Compare os sonetos | LP48, LP52 | H15, H16 | a fazer |
-| P8.7 | Pré-Modernismo | P8.5, H10.2 | – | O sertão de Euclides da Cunha | LP48, LP52 | H15, H17 | a fazer |
-| P8.8 | Modernismo: vanguardas e Semana de 22 | P8.6, A4.4 | poesia-modernista | – | LP48, LP50, LP52 | H15, H16, H17 | a fazer |
-| P8.9 | O romance de 30 e o sertão na literatura | P8.8 | literatura-do-sertao | – | LP46, LP52 | H15, H17 | a fazer |
-| P8.10 | Geração de 45, Guimarães Rosa e Clarice Lispector | P8.9 | – | Invente palavras como Rosa | LP48, LP52 | H15, H16 | a fazer |
-| P8.11 | Literatura contemporânea, negra e indígena | P8.10 | literatura-contemporanea | – | LP51, LP52 | H15, H17 | a fazer |
-| P8.12 | Literaturas africanas de língua portuguesa | P8.10, H11.6 | – | Mapa: autores e países | LP48, LP52 | H15, H17, H20 | a fazer |
+| P8.1 | Trovadorismo, Humanismo e Classicismo | P7.2, H3.2 | – | Cantigas de amor, amigo, escárnio e maldizer; A cantiga que quase não anda | LP48, LP52 | H15, H16 | revisado por IA |
+| P8.2 | Literatura de informação e Barroco | P8.1, H6.2 | escolas-literarias | A antítese em Gregório de Matos | LP48, LP52 | H15, H16 | revisado por IA |
+| P8.3 | Arcadismo | P8.2, H6.6 | – | O campo ideal e o campo real; Que lema é esse? | LP48, LP52 | H15, H16 | revisado por IA |
+| P8.4 | Romantismo | P8.3, H8.1 | – | Três gerações de poetas; Iracema e a fundação do Ceará | LP48, LP49, LP52 | H15, H16, H17 | revisado por IA |
+| P8.5 | Realismo e Naturalismo | P8.4, H8.2 | – | Dom Casmurro: dá para confiar no narrador?; Uma cena, três lentes | LP48, LP49, LP52 | H15, H16, H17 | revisado por IA |
+| P8.6 | Parnasianismo e Simbolismo | P8.5 | – | Forma ou música? Compare os sonetos | LP48, LP52 | H15, H16 | revisado por IA |
+| P8.7 | Pré-Modernismo | P8.5, H10.2 | – | O sertão de Euclides da Cunha; De quem é a culpa do Jeca? | LP48, LP52 | H15, H17 | revisado por IA |
+| P8.8 | Modernismo: vanguardas e Semana de 22 | P8.6, A4.4 | poesia-modernista | Um pote, cinco vanguardas; Solte o verso | LP48, LP50, LP52 | H15, H16, H17 | revisado por IA |
+| P8.9 | O romance de 30 e o sertão na literatura | P8.8 | literatura-do-sertao | A frase seca; Secas e livros | LP46, LP52 | H15, H17 | revisado por IA |
+| P8.10 | Geração de 45, Guimarães Rosa e Clarice Lispector | P8.9 | – | Invente palavras como Rosa; Da porta para dentro | LP48, LP52 | H15, H16 | revisado por IA |
+| P8.11 | Literatura contemporânea, negra e indígena | P8.10 | literatura-contemporanea | Quem conta a história?; Monte um poema concreto | LP51, LP52 | H15, H17 | revisado por IA |
+| P8.12 | Literaturas africanas de língua portuguesa | P8.10, H11.6 | – | Mapa: autores e países; Da colônia à voz própria | LP48, LP52 | H15, H17, H20 | revisado por IA |
 
 ## Inglês
 
