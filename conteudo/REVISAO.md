@@ -325,6 +325,19 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 - Vistas e planificações: a casinha tem 10 vértices, 15 arestas e 7 faces (estava 10, 17 e 9), e a vista superior do prisma triangular foi corrigida.
 - Projeção de Mercator: a comparação da Groenlândia com o Brasil estava errada. No mapa, ela aparenta 36 milhões de km², mais que a África; na realidade tem 2,2 milhões.
 
+## Matemática: Matrizes e sistemas lineares (2 capítulos, revisados por IA em 31/12/2026)
+
+- **Fontes abertas**: OpenStax, *College Algebra 2e* (operações com matrizes, sistemas de duas e três variáveis, eliminação de Gauss, inversa e regra de Cramer), só para consulta; Wikipédia (matriz, produto de matrizes, pixel, rotação, sistema de equações lineares, eliminação de Gauss, determinante, regras de Sarrus e de Cramer); provas e gabaritos do Enem (Inep).
+- **Contas**: 59 conferidas por script (exemplos, questões, desafios e Enem).
+- **Enem**: 10 questões, duas da 2ª aplicação (2022-146 e 2023-176), com gabarito conferido no Inep. As matrizes foram lidas nas provas originais. Em 2023-176, as tabelas estão escritas em linhas de texto.
+- **Experimentos novos (6)**: imagem como matriz, ordem do produto, matriz que move figuras, encontro de retas, escalonamento e determinante como área. Todos os desafios têm solução nos controles e não começam cumpridos.
+- **Avisado no texto**: os tons da imagem param em 0 e 255; a regra de Sarrus só vale para ordem 3; a solução de um sistema pode não servir ao problema (número negativo de bichos).
+- **Pendências**: livro do Iezzi não consultado; fatos históricos (Sylvester, Cayley, Gauss, *Os nove capítulos*) só na Wikipédia.
+
+### No app (Unidade 9)
+
+- Matriz da feira e galinhas e porcos: cenas refeitas com letras de 22 a 36 px. No terreiro, a cena antiga desenhava no máximo 24 galinhas e 12 porcos; agora mostra todos.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

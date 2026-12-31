@@ -119,8 +119,8 @@ Prismas e cilindros | M8.1 M6.5 | solidos-geometricos volume-cisterna | Cabe uma
 Pirâmides, cones e esferas | M8.2 | silo-de-milho | Quantos cones enchem o cilindro?; Meia altura é meia taça?; Dois sólidos, o mesmo corte | MAT309 MAT504 | 8 9 12
 Projeções cartográficas e deformações | M8.3 | *projecao-de-mercator | O mesmo círculo em três mapas; A reta do mapa é o caminho mais curto? | MAT509 | 6 7
 ## matrizes Matrizes e sistemas lineares
-Matrizes | M1.1 | matriz-da-feira | Matrizes que movem figuras | MAT301 | 2 25
-Sistemas lineares e determinantes | M1.6 M9.1 | galinhas-e-porcos | | MAT301 | 19 21
+Matrizes | M1.1 | matriz-da-feira | Uma imagem é uma matriz; Quando o produto existe?; Matrizes que movem figuras | MAT301 | 2 25
+Sistemas lineares e determinantes | M1.6 M9.1 | galinhas-e-porcos | Um encontro, nenhum ou infinitos; Fabrique os zeros; O determinante mede uma área | MAT301 | 19 21
 ## analitica Geometria analítica
 Pontos, distâncias e retas | M3.2 M6.3 | mapa-do-sitio | | MAT301 MAT401 | 6 19 22
 Circunferência e cônicas | M10.1 M3.3 | | O jardineiro desenha a elipse; Equação da circunferência | MAT301 | 7 19

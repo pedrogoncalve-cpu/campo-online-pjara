@@ -42,7 +42,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
-| Matemática | M | 13 | 45 | 39 | 76 |
+| Matemática | M | 13 | 45 | 39 | 81 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **291** |
+| **Total** | | **120** | **419** | **396** | **296** |
 
 ## Física
 
@@ -277,8 +277,8 @@ Matriz do Enem: Matemática.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| M9.1 | Matrizes | M1.1 | matriz-da-feira | Matrizes que movem figuras | MAT301 | H2, H25 | a fazer |
-| M9.2 | Sistemas lineares e determinantes | M1.6, M9.1 | galinhas-e-porcos | – | MAT301 | H19, H21 | a fazer |
+| M9.1 | Matrizes | M1.1 | matriz-da-feira | Uma imagem é uma matriz; Quando o produto existe?; Matrizes que movem figuras | MAT301 | H2, H25 | revisado por IA |
+| M9.2 | Sistemas lineares e determinantes | M1.6, M9.1 | galinhas-e-porcos | Um encontro, nenhum ou infinitos; Fabrique os zeros; O determinante mede uma área | MAT301 | H19, H21 | revisado por IA |
 
 ### M10. Geometria analítica
 
