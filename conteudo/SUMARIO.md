@@ -425,12 +425,12 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| Q16.1 | O carbono e os hidrocarbonetos | Q4.1 | – | Monte a cadeia de carbono | CNT307 | H24 | a fazer |
-| Q16.2 | Funções orgânicas | Q16.1 | moleculas-do-campo | – | CNT307 | H24 | a fazer |
-| Q16.3 | Isomeria | Q16.2 | isomeria | – | CNT307 | H24 | a fazer |
-| Q16.4 | Reações orgânicas | Q16.2 | reacoes-organicas, fermentacao-da-garapa, sabao-e-detergente | – | CNT101, CNT307 | H8, H24, H25 | a fazer |
-| Q16.5 | Petróleo e biocombustíveis | Q16.1, Q11.2 | refinaria-de-petroleo | – | CNT106, CNT309 | H8, H23, H26 | a fazer |
-| Q16.6 | Polímeros e o destino do plástico | Q16.4 | plastico-no-rocado | – | CNT104, CNT307 | H8, H10, H27 | a fazer |
+| Q16.1 | O carbono e os hidrocarbonetos | Q4.1 | – | Monte a cadeia de carbono | CNT307 | H24 | revisado por IA |
+| Q16.2 | Funções orgânicas | Q16.1 | moleculas-do-campo | – | CNT307 | H24 | revisado por IA |
+| Q16.3 | Isomeria | Q16.2 | isomeria | – | CNT307 | H24 | revisado por IA |
+| Q16.4 | Reações orgânicas | Q16.2 | reacoes-organicas, fermentacao-da-garapa, sabao-e-detergente | – | CNT101, CNT307 | H8, H24, H25 | revisado por IA |
+| Q16.5 | Petróleo e biocombustíveis | Q16.1, Q11.2 | refinaria-de-petroleo | – | CNT106, CNT309 | H8, H23, H26 | revisado por IA |
+| Q16.6 | Polímeros e o destino do plástico | Q16.4 | plastico-no-rocado | – | CNT104, CNT307 | H8, H10, H27 | revisado por IA |
 
 ## Biologia
 

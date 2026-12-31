@@ -647,6 +647,17 @@ Estado: revisado por IA. Um capítulo, 1 experimento novo (`papel-aluminio-chumb
 - **Enem:** 2013 49, 2017 104 e 2023 117, conferidas na prova oficial.
 - **Avisos no texto:** espessuras valem para as fontes do modelo; gama nunca chega a zero; carbono-14 só data o que foi vivo, até cerca de 50 mil anos; o que fazer ao achar uma fonte.
 
+## Química: Química orgânica (Unidade 16)
+
+Estado: revisado por IA. Seis capítulos, 1 experimento novo (`monte-a-cadeia-de-carbono`, usado também em Isomeria) e 7 antigos (`moleculas-do-campo`, `isomeria`, `reacoes-organicas`, `fermentacao-da-garapa`, `sabao-e-detergente`, `refinaria-de-petroleo`, `plastico-no-rocado`).
+
+- **Fontes abertas:** OpenStax *Chemistry 2e*, capítulo 20 (hidrocarbonetos, álcoois, carbonila, aminas e amidas; pontos de ebulição) e seção 5.3 (entalpia de combustão); Anvisa (gordura trans, RDC 632/2022; alisantes com formol); Inca (formol); Presidência e Secom (E30 e B15 em agosto de 2025; E32 temporário em agosto de 2026); Pesquisa Fapesp n. 281 (dados de plástico); Química Nova (microplásticos); Wikipédia (Wöhler, talidomida, petróleo, octanagem, biodiesel, biogás, saponificação, polímero).
+- **Corrigido na revisão:** a abertura de Funções dizia que cachaça vira vinagre (só o vinho vira); "a carvona"; equações que estouravam no celular; texto literal da questão de 2023; imagens do Enem ilegíveis no celular refeitas (2019 124) ou trocadas por texto (2014 54).
+- **Contas por script:** número de alcanos por fórmula (2, 3, 5, 18, 75), exemplos, questões e desafios de esterificação, sabão, fermentação, biodiesel, PET e a razão de energia etanol/gasolina (0,70).
+- **Enem:** 2011 72, 2012 49 e 58, 2013 58 e 90, 2014 54, 2016 52 e 76, 2017 114, 2019 112 e 124, 2020 92, 2021 117, 130 e 135, 2023 118 e 123, conferidas na prova oficial; e 2014 49 e 52, 2018 124 e 2021 97, já no app.
+- **Avisos no texto:** zigue-zague no plano; tempo de decomposição de plástico é estimativa grosseira; garapa tratada como glicose; método oficial da proveta tem correção; talidomida se interconverte no corpo; soda cáustica; não queimar plástico.
+- **Pendências:** o teor de etanol na gasolina (E32) vence no início de 2027 e pode mudar: conferir. Pontos de ebulição dos álcoois de 4 carbonos e de fusão dos ácidos oleico e elaídico são valores de tabela usuais, não conferidos em fonte aberta nesta sessão.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
