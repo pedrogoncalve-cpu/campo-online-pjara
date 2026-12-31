@@ -135,8 +135,8 @@ Permutações, arranjos e combinações | M12.1 | consorcio-combinatoria | Troca
 Probabilidade | M12.1 M12.2 | dados-da-quermesse | Um evento ou outro; A moeda e os grandes números | MAT311 MAT312 MAT511 | 28 29 30
 Probabilidade condicional e distribuição binomial | M12.2 M12.3 | germinacao | O teste positivo está certo?; Quantas sementes vão nascer? | MAT312 | 28 29 30
 ## complementos Complementos do ensino médio
-Números complexos | M3.3 M7.3 | | O número que gira no plano | - | -
-Polinômios e equações algébricas | M3.3 M13.1 | | As raízes no gráfico | - | -
+Números complexos | M3.3 M7.3 | | Somar é emendar setas; O número que gira no plano; Multiplicar gira e estica; Raízes em roda | - | -
+Polinômios e equações algébricas | M3.3 M13.1 | | O dispositivo de Briot-Ruffini; As raízes no gráfico; Para onde foram as raízes? | - | -
 
 # Q quimica Química CNT
 ## materia Matéria e separação de misturas

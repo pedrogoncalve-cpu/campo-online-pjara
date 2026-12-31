@@ -42,7 +42,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
-| Matemática | M | 13 | 45 | 39 | 100 |
+| Matemática | M | 13 | 45 | 39 | 105 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **315** |
+| **Total** | | **120** | **419** | **396** | **320** |
 
 ## Física
 
@@ -309,8 +309,8 @@ Matriz do Enem: Matemática.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| M13.1 | Números complexos | M3.3, M7.3 | – | O número que gira no plano | complementar | – | a fazer |
-| M13.2 | Polinômios e equações algébricas | M3.3, M13.1 | – | As raízes no gráfico | complementar | – | a fazer |
+| M13.1 | Números complexos | M3.3, M7.3 | – | Somar é emendar setas; O número que gira no plano; Multiplicar gira e estica; Raízes em roda | complementar | – | revisado por IA |
+| M13.2 | Polinômios e equações algébricas | M3.3, M13.1 | – | O dispositivo de Briot-Ruffini; As raízes no gráfico; Para onde foram as raízes? | complementar | – | revisado por IA |
 
 ## Química
 

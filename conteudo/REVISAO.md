@@ -378,6 +378,19 @@ Estado: revisado por IA.
 - **Enem 2021, questão 142**: conferida na página original (dardos), porque o texto do banco tinha erros de leitura.
 - **Pendências**: formato das placas e fatos históricos (Bayes, Bernoulli, triângulo na China) só na Wikipédia; Iezzi não consultado.
 
+### Matemática, Unidade 13: Complementos do ensino médio (2 capítulos)
+
+Estado: revisado por IA.
+
+- **Contas**: 98 conferências por script (exemplos, 24 questões, 4 do Enem e gabaritos oficiais), sem erro no fim.
+- **Corrigido na revisão**: três fórmulas cortadas a 360 px; relações de Girard com frações encostadas; rótulo do módulo sobre a seta; no experimento das raízes, a curva sumia entre as raízes quando o mínimo era fundo; sinal solto no desenho do dispositivo de Briot-Ruffini.
+- **Experimentos novos (7)**: soma no plano, número que gira, multiplicação que gira e estica, raízes em roda, Briot-Ruffini, raízes no gráfico e raízes que saem do eixo real. Todos os desafios têm solução nos controles e não começam cumpridos.
+- **Fora da BNCC e da matriz do Enem**: a unidade é complementar, e os dois capítulos avisam isso. As 4 questões oficiais tratam de ideias vizinhas (movimento circular, ciclos, produto e diferença de cubos).
+- **Fontes**: OpenStax, College Algebra 2e e Algebra and Trigonometry 2e; Wikipédia (número complexo, Bombelli, Tartaglia, equação cúbica, teorema fundamental da álgebra, Abel-Ruffini, fórmulas de Viète); provas do Inep.
+- **Pendências**: a história das equações do 3º grau vem só da Wikipédia; Iezzi não consultado.
+
+**Matemática concluída: 13 unidades, 45 capítulos.**
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

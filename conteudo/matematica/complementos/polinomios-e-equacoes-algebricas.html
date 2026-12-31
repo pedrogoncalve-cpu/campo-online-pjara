@@ -1,0 +1,131 @@
+<script type="application/json" data-j="meta">
+{"capa": {"exp": "raizes-no-grafico", "v": "p=-2,q=0,w=3,a=1"}, "pre": ["matematica/funcoes/funcao-quadratica|Função quadrática", "matematica/complementos/numeros-complexos|Números complexos"], "bncc": [], "enem": [{"y": 2012, "n": 141, "c": ["Um forro retangular de tecido traz em sua etiqueta a informação de que encolherá após a primeira lavagem mantendo, entretanto, seu formato. A figura a seguir mostra as medidas originais do forro e o tamanho do encolhimento (<i>x</i>) no comprimento e (<i>y</i>) na largura. A expressão algébrica que representa a área do forro após ser lavado é (5 − <i>x</i>)(3 − <i>y</i>).", "<img class=\"enim\" src=\"./aprofunda/enem-img/2012-141-0.webp\" width=\"715\" height=\"320\" alt=\"Retângulo de 5 por 3, com faixas de largura x à direita e y embaixo\" loading=\"lazy\">"], "f": [], "i": "Nestas condições, a área perdida do forro, após a primeira lavagem, será expressa por", "o": ["2<i>xy</i>", "15 − 3<i>x</i>", "15 − 5<i>y</i>", "−5<i>y</i> − 3<i>x</i>", "5<i>y</i> + 3<i>x</i> − <i>xy</i>"], "a": 4, "r": "A área original é 5 · 3 = 15. Desenvolvendo o produto, a área depois da lavagem é 15 − 5y − 3x + xy. A diferença é 5y + 3x − xy. O termo xy aparece com sinal negativo porque o canto foi contado nas duas faixas."}, {"y": 2010, "n": 178, "c": ["Um porta-lápis de madeira foi construído no formato cúbico, seguindo o modelo ilustrado a seguir. O cubo de dentro é vazio. A aresta do cubo maior mede 12 cm e a do cubo menor, que é interno, mede 8 cm.", "<img class=\"enim\" src=\"./aprofunda/enem-img/2010-178-0.webp\" width=\"245\" height=\"218\" alt=\"Cubo menor desenhado dentro de um cubo maior\" loading=\"lazy\">"], "f": [], "i": "O volume de madeira utilizado na confecção desse objeto foi de", "o": ["12 cm³.", "64 cm³.", "96 cm³.", "1 216 cm³.", "1 728 cm³."], "a": 3, "r": "12³ − 8³ = 1 728 − 512 = 1 216. Também se pode fatorar: a³ − b³ = (a − b)(a² + ab + b²) = 4 · (144 + 96 + 64) = 4 · 304 = 1 216. O valor 64 vem do erro de fazer (12 − 8)³."}], "ref": ["ABRAMSON, J. <i>College Algebra 2e</i>. Houston: OpenStax, 2021. Seções “Dividing Polynomials”, “Zeros of Polynomial Functions” e “Graphs of Polynomial Functions”. Consulta em dezembro de 2026.", "WIKIPÉDIA. <i>Equação cúbica</i>. pt.wikipedia.org. Consulta em dezembro de 2026.", "WIKIPÉDIA. <i>Niccolò Fontana Tartaglia</i>. pt.wikipedia.org. Consulta em dezembro de 2026.", "WIKIPÉDIA. <i>Teorema fundamental da álgebra</i>. pt.wikipedia.org. Consulta em dezembro de 2026.", "WIKIPÉDIA. <i>Teorema de Abel-Ruffini</i>. pt.wikipedia.org. Consulta em dezembro de 2026.", "WIKIPÉDIA. <i>Fórmulas de Viète</i>. pt.wikipedia.org. Consulta em dezembro de 2026.", "INEP. <i>Enem</i>: provas e gabaritos de 2010 e 2012."]}
+</script>
+<header>
+<p>Um tanque em forma de caixa terá 1 metro a mais de comprimento que de largura, e 1 metro a mais de altura que de comprimento. Ele deve guardar 60 metros cúbicos de água. Quanto deve medir a largura?</p>
+<p>Chame a largura de \(x\). O volume é \(x(x+1)(x+2)=60\), ou \(x^3+3x^2+2x-60=0\). Não há aqui uma fórmula simples como a de Bhaskara. Este capítulo mostra como atacar equações desse tipo.</p>
+</header>
+
+<section data-t="O que é">
+<h2>O que é um polinômio</h2>
+<p>Um <b>polinômio</b> na variável \(x\) é uma soma de termos do tipo \(ax^n\), em que \(n\) é um número natural e \(a\), o <b>coeficiente</b>, é um número. Em \(P(x)=x^3+3x^2+2x-60\), os coeficientes são 1, 3, 2 e \(-60\).</p>
+<p>O <b>grau</b> é o maior expoente com coeficiente diferente de zero. As funções afim e quadrática são polinômios de graus 1 e 2. Já \(\sqrt x\) e \(\tfrac1x\) não são polinômios, porque seus expoentes não são naturais.</p>
+<p>O <b>valor numérico</b> é o resultado da troca de \(x\) por um número: \(P(1)=1+3+2-60=-54\). Se \(P(k)=0\), dizemos que \(k\) é uma <b>raiz</b> do polinômio, ou solução da equação \(P(x)=0\).</p>
+<p>Dois polinômios são iguais para todo \(x\) só quando têm os mesmos coeficientes, termo a termo.</p>
+</section>
+
+<section data-t="Dividir">
+<h2>Dividir polinômios</h2>
+<p>Somar e multiplicar é juntar termos semelhantes e aplicar a distributiva. Num produto, os graus se somam. A divisão imita a dos números inteiros, com quociente \(Q\) e resto \(R\):</p>
+\[P(x)=D(x)\cdot Q(x)+R(x)\]
+<p>O resto deve ter grau menor que o do divisor, ou ser zero. Em cada etapa, divida só o termo de maior grau.</p>
+<div class="ex"><h3>Exemplo resolvido 1: a divisão com chave</h3>
+<p>Divida \(2x^3-3x^2+4x-5\) por \(x^2+1\).</p>
+<figure><svg viewBox="0 0 480 264" role="img" aria-label="Conta armada da divisão de 2x³ − 3x² + 4x − 5 por x² + 1, com quociente 2x − 3 e resto 2x − 2"><rect width="480" height="264" fill="#f7f1ea"/><path d="M290.0 20.0L290.0 250.0" stroke="#1a1412" stroke-width="4" fill="none"/><path d="M290.0 72.0L470.0 72.0" stroke="#1a1412" stroke-width="4" fill="none"/><text x="140" y="58" font-size="30" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">2x³ − 3x² + 4x − 5</text><text x="380" y="58" font-size="30" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">x² + 1</text><text x="380" y="112" font-size="30" text-anchor="middle" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">2x − 3</text><text x="96" y="104" font-size="30" text-anchor="middle" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">−2x³</text><text x="214" y="104" font-size="30" text-anchor="middle" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">− 2x</text><path d="M12.0 118.0L280.0 118.0" stroke="#1a1412" stroke-width="2.5" fill="none"/><text x="160" y="150" font-size="30" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">−3x² + 2x − 5</text><text x="110" y="192" font-size="30" text-anchor="middle" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">+3x²</text><text x="256" y="192" font-size="30" text-anchor="middle" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">+ 3</text><path d="M12.0 206.0L280.0 206.0" stroke="#1a1412" stroke-width="2.5" fill="none"/><text x="200" y="242" font-size="30" text-anchor="middle" fill="#2e8b57" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">2x − 2</text><text x="382" y="146" font-size="22" text-anchor="middle" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">quociente</text><text x="390" y="240" font-size="24" text-anchor="middle" fill="#2e8b57" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">← resto</text></svg><figcaption>A divisão do exemplo 1. Em azul, o que se subtrai em cada etapa, já com o sinal trocado.</figcaption></figure>
+<p>\(2x^3\div x^2=2x\). Multiplique \(2x\) pelo divisor e subtraia: sobra \(-3x^2+2x-5\).</p>
+<p>\(-3x^2\div x^2=-3\). Multiplique e subtraia: sobra \(2x-2\). O grau do resto, 1, é menor que 2. A conta acabou.</p>
+<p>Quociente: \(2x-3\). Resto: \(2x-2\).</p></div>
+</section>
+
+<section data-t="Resto">
+<h2>O resto sem fazer a divisão</h2>
+<p>Se o divisor é \(x-k\), o resto é um número \(r\): \(P(x)=(x-k)\cdot Q(x)+r\). Troque \(x\) por \(k\). O primeiro termo se anula, e resta \(P(k)=r\).</p>
+<p>Esse é o <b>teorema do resto</b>: o resto da divisão de \(P(x)\) por \(x-k\) é \(P(k)\). Uma consequência importante, o <b>teorema de D’Alembert</b>: \(k\) é raiz de \(P\) se, e somente se, \(P(x)\) é divisível por \(x-k\).</p>
+<p>Para achar também o quociente, há um atalho que usa só os coeficientes, o <b>dispositivo de Briot-Ruffini</b>. Repita o primeiro coeficiente. Multiplique-o por \(k\) e some ao seguinte. Continue até o fim. O último número é o resto.</p>
+<div data-exp="briot-ruffini" data-v="b=-4,c=1,d=6,k=1" data-desafio="Sem mudar o polinômio, encontre um k que dê resto zero." data-ok="r.res===0&&v.b===-4&&v.c===1&&v.d===6"></div>
+<p>Se falta uma potência, seu coeficiente é zero e precisa entrar na conta. Para \(x^3-7x+6\), escreva 1, 0, \(-7\) e 6. O divisor \(x+3\) corresponde a \(k=-3\).</p>
+</section>
+
+<section data-t="Raízes">
+<h2>Cada raiz, um fator</h2>
+<p>Achada uma raiz, a divisão exata <b>abaixa o grau</b>, e a equação que sobra é mais simples.</p>
+<div class="ex"><h3>Exemplo resolvido 2: três raízes</h3>
+<p>Resolva \(x^3-4x^2+x+6=0\).</p>
+<p>Teste números pequenos. \(P(1)=4\). \(P(2)=8-16+2+6=0\). Então 2 é raiz.</p>
+<p>Por Briot-Ruffini com \(k=2\), os números são 1, \(-2\), \(-3\) e resto 0. Logo:</p>
+\[P(x)=(x-2)(x^2-2x-3)\]
+<p>A equação \(x^2-2x-3=0\) tem raízes \(-1\) e 3. As soluções são \(-1\), 2 e 3.</p></div>
+<p>Com todas as raízes, escreve-se a <b>forma fatorada</b>: \(P(x)=(x+1)(x-2)(x-3)\). No gráfico, cada raiz real é um ponto em que a curva encontra o eixo \(x\).</p>
+<div data-exp="raizes-no-grafico" data-v="p=-2,q=0,w=3,a=1" data-desafio="Faça a curva encostar no eixo em x = 2, sem atravessar, e cruzá-lo em x = −1." data-ok="r.M.length===2&&r.M[0][0]===-1&&r.M[0][1]===1&&r.M[1][0]===2"></div>
+<p>Quando duas raízes coincidem, a raiz é <b>dupla</b>. O número de vezes que o fator se repete é a <b>multiplicidade</b>, e ela aparece no desenho.</p>
+<figure><svg viewBox="0 0 480 270" role="img" aria-label="Três gráficos: reta que cruza o eixo, parábola que encosta e curva cúbica que cruza achatada"><rect width="480" height="270" fill="#f7f1ea"/><path d="M14.0 110.0L146.0 110.0" stroke="#1a1412" stroke-width="3" fill="none"/><path d="M11.0 191.0L12.5 189.2L14.0 187.4L15.5 185.7L17.0 183.9L18.5 182.2L20.0 180.4L21.5 178.6L23.0 176.9L24.5 175.1L26.0 173.4L27.5 171.6L29.0 169.8L30.5 168.1L32.0 166.3L33.5 164.6L35.0 162.8L36.5 161.0L38.0 159.3L39.5 157.5L41.0 155.8L42.5 154.0L44.0 152.2L45.5 150.5L47.0 148.7L48.5 147.0L50.0 145.2L51.5 143.4L53.0 141.7L54.5 139.9L56.0 138.2L57.5 136.4L59.0 134.6L60.5 132.9L62.0 131.1L63.5 129.4L65.0 127.6L66.5 125.8L68.0 124.1L69.5 122.3L71.0 120.6L72.5 118.8L74.0 117.0L75.5 115.3L77.0 113.5L78.5 111.8L80.0 110.0L81.5 108.2L83.0 106.5L84.5 104.7L86.0 103.0L87.5 101.2L89.0 99.4L90.5 97.7L92.0 95.9L93.5 94.2L95.0 92.4L96.5 90.6L98.0 88.9L99.5 87.1L101.0 85.4L102.5 83.6L104.0 81.8L105.5 80.1L107.0 78.3L108.5 76.6L110.0 74.8L111.5 73.0L113.0 71.3L114.5 69.5L116.0 67.8L117.5 66.0L119.0 64.2L120.5 62.5L122.0 60.7L123.5 59.0L125.0 57.2L126.5 55.4L128.0 53.7L129.5 51.9L131.0 50.2L132.5 48.4L134.0 46.6L135.5 44.9L137.0 43.1L138.5 41.4L140.0 39.6L141.5 37.8L143.0 36.1L144.5 34.3L146.0 32.6L147.5 30.8L149.0 29.0" fill="none" stroke="#b3101f" stroke-width="5"/><circle cx="80.0" cy="110.0" r="9" fill="#f2b61c" stroke="#1a1412" stroke-width="2.5"/><text x="80" y="226" font-size="22" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">simples:</text><text x="80" y="252" font-size="22" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">atravessa</text><path d="M174.0 110.0L306.0 110.0" stroke="#1a1412" stroke-width="3" fill="none"/><path d="M184.5 27.2L186.0 31.6L187.5 35.9L189.0 40.1L190.5 44.1L192.0 48.0L193.5 51.9L195.0 55.5L196.5 59.1L198.0 62.6L199.5 65.9L201.0 69.1L202.5 72.2L204.0 75.2L205.5 78.0L207.0 80.7L208.5 83.3L210.0 85.8L211.5 88.2L213.0 90.4L214.5 92.5L216.0 94.5L217.5 96.4L219.0 98.1L220.5 99.8L222.0 101.3L223.5 102.7L225.0 104.0L226.5 105.1L228.0 106.1L229.5 107.0L231.0 107.8L232.5 108.5L234.0 109.0L235.5 109.5L237.0 109.8L238.5 109.9L240.0 110.0L241.5 109.9L243.0 109.8L244.5 109.5L246.0 109.0L247.5 108.5L249.0 107.8L250.5 107.0L252.0 106.1L253.5 105.1L255.0 104.0L256.5 102.7L258.0 101.3L259.5 99.8L261.0 98.1L262.5 96.4L264.0 94.5L265.5 92.5L267.0 90.4L268.5 88.2L270.0 85.8L271.5 83.3L273.0 80.7L274.5 78.0L276.0 75.2L277.5 72.2L279.0 69.1L280.5 65.9L282.0 62.6L283.5 59.1L285.0 55.5L286.5 51.9L288.0 48.0L289.5 44.1L291.0 40.1L292.5 35.9L294.0 31.6L295.5 27.2" fill="none" stroke="#b3101f" stroke-width="5"/><circle cx="240.0" cy="110.0" r="9" fill="#f2b61c" stroke="#1a1412" stroke-width="2.5"/><text x="240" y="226" font-size="22" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">dupla:</text><text x="240" y="252" font-size="22" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">encosta</text><path d="M334.0 110.0L466.0 110.0" stroke="#1a1412" stroke-width="3" fill="none"/><path d="M352.0 191.1L353.5 183.7L355.0 176.8L356.5 170.4L358.0 164.3L359.5 158.7L361.0 153.5L362.5 148.7L364.0 144.2L365.5 140.1L367.0 136.4L368.5 132.9L370.0 129.8L371.5 127.0L373.0 124.4L374.5 122.2L376.0 120.1L377.5 118.4L379.0 116.8L380.5 115.4L382.0 114.3L383.5 113.3L385.0 112.5L386.5 111.8L388.0 111.3L389.5 110.8L391.0 110.5L392.5 110.3L394.0 110.2L395.5 110.1L397.0 110.0L398.5 110.0L400.0 110.0L401.5 110.0L403.0 110.0L404.5 109.9L406.0 109.8L407.5 109.7L409.0 109.5L410.5 109.2L412.0 108.7L413.5 108.2L415.0 107.5L416.5 106.7L418.0 105.7L419.5 104.6L421.0 103.2L422.5 101.6L424.0 99.9L425.5 97.8L427.0 95.6L428.5 93.0L430.0 90.2L431.5 87.1L433.0 83.6L434.5 79.9L436.0 75.8L437.5 71.3L439.0 66.5L440.5 61.3L442.0 55.7L443.5 49.6L445.0 43.2L446.5 36.3L448.0 28.9" fill="none" stroke="#b3101f" stroke-width="5"/><circle cx="400.0" cy="110.0" r="9" fill="#f2b61c" stroke="#1a1412" stroke-width="2.5"/><text x="400" y="226" font-size="22" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">tripla: achata</text><text x="400" y="252" font-size="22" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">e atravessa</text></svg><figcaption>O gráfico perto de uma raiz, conforme o número de vezes que ela se repete.</figcaption></figure>
+<p>Em geral, multiplicidade ímpar atravessa o eixo, e par só encosta.</p>
+</section>
+
+<section data-t="Racionais">
+<h2>Que números testar?</h2>
+<p>Se os coeficientes são inteiros, há uma lista curta de candidatos. Uma raiz racional \(\tfrac pq\), em forma irredutível, só pode ter \(p\) divisor do termo independente e \(q\) divisor do coeficiente principal. É o <b>teorema das raízes racionais</b>. Se o coeficiente principal é 1, basta testar os divisores do termo independente.</p>
+<div class="ex"><h3>Exemplo resolvido 3: o tanque</h3>
+<p>Resolva \(x^3+3x^2+2x-60=0\), em que \(x\) é a largura em metros.</p>
+<p>Os candidatos positivos são 1, 2, 3, 4, 5, 6 e outros divisores de 60. Como \(P(2)=-36\) e \(P(3)=27+27+6-60=0\), a raiz é 3.</p>
+<p>Há outras? Divida por \(x-3\): os números são 1, 6, 20 e resto 0. Sobra \(x^2+6x+20=0\), com \(\Delta=36-80=-44\). Não há outra raiz real.</p>
+<p>O tanque terá 3 m, 4 m e 5 m. Confira: \(3\cdot 4\cdot 5=60\).</p></div>
+<p>A lista pode falhar: talvez nenhuma raiz seja racional. Nesse caso, use valores aproximados. Se \(P(1)\) é negativo e \(P(2)\) é positivo, a curva passou pelo zero entre 1 e 2. Teste 1,5 e continue apertando o intervalo. É assim, com muito mais rapidez, que o computador trabalha.</p>
+</section>
+
+<section data-t="Quantas">
+<h2>Quantas raízes existem?</h2>
+<p>O <b>teorema fundamental da álgebra</b> garante que todo polinômio de grau maior que zero tem pelo menos uma raiz complexa. Retirando um fator por vez, chega-se a uma conclusão forte: um polinômio de grau \(n\) tem exatamente \(n\) raízes complexas, contadas com a multiplicidade. Lembre que os reais também são complexos.</p>
+<p>O experimento parte de \(x^3-3x+1\), que tem três raízes reais. Mude o termo independente. A curva sobe ou desce sem mudar de forma, e duas raízes se aproximam, se encontram e saem do eixo real.</p>
+<div data-exp="sobe-e-desce" data-v="c=1" data-desafio="Faça duas raízes se encontrarem num só ponto positivo." data-ok="v.c===2"></div>
+<p>Elas não desapareceram. Tornaram-se complexas, uma refletida na outra. Isso é regra: num polinômio de <b>coeficientes reais</b>, se \(a+bi\) é raiz, o conjugado \(a-bi\) também é. As raízes não reais vêm aos pares. Por isso, todo polinômio real de grau ímpar tem pelo menos uma raiz real.</p>
+<div class="ex"><h3>Exemplo resolvido 4: com uma raiz complexa</h3>
+<p>Uma das raízes de \(x^3-5x^2+17x-13=0\) é \(2+3i\). Ache as outras.</p>
+<p>Os coeficientes são reais, então \(2-3i\) também é raiz. Juntas, elas dão o fator:</p>
+\[\begin{aligned}&(x-2-3i)(x-2+3i)\\&=(x-2)^2+9\\&=x^2-4x+13\end{aligned}\]
+<p>O fator que falta é \(x-k\). O termo independente do produto é \(-13k\), e deve ser \(-13\). Logo, \(k=1\).</p>
+<p>As raízes são 1, \(2+3i\) e \(2-3i\).</p></div>
+</section>
+
+<section data-t="Girard">
+<h2>Raízes e coeficientes</h2>
+<p>Desenvolva \(a(x-r_1)(x-r_2)(x-r_3)\) e compare com \(ax^3+bx^2+cx+d\). Surgem as <b>relações de Girard</b>, também chamadas de fórmulas de Viète:</p>
+\[\begin{aligned}r_1+r_2+r_3&=-\frac ba\\[8pt]r_1r_2+r_1r_3+r_2r_3&=\frac ca\\[8pt]r_1r_2r_3&=-\frac da\end{aligned}\]
+<p>Elas permitem responder a perguntas sobre as raízes sem calculá-las.</p>
+<div class="ex"><h3>Exemplo resolvido 5: a caixa escondida</h3>
+<p>As três medidas de uma caixa, em decímetros, são as raízes de \(x^3-9x^2+26x-24=0\). Qual é o volume? E a área total? E a diagonal?</p>
+<p><b>Volume</b>: é o produto das raízes, \(24\) dm³.</p>
+<p><b>Área total</b>: \(2(r_1r_2+r_1r_3+r_2r_3)=2\cdot 26=52\) dm².</p>
+<p><b>Diagonal</b>: precisa da soma dos quadrados. Use o quadrado da soma, 9:</p>
+\[9^2-2\cdot 26=81-52=29\]
+<p>A diagonal mede \(\sqrt{29}\approx 5{,}4\) dm. (As medidas são 2, 3 e 4, mas não foi preciso saber.)</p></div>
+<h3>Existe fórmula?</h3>
+<p>Para o 3º grau, sim. No século XVI, italianos como Scipione del Ferro e Niccolò Tartaglia a descobriram e a guardaram em segredo, pois ela valia prestígio em desafios públicos. Gerolamo Cardano a publicou em 1545, no livro <i>Ars Magna</i>, depois de prometer a Tartaglia que não o faria. O tratado traz também soluções para o 4º grau.</p>
+<p>Para o 5º grau, a busca durou quase três séculos e terminou com uma surpresa. Paolo Ruffini, em 1799, com uma falha na demonstração, e Niels Abel, em 1824, provaram que <b>não existe</b> fórmula geral com as quatro operações e raízes para grau 5 ou maior. As soluções existem; o que não há é essa receita única.</p>
+<p>Polinômios de grau alto aparecem pouco no Enem com esse nome. O que se cobra é montar e transformar expressões algébricas, como nas questões oficiais a seguir.</p>
+</section>
+
+<section data-t="Resumo">
+<h2>Para não errar e para lembrar</h2>
+<div class="erros"><h3>Erros comuns</h3><ul>
+<li><b>Trocar o sinal de \(k\).</b> Dividir por \(x+3\) é usar \(k=-3\).</li>
+<li><b>Esquecer os coeficientes zero</b> no dispositivo de Briot-Ruffini.</li>
+<li><b>Parar na primeira raiz.</b> Divida e procure as outras.</li>
+<li><b>Aplicar a regra do conjugado sem conferir os coeficientes.</b> Ela só vale se forem reais.</li>
+</ul></div>
+<div class="sintese"><h3>Resumo</h3><ul>
+<li>\(P=D\cdot Q+R\), com o grau de \(R\) menor que o de \(D\).</li>
+<li>O resto da divisão por \(x-k\) é \(P(k)\).</li>
+<li>Cada raiz \(k\) dá um fator \(x-k\).</li>
+<li>Grau \(n\): são \(n\) raízes complexas, com a multiplicidade.</li>
+<li>Com coeficientes reais, as raízes não reais vêm em pares conjugados.</li>
+<li>Soma das raízes: \(-\tfrac ba\) no 2º e no 3º grau.</li>
+</ul></div>
+</section>
+
+<script type="application/json" data-j="questoes">
+[
+{"n": "Fixação", "p": "Um polinômio de grau 3 é multiplicado por outro de grau 2. O grau do produto é", "o": ["1", "3", "5", "6", "9"], "a": 2, "r": "Os termos de maior grau se multiplicam: x³ · x² = x⁵."},
+{"n": "Fixação", "p": "Se \\(P(x)=x^3-2x+5\\), o valor de \\(P(-2)\\) é", "o": ["−7", "1", "9", "13", "17"], "a": 1, "r": "(−2)³ − 2 · (−2) + 5 = −8 + 4 + 5 = 1."},
+{"n": "Fixação", "p": "O resto da divisão de \\(x^3-3x+4\\) por \\(x-2\\) é", "o": ["0", "2", "4", "6", "18"], "a": 3, "r": "O resto é P(2) = 8 − 6 + 4 = 6. Quem usa −2 encontra 2."},
+{"n": "Fixação", "p": "As raízes de \\((x-1)(x+4)(x-6)=0\\) são", "o": ["1, −4 e 6", "−1, 4 e −6", "1, 4 e 6", "−1, −4 e −6", "1, 4 e −6"], "a": 0, "r": "Cada fator se anula: x = 1, x = −4 e x = 6."},
+{"n": "Aprofundamento", "p": "O quociente da divisão de \\(x^3-7x+6\\) por \\(x-1\\) é", "o": ["x² − x − 6", "x² + x − 6", "x² − 7x + 6", "x² + x + 6", "x² − 6"], "a": 1, "r": "Coeficientes 1, 0, −7 e 6, com k = 1: 1, 1, −6 e resto 0. O quociente é x² + x − 6."},
+{"n": "Aprofundamento", "p": "O valor de k para que \\(x^3+kx^2-4x-12\\) seja divisível por \\(x+3\\) é", "o": ["−3", "−1", "1", "3", "27"], "a": 3, "r": "P(−3) = −27 + 9k + 12 − 12 = 9k − 27. Para dar zero, k = 3."},
+{"n": "Aprofundamento", "p": "O produto das raízes de \\(2x^3-10x^2+3x-7=0\\) é", "o": ["−7", "−3,5", "3,5", "5", "7"], "a": 2, "r": "Pelas relações de Girard, o produto é −d/a = 7/2 = 3,5. O valor 5 é o da soma."},
+{"n": "Aprofundamento", "p": "Um polinômio de grau 3, com coeficientes reais, tem as raízes 4 e \\(1-2i\\). A terceira raiz é", "o": ["−4", "−1 − 2i", "−1 + 2i", "2 − i", "1 + 2i"], "a": 4, "r": "Com coeficientes reais, o conjugado também é raiz: 1 + 2i."},
+{"n": "Aprofundamento", "p": "O gráfico de um polinômio de grau 3 encosta no eixo x em 2, sem atravessá-lo, e cruza o eixo em −1. Uma expressão possível é", "o": ["(x − 2)²(x + 1)", "(x − 2)(x + 1)²", "(x − 2)(x + 1)", "(x + 2)²(x − 1)", "(x − 2)³(x + 1)"], "a": 0, "r": "Encostar indica raiz dupla: (x − 2)². Cruzar indica raiz simples: (x + 1). O grau é 2 + 1 = 3."},
+{"n": "Desafio", "p": "De uma folha quadrada de 10 cm de lado, cortam-se quatro quadrados iguais nos cantos e dobram-se as abas, formando uma caixa sem tampa. Com cortes de 2 cm, o volume é 72 cm³. Outro corte possível dá o mesmo volume. Ele mede, aproximadamente,", "o": ["0,70 cm", "1,35 cm", "3,00 cm", "4,00 cm", "6,65 cm"], "a": 1, "r": "x(10 − 2x)² = 72 leva a 4x³ − 40x² + 100x − 72 = 0. Como 2 é raiz, dividindo por x − 2 e por 4 resta x² − 8x + 9 = 0, com x = 4 ± √7, ou seja, 1,35 e 6,65. O corte deve ser menor que 5 cm: 1,35 cm."},
+{"n": "Desafio", "p": "Um polinômio dá resto 3 na divisão por \\(x-1\\) e resto 5 na divisão por \\(x-2\\). O resto da sua divisão por \\((x-1)(x-2)\\) é", "o": ["8", "15", "x + 2", "2x + 1", "2x − 1"], "a": 3, "r": "O resto tem a forma ax + b, com a + b = 3 e 2a + b = 5. Então a = 2 e b = 1."},
+{"n": "Desafio", "p": "As raízes de \\(x^3-7x^2+14x-8=0\\) são reais. A soma dos quadrados delas é", "o": ["7", "14", "21", "35", "49"], "a": 2, "r": "A soma é 7, e a soma dos produtos dois a dois é 14. O quadrado da soma menos o dobro disso: 49 − 28 = 21. (As raízes são 1, 2 e 4.)"}
+]
+</script>

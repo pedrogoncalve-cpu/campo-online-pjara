@@ -1,0 +1,130 @@
+<script type="application/json" data-j="meta">
+{"capa": {"exp": "raizes-em-roda", "v": "n=5,k=1"}, "pre": ["matematica/funcoes/funcao-quadratica|Função quadrática", "matematica/trigonometria/ciclo-trigonometrico-e-funcoes-periodicas|Ciclo trigonométrico e funções periódicas"], "bncc": [], "enem": [{"y": 2009, "n": 174, "c": ["Considere um ponto P em uma circunferência de raio <i>r</i> no plano cartesiano. Seja Q a projeção ortogonal de P sobre o eixo <i>x</i>, como mostra a figura, e suponha que o ponto P percorra, no sentido anti-horário, uma distância <i>d</i> ≤ <i>r</i> sobre a circunferência.", "<img class=\"enim\" src=\"./aprofunda/enem-img/2009-174-0.webp\" width=\"300\" height=\"270\" alt=\"Circunferência de raio r no plano cartesiano; P é o ponto mais à esquerda, e Q é sua projeção no eixo x\" loading=\"lazy\">"], "f": [], "i": "Então, o ponto Q percorrerá, no eixo <i>x</i>, uma distância dada por", "o": ["\\(r\\left(1-\\text{sen}\\,\\dfrac{d}{r}\\right).\\)", "\\(r\\left(1-\\text{cos}\\,\\dfrac{d}{r}\\right).\\)", "\\(r\\left(1-\\text{tg}\\,\\dfrac{d}{r}\\right).\\)", "\\(r\\,\\text{sen}\\left(\\dfrac{r}{d}\\right).\\)", "\\(r\\cos\\left(\\dfrac{r}{d}\\right).\\)"], "a": 1, "r": "O ângulo percorrido, em radianos, é d/r. No início, P está a uma distância horizontal r do centro. Depois do giro, essa distância é r · cos(d/r). Q andou a diferença: r − r · cos(d/r) = r(1 − cos(d/r))."}, {"y": 2019, "n": 155, "c": ["Após o Fórum Nacional Contra a Pirataria (FNCP) incluir a linha de autopeças em campanha veiculada contra a falsificação, as agências fiscalizadoras divulgaram que os cinco principais produtos de autopeças falsificados são: rolamento, pastilha de freio, caixa de direção, catalisador e amortecedor.", "Após uma grande apreensão, as peças falsas foram cadastradas utilizando-se a codificação:", "1: rolamento, 2: pastilha de freio, 3: caixa de direção, 4: catalisador e 5: amortecedor.", "Ao final obteve-se a sequência: 5, 4, 3, 2, 1, 2, 3, 4, 5, 4, 3, 2, 1, 2, 3, 4, 5, 4, 3, 2, 1, 2, 3, 4, ... que apresenta um padrão de formação que consiste na repetição de um bloco de números. Essa sequência descreve a ordem em que os produtos apreendidos foram cadastrados."], "f": ["Disponível em: www.oficinabrasil.com.br. Acesso em: 25 ago. 2014 (adaptado)."], "i": "O 2 015º item cadastrado foi um(a)", "o": ["rolamento.", "catalisador.", "amortecedor.", "pastilha de freio.", "caixa de direção."], "a": 4, "r": "O raciocínio é o das potências de i, com ciclo de 8: o bloco é 5, 4, 3, 2, 1, 2, 3, 4. Como 2 015 = 8 · 251 + 7, o item ocupa a 7ª posição do bloco, que é 3: caixa de direção."}], "ref": ["ABRAMSON, J. <i>College Algebra 2e</i>. Houston: OpenStax, 2021. Seção “Complex Numbers”. Consulta em dezembro de 2026.", "ABRAMSON, J. <i>Algebra and Trigonometry 2e</i>. Houston: OpenStax, 2021. Seção “Polar Form of Complex Numbers”. Consulta em dezembro de 2026.", "WIKIPÉDIA. <i>Número complexo</i>. pt.wikipedia.org. Consulta em dezembro de 2026.", "WIKIPÉDIA. <i>Rafael Bombelli</i>. pt.wikipedia.org. Consulta em dezembro de 2026.", "WIKIPÉDIA. <i>Teorema fundamental da álgebra</i>. pt.wikipedia.org. Consulta em dezembro de 2026.", "INEP. <i>Enem</i>: provas e gabaritos de 2009 e 2019."]}
+</script>
+<header>
+<p>Ninguém encontra um número real cujo quadrado seja \(-1\). Mesmo assim, no século XVI, um engenheiro italiano fez contas com a raiz de \(-121\) como se ela existisse. No fim, tudo se cancelou, e ele chegou a uma resposta comum: 4. E ela estava certa.</p>
+<p>Os números que ele usou no caminho são hoje chamados de <b>complexos</b>. Eles completam os reais e dão um jeito novo de tratar giros no plano.</p>
+</header>
+
+<section data-t="O que faltava">
+<h2>O número que faltava</h2>
+<p>A história dos números é uma história de equações sem solução. Com os naturais, \(x+5=2\) não tem resposta; vieram os negativos. Com os inteiros, \(2x=3\) não tem resposta; vieram as frações. Com os reais, ainda falta resolver \(x^2=-1\), pois todo quadrado de número real é positivo ou zero.</p>
+<p>A saída é definir um número novo, \(i\), a <b>unidade imaginária</b>, com a propriedade:</p>
+\[i^2=-1\]
+<p>Todo o resto das regras de álgebra continua valendo. Assim, \((3i)^2=9i^2=-9\). As soluções de \(x^2=-9\) são \(3i\) e \(-3i\).</p>
+<p>No livro <i>Álgebra</i>, de 1572, Rafael Bombelli tratou da equação \(x^3=15x+4\). A fórmula conhecida na época levava a raízes cúbicas de \(2+\sqrt{-121}\) e \(2-\sqrt{-121}\). Bombelli percebeu que, na notação de hoje, \((2+i)^3=2+11i\) e \((2-i)^3=2-11i\). Como \(11i\) é uma raiz quadrada de \(-121\), as raízes cúbicas são \(2+i\) e \(2-i\). A soma delas é 4. Confira: \(4^3=64\) e \(15\cdot 4+4=64\).</p>
+<p>O nome “imaginário” foi dado depois, por René Descartes, e ficou. Ele engana: esses números são tão legítimos quanto os negativos, que também já causaram estranheza.</p>
+</section>
+
+<section data-t="Contas">
+<h2>A forma \(a+bi\)</h2>
+<p>Um <b>número complexo</b> tem a forma \(z=a+bi\), com \(a\) e \(b\) reais. O número \(a\) é a <b>parte real</b>, e \(b\) é a <b>parte imaginária</b>. Se \(b=0\), o número é real. Portanto, todo real é também complexo. Se \(a=0\) e \(b\neq 0\), ele é <b>imaginário puro</b>.</p>
+<p>Dois complexos são iguais quando têm partes reais iguais e partes imaginárias iguais.</p>
+<p>Para <b>somar</b>, junte as partes semelhantes: \((3+i)+(-1+2i)=2+3i\). Para <b>multiplicar</b>, use a distributiva e troque \(i^2\) por \(-1\):</p>
+\[\begin{aligned}&(2+3i)(4-i)\\&=8-2i+12i-3i^2\\&=11+10i\end{aligned}\]
+<div class="ex"><h3>Exemplo resolvido 1: uma equação do 2º grau</h3>
+<p>Resolva \(x^2-4x+13=0\).</p>
+<p>O discriminante é \(\Delta=16-52=-36\). Nos reais, a conta pararia aqui. Nos complexos, as raízes quadradas de \(-36\) são \(6i\) e \(-6i\):</p>
+\[x=\frac{4\pm 6i}{2}=2\pm 3i\]
+<p>Confira uma delas: \((2+3i)^2=4+12i-9=-5+12i\). Então \(x^2-4x+13\) vale \(-5+12i-8-12i+13=0\).</p></div>
+<p>As duas raízes diferem só no sinal da parte imaginária. O número \(\overline{z}=a-bi\) é o <b>conjugado</b> de \(z=a+bi\). O produto dos dois é sempre real, e não negativo:</p>
+\[(a+bi)(a-bi)=a^2+b^2\]
+<p>É esse truque que permite <b>dividir</b>: multiplique em cima e embaixo pelo conjugado do denominador.</p>
+<div class="ex"><h3>Exemplo resolvido 2: uma divisão</h3>
+<p>Calcule \(\dfrac{3+2i}{1-i}\).</p>
+\[\begin{aligned}&\frac{(3+2i)(1+i)}{(1-i)(1+i)}\\[6pt]&=\frac{3+3i+2i+2i^2}{1+1}\end{aligned}\]
+<p>O numerador vale \(3-2+5i=1+5i\). Logo:</p>
+\[\frac{1+5i}{2}=\frac12+\frac52 i\]</div>
+</section>
+
+<section data-t="Plano">
+<h2>Um número que é um ponto</h2>
+<p>Os reais cabem numa reta. Um complexo tem duas partes e pede um plano. O número \(a+bi\) é representado pelo ponto \((a,b)\), no <b>plano de Argand-Gauss</b>. O eixo horizontal é o real, e o vertical, o imaginário. Também se pode ver o número como uma seta que sai da origem.</p>
+<figure><svg viewBox="0 0 480 320" role="img" aria-label="Plano com a seta de 0 até 4 mais 3i, com módulo 5 e ângulo teta marcado"><rect width="480" height="320" fill="#f7f1ea"/><path d="M90.0 280.0L90.0 32.0" stroke="#dccfc2" stroke-width="1.5" fill="none"/><path d="M152.0 280.0L152.0 32.0" stroke="#dccfc2" stroke-width="1.5" fill="none"/><path d="M214.0 280.0L214.0 32.0" stroke="#dccfc2" stroke-width="1.5" fill="none"/><path d="M276.0 280.0L276.0 32.0" stroke="#dccfc2" stroke-width="1.5" fill="none"/><path d="M338.0 280.0L338.0 32.0" stroke="#dccfc2" stroke-width="1.5" fill="none"/><path d="M400.0 280.0L400.0 32.0" stroke="#dccfc2" stroke-width="1.5" fill="none"/><path d="M90.0 280.0L400.0 280.0" stroke="#dccfc2" stroke-width="1.5" fill="none"/><path d="M90.0 218.0L400.0 218.0" stroke="#dccfc2" stroke-width="1.5" fill="none"/><path d="M90.0 156.0L400.0 156.0" stroke="#dccfc2" stroke-width="1.5" fill="none"/><path d="M90.0 94.0L400.0 94.0" stroke="#dccfc2" stroke-width="1.5" fill="none"/><path d="M90.0 32.0L400.0 32.0" stroke="#dccfc2" stroke-width="1.5" fill="none"/><path d="M28.0 280.0L424.8 280.0" stroke="#1a1412" stroke-width="3" fill="none"/><path d="M90.0 317.2L90.0 13.4" stroke="#1a1412" stroke-width="3" fill="none"/><path d="M338.0 94.0L338.0 280.0" stroke="#2c78b0" stroke-width="3" stroke-dasharray="8 7" fill="none"/><path d="M338.0 94.0L90.0 94.0" stroke="#2c78b0" stroke-width="3" stroke-dasharray="8 7" fill="none"/><path d="M90.0 280.0L338.0 94.0" stroke="#b3101f" stroke-width="5" fill="none"/><circle cx="338.0" cy="94.0" r="10" fill="#b3101f" stroke="#1a1412" stroke-width="2.5"/><path d="M152 280A62 62 0 0 0 139.6 242.8" stroke="#1a1412" stroke-width="3" fill="none"/><text x="388" y="82" font-size="26" text-anchor="middle" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">4 + 3i</text><text x="338" y="308" font-size="24" text-anchor="middle" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">4</text><text x="68" y="102" font-size="24" text-anchor="middle" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">3i</text><text x="179.89999999999998" y="159.10000000000002" font-size="26" text-anchor="middle" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">|z| = 5</text><text x="173.7" y="261.4" font-size="26" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">θ</text><text x="404.8" y="308" font-size="22" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">Re</text><text x="114" y="22" font-size="22" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">Im</text></svg><figcaption>O número 4 + 3i como ponto e como seta. O módulo é o comprimento da seta; o argumento é o ângulo θ.</figcaption></figure>
+<p>O comprimento da seta é o <b>módulo</b>, escrito \(|z|\). Pelo teorema de Pitágoras:</p>
+\[|z|=\sqrt{a^2+b^2}\]
+<p>Para \(4+3i\), \(|z|=\sqrt{16+9}=5\). O ângulo \(\theta\), medido a partir do eixo real positivo no sentido anti-horário, é o <b>argumento</b>.</p>
+<p>Somar dois complexos é emendar uma seta na outra, como se faz com deslocamentos.</p>
+<div data-exp="soma-no-plano" data-v="a=3,b=1,c=-1,d=2" data-desafio="Escolha z e w com partes reais diferentes de zero cuja soma seja um imaginário puro." data-ok="v.a!==0&&v.c!==0&&r.x===0&&r.y!==0"></div>
+<p>Diferente dos reais, os complexos não se ordenam de um modo que combine com as contas. Não faz sentido perguntar se \(2+i\) é maior que \(1+3i\). Só os módulos podem ser comparados.</p>
+</section>
+
+<section data-t="Girar">
+<h2>Multiplicar por \(i\) é girar</h2>
+<p>Multiplique \(3+i\) por \(i\): \(3i+i^2=-1+3i\). Marque os dois pontos. A seta girou 90° no sentido anti-horário e manteve o comprimento. Isso acontece com qualquer número, pois \(i\,(a+bi)=-b+ai\).</p>
+<div data-exp="numero-que-gira" data-v="a=3,b=1,k=1" data-desafio="Comece em 3 + 2i e chegue a −2 + 3i com mais de uma volta." data-ok="v.a===3&&v.b===2&&r.x===-2&&r.y===3&&v.k>4"></div>
+<p>Depois de quatro giros de 90°, volta-se ao começo. Por isso as potências de \(i\) se repetem de 4 em 4: \(i^0=1\), \(i^1=i\), \(i^2=-1\), \(i^3=-i\), \(i^4=1\).</p>
+<p class="at">Fica também claro por que \(i^2=-1\). Girar 90° duas vezes é girar 180°, e isso leva o 1 até o \(-1\). A regra dos sinais, “menos vezes menos dá mais”, é um giro de 360°.</p>
+<div class="ex"><h3>Exemplo resolvido 3: uma potência grande</h3>
+<p>Calcule \(i^{2027}\).</p>
+<p>Só importa quanto sobra depois das voltas completas. Divida o expoente por 4: \(2\,027=4\cdot 506+3\).</p>
+\[\begin{aligned}i^{2027}&=(i^4)^{506}\cdot i^3\\&=1\cdot(-i)=-i\end{aligned}\]</div>
+</section>
+
+<section data-t="Forma polar">
+<h2>Módulo e ângulo</h2>
+<p>Conhecidos o módulo \(r\) e o argumento \(\theta\), a trigonometria dá as duas partes: \(a=r\cos\theta\) e \(b=r\,\text{sen}\,\theta\). Essa é a <b>forma trigonométrica</b>, ou polar:</p>
+\[z=r\,(\cos\theta+i\,\text{sen}\,\theta)\]
+<p>Ela é incômoda para somar e ótima para multiplicar. Usando as fórmulas do seno e do cosseno da soma, chega-se a uma regra simples: <b>os módulos se multiplicam, e os argumentos se somam</b>.</p>
+<div data-exp="gira-e-estica" data-v="r=2,t=30,q=1.5,w=60" data-desafio="Faça o produto z · w ser um número real negativo." data-ok="r.t===180"></div>
+<p>Multiplicar por um complexo é, então, girar e esticar (ou encolher) ao mesmo tempo. Numa potência, o mesmo giro se repete \(n\) vezes. É a <b>fórmula de De Moivre</b>:</p>
+\[z^n=r^n(\cos n\theta+i\,\text{sen}\,n\theta)\]
+<div class="ex"><h3>Exemplo resolvido 4: da forma algébrica à potência</h3>
+<p>Calcule \((1+\sqrt3\,i)^6\).</p>
+<p><b>Módulo</b>: \(\sqrt{1+3}=2\).</p>
+<p><b>Argumento</b>: \(\cos\theta=\tfrac12\) e \(\text{sen}\,\theta=\tfrac{\sqrt3}{2}\). Logo, \(\theta=60^\circ\).</p>
+<p><b>Potência</b>: o módulo passa a \(2^6=64\), e o argumento, a \(6\cdot 60^\circ=360^\circ\), uma volta completa.</p>
+\[(1+\sqrt3\,i)^6=64\]
+<p>Fazer isso pela distributiva exigiria cinco multiplicações.</p></div>
+</section>
+
+<section data-t="Raízes">
+<h2>As raízes formam um polígono</h2>
+<p>Nos reais, \(x^3=1\) só tem a solução 1. Nos complexos, há três. Procura-se um número de módulo 1 cujo ângulo, multiplicado por 3, dê uma volta completa, ou duas, ou nenhuma. Os ângulos são 0°, 120° e 240°. No plano, as raízes ocupam os vértices de um triângulo equilátero.</p>
+<div data-exp="raizes-em-roda" data-v="n=3,k=1" data-desafio="Encontre um expoente para o qual i seja uma das raízes, e destaque-a." data-ok="Math.abs(r.x)<0.001&&r.y>0.99"></div>
+<p>Em geral, todo complexo diferente de zero tem \(n\) raízes de índice \(n\). Elas têm o mesmo módulo e ficam separadas por ângulos de \(\tfrac{360^\circ}{n}\).</p>
+<div class="ex"><h3>Exemplo resolvido 5: as raízes cúbicas de 8</h3>
+<p>Resolva \(x^3=8\) nos complexos.</p>
+<p>O módulo de cada raiz é \(\sqrt[3]{8}=2\). Os ângulos são 0°, 120° e 240°:</p>
+<p>0°: \(x=2\).</p>
+<p>120°: \(x=2\left(-\tfrac12+\tfrac{\sqrt3}{2}i\right)=-1+\sqrt3\,i\).</p>
+<p>240°: \(x=-1-\sqrt3\,i\).</p>
+<p>As duas complexas são conjugadas, e a soma das três é zero.</p></div>
+<p>Hoje os complexos são ferramenta diária em engenharia, eletromagnetismo, física quântica e processamento de sinais. Em circuitos de corrente alternada, tensão e corrente oscilam com atraso uma em relação à outra, e esse atraso vira o ângulo de um número complexo. Como a letra \(i\) já indica corrente elétrica, nessas áreas costuma-se escrever \(j\) no lugar dela.</p>
+<p>Este assunto não aparece na matriz do Enem, mas é cobrado em outros vestibulares. As questões oficiais do fim do capítulo tratam das ideias que ele usa: o movimento circular e as repetições em ciclo.</p>
+</section>
+
+<section data-t="Resumo">
+<h2>Para não errar e para lembrar</h2>
+<div class="erros"><h3>Erros comuns</h3><ul>
+<li><b>Esquecer que \(i^2=-1\).</b> Em \((2+3i)(4-i)\), o termo \(-3i^2\) vale \(+3\).</li>
+<li><b>Dizer que a parte imaginária é \(3i\).</b> Em \(2+3i\), ela é o número real 3.</li>
+<li><b>Errar o quadrante.</b> O número \(-1+i\) tem argumento 135°, e não 45°.</li>
+<li><b>Usar \(\sqrt a\cdot\sqrt b=\sqrt{ab}\) com negativos.</b> Escreva primeiro com \(i\): \(\sqrt{-4}\cdot\sqrt{-9}=2i\cdot 3i=-6\).</li>
+</ul></div>
+<div class="sintese"><h3>Resumo</h3><ul>
+<li>\(z=a+bi\), com \(i^2=-1\).</li>
+<li>O conjugado de \(a+bi\) é \(a-bi\), e serve para dividir.</li>
+<li>\(|z|=\sqrt{a^2+b^2}\) é a distância até a origem.</li>
+<li>Multiplicar por \(i\) gira 90°.</li>
+<li>No produto, módulos se multiplicam e argumentos se somam.</li>
+<li>Há \(n\) raízes de índice \(n\), nos vértices de um polígono regular (se \(n>2\)).</li>
+</ul></div>
+</section>
+
+<script type="application/json" data-j="questoes">
+[
+{"n": "Fixação", "p": "No conjunto dos complexos, as soluções de \\(x^2+49=0\\) são", "o": ["7 e −7", "7i e −7i", "49i e −49i", "apenas 7i", "inexistentes"], "a": 1, "r": "x² = −49. Como (7i)² = −49 e (−7i)² = −49, as duas servem."},
+{"n": "Fixação", "p": "O valor de \\((2+3i)+(4-5i)\\) é", "o": ["−2 + 8i", "4i", "6 + 8i", "6 − 2i", "8 − 15i"], "a": 3, "r": "Partes reais: 2 + 4 = 6. Imaginárias: 3 − 5 = −2."},
+{"n": "Fixação", "p": "O produto \\((2+3i)(1-i)\\) é igual a", "o": ["2 − 3i", "−1 + i", "5 + i", "5 − i", "3 + 2i"], "a": 2, "r": "2 − 2i + 3i − 3i² = 2 + i + 3 = 5 + i. Quem troca o sinal de −3i² encontra −1 + i."},
+{"n": "Fixação", "p": "O módulo de \\(6-8i\\) é", "o": ["2", "10", "14", "28", "100"], "a": 1, "r": "A raiz de 36 + 64 = 100 é 10."},
+{"n": "Aprofundamento", "p": "O valor de \\(i^{50}\\) é", "o": ["−1", "1", "i", "−i", "50i"], "a": 0, "r": "50 = 4 · 12 + 2. Então i⁵⁰ = i² = −1."},
+{"n": "Aprofundamento", "p": "O quociente \\(\\dfrac{4+2i}{1-i}\\) é igual a", "o": ["4 − 2i", "3 + i", "2 + 6i", "6 + 2i", "1 + 3i"], "a": 4, "r": "Multiplique por 1 + i: o numerador vale 4 + 4i + 2i − 2 = 2 + 6i, e o denominador, 2. O resultado é 1 + 3i."},
+{"n": "Aprofundamento", "p": "O ponto que representa \\(3+2i\\) gira 90° em torno da origem, no sentido anti-horário. O número da nova posição é", "o": ["−3 − 2i", "−2 + 3i", "2 − 3i", "2 + 3i", "3 − 2i"], "a": 1, "r": "Girar 90° é multiplicar por i: 3i + 2i² = −2 + 3i. A resposta 2 − 3i corresponde ao giro no sentido horário."},
+{"n": "Aprofundamento", "p": "As raízes de \\(x^2-6x+25=0\\) são", "o": ["3 ± 8i", "6 ± 8i", "3 ± 4i", "−3 ± 4i", "−1 e 7"], "a": 2, "r": "Δ = 36 − 100 = −64, com raízes ±8i. x = (6 ± 8i)/2 = 3 ± 4i."},
+{"n": "Aprofundamento", "p": "O módulo e o argumento de \\(-1+i\\) são, nesta ordem,", "o": ["2 e 45°", "2 e 135°", "√2 e 45°", "√2 e 135°", "√2 e 225°"], "a": 3, "r": "O módulo é √(1 + 1) = √2. O ponto (−1, 1) está no segundo quadrante, na diagonal: 135°."},
+{"n": "Desafio", "p": "O valor de \\((1+i)^8\\) é", "o": ["16", "16i", "−16", "8", "256"], "a": 0, "r": "O módulo de 1 + i é √2, e (√2)⁸ = 16. O argumento é 45°, e 8 · 45° = 360°. O resultado é o real positivo 16."},
+{"n": "Desafio", "p": "O número real k para o qual \\((k+2i)(3-i)\\) é um número real vale", "o": ["−6", "−2/3", "2/3", "3", "6"], "a": 4, "r": "O produto é (3k + 2) + (6 − k)i. A parte imaginária se anula para k = 6."},
+{"n": "Desafio", "p": "No plano de Argand-Gauss, as três raízes de \\(x^3=1\\) são vértices de um triângulo de área", "o": ["√3/4", "3/4", "3√3/4", "√3", "3√3/2"], "a": 2, "r": "O triângulo equilátero está inscrito numa circunferência de raio 1. O lado é √3, e a área, (√3)² · √3/4 = 3√3/4."}
+]
+</script>
