@@ -670,6 +670,20 @@ Estado: revisado por IA. Três capítulos, 2 experimentos novos (`planeje-um-exp
 - **Avisos no texto:** plantas sorteadas pelo programa; proteína de 16 aminoácidos com números inventados; curvas de pH esquemáticas; reagentes de laboratório; suplementos só com orientação.
 - **Pendência:** os detalhes do teste de Lind (12 marinheiros, 6 duplas, 6 dias) vêm da Wikipédia; conferir no tratado de 1753.
 
+## Biologia: Citologia e metabolismo (Unidade 2)
+
+Estado: revisado por IA. Cinco capítulos, 1 experimento novo (`siga-a-proteina`) e 4 antigos (`microscopio-da-escola`, `celula-no-sal`, `respiracao-no-rocado`, `fotossintese`).
+
+- **Fontes abertas:** OpenStax *Biology 2e*, seções 4.1 a 4.6, 5.1 a 5.4, 6.4, 7.1 a 7.6 e 8.1 a 8.3; NOAA (CO₂ do ar); Wikipédia (Hooke, Leeuwenhoek, teoria celular, mitocôndria, respiração celular, fotossíntese, plantas CAM, mandacaru, mandioca, silagem, fibrose cística).
+- **Erro antigo corrigido no experimento `celula-no-sal`:** a cena mostrava a água no sentido trocado (em 3% de sal dizia "água entra na célula"). Agora setas e texto seguem o modelo, e a hemácia murcha foi redesenhada.
+- **Ideia superada corrigida nos textos antigos:** o ácido lático aparecia como causa da cãibra e da dor. O OpenStax informa que a pesquisa recente contesta isso. Mudado em `app.html`, `aprofunda/biologia.js` e `aprofunda/livro-biologia.js`.
+- **Corrigido na revisão:** detalhes do vaso de Van Helmont (anos e quilos) e o ano do experimento de Engelmann saíram, por não estarem nas fontes lidas; "não passa cinco minutos sem oxigênio" virou "poucos minutos já são perigosos"; rótulos encobertos nas figuras.
+- **Contas por script:** escalas e campos do microscópio, área e volume, soro, osmose, bomba de Na⁺/K⁺, saldo de ATP (32 e 38), rendimento (35%), CO₂ do pão, balanço de massa da fotossíntese, saldo diário; o modelo do experimento novo comparado com integração numérica (diferença menor que 0,0001); o complexo golgiense lidera de 14 a 28 min.
+- **Enem:** 2012 89, 2015 47, 48, 69 e 87, 2016 56, 2017 116, 2018 114 e 117, 2019 116 e 127, 2020 121, 2022 127 e 2023 127, conferidas na prova oficial; e 2009 10, 2012 63, 2013 59, 2014 73, 2017 94, 2019 130 e 2022 114, já no app.
+- **Números que variam entre livros:** o rendimento da respiração (30 a 32 hoje; 36 ou 38 em livros antigos e no Enem) é explicado no texto.
+- **Avisos no texto:** tempos ilustrativos no caminho da proteína; faixa do meio isotônico; curvas de absorção esquemáticas; modelo de fatores limitantes; objetiva de imersão.
+- **Pendência:** os valores 2,5 ATP por NADH e 1,5 por FADH₂ são os usuais dos livros atuais, mas não foram lidos em fonte aberta nesta sessão.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

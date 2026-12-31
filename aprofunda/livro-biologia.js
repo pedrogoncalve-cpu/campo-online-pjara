@@ -296,7 +296,7 @@ LV('meiose-variabilidade',`<h3>Irmãos, mas diferentes</h3>
 <p>O Enem cobra a importância da reprodução sexuada para a variabilidade genética e a comparação entre mitose e meiose. Os vestibulares pedem as fases da meiose e o cálculo de tipos de gametas.</p>`);
 
 LV('respiracao-no-rocado',`<h3>De onde vem a energia para capinar?</h3>
-<p>Na capina pesada, os músculos dos braços e das costas trabalham sem parar. A energia vem dos alimentos, principalmente da glicose. Mas o quanto de energia o músculo consegue tirar de cada glicose depende de uma coisa: se há <b>oxigênio</b> suficiente chegando a ele. Sem oxigênio, a energia rende pouco e a cãibra aparece.</p>
+<p>Na capina pesada, os músculos dos braços e das costas trabalham sem parar. A energia vem dos alimentos, principalmente da glicose. Mas o quanto de energia o músculo consegue tirar de cada glicose depende de uma coisa: se há <b>oxigênio</b> suficiente chegando a ele. Sem oxigênio, a energia rende pouco e o músculo logo se cansa.</p>
 [[fig:|Músculo recebendo 70% do oxigênio de que precisa, quebrando 10 mmol de glicose por minuto: cerca de 230 mmol de ATP por minuto.]]
 <h3>O ATP, a "moeda" de energia</h3>
 <p>As células não usam a glicose diretamente para trabalhar. Elas transferem a energia da glicose para uma molécula chamada <b>ATP</b> (trifosfato de adenosina), que é gasta nas contrações musculares, no transporte de substâncias e em todas as atividades da célula.</p>
@@ -304,7 +304,7 @@ LV('respiracao-no-rocado',`<h3>De onde vem a energia para capinar?</h3>
 <p>Com oxigênio, a glicose é quebrada completamente, em três etapas (glicólise, ciclo de Krebs e cadeia respiratória), que ocorrem no citoplasma e nas <b>mitocôndrias</b>:</p>
 <div class="lveq">C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + cerca de 30 a 32 ATP</div>
 <h3>Fermentação lática</h3>
-<p>No esforço intenso, o oxigênio não chega rápido o bastante. O músculo então faz só a glicólise e transforma o produto em <b>ácido lático</b>: é a fermentação lática. Ela é rápida, mas rende só <b>2 ATP</b> por glicose, e o acúmulo de lactato está ligado à fadiga muscular:</p>
+<p>No esforço intenso, o oxigênio não chega rápido o bastante. O músculo então faz só a glicólise e transforma o produto em <b>ácido lático</b>: é a fermentação lática. Ela é rápida, mas rende só <b>2 ATP</b> por glicose, por isso só sustenta esforços curtos:</p>
 <div class="lveq">C₆H₁₂O₆ → 2 ácido lático + 2 ATP</div>
 [[fig:O2=20|Com só 20% do oxigênio necessário: o ATP cai para cerca de 80 mmol por minuto e o ácido lático se acumula.]]
 <p>[[exp:O2=100,gl=10|Oxigênio suficiente]] [[exp:O2=0,gl=10|Sem oxigênio]] [[exp:O2=50,gl=20|Esforço máximo]]</p>

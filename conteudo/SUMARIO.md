@@ -448,11 +448,11 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| B2.1 | A célula e o microscópio | B1.1 | microscopio-da-escola | – | CNT202 | H14, H15 | a fazer |
-| B2.2 | Membrana e transporte | B2.1 | celula-no-sal | – | CNT202 | H14, H15 | a fazer |
-| B2.3 | Citoplasma e organelas | B2.2 | – | Por dentro da célula: siga a proteína | CNT202 | H14 | a fazer |
-| B2.4 | Respiração celular e fermentação | B2.3 | respiracao-no-rocado | – | CNT101, CNT202 | H14, H15 | a fazer |
-| B2.5 | Fotossíntese | B2.4 | fotossintese | – | CNT202, CNT105 | H9, H14, H15 | a fazer |
+| B2.1 | A célula e o microscópio | B1.1 | microscopio-da-escola | – | CNT202 | H14, H15 | revisado por IA |
+| B2.2 | Membrana e transporte | B2.1 | celula-no-sal | – | CNT202 | H14, H15 | revisado por IA |
+| B2.3 | Citoplasma e organelas | B2.2 | – | Por dentro da célula: siga a proteína | CNT202 | H14 | revisado por IA |
+| B2.4 | Respiração celular e fermentação | B2.3 | respiracao-no-rocado | – | CNT101, CNT202 | H14, H15 | revisado por IA |
+| B2.5 | Fotossíntese | B2.4 | fotossintese | – | CNT202, CNT105 | H9, H14, H15 | revisado por IA |
 
 ### B3. Divisão celular, reprodução e desenvolvimento
 
