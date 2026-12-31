@@ -42,7 +42,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
-| Matemática | M | 13 | 45 | 39 | 81 |
+| Matemática | M | 13 | 45 | 39 | 86 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **296** |
+| **Total** | | **120** | **419** | **396** | **301** |
 
 ## Física
 
@@ -284,8 +284,8 @@ Matriz do Enem: Matemática.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| M10.1 | Pontos, distâncias e retas | M3.2, M6.3 | mapa-do-sitio | – | MAT301, MAT401 | H6, H19, H22 | a fazer |
-| M10.2 | Circunferência e cônicas | M10.1, M3.3 | – | O jardineiro desenha a elipse; Equação da circunferência | MAT301 | H7, H19 | a fazer |
+| M10.1 | Pontos, distâncias e retas | M3.2, M6.3 | mapa-do-sitio | Dois pontos fazem uma reta; Paralelas, perpendiculares ou nem uma coisa nem outra; Onde a estrada passa mais perto? | MAT301, MAT401 | H6, H19, H22 | revisado por IA |
+| M10.2 | Circunferência e cônicas | M10.1, M3.3 | – | A circunferência que passa por três pontos; Incline a faca e corte o cone; O jardineiro desenha a elipse; Por que a antena é uma parábola? | MAT301 | H7, H19 | revisado por IA |
 
 ### M11. Estatística
 

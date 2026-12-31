@@ -122,8 +122,8 @@ Projeções cartográficas e deformações | M8.3 | *projecao-de-mercator | O me
 Matrizes | M1.1 | matriz-da-feira | Uma imagem é uma matriz; Quando o produto existe?; Matrizes que movem figuras | MAT301 | 2 25
 Sistemas lineares e determinantes | M1.6 M9.1 | galinhas-e-porcos | Um encontro, nenhum ou infinitos; Fabrique os zeros; O determinante mede uma área | MAT301 | 19 21
 ## analitica Geometria analítica
-Pontos, distâncias e retas | M3.2 M6.3 | mapa-do-sitio | | MAT301 MAT401 | 6 19 22
-Circunferência e cônicas | M10.1 M3.3 | | O jardineiro desenha a elipse; Equação da circunferência | MAT301 | 7 19
+Pontos, distâncias e retas | M3.2 M6.3 | mapa-do-sitio | Dois pontos fazem uma reta; Paralelas, perpendiculares ou nem uma coisa nem outra; Onde a estrada passa mais perto? | MAT301 MAT401 | 6 19 22
+Circunferência e cônicas | M10.1 M3.3 | | A circunferência que passa por três pontos; Incline a faca e corte o cone; O jardineiro desenha a elipse; Por que a antena é uma parábola? | MAT301 | 7 19
 ## estatistica Estatística
 Pesquisa, tabelas e gráficos | M1.5 | leitura-de-graficos | O gráfico que engana | MAT102 MAT202 MAT406 | 24 25 26
 Média, mediana e moda | M11.1 | producao-media-mediana media-ponderada | | MAT316 | 27 28

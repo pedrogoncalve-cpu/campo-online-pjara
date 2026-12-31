@@ -338,6 +338,20 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 
 - Matriz da feira e galinhas e porcos: cenas refeitas com letras de 22 a 36 px. No terreiro, a cena antiga desenhava no máximo 24 galinhas e 12 porcos; agora mostra todos.
 
+## Matemática: Geometria analítica (2 capítulos, revisados por IA em 31/12/2026)
+
+- **Fontes abertas**: OpenStax, *College Algebra 2e* (plano cartesiano, equações da reta, elipse, hipérbole e parábola), só para consulta; Wikipédia (geometria analítica, René Descartes, circunferência, elipse, parábola, hipérbole, antena parabólica); provas e gabaritos do Enem (Inep).
+- **Contas**: 88 conferidas por script (exemplos, questões, propriedades das cônicas e Enem).
+- **Enem**: 10 questões, uma da 2ª aplicação (2024-147), com enunciado e figuras conferidos nas provas originais e gabarito conferido no Inep. Em 2017-162, a tabela de tipos de curva virou lista.
+- **Corrigido na revisão**: a reta vermelha da figura das perpendiculares não passava pelo vértice; o texto dizia que Descartes e Fermat trabalharam “em separado”, o que a fonte não garante; a elipse do corte no cone ficava aberta em cortes muito inclinados.
+- **Experimentos novos (7)**: reta por dois pontos, posição de duas retas, distância de ponto a reta, circunferência por três pontos, cortes do cone, elipse do jardineiro e antena parabólica. Todos os desafios têm solução nos controles e não começam cumpridos.
+- **Avisado no texto**: a fórmula da distância supõe terreno plano e não serve para latitude e longitude; o alcance da torre e o ponto do raio são simplificações.
+- **Pendências**: livro do Iezzi não consultado; fatos históricos (Descartes, Fermat, Apolônio) só na Wikipédia.
+
+### No app (Unidade 10)
+
+- Mapa do sítio: cena refeita com letras de 21 a 34 px, conta dos quadrados, ponto médio e inclinação.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

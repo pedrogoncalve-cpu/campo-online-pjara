@@ -10279,15 +10279,14 @@ WRD('germinacao',(v,r,t,k)=>{k=k||0;const G=220;let s=HQDEFS()+HQSKY(t,{sx:680,s
  return s});
 
 /* 10 · mapa do sítio (plano cartesiano) */
-WRD('mapa-do-sitio',(v,r,t,k)=>{k=k||0;let s=HQDEFS()+`<rect width="800" height="420" fill="#a8c878"/>`;for(let i=0;i<60;i++)s+=`<circle cx="${HQf(HQR(i)*800)}" cy="${HQf(HQR(i+1)*420)}" r="${HQf(3+HQR(i+2)*4)}" fill="#98b868"/>`;
- const ox=290,oy=210,sc=2.2;for(let q=-80;q<=80;q+=20)s+=`<path d="M${ox+q*sc} 30 V390" stroke="#fff" stroke-width="${q===0?2.5:1}" opacity="${q===0?.9:.4}"/><text x="${ox+q*sc}" y="${oy+16}" font-size="${q?9:0}" font-weight="800" text-anchor="middle" fill="#2a3a1a">${q}</text>`;for(let q=-60;q<=60;q+=20)s+=`<path d="M${ox-180} ${oy-q*sc} H${ox+180}" stroke="#fff" stroke-width="${q===0?2.5:1}" opacity="${q===0?.9:.4}"/><text x="${ox-6}" y="${oy-q*sc+3}" font-size="${q?9:0}" font-weight="800" text-anchor="end" fill="#2a3a1a">${q}</text>`;
- s+=HQHOUSE(ox-31,oy+12,1)+`<circle cx="${ox}" cy="${oy}" r="5" fill="#c8102e"/>`+HQTAG(ox-40,oy+30,'casa (0, 0)','#c8102e',10);
- const px=ox+v.x*sc,py=oy-v.y*sc;s+=`<path d="M${ox} ${oy} L${HQf(px)} ${HQf(py)}" stroke="#2a2a2a" stroke-width="4" stroke-dasharray="8 5" stroke-dashoffset="${HQf(-t*20)}"/><path d="M${ox} ${oy} H${HQf(px)} V${HQf(py)}" stroke="#2a6ab8" stroke-width="2" stroke-dasharray="4 4" fill="none"/>`;
- s+=`<g transform="translate(${HQf(px)} ${HQf(py)})"><rect x="-16" y="-10" width="32" height="20" fill="#9a9288" stroke="#5a5248"/><path d="M-16 -10 L0 -26 L16 -10" stroke="#6a4426" stroke-width="3" fill="none"/></g>`+HQTAG(px,py-40,`poço (${v.x}, ${v.y})`,'#2a4a7a',10.5);
- s+=HQTAG((ox+px)/2,oy+(py>oy?-14:22),`Δx = ${v.x}`,'#2a6ab8',10)+HQTAG(px+(px>ox?30:-30),(oy+py)/2,`Δy = ${v.y}`,'#2a6ab8',10);
- s+=`<g transform="translate(540 140)"><rect width="240" height="170" rx="14" fill="#fffaf0"/><text x="120" y="28" font-size="12" font-weight="900" text-anchor="middle" fill="#2a4a7a">d = √(Δx² + Δy²)</text><text x="120" y="52" font-size="11" font-weight="800" text-anchor="middle" fill="#5a4630">√(${v.x}² + ${v.y}²) = ${br(r.d,1)} m</text>${r.m.map(([a,b],i)=>`<text x="14" y="${82+i*22}" font-size="10.5" font-weight="900" fill="#3a2a1a">${a}: <tspan fill="#2a4a7a">${b}</tspan></text>`).join('')}</g>`;
- s+=HQCARD(560,18,222,'distância casa–poço',r.big,HQCOL(r.st),r.st[1]);
- return s});
+WRD('mapa-do-sitio',(v,r,t,k)=>{let s=HQDEFS()+`<rect width="800" height="420" fill="#a8c878"/>`;for(let i=0;i<60;i++)s+=`<circle cx="${HQf(HQR(i)*800)}" cy="${HQf(HQR(i+1)*420)}" r="${HQf(3+HQR(i+2)*4)}" fill="#98b868"/>`;
+ const ox=268,oy=210,z=2.95,X=x=>ox+x*z,Y=y=>oy-y*z,K='#1e2a12',T1=(x,y,a,c=K,an='middle',f=23)=>`<text x="${HQf(x)}" y="${HQf(y)}" font-size="${f}" font-weight="900" text-anchor="${an}" fill="${c}" stroke="#d4e6b4" stroke-width="5" paint-order="stroke">${a}</text>`;
+ for(let q=-80;q<=80;q+=20)s+=`<path d="M${X(q)} ${Y(66)} V${Y(-66)}" stroke="${q?'#fff':K}" stroke-width="${q?1.5:3.5}" opacity="${q?.6:1}"/>`;for(let q=-60;q<=60;q+=20)s+=`<path d="M${X(-86)} ${Y(q)} H${X(86)}" stroke="${q?'#fff':K}" stroke-width="${q?1.5:3.5}" opacity="${q?.6:1}"/>`;
+ [-80,-40,40,80].forEach(q=>s+=T1(X(q),oy+25,q<0?'−'+-q:q));[-40,40].forEach(q=>s+=T1(ox-9,Y(q)+8,q<0?'−'+-q:q,K,'end'));
+ s+=`<rect x="${X(-65)-26}" y="${Y(-40)-16}" width="52" height="32" fill="#b08a5a" stroke="#5a3a1a" stroke-width="4"/>`+T1(X(-65),Y(-40)+40,'curral');
+ const px=X(v.x),py=Y(v.y);s+=`<path d="M${ox} ${oy} H${HQf(px)} V${HQf(py)}" stroke="#1f5fa8" stroke-width="4" stroke-dasharray="9 7" fill="none"/><path d="M${ox} ${oy} L${HQf(px)} ${HQf(py)}" stroke="#2a2a2a" stroke-width="9"/><path d="M${HQf(px)} ${HQf(py)} L${ox} ${oy}" stroke="#7ac0f0" stroke-width="4" stroke-dasharray="12 9" stroke-dashoffset="${HQf(-t*30)}"/>`;
+ s+=`<rect x="${ox-17}" y="${oy-20}" width="34" height="24" fill="#f4e6c8" stroke="#3a2a1a" stroke-width="3"/><path d="M${ox-23} ${oy-18} L${ox} ${oy-40} L${ox+23} ${oy-18}Z" fill="#c8102e" stroke="#3a2a1a" stroke-width="3"/><circle cx="${HQf(px)}" cy="${HQf(py)}" r="15" fill="#9a9288" stroke="#3a2a1a" stroke-width="4"/><circle cx="${HQf(px)}" cy="${HQf(py)}" r="7" fill="#2a6ab8"/>`;
+ const N=x=>HQN(x,1).replace('-','−');return s+HQQD(552,10,240,[['poço',21,'#5a4630'],['('+N(v.x)+'; '+N(v.y)+')',29,'#2a4a7a'],['x² + y²',21,'#5a4630',14],[N(v.x*v.x)+' + '+N(v.y*v.y),26],['distância até a casa',21,'#5a4630',14],[N(r.d)+' m',34,'#c8102e'],['ponto médio',21,'#5a4630',14],['('+N(v.x/2)+'; '+N(v.y/2)+')',27],['inclinação da reta',21,'#5a4630',14],[v.x?HQN(v.y/v.x).replace('-','−'):v.y?'reta vertical':'—',27]])});
 
 SIMS.sort((a,b)=>ORD[a.d]-ORD[b.d]);
 /*B:nhf11*/
