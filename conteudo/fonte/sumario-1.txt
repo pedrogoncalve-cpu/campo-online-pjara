@@ -100,8 +100,8 @@ Logaritmos e função logarítmica | M3.5 | tempo-para-dobrar | O logaritmo é o
 Progressão aritmética | M3.2 | covas-em-pa | Estacas e espaços da cerca; Duas escadas fazem um retângulo | MAT507 | 2
 Progressão geométrica | M3.5 | palma-em-pg | Um centavo que dobra todo dia; Os grãos de trigo no tabuleiro; Infinitos quiques, distância finita | MAT508 | 2
 ## financeira Matemática financeira
-Juros simples e compostos | M1.5 M3.2 M3.5 | juros-simples-compostos | | MAT303 | 3 4 5
-Financiamentos, inflação e planejamento | M5.1 | financiamento | O orçamento do mês e a inflação | MAT101 MAT104 MAT203 | 4 5
+Juros simples e compostos | M1.5 M3.2 M3.5 | juros-simples-compostos | Quanto custa atrasar o boleto?; De “ao mês” para “ao ano” | MAT303 | 3 4 5
+Financiamentos, inflação e planejamento | M5.1 | financiamento | À vista ou em parcelas?; Juros e amortização em cada parcela; O orçamento do mês e a inflação | MAT101 MAT104 MAT203 | 4 5
 ## plana Geometria plana
 Ângulos, polígonos e ladrilhamento | M1.6 | angulos-e-poligonos | | MAT505 | 7 8
 Semelhança e teorema de Tales | M1.3 M6.1 | sombra-do-cajueiro | | MAT308 | 8 9

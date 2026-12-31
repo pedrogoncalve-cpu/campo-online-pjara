@@ -42,7 +42,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
-| Matemática | M | 13 | 45 | 39 | 50 |
+| Matemática | M | 13 | 45 | 39 | 54 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **265** |
+| **Total** | | **120** | **419** | **396** | **269** |
 
 ## Física
 
@@ -242,8 +242,8 @@ Matriz do Enem: Matemática.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| M5.1 | Juros simples e compostos | M1.5, M3.2, M3.5 | juros-simples-compostos | – | MAT303 | H3, H4, H5 | a fazer |
-| M5.2 | Financiamentos, inflação e planejamento | M5.1 | financiamento | O orçamento do mês e a inflação | MAT101, MAT104, MAT203 | H4, H5 | a fazer |
+| M5.1 | Juros simples e compostos | M1.5, M3.2, M3.5 | juros-simples-compostos | Quanto custa atrasar o boleto?; De “ao mês” para “ao ano” | MAT303 | H3, H4, H5 | revisado por IA |
+| M5.2 | Financiamentos, inflação e planejamento | M5.1 | financiamento | À vista ou em parcelas?; Juros e amortização em cada parcela; O orçamento do mês e a inflação | MAT101, MAT104, MAT203 | H4, H5 | revisado por IA |
 
 ### M6. Geometria plana
 

@@ -263,6 +263,22 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 - `covas-em-pa` e `palma-em-pg`: letras de 9,5 a 12 px passaram a 17 a 21 px. Na palma com razão 1, a fórmula mostrada dividia por zero; agora mostra n vezes o primeiro termo.
 - Enem 2018, questão 162: “2_n_ competidores” corrigido para 2n.
 
+## Matemática: Matemática financeira (2 capítulos, revisados por IA em 31/12/2026)
+
+- **Fontes abertas**: OpenStax, *Contemporary Mathematics* (juros simples, juros compostos, orçamento, poupança, empréstimos), só para consulta; Código de Defesa do Consumidor, art. 52 (Ministério da Justiça); boletim do IPCA de 9/1/2026 (Ministério do Planejamento, dados do IBGE); nota da Secom de 3/1/2024 sobre o teto do rotativo; Wikipédia (juro, Tabela Price, SAC, custo efetivo total); provas e gabaritos do Enem (Inep).
+- **Contas**: 87 conferidas por script (exemplos, tabela, questões, desafios e Enem).
+- **Enem**: 9 questões com gabarito conferido no Inep; duas (2019-150 e 2023-161) já estavam no banco do app.
+- **Experimentos novos (5)**: boleto atrasado, taxa mensal e anual, à vista ou parcelado, por dentro da parcela (Price e SAC) e orçamento com inflação. Todos os desafios têm solução nos controles e não começam cumpridos.
+- **Dados com ano**: IPCA de 4,83% (2024) e 4,26% (2025), com a variação por grupo em 2025. O teto de 100% para juros do rotativo vale para dívidas feitas desde 3/1/2024.
+- **Avisado no texto**: taxas de juros e rendimentos dos exemplos são inventadas; mês de 30 dias; eixo do boleto não começa no zero; a primeira parcela vence em 30 dias; a família do experimento gasta todo o salário e não troca produtos. A questão 178 de 2009 soma valores de datas diferentes, e a resolução diz isso.
+- **Pendências**: livro do Iezzi não consultado; série do IPCA anterior a 2024 não localizada em fonte oficial acessível, por isso não aparece.
+
+### No app (Unidade 5)
+
+- `juros-simples-compostos` e `financiamento`: letras de 10 a 14 px passaram a 21 a 25 px; o gráfico ganhou marcas nos eixos, e os quadros não se cobrem mais.
+- Enem 2023, questão 161: “aproximação para 28” corrigido para √28.
+- Em todo o livro: a pontuação depois de uma fórmula longa não cai mais sozinha na linha seguinte.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

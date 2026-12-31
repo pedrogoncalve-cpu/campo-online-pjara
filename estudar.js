@@ -100,7 +100,7 @@ window.ESTUDAR = LAB => {
   const param = () => new URLSearchParams(location.hash.split('?')[1] || '');
   // Fórmula curta não quebra no meio; a pontuação fica sempre colada à fórmula (U+2060).
   const curta = t => t.replace(/\\(?:d|t)?frac|\\(?:text|sqrt|left|right|mathbb|,)|[{}\s^_]/g, '').replace(/\\[a-zA-Z]+/g, '·').length <= 5;
-  const tex = h => h.replace(/\\\[([\s\S]+?)\\\]|\\\(([\s\S]+?)\\\)([.,;:!?)”]*)/g, (m, d, i, pt) => { const t = (d || i).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'); let k; try { k = katex.renderToString(t, { displayMode: !!d, throwOnError: false, strict: false }) } catch (e) { k = `<i>${XE(t)}</i>` } return d ? k : curta(t) ? `<span class="kc">${k}${pt}</span>` : k + (pt && '\u2060' + pt) });
+  const tex = h => h.replace(/\\\[([\s\S]+?)\\\]|\\\(([\s\S]+?)\\\)([.,;:!?)”]*)/g, (m, d, i, pt) => { const t = (d || i).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'); let k; try { k = katex.renderToString(t, { displayMode: !!d, throwOnError: false, strict: false }) } catch (e) { k = `<i>${XE(t)}</i>` } return d ? k : curta(t) ? `<span class="kc">${k}${pt}</span>` : pt && k.endsWith('</span></span></span>') ? k.slice(0, -21) + `${pt}</span></span></span>` : k + pt });
   const ABAS = a => `<nav class="abas" aria-label="Seções do site"><a href="#estudar"${a ? ' aria-current="page"' : ''}>Estudar</a><a href="#inicio"${a ? '' : ' aria-current="page"'}>Experimentos</a></nav>`;
   LAB.ABAS = ABAS;
   const aviso = (t, p) => `<main class="wrap"><div class="xbox"><h2>${t}</h2><p>${p}</p><p><a class="btn" href="#estudar">Voltar ao sumário</a></p></div></main>` + foot;
