@@ -43,7 +43,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
 | Matemática | M | 13 | 45 | 39 | 105 |
-| Química | Q | 16 | 36 | 38 | 30 |
+| Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
 | Geografia | G | 12 | 31 | 33 | 15 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **399** |
+| **Total** | | **120** | **419** | **396** | **400** |
 
 ## Física
 
@@ -378,7 +378,7 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| Q9.1 | Leis dos gases e misturas gasosas | Q8.1, F8.1 | pistao-dos-gases | – | CNT102, CNT301 | H17, H21 | a fazer |
+| Q9.1 | Leis dos gases e misturas gasosas | Q8.1, Q8.2, F8.1 | pistao-dos-gases | Cada gás faz a sua parte: a pressão parcial | CNT102, CNT301 | H17, H21 | revisado por IA |
 
 ### Q10. Soluções
 

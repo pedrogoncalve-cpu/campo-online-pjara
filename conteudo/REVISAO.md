@@ -575,6 +575,16 @@ Estado: revisado por IA. Dois capítulos, 1 experimento novo (`reagente-limitant
 - **Enem:** 2012 59 e 90, 2013 47, 2014 88, 2017 122, 2021 (2ª aplicação) 99 e 2023 (2ª aplicação) 121. Na 2017 122, as fórmulas estruturais foram trocadas pelos nomes, com aviso.
 - **Avisos no texto:** gás de botijão tratado como butano puro; porcentagens comerciais dos adubos; reação completa no experimento.
 
+## Química: Gases (Unidade 9)
+
+Estado: revisado por IA. Um capítulo, 1 experimento novo (`pressao-parcial`) e 1 antigo (`pistao-dos-gases`, também usado em Física).
+
+- **Fontes abertas:** OpenStax *Chemistry 2e*, capítulo 9; Wikipédia, verbetes “Condições normais de temperatura e pressão” (CNTP de 1 atm e padrão da IUPAC de 1 bar) e “Atmosfera terrestre” (composição do ar seco).
+- **Corrigido na revisão:** questões 5 a 9 não apareciam na página, porque uma variável repetida trocou o nível delas; o gerador e `testes/medir.js` agora recusam nível desconhecido. A mesma falha escondia questões em 7 capítulos já publicados (Peso, normal, tração e atrito; Plano inclinado; Projeções cartográficas; Circunferência e círculo; Perímetros e áreas; Triângulo retângulo; Configuração eletrônica). Todas voltaram a aparecer. Rótulos cortados na figura da altitude.
+- **Contas por script:** exemplos, questões e modelo do experimento.
+- **Enem:** 2022 (2ª aplicação) 105, 2023 119 e 2023 (2ª aplicação) 105, conferidas na prova oficial.
+- **Avisos no texto:** 22,4 L só a 0 °C e 1 atm; gases ideais; o experimento não é receita de mistura para mergulho.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

@@ -166,7 +166,7 @@ Número de oxidação e reações redox | Q5.2 Q4.1 | ferrugem | Metais em fila:
 Massa molar e mol | Q2.2 M1.2 | bancada-do-mol ureia-no-milho | | CNT101 CNT301 | 17 25
 Cálculos estequiométricos | Q8.1 Q5.1 M1.4 | botijao-e-co2 | O reagente que acaba primeiro | CNT101 CNT105 | 17 25
 ## gases Gases
-Leis dos gases e misturas gasosas | Q8.1 F8.1 | pistao-dos-gases | | CNT102 CNT301 | 17 21
+Leis dos gases e misturas gasosas | Q8.1 Q8.2 F8.1 | pistao-dos-gases | Cada gás faz a sua parte: a pressão parcial | CNT102 CNT301 | 17 21
 ## solucoes Soluções
 Solubilidade e concentração | Q4.3 Q8.1 | soro-caseiro salinizacao | A curva de solubilidade | CNT104 CNT207 | 17 24 25
 Diluição, mistura e contaminação da água | Q10.1 | diluicao-de-solucoes agrotoxico-na-agua | | CNT104 CNT306 | 10 24 27
