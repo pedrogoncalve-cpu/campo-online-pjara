@@ -49,12 +49,12 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
-| Português e Literatura | P | 8 | 44 | 28 | 21 |
+| Português e Literatura | P | 8 | 44 | 28 | 25 |
 | Inglês | N | 4 | 16 | 13 | 5 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **320** |
+| **Total** | | **120** | **419** | **396** | **324** |
 
 ## Física
 
@@ -877,9 +877,9 @@ Matriz do Enem: Linguagens.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| P1.1 | Linguagem, língua e funções da linguagem | – | funcoes-da-linguagem | – | LP01, LGG101 | H1, H19 | a fazer |
-| P1.2 | Variação linguística e preconceito | P1.1 | variacao-linguistica | O mapa das palavras: macaxeira, aipim, mandioca | LP10, LGG401, LGG402 | H25, H26, H27 | a fazer |
-| P1.3 | Oralidade e escrita | P1.1 | – | Da fala à escrita: retextualize a entrevista | LP16, LGG402 | H25, H26 | a fazer |
+| P1.1 | Linguagem, língua e funções da linguagem | – | funcoes-da-linguagem | Ruído no canal; Qual função predomina no cartaz? | LP01, LGG101 | H1, H19 | revisado por IA |
+| P1.2 | Variação linguística e preconceito | P1.1 | variacao-linguistica | Que nome a raiz tem aqui?; O tom certo para cada situação | LP10, LGG401, LGG402 | H25, H26, H27 | revisado por IA |
+| P1.3 | Oralidade e escrita | P1.1, P1.2 | – | Fala e escrita não são opostos; Da fala à escrita | LP16, LGG402 | H25, H26 | revisado por IA |
 
 ### P2. Leitura e sentido
 

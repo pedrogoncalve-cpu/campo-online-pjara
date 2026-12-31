@@ -391,6 +391,19 @@ Estado: revisado por IA.
 
 **Matemática concluída: 13 unidades, 45 capítulos.**
 
+## Português: Comunicação e língua (3 capítulos, revisados por IA em 31/12/2026)
+
+Capítulos: linguagem, língua e funções da linguagem; variação linguística e preconceito; oralidade e escrita.
+
+- **Adaptação do padrão**: os exemplos resolvidos viraram análises comentadas de textos. Textos literários só em domínio público (Gonçalves Dias e Machado de Assis).
+- **Corrigido na revisão**: faltava a palavra "fiada" no texto da questão 110 do Enem 2014; frase do cartaz que saía da moldura; rótulos cortados na capa do capítulo 3; exemplo impreciso sobre "chicletes"; origem tupi atribuída sem base à palavra "macaxeira"; no experimento antigo de variação, o "tu" com verbo na 3ª pessoa era dado como marca só do Nordeste.
+- **Corrigido no banco do site**: Enem 2009, questão 120. O gabarito oficial do Inep é C, e o site dizia D. A resolução foi refeita.
+- **Questões oficiais (9)**: gabaritos conferidos com os do Inep e textos comparados com as provas originais, por script ou, em 2011, 2018 e 2021, pela imagem da página.
+- **Experimentos novos (6)**: ruído no canal, função que predomina no cartaz, mapa dos nomes da macaxeira, tom e situação, contínuo entre fala e escrita, retextualização de um relato. Todos os desafios têm solução nos controles e não começam cumpridos.
+- **Simplificações avisadas**: o ruído apaga letras em ordem fixa; o cartaz conta frases; as faixas de formalidade e as posições no contínuo são convenção didática; o mapa pinta cada estado com o nome mais citado.
+- **Fontes**: Romano (Porto das Letras, 2020, dados do ALiB); Wikipédia (funções da linguagem, Jakobson, Saussure, signo, variação, preconceito linguístico, Libras, português brasileiro, mandioca, você, oralidade, Marcuschi); Dom Casmurro e Canção do exílio; provas do Inep.
+- **Pendências**: Cereja e Magalhães não consultado; livro de Marcuschi não consultado, só o trecho da prova de 2016; os dados por estado do ALiB existem aqui só para a Região Norte.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
