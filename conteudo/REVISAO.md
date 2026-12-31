@@ -534,6 +534,16 @@ Estado: revisado por IA. Três capítulos, 4 experimentos novos (`de-quem-e-o-pa
 - **Avisos no texto:** limites aproximados entre os tipos de ligação; octeto não é lei; o óleo não ferve a 300 °C; a conta do etanol na gasolina é uma estimativa.
 - **Pendência:** confirmar a fórmula de correção do ensaio oficial da ANP (NBR 13992) para o teor de etanol.
 
+## Química: Reações químicas (Unidade 5)
+
+Estado: revisado por IA. Dois capítulos, 2 experimentos novos (`a-receita-fixa`, `misture-e-observe`) e 1 antigo (`balanca-de-lavoisier`).
+
+- **Fontes abertas:** OpenStax *Chemistry 2e*, seções 1.3, 2.1, 4.1 e 4.2 (leis das massas, balanceamento, precipitação, regras de solubilidade, íons espectadores); verbetes “Antoine Lavoisier” (1774, sistema fechado, flogisto) e “Lei de Proust” (1797) da Wikipédia.
+- **Corrigido na revisão:** equação destacada com marcação sem estilo; partículas do precipitado alinhadas em fileiras; mistura turva que perdia a cor azul do cobre; exemplo dos três frascos passou a dizer que os testes dois a dois não bastam.
+- **Contas por script:** balanço de todas as equações do capítulo, sobras do experimento de Proust e todos os 64 pares de frascos.
+- **Enem:** 2015 81 e 2016 (3ª aplicação) 51, com gabaritos conferidos nos PDFs do Inep.
+- **Avisos no texto:** massas arredondadas; tipos de reação são modelos; não repetir as misturas em casa; perigo de juntar água sanitária com ácido ou amoníaco.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

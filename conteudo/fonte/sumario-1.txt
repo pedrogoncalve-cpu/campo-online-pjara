@@ -154,7 +154,7 @@ Ligação iônica, covalente e metálica | Q3.1 | ligacoes-quimicas | De quem é
 Geometria molecular e polaridade | Q4.1 | | Moléculas em 3D: a forma e a polaridade | CNT307 | 18 24
 Forças intermoleculares | Q4.2 | forcas-intermoleculares | A água fora da linha | CNT307 | 18 24
 ## reacoes Reações químicas
-Equações químicas e leis das massas | Q3.1 | balanca-de-lavoisier | | CNT101 CNT301 | 17 24 25
+Equações químicas e leis das massas | Q3.1 | balanca-de-lavoisier | A receita fixa de Proust | CNT101 CNT301 | 17 24 25
 Tipos de reações e evidências | Q5.1 | | Misture e observe: haverá reação? | CNT101 CNT306 | 24 25
 ## inorganica Funções inorgânicas
 Ácidos e bases | Q4.1 Q5.1 | repolho-roxo | | CNT205 CNT306 | 17 24
