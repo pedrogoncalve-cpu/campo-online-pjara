@@ -148,7 +148,7 @@ Dos filósofos gregos ao modelo de Bohr | Q1.2 | *fogos-de-sao-joao | O espalham
 Número atômico, isótopos e íons | Q2.1 | monte-o-atomo | A massa atômica é uma média | CNT201 | 17 24
 Configuração eletrônica | Q2.2 | | Distribua os elétrons nas camadas | CNT201 | 17
 ## tabela Tabela periódica
-Organização da tabela e propriedades periódicas | Q2.3 | tabela-periodica | | CNT201 CNT307 | 17 24
+Organização da tabela e propriedades periódicas | Q2.3 | tabela-periodica | Adivinhe o elemento do meio; O sobe e desce das propriedades | CNT201 CNT307 | 17 24
 ## ligacoes Ligações e interações
 Ligação iônica, covalente e metálica | Q3.1 | ligacoes-quimicas | | CNT307 | 18 24
 Geometria molecular e polaridade | Q4.1 | | Moléculas em 3D: a forma e a polaridade | CNT307 | 18 24

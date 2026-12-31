@@ -43,7 +43,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
 | Matemática | M | 13 | 45 | 39 | 105 |
-| Química | Q | 16 | 36 | 38 | 22 |
+| Química | Q | 16 | 36 | 38 | 24 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
 | Geografia | G | 12 | 31 | 33 | 15 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **391** |
+| **Total** | | **120** | **419** | **396** | **393** |
 
 ## Física
 
@@ -336,7 +336,7 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| Q3.1 | Organização da tabela e propriedades periódicas | Q2.3 | tabela-periodica | – | CNT201, CNT307 | H17, H24 | a fazer |
+| Q3.1 | Organização da tabela e propriedades periódicas | Q2.3 | tabela-periodica | Adivinhe o elemento do meio; O sobe e desce das propriedades | CNT201, CNT307 | H17, H24 | revisado por IA |
 
 ### Q4. Ligações e interações
 

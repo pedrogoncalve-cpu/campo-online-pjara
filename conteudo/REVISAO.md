@@ -512,6 +512,17 @@ Estado: revisado por IA. Três capítulos, 3 experimentos novos (`espalhamento-d
 - **Simplificações avisadas:** núcleo de ouro parado e pontual, sem elétrons; círculos como esquema de contagem; massa atômica com 100 átomos; modelo de Bohr só para o hidrogênio.
 - **Pendências:** a densidade da água pesada (cerca de 11% maior) é valor conhecido, sem página aberta citada.
 
+## Química: Tabela periódica (Unidade 3)
+
+Estado: revisado por IA. Um capítulo, 2 experimentos novos (`adivinhe-o-elemento-do-meio`, `o-sobe-e-desce-das-propriedades`) e 1 antigo (`tabela-periodica`).
+
+- **Fontes conferidas em página ou arquivo aberto:** OpenStax *Chemistry 2e*, seções 2.5 e 6.5 (Mendeleiev, gálio em 1875, germânio em 1886, tendências, exceções do boro e do oxigênio, energias sucessivas do cálcio, raios de Al, Al³⁺, S e S²⁻); NIST (energias de ionização de H a Kr); Cordero e outros, 2008, lido na biblioteca aberta periodictable (raios covalentes); base aberta mendeleev (eletronegatividade de Pauling e energias sucessivas do alumínio); Sumário Mineral Brasileiro 2026, da ANM (nióbio: 94,0% da produção mundial em 2025 e 66,4% das reservas).
+- **Confirmado só em busca:** massas e densidades previstas por Mendeleiev para o gálio (68 e 5,9) e o germânio (72 e 5,5).
+- **Corrigido na revisão:** “63 elementos conhecidos em 1869” virou “cerca de 60”, por falta de fonte aberta; equação que passava da largura do celular; rótulos sobre a grade da tabela.
+- **Contas:** a conversão de eV para kJ/mol usa 96,485; a média dos trios foi comparada com as massas da IUPAC.
+- **Enem:** 2018 105 e 2023 121, que já estavam no site.
+- **Avisos no texto:** os dois experimentos usam definições diferentes de raio; o limite dos semimetais varia entre os livros; os raios dos gases nobres leves são estimativas.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
