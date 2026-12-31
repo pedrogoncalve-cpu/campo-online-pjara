@@ -626,6 +626,17 @@ Estado: revisado por IA. Dois capítulos, 2 experimentos novos (`equilibrio-dina
 - **Enem:** 2015 71, 2017 119, 2019 129, 2023 104 e 2023 (2ª aplicação) 99, conferidas na prova oficial.
 - **Avisos no texto:** equilíbrio exige sistema fechado; pressão e temperatura do refrigerante são ajustadas em separado; pH dos sais são valores típicos; H⁺ é abreviação de H₃O⁺.
 
+## Química: Eletroquímica (Unidade 14)
+
+Estado: revisado por IA. Dois capítulos, 2 experimentos novos (`pilha-de-daniell`, `eletrolise-da-agua`) e 2 antigos (`pilha-de-limao`, `galvanizacao`).
+
+- **Fontes abertas:** OpenStax *Chemistry 2e*, capítulo 17 (células galvânicas, potenciais, baterias, corrosão, eletrólise); Wikipédia (pilha de Daniell, 1836; logística reversa; hidrogênio verde no Ceará).
+- **Corrigido na revisão:** legenda da régua de potenciais, que confundia "esquerda" da régua com a do experimento; rótulos do experimento encostados no eletrodo; tensões com duas casas decimais; imagem do Enem 2017 95 sem a linha de fonte repetida.
+- **Contas por script:** exemplos, questões e desafios (F = 96 500 C/mol; 24,8 L/mol a 25 °C e 1 bar).
+- **Enem:** 2010 74, 2013 74, 2016 64, 2017 95, 2019 118 e 2020 (2ª aplicação) 133, conferidas na prova oficial.
+- **Avisos no texto:** pilha de limão é estimativa, pois no cobre quem reduz é o H⁺; arame de cerca costuma ser galvanizado a quente; cloro é tóxico e hidrogênio explode; duração do bloco de magnésio é um máximo.
+- **Pendente:** ler o art. 33 da Lei 12.305/2010 no Planalto (fora da rede); foi conferido em fontes secundárias.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

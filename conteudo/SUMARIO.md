@@ -412,8 +412,8 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| Q14.1 | Pilhas e baterias | Q7.1 | pilha-de-limao | A pilha de Daniell | CNT107, CNT104 | H21, H24, H26 | a fazer |
-| Q14.2 | Eletrólise e proteção contra a corrosão | Q14.1 | galvanizacao | Eletrólise da água | CNT107, CNT307 | H8, H21, H25 | a fazer |
+| Q14.1 | Pilhas e baterias | Q7.1 | pilha-de-limao | A pilha de Daniell | CNT107, CNT104 | H21, H24, H26 | revisado por IA |
+| Q14.2 | Eletrólise e proteção contra a corrosão | Q14.1 | galvanizacao | Eletrólise da água | CNT107, CNT307 | H8, H21, H25 | revisado por IA |
 
 ### Q15. Radioatividade
 
