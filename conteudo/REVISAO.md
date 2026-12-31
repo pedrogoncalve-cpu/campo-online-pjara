@@ -684,6 +684,19 @@ Estado: revisado por IA. Cinco capítulos, 1 experimento novo (`siga-a-proteina`
 - **Avisos no texto:** tempos ilustrativos no caminho da proteína; faixa do meio isotônico; curvas de absorção esquemáticas; modelo de fatores limitantes; objetiva de imersão.
 - **Pendência:** os valores 2,5 ATP por NADH e 1,5 por FADH₂ são os usuais dos livros atuais, mas não foram lidos em fonte aberta nesta sessão.
 
+## Biologia: Divisão celular, reprodução e desenvolvimento (Unidade 3)
+
+Estado: revisado por IA. Três capítulos, 2 experimentos novos (`siga-os-cromossomos`, usado em dois capítulos, e `do-zigoto-ao-embriao`) e 2 antigos (`mitose-cicatrizacao`, `meiose-variabilidade`).
+
+- **Fontes abertas:** OpenStax *Biology 2e*, seções 10.1 a 10.4, 11.1, 11.2, 13.2, 14.5, 29.4, 43.1 a 43.3 e 43.5 a 43.7; Inca (o que é e como surge o câncer, quimioterapia); Ministério da Saúde (gravidez, zika); Wikipédia (Henrietta Lacks, HeLa, limite de Hayflick, mitose, meiose, síndrome de Down, gêmeo, célula-tronco, anexos embrionários, placenta, gestação, síndrome alcoólica fetal).
+- **Corrigido na revisão:** a relação entre as células HeLa e o HPV ficou restrita ao que a fonte diz (elas carregam DNA do vírus); no experimento, as fibras do fuso prendiam cada homólogo aos dois polos na metáfase I (agora, a um só); "milhões de espermatozoides por dia" virou o dado por mililitro da fonte; rótulos cortados.
+- **Contas por script:** duração das fases, contagem de cromossomos e DNA, 2²³ e 2⁴⁶, tamanho do tumor, desafios, diâmetro das células na clivagem, datas da gestação.
+- **Enem:** 2015 54, 2018 107, 2020 117 e 2023 134, conferidas na prova oficial; e 2016 83, 2021 98, 2023 107 e 2023 125, já no app. A questão 2020 135 (café tetraploide) foi **anulada** pelo Inep e não entrou.
+- **Conferência geral de gabaritos:** todas as questões do Enem de 2019 a 2024 (1ª aplicação) usadas no site e no livro foram comparadas por script com os gabaritos oficiais do Inep: todas batem e nenhuma foi anulada.
+- **Avisos no texto:** modelo com 2 pares de cromossomos; toda célula se divide no modelo da cicatrização; células do mesmo tamanho na clivagem; gastrulação esquemática.
+- **Temas com discussão:** uso de células de Henrietta Lacks sem consentimento; embriões e células-tronco; vantagem evolutiva do sexo.
+- **Pendências:** o número de cromossomos da cabra (60) e da abelha (32) e o diâmetro do ovo de sapo (1,2 mm) são valores de tabela usuais, não conferidos em fonte aberta nesta sessão. Falta comparar os gabaritos de 2009 a 2018 com os oficiais.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

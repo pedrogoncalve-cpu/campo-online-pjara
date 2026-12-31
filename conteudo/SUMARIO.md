@@ -458,9 +458,9 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| B3.1 | Cromossomos e mitose | B2.3 | mitose-cicatrizacao | – | CNT202 | H13, H14 | a fazer |
-| B3.2 | Meiose e variabilidade | B3.1 | meiose-variabilidade | – | CNT202, CNT208 | H13, H14 | a fazer |
-| B3.3 | Reprodução e desenvolvimento embrionário | B3.2 | – | Do zigoto ao embrião | CNT202, CNT207 | H14 | a fazer |
+| B3.1 | Cromossomos e mitose | B2.3 | mitose-cicatrizacao | – | CNT202 | H13, H14 | revisado por IA |
+| B3.2 | Meiose e variabilidade | B3.1 | meiose-variabilidade | – | CNT202, CNT208 | H13, H14 | revisado por IA |
+| B3.3 | Reprodução e desenvolvimento embrionário | B3.2 | – | Do zigoto ao embrião | CNT202, CNT207 | H14 | revisado por IA |
 
 ### B4. Seres vivos
 
