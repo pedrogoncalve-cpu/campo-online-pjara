@@ -232,6 +232,22 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 - `diagrama-de-venn`: rótulos de 10 a 14 px passaram a 20 a 24 px, e o título saiu de cima da borda.
 - Referência da OpenStax com ponto dobrado (“et al..”), corrigida nos seis capítulos da Unidade 1.
 
+## Matemática: Funções (6 capítulos, revisados por IA em 31/12/2026)
+
+- **Fontes abertas**: OpenStax, *College Algebra 2e* (seções de funções, retas, quadráticas, inequações, módulo, exponenciais e logaritmos), só para consulta; Wikipédia (função, função inversa, equação quadrática, Bhaskara II, parábola, função exponencial, datação por radiocarbono, logaritmo, John Napier, escalas de Richter e de magnitude de momento, potencial de hidrogénio); provas e gabaritos do Inep.
+- **Contas**: 78 conferidas por script (exemplos, questões, desafios e Enem), sem erro.
+- **Enem**: 23 questões com texto e gabarito conferidos no Inep, e uma (2022-162) que já estava no banco do app. Figuras recortadas das provas oficiais de 11 questões. A questão 176 de 2016 aparece duas vezes: são questões diferentes, da aplicação regular (vazão) e da 2ª aplicação (eucalipto).
+- **Experimentos novos (12)**: recipientes e gráficos, taxa média do açude, reta por dois pontos, coeficientes da parábola, conta por faixas, sinal da função, dois planos, base da exponencial, meia-vida, espelho do logaritmo, terremotos e pH. Todos os desafios têm solução nos controles e não começam cumpridos.
+- **Corrigido**: habilidades da BNCC no sumário; doce de leite levado para Função afim; fórmula por partes que cortava a 360 px; restos de outros gráficos nas figuras de 2023-178; rótulos sobre linhas em quatro figuras; duas questões com alternativa errada que coincidia com a certa ou sem erro plausível; tilápias trocadas por aguapé, que dobra de área de modo mais realista.
+- **Avisado no texto**: tarifa de água, tabela de imposto, planos, relação entre preço e venda e volume do açude são valores inventados; galinhas em número quebrado; uma dose só de remédio; a magnitude de momento é a usada hoje em terremotos grandes; pH usa atividade, e não concentração, em trabalhos precisos.
+- **História**: o nome “fórmula de Bhaskara” é costume brasileiro; o texto diz que o método é anterior a ele (Sridhara) e que os babilônios já resolviam esses problemas.
+- **Pendências**: livro do Iezzi não consultado; fatos históricos conferidos só na Wikipédia; tarifa real da Cagece não acessível.
+
+### No app (Unidade 3)
+
+- Gráficos do trator, doce de leite, preço do queijo, tempo de dobrar, galinhas e pistão dos gases: as marcas dos eixos eram números quebrados (2.520, 1.512) em letra de 9 px. Agora são redondas, com letra de 15 a 22 px. A curva não sai mais do quadro, e os quadros laterais cresceram.
+- Teste do livro: a busca de solução dos desafios varre todas as mudanças em até dois controles antes de sortear. O desafio do doce de leite aparecia como impossível só por falta de sorte no sorteio.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

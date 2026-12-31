@@ -90,12 +90,12 @@ Equações e problemas do 1º grau | M1.1 | equacao-na-balanca | O truque do nú
 Conjuntos e diagramas | M1.1 | diagrama-de-venn | Quantas tapiocas diferentes?; Duas operações, uma só região? | MAT311 | 3 4
 Algoritmos e fluxogramas | M2.1 | | Monte o fluxograma do dia a dia; O maior ladrilho quadrado; Adivinhe em até sete tentativas | MAT315 MAT405 | 2 4
 ## funcoes Funções
-A ideia de função | M1.6 | maquina-de-funcoes | | MAT401 MAT302 | 15 20
-Função afim | M3.1 | aluguel-trator | | MAT302 MAT401 MAT501 | 19 20 21
-Função quadrática | M3.1 | bola-na-altura-certa doce-de-leite-lucro preco-do-queijo | | MAT302 MAT402 MAT502 MAT503 | 19 20 21
-Inequações e funções por partes | M3.2 M3.3 | | A conta de água por faixas de consumo | MAT404 | 19 20 21
-Função exponencial | M3.1 M1.2 | galinhas-exponencial | | MAT304 MAT403 | 19 20 21
-Logaritmos e função logarítmica | M3.5 | tempo-para-dobrar | A escala Richter e o pH: escala logarítmica | MAT305 MAT403 | 19 20 21
+A ideia de função | M1.6 | maquina-de-funcoes | Cada recipiente, um gráfico; O açude em um ano: quanto por mês? | MAT101 MAT404 | 15 20
+Função afim | M3.1 | aluguel-trator doce-de-leite-lucro | Dois pontos fazem uma reta | MAT302 MAT401 MAT501 MAT510 | 19 20 21
+Função quadrática | M3.1 | bola-na-altura-certa preco-do-queijo | O que fazem a, b e c? | MAT302 MAT402 MAT502 MAT503 | 19 20 21
+Inequações e funções por partes | M3.2 M3.3 | | A conta de água, faixa por faixa; Onde a função é positiva?; Qual plano de internet compensa? | MAT302 MAT404 | 19 20 21
+Função exponencial | M3.1 M1.2 | galinhas-exponencial | A base manda no crescimento; Quanto remédio ainda resta? | MAT304 MAT403 | 19 20 21
+Logaritmos e função logarítmica | M3.5 | tempo-para-dobrar | O logaritmo é o espelho da exponencial; Compare dois terremotos; Da concentração ao pH | MAT305 MAT403 | 19 20 21
 ## sequencias Sequências
 Progressão aritmética | M3.2 | covas-em-pa | | MAT507 | 2
 Progressão geométrica | M3.5 | palma-em-pg | | MAT508 | 2

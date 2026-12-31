@@ -42,7 +42,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
-| Matemática | M | 13 | 45 | 39 | 35 |
+| Matemática | M | 13 | 45 | 39 | 45 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **250** |
+| **Total** | | **120** | **419** | **396** | **260** |
 
 ## Física
 
@@ -224,12 +224,12 @@ Matriz do Enem: Matemática.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| M3.1 | A ideia de função | M1.6 | maquina-de-funcoes | – | MAT401, MAT302 | H15, H20 | a fazer |
-| M3.2 | Função afim | M3.1 | aluguel-trator | – | MAT302, MAT401, MAT501 | H19, H20, H21 | a fazer |
-| M3.3 | Função quadrática | M3.1 | bola-na-altura-certa, doce-de-leite-lucro, preco-do-queijo | – | MAT302, MAT402, MAT502, MAT503 | H19, H20, H21 | a fazer |
-| M3.4 | Inequações e funções por partes | M3.2, M3.3 | – | A conta de água por faixas de consumo | MAT404 | H19, H20, H21 | a fazer |
-| M3.5 | Função exponencial | M3.1, M1.2 | galinhas-exponencial | – | MAT304, MAT403 | H19, H20, H21 | a fazer |
-| M3.6 | Logaritmos e função logarítmica | M3.5 | tempo-para-dobrar | A escala Richter e o pH: escala logarítmica | MAT305, MAT403 | H19, H20, H21 | a fazer |
+| M3.1 | A ideia de função | M1.6 | maquina-de-funcoes | Cada recipiente, um gráfico; O açude em um ano: quanto por mês? | MAT101, MAT404 | H15, H20 | revisado por IA |
+| M3.2 | Função afim | M3.1 | aluguel-trator, doce-de-leite-lucro | Dois pontos fazem uma reta | MAT302, MAT401, MAT501, MAT510 | H19, H20, H21 | revisado por IA |
+| M3.3 | Função quadrática | M3.1 | bola-na-altura-certa, preco-do-queijo | O que fazem a, b e c? | MAT302, MAT402, MAT502, MAT503 | H19, H20, H21 | revisado por IA |
+| M3.4 | Inequações e funções por partes | M3.2, M3.3 | – | A conta de água, faixa por faixa; Onde a função é positiva?; Qual plano de internet compensa? | MAT302, MAT404 | H19, H20, H21 | revisado por IA |
+| M3.5 | Função exponencial | M3.1, M1.2 | galinhas-exponencial | A base manda no crescimento; Quanto remédio ainda resta? | MAT304, MAT403 | H19, H20, H21 | revisado por IA |
+| M3.6 | Logaritmos e função logarítmica | M3.5 | tempo-para-dobrar | O logaritmo é o espelho da exponencial; Compare dois terremotos; Da concentração ao pH | MAT305, MAT403 | H19, H20, H21 | revisado por IA |
 
 ### M4. Sequências
 
