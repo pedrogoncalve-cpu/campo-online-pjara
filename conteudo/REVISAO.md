@@ -544,6 +544,17 @@ Estado: revisado por IA. Dois capítulos, 2 experimentos novos (`a-receita-fixa`
 - **Enem:** 2015 81 e 2016 (3ª aplicação) 51, com gabaritos conferidos nos PDFs do Inep.
 - **Avisos no texto:** massas arredondadas; tipos de reação são modelos; não repetir as misturas em casa; perigo de juntar água sanitária com ácido ou amoníaco.
 
+## Química: Funções inorgânicas (Unidade 6)
+
+Estado: revisado por IA. Três capítulos, 3 experimentos novos (`forte-ou-fraco`, `o-teste-dos-oxidos`, `o-escudo-de-ozonio`) e 4 antigos (`repolho-roxo`, `calagem`, `chuva-acida`, `aquecimento-global`).
+
+- **Fontes abertas:** OpenStax *Chemistry 2e*, seções 4.2, 12.7, 14.1 a 14.4, 18.9 e apêndices H e I; Ministério da Agricultura/Ceplac, Boletim Técnico 221, 2021 (pH, alumínio, PRNT e dose de calcário); IPCC, sumário do Grupo I de 2021 em português; NOAA (CO₂ em Mauna Loa, 2025: 427,35 ppm); ANP, boletim n. 3 de 2024 (S10 e S500); Wikipédia (Arrhenius, chuva ácida, ozônio, unidade Dobson, índice ultravioleta, Cubatão, CO₂).
+- **Corrigido na revisão:** duas equações cortadas a 360 px; tabelas largas; aviso de que diluir 10 vezes só muda 1 unidade de pH em ácidos e bases fortes; limite da chuva ácida apresentado como variável (5,6 é a água com CO₂, e não o limite).
+- **Contas por script:** pH e ionização do ácido acético (Ka = 1,8 × 10⁻⁵), índice UV, doses de calcário, ppm, enxofre do diesel e balanço das equações.
+- **Enem:** 2013 69; 2018 121; 2022 117; 2020 (2ª aplicação) 100; 2022 (2ª aplicação) 96 e 132; 2023 (2ª aplicação) 99, conferidos com os gabaritos do Inep.
+- **Avisos no texto:** modelos lineares da calagem e da chuva ácida; fórmula aproximada do índice UV; lâmpada ilustrativa.
+- **Pendências:** o artigo original da fórmula do índice UV (Madronich, 2007) não pôde ser aberto; a fórmula foi conferida em programas públicos que a citam. Falta uma fonte de solos do Ceará para a calagem (Embrapa e Funceme estão fora da rede liberada).
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

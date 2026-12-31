@@ -43,7 +43,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
 | Matemática | M | 13 | 45 | 39 | 105 |
-| Química | Q | 16 | 36 | 38 | 28 |
+| Química | Q | 16 | 36 | 38 | 30 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
 | Geografia | G | 12 | 31 | 33 | 15 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **397** |
+| **Total** | | **120** | **419** | **396** | **399** |
 
 ## Física
 
@@ -357,9 +357,9 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| Q6.1 | Ácidos e bases | Q4.1, Q5.1 | repolho-roxo | – | CNT205, CNT306 | H17, H24 | a fazer |
-| Q6.2 | Sais e óxidos | Q6.1 | calagem | – | CNT104, CNT205 | H8, H24 | a fazer |
-| Q6.3 | Poluição do ar e química da atmosfera | Q6.2 | chuva-acida, aquecimento-global\* | O escudo de ozônio | CNT104, CNT105 | H10, H12, H27 | a fazer |
+| Q6.1 | Ácidos e bases | Q4.1, Q5.2 | repolho-roxo | Forte ou fraco? A lâmpada responde | CNT205, CNT306 | H17, H24 | revisado por IA |
+| Q6.2 | Sais e óxidos | Q6.1 | calagem | O teste dos óxidos | CNT104, CNT205 | H8, H24 | revisado por IA |
+| Q6.3 | Poluição do ar e química da atmosfera | Q6.2 | chuva-acida, aquecimento-global\* | O escudo de ozônio | CNT104, CNT105 | H10, H12, H27 | revisado por IA |
 
 ### Q7. Oxirredução
 
