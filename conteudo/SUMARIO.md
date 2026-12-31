@@ -504,12 +504,12 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| B8.1 | DNA, RNA e síntese de proteínas | B2.3, B1.3 | codigo-genetico | – | CNT202, CNT205 | H13, H15 | a fazer |
-| B8.2 | A primeira lei de Mendel | B3.2, M12.3 | genetica, galinha-andaluza | O heredograma | CNT205 | H13 | a fazer |
-| B8.3 | A segunda lei de Mendel | B8.2 | feijao-diibrido | – | CNT205 | H13 | a fazer |
-| B8.4 | Grupos sanguíneos e alelos múltiplos | B8.2, B6.7 | tipo-sanguineo | – | CNT205, CNT207 | H13 | a fazer |
-| B8.5 | Herança ligada ao sexo e alterações cromossômicas | B8.2 | heranca-ligada-ao-sexo | O cariótipo | CNT205, CNT207 | H13 | a fazer |
-| B8.6 | Biotecnologia | B8.1 | biotecnologia-dna | – | CNT304, CNT305 | H11, H13, H29 | a fazer |
+| B8.1 | DNA, RNA e síntese de proteínas | B2.3, B1.3 | codigo-genetico | – | CNT202, CNT205 | H13, H15 | revisado por IA |
+| B8.2 | A primeira lei de Mendel | B3.2, M12.3 | genetica, galinha-andaluza | O heredograma | CNT205 | H13 | revisado por IA |
+| B8.3 | A segunda lei de Mendel | B8.2 | feijao-diibrido | – | CNT205 | H13 | revisado por IA |
+| B8.4 | Grupos sanguíneos e alelos múltiplos | B8.2, B6.7 | tipo-sanguineo | – | CNT205, CNT207 | H13 | revisado por IA |
+| B8.5 | Herança ligada ao sexo e alterações cromossômicas | B8.2 | heranca-ligada-ao-sexo | O cariótipo | CNT205, CNT207 | H13 | revisado por IA |
+| B8.6 | Biotecnologia | B8.1 | biotecnologia-dna | – | CNT304, CNT305 | H11, H13, H29 | revisado por IA |
 
 ### B9. Evolução
 

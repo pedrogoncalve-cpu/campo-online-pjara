@@ -744,6 +744,19 @@ Estado dos 2 capítulos: **revisado por IA**.
 - **Fontes lidas:** Ministério da Saúde (Boletim Epidemiológico v. 55, n. 11; páginas de dengue, zika, Chagas, esquistossomose, leishmaniose visceral e malária); Secom, com dados do Censo 2022; provas do Inep.
 - **Pendências:** Censo 2022 lido na divulgação do governo, porque o portal do IBGE não abre daqui; a lei do saneamento e o tempo de resistência do ovo seco do Aedes (mais de um ano) não foram conferidos em documento aberto nesta revisão.
 
+## Biologia, Unidade 8: Genética e biotecnologia (dezembro de 2026)
+
+Estado dos 6 capítulos: **revisado por IA**.
+
+- **Experimentos novos** (2): O heredograma (testa as hipóteses recessiva e dominante em três famílias) e O cariótipo (seis amostras). Simplificações avisadas no texto.
+- **Erro antigo corrigido no site:** em “Daltonismo e hemofilia”, a chance de filho homem afetado saía 0% com mãe portadora e pai de visão típica. O certo é 50%, como já mostrava o desenho. O cálculo usava, por engano, o X do pai.
+- **Corrigido na revisão:** sexo de duas pessoas nos heredogramas; legenda sobreposta na figura de genes ligados; figura da não disjunção; data do fim do uso da insulina animal; retirada uma afirmação sobre grupos sanguíneos de povos indígenas, sem fonte aberta.
+- **Contas:** 48 resultados refeitos por script, com o quadro de epistasia por contagem e a tradução das sequências pela tabela do código genético.
+- **Temas em debate:** transgênicos, clonagem e edição de embriões, com fato e valor separados; raça e biologia.
+- **Enem:** 2009-4, 16 e 41; 2011-61; 2013-62 e 70; 2014-74; 2015-66; 2017-117; 2018-110, 113 e 127; 2019-110; 2020-115 e 125; 2021-96, 112 e 132; 2022-102 e 125.
+- **Fontes lidas:** OpenStax Biology 2e (caps. 12 a 17); Ministério da Saúde (doença falciforme, fenilcetonúria, doença hemolítica perinatal, coagulopatias 2023); Lei 11.105/2005; CTNBio; Wikipédia (Mendel, ABO, Franklin, Dolly, CRISPR, daltonismo e síndromes); provas do Inep.
+- **Pendências:** gabaritos de 2009, 2014 e 2018 desta unidade conferidos por resolução própria e pela base aberta, sem o arquivo oficial; frequência da síndrome de Down varia entre as fontes (1 em 660 a 1 em 1 000); perfil nacional dos grupos sanguíneos sem fonte única aberta.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
