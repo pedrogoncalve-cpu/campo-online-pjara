@@ -49,12 +49,12 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
-| Português e Literatura | P | 8 | 44 | 28 | 65 |
+| Português e Literatura | P | 8 | 44 | 28 | 70 |
 | Inglês | N | 4 | 16 | 13 | 5 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **364** |
+| **Total** | | **120** | **419** | **396** | **369** |
 
 ## Física
 
@@ -928,9 +928,9 @@ Matriz do Enem: Linguagens.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| P6.1 | A redação do Enem e as cinco competências | P5.2 | nota-da-redacao | – | LP15, LP05 | H18, H24, H27 | a fazer |
-| P6.2 | Repertório, projeto de texto e desenvolvimento | P6.1 | – | Monte o projeto de texto | LP11, LP12, LP15 | H22, H24 | a fazer |
-| P6.3 | A proposta de intervenção | P6.2 | proposta-de-intervencao | – | LP27, LGG304 | H24 | a fazer |
+| P6.1 | A redação do Enem e as cinco competências | P5.2 | nota-da-redacao | Dentro do tema?; Dois avaliadores, uma nota | LP15, LP05 | H18, H24, H27 | revisado por IA |
+| P6.2 | Repertório, projeto de texto e desenvolvimento | P6.1 | – | O repertório trabalha?; Monte o projeto de texto | LP11, LP12, LP15 | H22, H24 | revisado por IA |
+| P6.3 | A proposta de intervenção | P6.2 | proposta-de-intervencao | Isto é uma proposta?; A proposta responde ao texto? | LP27, LGG304 | H24 | revisado por IA |
 
 ### P7. O texto literário
 

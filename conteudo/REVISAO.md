@@ -456,6 +456,17 @@ Capítulos: fonética, ortografia e acentuação; formação de palavras; classe
 - **Enem**: 10 questões oficiais (2009, 2011, 2013, 2014, 2015 e 2018), com gabarito conferido; as que o script não lê (2011 e 2018) foram conferidas por imagem.
 - **Pendências**: as faixas do índice de Flesch (25, 50 e 75 pontos) não foram conferidas no trabalho original de Martins e outros (1996), que não abriu na rede liberada; o capítulo diz que são aproximadas. A cartilha da redação do Enem 2026 já saiu, mas o arquivo não foi localizado no endereço do Inep; foi usada a de 2025.
 
+## Português: Redação do Enem (Unidade 6)
+
+Estado: revisado por IA. Três capítulos, 6 experimentos novos (`dentro-do-tema`, `dois-avaliadores`, `o-livro-e-o-uso`, `monte-o-projeto-de-texto`, `como-se-propoe`, `a-proposta-responde`) e 2 antigos (`nota-da-redacao`, `proposta-de-intervencao`).
+
+- **Fontes conferidas:** cartilha do participante de 2025 (Inep), lida por imagem onde o texto do PDF sai cifrado: critérios, discrepância (mais de 100 no total ou mais de 80 numa competência), motivos de nota zero, repertório de bolso e direitos humanos; materiais do Inep para avaliadores, competências I a V (2020); notícia do Inep de 8/11/2026 com o tema da redação; provas de 2016 e de 2019 a 2023 e cartilha de 2025 (tema de 2024) para a tabela de temas; ANA (Lei 9.433/1997: prioridade do consumo humano e dos animais na escassez); MDS (Programa Cisternas); *Utopia*, livro II (cisternas para a chuva), em tradução inglesa em domínio público; verbete *O Quinze*.
+- **Texto-modelo:** escrito para o livro, sobre tema inventado, e identificado assim na página (298 palavras). Não simula redação oficial nem nota.
+- **Corrigido na revisão:** questão 16 de 2021 estava, no banco, sem dois versos citados da canção e com a primeira fala trocada (restaurados pelo PDF do Inep); questão 45 de 2021 com “saz” e “Aberl” (sax, Abel); questão 107 de 2009 com “outra substâncias”; quebra indevida na questão 6 de 2018; repertório sobre cinema que já vinha nos textos motivadores de 2019 trocado e explicado; contagem de desvios da análise 4 (cap. 1); textos no limite da borda em duas figuras e três experimentos.
+- **Conferido por imagem do PDF:** 2011 (109 e 126), 2018 (6), 2021 (16 e 45). As demais, por script.
+- **Simplificações avisadas:** os simuladores usam as grades de 2020, e o texto diz que as regras citadas são da cartilha de 2025 e devem ser conferidas na do ano.
+- **Pendências:** cartilha de 2026 não localizada no portal do Inep; tema de 2025 confirmado só pela reprodução da nota do Inep em buscadores (a página não abre nesta rede); texto integral da Lei 9.433 e da Constituição não lido no Planalto (fora da rede liberada).
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
