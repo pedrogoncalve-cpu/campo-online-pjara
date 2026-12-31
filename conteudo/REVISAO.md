@@ -489,6 +489,17 @@ Estado: revisado por IA. Doze capítulos, 22 experimentos novos (`cantigas-medie
 - **Figuras do Enem:** o Eckhout de 2009 aparece recortado da cintura para cima, com aviso.
 - **Pendências:** “Pronominais” e “Erro de português” (Oswald, domínio público) foram transcritos sem uma edição impressa ou digital aberta para comparar; a data do segundo varia nas fontes (1925 ou 1927). Datas sem página aberta que as confirme: *Os ratos* (1935), *Vestido de noiva* (1943), *A normalista* (1893; uma fonte dá 1891) e *Metade cara, metade máscara* (2004). Verbetes não lidos por limite de acesso foram retirados das referências.
 
+## Química: Matéria e separação de misturas (Unidade 1)
+
+Estado: revisado por IA. Três capítulos, 5 experimentos novos (`que-metal-e-esse`, `quantas-fases`, `curva-de-aquecimento-pura-ou-mistura`, `qual-separacao-usar`, `destilacao-fracionada`) e 3 antigos (`ovo-que-boia`, `agua-barrenta-moringa`, `dessalinizador`).
+
+- **Fontes conferidas em página aberta:** OpenStax *Chemistry 2e* (densidades, classificação da matéria, coloides, sal: 801 e 1 413 °C); Guia do Ministério da Saúde de 2024 (5 uT, 0,2 mg/L de cloro livre, 500 mg/L de sólidos dissolvidos, etapas do tratamento); Paterniani e outros, 2009, SciELO (moringa: 90% de redução média da turbidez por sedimentação); Programa Água Doce (936 dessalinizadores, 225 mil pessoas); Wikipédia (azeótropo de etanol e água, 78,2 °C).
+- **Confirmado só em busca:** azeótropo com 95,6% de etanol em massa; toxicidade da manipueira; verbete “mixture” da IUPAC.
+- **Corrigido na revisão:** a questão 54 de 2011 usa média de densidades com porcentagem em massa, o que é uma aproximação, e a resolução avisa; o copo da abertura só pesa um quinto a menos com álcool quase puro; processos que funcionam mas não compensam deixaram de aparecer como “não serve”; rótulos sobrepostos em quatro figuras; tabela de coloides que passava da largura do celular.
+- **Enem:** 2019 (2ª aplicação) 98, 2020 122 e 123, 2020 digital 105, 2011 54 e 2025 96, lidas na prova e no gabarito do Inep; 2022 126 e 2013 81 já estavam no site.
+- **Simplificações avisadas:** curva de aquecimento sem escala de tempo; coluna com etapas ideais e refluxo total; dose de moringa como tendência; gelo contado antes de derreter.
+- **Pendências:** os dados de equilíbrio entre etanol e água usados em `destilacao-fracionada` (tabela clássica a 1 atm) não foram comparados linha a linha com uma fonte aberta. Só o ponto final, perto de 96%, foi confirmado. A queda diária da densidade do ovo, no experimento antigo, também é aproximada.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

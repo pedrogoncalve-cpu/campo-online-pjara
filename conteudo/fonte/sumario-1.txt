@@ -140,9 +140,9 @@ Polinômios e equações algébricas | M3.3 M13.1 | | O dispositivo de Briot-Ruf
 
 # Q quimica Química CNT
 ## materia Matéria e separação de misturas
-Matéria, propriedades e densidade | | ovo-que-boia | | CNT307 | 17 18
-Estados físicos, substâncias e misturas | Q1.1 | | Substância ou mistura? A curva de aquecimento conta | CNT307 | 17 18
-Separação de misturas e tratamento da água | Q1.2 | agua-barrenta-moringa dessalinizador | A destilação fracionada | CNT104 CNT310 | 8 19 25
+Matéria, propriedades e densidade | | ovo-que-boia | Que metal é esse? | CNT307 | 17 18
+Estados físicos, substâncias e misturas | Q1.1 | | Quantas fases? Quantas substâncias?; Substância ou mistura? A curva de aquecimento conta | CNT307 | 17 18
+Separação de misturas e tratamento da água | Q1.2 | agua-barrenta-moringa dessalinizador | Qual separação usar?; A destilação fracionada | CNT104 CNT310 | 8 19 25
 ## atomo Estrutura atômica
 Dos filósofos gregos ao modelo de Bohr | Q1.2 | *fogos-de-sao-joao | O espalhamento de Rutherford | CNT201 | 3
 Número atômico, isótopos e íons | Q2.1 | monte-o-atomo | | CNT201 | 17 24

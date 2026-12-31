@@ -43,7 +43,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
 | Matemática | M | 13 | 45 | 39 | 105 |
-| Química | Q | 16 | 36 | 38 | 18 |
+| Química | Q | 16 | 36 | 38 | 21 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
 | Geografia | G | 12 | 31 | 33 | 15 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **387** |
+| **Total** | | **120** | **419** | **396** | **390** |
 
 ## Física
 
@@ -320,9 +320,9 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| Q1.1 | Matéria, propriedades e densidade | – | ovo-que-boia | – | CNT307 | H17, H18 | revisado por IA |
-| Q1.2 | Estados físicos, substâncias e misturas | Q1.1 | – | Substância ou mistura? A curva de aquecimento conta | CNT307 | H17, H18 | revisado por IA |
-| Q1.3 | Separação de misturas e tratamento da água | Q1.2 | agua-barrenta-moringa, dessalinizador | A destilação fracionada | CNT104, CNT310 | H8, H19, H25 | revisado por IA |
+| Q1.1 | Matéria, propriedades e densidade | – | ovo-que-boia | Que metal é esse? | CNT307 | H17, H18 | revisado por IA |
+| Q1.2 | Estados físicos, substâncias e misturas | Q1.1 | – | Quantas fases? Quantas substâncias?; Substância ou mistura? A curva de aquecimento conta | CNT307 | H17, H18 | revisado por IA |
+| Q1.3 | Separação de misturas e tratamento da água | Q1.2 | agua-barrenta-moringa, dessalinizador | Qual separação usar?; A destilação fracionada | CNT104, CNT310 | H8, H19, H25 | revisado por IA |
 
 ### Q2. Estrutura atômica
 
