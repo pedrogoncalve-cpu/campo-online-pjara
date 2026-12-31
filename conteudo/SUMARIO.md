@@ -43,7 +43,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
 | Matemática | M | 13 | 45 | 39 | 105 |
-| Química | Q | 16 | 36 | 38 | 24 |
+| Química | Q | 16 | 36 | 38 | 27 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
 | Geografia | G | 12 | 31 | 33 | 15 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **393** |
+| **Total** | | **120** | **419** | **396** | **396** |
 
 ## Física
 
@@ -342,9 +342,9 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| Q4.1 | Ligação iônica, covalente e metálica | Q3.1 | ligacoes-quimicas | – | CNT307 | H18, H24 | a fazer |
-| Q4.2 | Geometria molecular e polaridade | Q4.1 | – | Moléculas em 3D: a forma e a polaridade | CNT307 | H18, H24 | a fazer |
-| Q4.3 | Forças intermoleculares | Q4.2 | forcas-intermoleculares | – | CNT307 | H18, H24 | a fazer |
+| Q4.1 | Ligação iônica, covalente e metálica | Q3.1 | ligacoes-quimicas | De quem é o par de elétrons?; Monte o sal: a conta das cargas | CNT307 | H18, H24 | revisado por IA |
+| Q4.2 | Geometria molecular e polaridade | Q4.1 | – | Moléculas em 3D: a forma e a polaridade | CNT307 | H18, H24 | revisado por IA |
+| Q4.3 | Forças intermoleculares | Q4.2 | forcas-intermoleculares | A água fora da linha | CNT307 | H18, H24 | revisado por IA |
 
 ### Q5. Reações químicas
 

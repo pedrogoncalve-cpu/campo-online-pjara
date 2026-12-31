@@ -523,6 +523,17 @@ Estado: revisado por IA. Um capítulo, 2 experimentos novos (`adivinhe-o-element
 - **Enem:** 2018 105 e 2023 121, que já estavam no site.
 - **Avisos no texto:** os dois experimentos usam definições diferentes de raio; o limite dos semimetais varia entre os livros; os raios dos gases nobres leves são estimativas.
 
+## Química: Ligações e interações (Unidade 4)
+
+Estado: revisado por IA. Três capítulos, 4 experimentos novos (`de-quem-e-o-par`, `monte-o-sal`, `moleculas-em-3d`, `a-agua-fora-da-linha`) e 2 antigos (`ligacoes-quimicas`, `forcas-intermoleculares`).
+
+- **Fontes abertas:** OpenStax *Chemistry 2e*, seções 7.1 a 7.3, 7.5, 7.6, 10.1 e 10.5 (energia de rede do LiF e do MgO, octeto e exceções, formas e ângulos, forças intermoleculares, 5% a 10% da ligação covalente, fusão do diamante e do quartzo); CRC Handbook e Yaws (pontos de ebulição) e CCCBDB/NIST e Poling (momentos de dipolo), lidos na biblioteca aberta *chemicals*; eletronegatividades de Pauling na biblioteca *mendeleev*.
+- **Corrigido na revisão:** o fio de água que entorta perto de um pente eletrizado saiu da abertura e virou aviso. Ziaei-Moayyed e outros (*J. Chem. Educ.*, 2000; leitura parcial) atribuem o desvio à carga induzida, e não à polaridade da molécula. Desafio do par de elétrons que aceitava metal com carbono; momento de dipolo do etanol (1,7 D); ligações desenhadas por cima dos átomos.
+- **Contas por script:** soma de cargas de todas as combinações, momento da ligação O–H (1,51 D), diferenças de eletronegatividade, número de elétrons dos halogênios, conversão de kelvin para °C.
+- **Enem:** 2011 58, 2015 80, 2016 (3ª aplicação) 60, 2017 102, 2021 (2ª) 123, 2022 (2ª) 116 e 128, 2024 (2ª) 114. O de 2016 foi conferido no gabarito do Inep, e o de 2011, na base enem.dev.
+- **Avisos no texto:** limites aproximados entre os tipos de ligação; octeto não é lei; o óleo não ferve a 300 °C; a conta do etanol na gasolina é uma estimativa.
+- **Pendência:** confirmar a fórmula de correção do ensaio oficial da ANP (NBR 13992) para o teor de etanol.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

@@ -150,9 +150,9 @@ Configuração eletrônica | Q2.2 | | Distribua os elétrons nas camadas | CNT20
 ## tabela Tabela periódica
 Organização da tabela e propriedades periódicas | Q2.3 | tabela-periodica | Adivinhe o elemento do meio; O sobe e desce das propriedades | CNT201 CNT307 | 17 24
 ## ligacoes Ligações e interações
-Ligação iônica, covalente e metálica | Q3.1 | ligacoes-quimicas | | CNT307 | 18 24
+Ligação iônica, covalente e metálica | Q3.1 | ligacoes-quimicas | De quem é o par de elétrons?; Monte o sal: a conta das cargas | CNT307 | 18 24
 Geometria molecular e polaridade | Q4.1 | | Moléculas em 3D: a forma e a polaridade | CNT307 | 18 24
-Forças intermoleculares | Q4.2 | forcas-intermoleculares | | CNT307 | 18 24
+Forças intermoleculares | Q4.2 | forcas-intermoleculares | A água fora da linha | CNT307 | 18 24
 ## reacoes Reações químicas
 Equações químicas e leis das massas | Q3.1 | balanca-de-lavoisier | | CNT101 CNT301 | 17 24 25
 Tipos de reações e evidências | Q5.1 | | Misture e observe: haverá reação? | CNT101 CNT306 | 24 25
