@@ -419,7 +419,7 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| Q15.1 | Radioatividade, meia-vida e aplicações | Q2.2, M3.5 | meia-vida, usina-nuclear\* | Papel, alumínio ou chumbo? | CNT103, CNT104 | H2, H22 | a fazer |
+| Q15.1 | Radioatividade, meia-vida e aplicações | Q2.2, M3.5 | meia-vida, usina-nuclear\* | Papel, alumínio ou chumbo? | CNT103, CNT104 | H2, H22 | revisado por IA |
 
 ### Q16. Química orgânica
 

@@ -637,6 +637,16 @@ Estado: revisado por IA. Dois capítulos, 2 experimentos novos (`pilha-de-daniel
 - **Avisos no texto:** pilha de limão é estimativa, pois no cobre quem reduz é o H⁺; arame de cerca costuma ser galvanizado a quente; cloro é tóxico e hidrogênio explode; duração do bloco de magnésio é um máximo.
 - **Pendente:** ler o art. 33 da Lei 12.305/2010 no Planalto (fora da rede); foi conferido em fontes secundárias.
 
+## Química: Radioatividade (Unidade 15)
+
+Estado: revisado por IA. Um capítulo, 1 experimento novo (`papel-aluminio-chumbo`) e 1 antigo (`meia-vida`). A fissão e a usina nuclear ficam em Física (`nucleo-radiacao-e-energia-nuclear`), sem repetição.
+
+- **Fontes abertas:** OpenStax *Chemistry 2e*, capítulo 21 (equações nucleares, decaimento, usos, efeitos); NIST (coeficientes de atenuação do alumínio e do chumbo); Wikipédia (Becquerel, Goiânia, irradiação de alimentos).
+- **Corrigido na revisão:** a história da gaveta de Becquerel, não confirmada nas fontes, saiu do texto; legenda cortada na figura da família do urânio; pontos da figura do carbono-14 refeitos.
+- **Contas por script:** exemplos, questões, desafios, série do urânio (8 alfas e 6 betas) e atenuação (18,5 mm de chumbo deixam passar 9,9% da gama de 662 keV).
+- **Enem:** 2013 49, 2017 104 e 2023 117, conferidas na prova oficial.
+- **Avisos no texto:** espessuras valem para as fontes do modelo; gama nunca chega a zero; carbono-14 só data o que foi vivo, até cerca de 50 mil anos; o que fazer ao achar uma fonte.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
