@@ -42,7 +42,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
-| Matemática | M | 13 | 45 | 39 | 86 |
+| Matemática | M | 13 | 45 | 39 | 93 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **301** |
+| **Total** | | **120** | **419** | **396** | **308** |
 
 ## Física
 
@@ -291,10 +291,10 @@ Matriz do Enem: Matemática.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| M11.1 | Pesquisa, tabelas e gráficos | M1.5 | leitura-de-graficos | O gráfico que engana | MAT102, MAT202, MAT406 | H24, H25, H26 | a fazer |
-| M11.2 | Média, mediana e moda | M11.1 | producao-media-mediana, media-ponderada | – | MAT316 | H27, H28 | a fazer |
-| M11.3 | Medidas de dispersão | M11.2 | chuvas | – | MAT316, MAT407 | H27, H28, H29 | a fazer |
-| M11.4 | Correlação e reta de tendência | M11.1, M3.2 | – | Ajuste a reta aos pontos | MAT510 | H24, H25 | a fazer |
+| M11.1 | Pesquisa, tabelas e gráficos | M1.5 | leitura-de-graficos | Quantas pessoas ouvir?; Junte os dados em classes; O gráfico que engana | MAT102, MAT202, MAT406 | H24, H25, H26 | revisado por IA |
+| M11.2 | Média, mediana e moda | M11.1 | producao-media-mediana, media-ponderada | Cinco notas: mexa na média e na mediana | MAT316 | H27, H28 | revisado por IA |
+| M11.3 | Medidas de dispersão | M11.2 | chuvas | O desvio de cada dado; A chuva se espalha pelo ano? | MAT316, MAT407 | H27, H28, H29 | revisado por IA |
+| M11.4 | Correlação e reta de tendência | M11.1, M3.2 | – | Do acaso à reta; Ajuste a reta aos pontos; Um ponto muda a reta | MAT510 | H24, H25 | revisado por IA |
 
 ### M12. Combinatória e probabilidade
 

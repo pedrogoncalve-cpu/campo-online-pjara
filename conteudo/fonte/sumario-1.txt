@@ -125,10 +125,10 @@ Sistemas lineares e determinantes | M1.6 M9.1 | galinhas-e-porcos | Um encontro,
 Pontos, distâncias e retas | M3.2 M6.3 | mapa-do-sitio | Dois pontos fazem uma reta; Paralelas, perpendiculares ou nem uma coisa nem outra; Onde a estrada passa mais perto? | MAT301 MAT401 | 6 19 22
 Circunferência e cônicas | M10.1 M3.3 | | A circunferência que passa por três pontos; Incline a faca e corte o cone; O jardineiro desenha a elipse; Por que a antena é uma parábola? | MAT301 | 7 19
 ## estatistica Estatística
-Pesquisa, tabelas e gráficos | M1.5 | leitura-de-graficos | O gráfico que engana | MAT102 MAT202 MAT406 | 24 25 26
-Média, mediana e moda | M11.1 | producao-media-mediana media-ponderada | | MAT316 | 27 28
-Medidas de dispersão | M11.2 | chuvas | | MAT316 MAT407 | 27 28 29
-Correlação e reta de tendência | M11.1 M3.2 | | Ajuste a reta aos pontos | MAT510 | 24 25
+Pesquisa, tabelas e gráficos | M1.5 | leitura-de-graficos | Quantas pessoas ouvir?; Junte os dados em classes; O gráfico que engana | MAT102 MAT202 MAT406 | 24 25 26
+Média, mediana e moda | M11.1 | producao-media-mediana media-ponderada | Cinco notas: mexa na média e na mediana | MAT316 | 27 28
+Medidas de dispersão | M11.2 | chuvas | O desvio de cada dado; A chuva se espalha pelo ano? | MAT316 MAT407 | 27 28 29
+Correlação e reta de tendência | M11.1 M3.2 | | Do acaso à reta; Ajuste a reta aos pontos; Um ponto muda a reta | MAT510 | 24 25
 ## probabilidade Combinatória e probabilidade
 Princípios de contagem | M1.1 | consorcio-combinatoria | | MAT310 | 2 4
 Permutações, arranjos e combinações | M12.1 | | Caminhos na malha e o triângulo de Pascal | MAT310 | 2 4

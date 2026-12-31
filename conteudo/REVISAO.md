@@ -352,6 +352,19 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 
 - Mapa do sítio: cena refeita com letras de 21 a 34 px, conta dos quadrados, ponto médio e inclinação.
 
+### Matemática, Unidade 11: Estatística (4 capítulos)
+
+Estado: revisado por IA.
+
+- **Contas**: 169 conferências por script (exemplos, 48 questões, 18 do Enem e gabaritos oficiais), sem erro no fim.
+- **Corrigido na revisão**: média real das 40 cabras (36,4 kg, não 35,75); reta cinza do experimento "Um ponto muda a reta" refeita com a regressão certa; quadrados do experimento dos desvios, que eram cortados e viravam retângulos, agora cabem inteiros; no gráfico antigo da chuva com eixo em 60, valores abaixo do eixo apareciam como 60; fórmulas largas quebradas a 360 px.
+- **Cenas antigas refeitas com letra maior**: leitura de gráficos, produção de leite, média ponderada e chuvas (agora com o desvio padrão no desenho).
+- **Enem 2010, questão 170**: o quadro impresso traz desvio padrão 0,32 para Marco; com as notas dadas, o valor é 0,82. O quadro foi mantido como na prova, com aviso na resolução. A resposta não muda.
+- **Fontes**: Inmet, Normais Climatológicas 1991-2020 (chuva mensal, temperatura, altitude); NOAA/GML (CO₂ em Mauna Loa); OpenStax, Contemporary Mathematics; Wikipédia (correlação, desvio padrão, mediana, diagrama de caixa, quarteto de Anscombe); provas do Inep.
+- **Convenções adotadas**: desvio padrão com divisão por n, avisando do n − 1 para amostras; quartis pela mediana de cada metade, avisando que há outras regras; correlação forte a partir de 0,7, avisando que não há limite oficial.
+- **Simplificações avisadas**: anos de chuva do experimento antigo, cidade das cisternas, cabras e canteiros são dados imaginários.
+- **Pendências**: as datas de Galton e Pearson vêm só da Wikipédia; Iezzi não consultado.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
