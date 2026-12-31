@@ -49,12 +49,12 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
-| Português e Literatura | P | 8 | 44 | 28 | 33 |
+| Português e Literatura | P | 8 | 44 | 28 | 44 |
 | Inglês | N | 4 | 16 | 13 | 5 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **332** |
+| **Total** | | **120** | **419** | **396** | **343** |
 
 ## Física
 
@@ -894,12 +894,12 @@ Matriz do Enem: Linguagens.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| P3.1 | Gêneros e tipos textuais | P2.1 | generos-textuais | – | LP01, LP49 | H1, H18 | a fazer |
-| P3.2 | A narrativa e os tipos de discurso | P3.1 | tipos-de-discurso | – | LP07, LP49 | H16, H18 | a fazer |
-| P3.3 | Notícia, reportagem e checagem de fatos | P3.1 | checagem-de-noticias | – | LP36, LP38, LP39, LP40 | H21, H23, H24 | a fazer |
-| P3.4 | Textos multimodais e publicidade | P3.1 | textos-multimodais | – | LP14, LP44, LGG103 | H21, H24 | a fazer |
-| P3.5 | Gêneros digitais | P3.1 | generos-digitais | – | LP20, LP43, LGG701 | H28, H29, H30 | a fazer |
-| P3.6 | Divulgação científica e texto instrucional | P3.1 | – | Do artigo à manchete: o que se perde? | LP31, LP32, LP34 | H18, H23 | a fazer |
+| P3.1 | Gêneros e tipos textuais | P2.1 | generos-textuais | Mesmo assunto, outro gênero; Raio X de um texto | LP01, LP49 | H1, H18 | revisado por IA |
+| P3.2 | A narrativa e os tipos de discurso | P3.1 | tipos-de-discurso | A mesma cena, quatro narradores; O que muda quando o narrador assume a fala | LP07, LP49 | H16, H18 | revisado por IA |
+| P3.3 | Notícia, reportagem e checagem de fatos | P3.1 | checagem-de-noticias | O corte do editor; Boato no grupo | LP36, LP38, LP39, LP40 | H21, H23, H24 | revisado por IA |
+| P3.4 | Textos multimodais e publicidade | P3.1 | textos-multimodais | Onde colocar a câmera?; A letra miúda do anúncio | LP14, LP44, LGG103 | H21, H24 | revisado por IA |
+| P3.5 | Gêneros digitais | P3.1 | generos-digitais | A bolha na tela; O que a foto entrega | LP20, LP43, LGG701 | H28, H29, H30 | revisado por IA |
+| P3.6 | Divulgação científica e texto instrucional | P3.1 | – | Do artigo à manchete: o que se perde?; Instrução à prova de leitor | LP31, LP32, LP34 | H18, H23 | revisado por IA |
 
 ### P4. Gramática e norma-padrão
 

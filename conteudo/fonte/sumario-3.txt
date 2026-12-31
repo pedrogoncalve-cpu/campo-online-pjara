@@ -9,12 +9,12 @@ Denotação, conotação e figuras de linguagem | P2.1 | denotacao-conotacao fig
 Ironia, humor e ambiguidade | P2.2 | ironia-e-humor | “Que pontualidade!”; Uma frase, duas cenas | LP06 | 21 23
 Intertextualidade | P2.1 | intertextualidade | Quanto resta do original? | LP03 LP50 | 16 22
 ## generos Gêneros e textos
-Gêneros e tipos textuais | P2.1 | generos-textuais | | LP01 LP49 | 1 18
-A narrativa e os tipos de discurso | P3.1 | tipos-de-discurso | | LP07 LP49 | 16 18
-Notícia, reportagem e checagem de fatos | P3.1 | checagem-de-noticias | | LP36 LP38 LP39 LP40 | 21 23 24
-Textos multimodais e publicidade | P3.1 | textos-multimodais | | LP14 LP44 LGG103 | 21 24
-Gêneros digitais | P3.1 | generos-digitais | | LP20 LP43 LGG701 | 28 29 30
-Divulgação científica e texto instrucional | P3.1 | | Do artigo à manchete: o que se perde? | LP31 LP32 LP34 | 18 23
+Gêneros e tipos textuais | P2.1 | generos-textuais | Mesmo assunto, outro gênero; Raio X de um texto | LP01 LP49 | 1 18
+A narrativa e os tipos de discurso | P3.1 | tipos-de-discurso | A mesma cena, quatro narradores; O que muda quando o narrador assume a fala | LP07 LP49 | 16 18
+Notícia, reportagem e checagem de fatos | P3.1 | checagem-de-noticias | O corte do editor; Boato no grupo | LP36 LP38 LP39 LP40 | 21 23 24
+Textos multimodais e publicidade | P3.1 | textos-multimodais | Onde colocar a câmera?; A letra miúda do anúncio | LP14 LP44 LGG103 | 21 24
+Gêneros digitais | P3.1 | generos-digitais | A bolha na tela; O que a foto entrega | LP20 LP43 LGG701 | 28 29 30
+Divulgação científica e texto instrucional | P3.1 | | Do artigo à manchete: o que se perde?; Instrução à prova de leitor | LP31 LP32 LP34 | 18 23
 ## gramatica Gramática e norma-padrão
 Fonética, ortografia e acentuação | | acentuacao-grafica | | LP09 | 27
 Formação de palavras | P4.1 | | Monte a palavra: radical e afixos | LP08 LP10 | 18 27

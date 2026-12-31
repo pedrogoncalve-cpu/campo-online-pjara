@@ -418,6 +418,20 @@ Capítulos: estratégias de leitura; denotação, conotação e figuras de lingu
 - **Fontes**: Wikipédia (implicatura, inferência, conotação, metáfora, metonímia, catacrese, antítese, ironia, ambiguidade, humor, Jonathan Swift, intertextualidade, paródia, Canção do Exílio, Hino Nacional, Oswald de Andrade); Wikisource; Projeto Gutenberg; provas do Inep.
 - **Pendências**: Cereja e Magalhães não consultado; o conteúdo de "Uma modesta proposta" foi resumido de conhecimento geral, e só a data e o caráter satírico foram conferidos; o trecho de Oswald foi conferido apenas na Wikipédia.
 
+## Português: Gêneros e textos (6 capítulos, revisados por IA em 31/12/2026)
+
+Capítulos: gêneros e tipos textuais; narrativa e tipos de discurso; notícia, reportagem e checagem; textos multimodais e publicidade; gêneros digitais; divulgação científica e texto instrucional.
+
+- **Corrigido na revisão**: valores iniciais dos experimentos com separador errado, que deixavam as cenas vazias (o medidor `testes/medir.js` agora barra esse erro em todos os capítulos); erros de transcrição em questões do Enem (2013-102, 2017-7, 2017-14, 2018-38 e 2020-31), inclusive nome de autor e endereço da fonte; textos que passavam da borda em duas figuras e em três cenas.
+- **Questões oficiais (15)**: gabaritos conferidos com os do Inep e textos comparados com as provas, por script ou pela imagem da página (2011, 2017 e 2018).
+- **Texto literário**: dois trechos de *Vidas secas* (Graciliano Ramos, morto em 1953; domínio público desde 1/1/2024), conferidos por script com a 1ª edição, de 1938, no Wikisource. Só a grafia foi atualizada.
+- **Contas conferidas por script**: parcelas com juros (tabela Price), custo por dia e soma das rodadas do boato.
+- **Experimentos novos (12)**: gênero por propósito e lugar, tipos frase a frase, quatro narradores, passagem para o indireto, corte do editor, boato no grupo, plano e ângulo, letra miúda, bolha, foto publicada, do artigo à manchete e instrução. Todos os desafios têm solução nos controles e não começam cumpridos.
+- **Simplificações avisadas**: boato sem repetição de pessoas e com todos na média; regra da bolha com números inventados; pontuação da checagem e porcentagem de compreensão só ilustrativas; pesquisa sobre sono inventada; efeitos de plano e ângulo são tendências.
+- **Divergências indicadas**: publicidade e propaganda como sinônimos ou não; tamanho do efeito das bolhas; limites do termo *fake news*.
+- **Fontes**: Código de Defesa do Consumidor (edição do Ministério da Justiça, 2013), nota da Senacon (18/6/2025), Wikipédia (verbetes citados em cada capítulo), Wikisource e provas do Inep.
+- **Pendências**: Cereja e Magalhães e Bakhtin não consultados diretamente; o estudo da *Science* (2018) foi conferido só em resumos da busca, sem ler o artigo; a origem da pirâmide invertida varia entre as fontes; efeito de bolha e resultados de inteligência artificial sem artigo de referência; o texto do Código do Consumidor é de edição de 2013.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
