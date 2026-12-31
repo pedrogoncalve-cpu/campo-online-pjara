@@ -606,6 +606,16 @@ Estado: revisado por IA. Dois capítulos, 1 experimento novo (`lei-de-hess`) e 3
 - **Enem:** 2015 84; 2016 50; 2017 124; 2019 (2ª aplicação) 120 e 122; 2022 (2ª aplicação) 121, conferidas na prova oficial.
 - **Avisos no texto:** cal virgem queima a pele e os olhos; energia de ligação é estimativa; poder calorífico e rendimento são valores típicos; biogás em m³.
 
+## Química: Cinética (Unidade 12)
+
+Estado: revisado por IA. Um capítulo, 1 experimento novo (`caminho-do-catalisador`) e 2 antigos (`comprimido-efervescente`, `leite-azedo`).
+
+- **Fontes abertas:** OpenStax *Chemistry 2e*, capítulo 12 (dados da decomposição da água oxigenada a 40 °C, fatores, leis de velocidade, colisões, mecanismos e catálise).
+- **Corrigido na revisão:** figura dos choques refeita, porque as setas se confundiam entre os pares; rótulo de controle que passava da margem; conta que estourava no celular.
+- **Contas por script:** exemplos, questões e os três desafios (relação de Arrhenius com R = 8,314 J/(mol·K)).
+- **Enem:** 2020 96, 2020 (2ª aplicação) 114 e 2019 122, conferidas na prova oficial.
+- **Avisos no texto:** a regra dos 10 °C é estimativa; a queda de 30% na energia de ativação e o número de bolinhas são ilustrativos; leite cru deve ser fervido.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

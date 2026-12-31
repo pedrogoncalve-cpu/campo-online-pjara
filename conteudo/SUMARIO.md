@@ -399,7 +399,7 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| Q12.1 | Velocidade das reações e catálise | Q5.1, Q10.1 | comprimido-efervescente, leite-azedo | O caminho da energia com e sem catalisador | CNT101, CNT205 | H17, H24 | a fazer |
+| Q12.1 | Velocidade das reações e catálise | Q5.1, Q10.1 | comprimido-efervescente, leite-azedo | O caminho da energia com e sem catalisador | CNT101, CNT205 | H17, H24 | revisado por IA |
 
 ### Q13. Equilíbrio químico
 
