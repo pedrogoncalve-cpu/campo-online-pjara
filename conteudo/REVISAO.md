@@ -658,6 +658,18 @@ Estado: revisado por IA. Seis capítulos, 1 experimento novo (`monte-a-cadeia-de
 - **Avisos no texto:** zigue-zague no plano; tempo de decomposição de plástico é estimativa grosseira; garapa tratada como glicose; método oficial da proveta tem correção; talidomida se interconverte no corpo; soda cáustica; não queimar plástico.
 - **Pendências:** o teor de etanol na gasolina (E32) vence no início de 2027 e pode mudar: conferir. Pontos de ebulição dos álcoois de 4 carbonos e de fusão dos ácidos oleico e elaídico são valores de tabela usuais, não conferidos em fonte aberta nesta sessão.
 
+## Biologia: Moléculas da vida (Unidade 1)
+
+Estado: revisado por IA. Três capítulos, 2 experimentos novos (`planeje-um-experimento`, `a-proteina-que-se-dobra`) e 2 antigos (`laboratorio-dos-alimentos`, `coalho-do-queijo`).
+
+- **Fontes abertas:** OpenStax *Biology 2e*, seções 1.1, 1.2, 2.2, 3.2 a 3.4 e 6.5; Lei 14.874/2024 (texto no Portal Gov.br); Anvisa (iodo no sal, RDC 604/2022); Ministério da Agricultura (arroz e feijão); Wikipédia (James Lind, escorbuto, ensaio clínico, vitaminas, quimosina, intolerância à lactose, aminoácidos essenciais, anemia falciforme).
+- **Corrigido na revisão:** a abertura dizia que o escorbuto matava mais que as batalhas, sem fonte (agora usa a estimativa de até metade da tripulação); rótulo da ligação peptídica encoberto; valores iniciais do coalho; na questão 2018 96, já no app, "natureza apoiar" virou "natureza apolar".
+- **Contas por script:** suor, iodo, amido, rótulo, energia do leite, glicogênio, peptídeo, enzima e sequências possíveis; e as 12 repetições do experimento controlado para 5 tamanhos de grupo (com o pó sem efeito, 2 alarmes falsos em 12 com 2 plantas e nenhum a partir de 4).
+- **Enem:** 2012 75 e 79, 2014 47 e 75, 2016 53, 2020 129 e 2023 92, conferidas na prova oficial; e 2014 78, 2018 96, 2022 120 e 2024 102, já no app.
+- **Temas com discussão:** se o vírus é um ser vivo aparece como questão de definição, com as duas posições.
+- **Avisos no texto:** plantas sorteadas pelo programa; proteína de 16 aminoácidos com números inventados; curvas de pH esquemáticas; reagentes de laboratório; suplementos só com orientação.
+- **Pendência:** os detalhes do teste de Lind (12 marinheiros, 6 duplas, 6 dias) vêm da Wikipédia; conferir no tratado de 1753.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

@@ -440,9 +440,9 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| B1.1 | A ciência que estuda a vida | – | – | Planeje um experimento controlado | CNT301, CNT202 | H3, H15 | a fazer |
-| B1.2 | Água, sais, carboidratos e lipídios | Q4.3 | laboratorio-dos-alimentos | – | CNT202 | H14, H17 | a fazer |
-| B1.3 | Proteínas, enzimas e vitaminas | B1.2 | coalho-do-queijo | A proteína que se dobra | CNT202, CNT207 | H14, H15 | a fazer |
+| B1.1 | A ciência que estuda a vida | – | – | Planeje um experimento controlado | CNT301, CNT202 | H3, H15 | revisado por IA |
+| B1.2 | Água, sais, carboidratos e lipídios | Q4.3 | laboratorio-dos-alimentos | – | CNT202 | H14, H17 | revisado por IA |
+| B1.3 | Proteínas, enzimas e vitaminas | B1.2 | coalho-do-queijo | A proteína que se dobra | CNT202, CNT207 | H14, H15 | revisado por IA |
 
 ### B2. Citologia e metabolismo
 
