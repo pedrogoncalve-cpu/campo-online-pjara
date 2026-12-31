@@ -97,8 +97,8 @@ Inequações e funções por partes | M3.2 M3.3 | | A conta de água, faixa por 
 Função exponencial | M3.1 M1.2 | galinhas-exponencial | A base manda no crescimento; Quanto remédio ainda resta? | MAT304 MAT403 | 19 20 21
 Logaritmos e função logarítmica | M3.5 | tempo-para-dobrar | O logaritmo é o espelho da exponencial; Compare dois terremotos; Da concentração ao pH | MAT305 MAT403 | 19 20 21
 ## sequencias Sequências
-Progressão aritmética | M3.2 | covas-em-pa | | MAT507 | 2
-Progressão geométrica | M3.5 | palma-em-pg | | MAT508 | 2
+Progressão aritmética | M3.2 | covas-em-pa | Estacas e espaços da cerca; Duas escadas fazem um retângulo | MAT507 | 2
+Progressão geométrica | M3.5 | palma-em-pg | Um centavo que dobra todo dia; Os grãos de trigo no tabuleiro; Infinitos quiques, distância finita | MAT508 | 2
 ## financeira Matemática financeira
 Juros simples e compostos | M1.5 M3.2 M3.5 | juros-simples-compostos | | MAT303 | 3 4 5
 Financiamentos, inflação e planejamento | M5.1 | financiamento | O orçamento do mês e a inflação | MAT101 MAT104 MAT203 | 4 5

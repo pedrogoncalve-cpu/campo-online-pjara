@@ -42,7 +42,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
-| Matemática | M | 13 | 45 | 39 | 45 |
+| Matemática | M | 13 | 45 | 39 | 50 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **260** |
+| **Total** | | **120** | **419** | **396** | **265** |
 
 ## Física
 
@@ -235,8 +235,8 @@ Matriz do Enem: Matemática.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| M4.1 | Progressão aritmética | M3.2 | covas-em-pa | – | MAT507 | H2 | a fazer |
-| M4.2 | Progressão geométrica | M3.5 | palma-em-pg | – | MAT508 | H2 | a fazer |
+| M4.1 | Progressão aritmética | M3.2 | covas-em-pa | Estacas e espaços da cerca; Duas escadas fazem um retângulo | MAT507 | H2 | revisado por IA |
+| M4.2 | Progressão geométrica | M3.5 | palma-em-pg | Um centavo que dobra todo dia; Os grãos de trigo no tabuleiro; Infinitos quiques, distância finita | MAT508 | H2 | revisado por IA |
 
 ### M5. Matemática financeira
 

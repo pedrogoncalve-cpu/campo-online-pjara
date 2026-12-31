@@ -248,6 +248,21 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 - Gráficos do trator, doce de leite, preço do queijo, tempo de dobrar, galinhas e pistão dos gases: as marcas dos eixos eram números quebrados (2.520, 1.512) em letra de 9 px. Agora são redondas, com letra de 15 a 22 px. A curva não sai mais do quadro, e os quadros laterais cresceram.
 - Teste do livro: a busca de solução dos desafios varre todas as mudanças em até dois controles antes de sortear. O desafio do doce de leite aparecia como impossível só por falta de sorte no sorteio.
 
+## Matemática: Sequências (2 capítulos, revisados por IA em 31/12/2026)
+
+- **Fontes abertas**: OpenStax, *College Algebra 2e* (seções de sequências, PA, PG e somas), só para consulta; Wikipédia (progressão aritmética, progressão geométrica, Gauss, número triangular, Fibonacci, xadrez, paradoxos de Zenão, Zenão de Eleia); provas e gabaritos do Enem (Inep).
+- **Contas**: 86 conferidas por script (exemplos, questões, desafios e Enem).
+- **Enem**: 10 questões com gabarito conferido no Inep; duas (2018-141 e 2018-162) já estavam no banco do app. Figuras recortadas das provas oficiais em quatro delas.
+- **Experimentos novos (5)**: estacas da cerca, duas escadas, trigo no tabuleiro, duas propostas de pagamento e bola que quica. Todos os desafios têm solução nos controles e não começam cumpridos.
+- **Corrigido**: o desafio das covas pedia 450 covas e aceitava 13 fileiras, que dão 442; agora pede 330, com 11 fileiras. A história de Gauss passou a ser dita de veracidade duvidosa. O termo geral e a soma da PA só são do 1º e do 2º grau quando a razão não é zero.
+- **Avisado no texto**: 25 grãos de trigo por grama é aproximação; a palma supõe que todas as mudas pegam; a bola real não recupera sempre a mesma fração; a notícia que triplica perde força na vida real.
+- **Pendências**: livro do Iezzi não consultado; fatos históricos conferidos só na Wikipédia.
+
+### No app (Unidade 4)
+
+- `covas-em-pa` e `palma-em-pg`: letras de 9,5 a 12 px passaram a 17 a 21 px. Na palma com razão 1, a fórmula mostrada dividia por zero; agora mostra n vezes o primeiro termo.
+- Enem 2018, questão 162: “2_n_ competidores” corrigido para 2n.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
