@@ -42,7 +42,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
-| Matemática | M | 13 | 45 | 39 | 93 |
+| Matemática | M | 13 | 45 | 39 | 100 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **308** |
+| **Total** | | **120** | **419** | **396** | **315** |
 
 ## Física
 
@@ -300,10 +300,10 @@ Matriz do Enem: Matemática.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| M12.1 | Princípios de contagem | M1.1 | consorcio-combinatoria | – | MAT310 | H2, H4 | a fazer |
-| M12.2 | Permutações, arranjos e combinações | M12.1 | – | Caminhos na malha e o triângulo de Pascal | MAT310 | H2, H4 | a fazer |
-| M12.3 | Probabilidade | M12.1, M2.1 | dados-da-quermesse | – | MAT311, MAT312, MAT511 | H28, H29, H30 | a fazer |
-| M12.4 | Probabilidade condicional e distribuição binomial | M12.2, M12.3 | germinacao | O teste positivo está certo? | MAT312 | H28, H29, H30 | a fazer |
+| M12.1 | Princípios de contagem | M1.1 | – | A árvore das escolhas; Quantas senhas existem?; A bandeira de faixas | MAT310 | H2, H4 | revisado por IA |
+| M12.2 | Permutações, arranjos e combinações | M12.1 | consorcio-combinatoria | Trocar as letras de lugar; Caminhos na malha e o triângulo de Pascal | MAT310 | H2, H4 | revisado por IA |
+| M12.3 | Probabilidade | M12.1, M12.2 | dados-da-quermesse | Um evento ou outro; A moeda e os grandes números | MAT311, MAT312, MAT511 | H28, H29, H30 | revisado por IA |
+| M12.4 | Probabilidade condicional e distribuição binomial | M12.2, M12.3 | germinacao | O teste positivo está certo?; Quantas sementes vão nascer? | MAT312 | H28, H29, H30 | revisado por IA |
 
 ### M13. Complementos do ensino médio
 

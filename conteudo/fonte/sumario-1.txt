@@ -130,10 +130,10 @@ Média, mediana e moda | M11.1 | producao-media-mediana media-ponderada | Cinco 
 Medidas de dispersão | M11.2 | chuvas | O desvio de cada dado; A chuva se espalha pelo ano? | MAT316 MAT407 | 27 28 29
 Correlação e reta de tendência | M11.1 M3.2 | | Do acaso à reta; Ajuste a reta aos pontos; Um ponto muda a reta | MAT510 | 24 25
 ## probabilidade Combinatória e probabilidade
-Princípios de contagem | M1.1 | consorcio-combinatoria | | MAT310 | 2 4
-Permutações, arranjos e combinações | M12.1 | | Caminhos na malha e o triângulo de Pascal | MAT310 | 2 4
-Probabilidade | M12.1 M2.1 | dados-da-quermesse | | MAT311 MAT312 MAT511 | 28 29 30
-Probabilidade condicional e distribuição binomial | M12.2 M12.3 | germinacao | O teste positivo está certo? | MAT312 | 28 29 30
+Princípios de contagem | M1.1 | | A árvore das escolhas; Quantas senhas existem?; A bandeira de faixas | MAT310 | 2 4
+Permutações, arranjos e combinações | M12.1 | consorcio-combinatoria | Trocar as letras de lugar; Caminhos na malha e o triângulo de Pascal | MAT310 | 2 4
+Probabilidade | M12.1 M12.2 | dados-da-quermesse | Um evento ou outro; A moeda e os grandes números | MAT311 MAT312 MAT511 | 28 29 30
+Probabilidade condicional e distribuição binomial | M12.2 M12.3 | germinacao | O teste positivo está certo?; Quantas sementes vão nascer? | MAT312 | 28 29 30
 ## complementos Complementos do ensino médio
 Números complexos | M3.3 M7.3 | | O número que gira no plano | - | -
 Polinômios e equações algébricas | M3.3 M13.1 | | As raízes no gráfico | - | -

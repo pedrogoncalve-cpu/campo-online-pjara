@@ -365,6 +365,19 @@ Estado: revisado por IA.
 - **Simplificações avisadas**: anos de chuva do experimento antigo, cidade das cisternas, cabras e canteiros são dados imaginários.
 - **Pendências**: as datas de Galton e Pearson vêm só da Wikipédia; Iezzi não consultado.
 
+### Matemática, Unidade 12: Combinatória e probabilidade (4 capítulos)
+
+Estado: revisado por IA.
+
+- **Contas**: 197 conferências por script (exemplos, 48 questões, 18 do Enem e gabaritos oficiais), quase todas por contagem direta dos casos, sem erro no fim.
+- **Corrigido na revisão**: a roda em volta da mesa era definida só por "quem está ao lado de quem", o que juntaria rodas espelhadas; na árvore do teste, os sinais + e − pareciam sinais de número; uma questão dependia do enunciado da anterior; fórmulas largas divididas a 360 px; rótulos que encostavam na borda.
+- **Experimentos novos (9)**: árvore das escolhas, senhas, bandeira de faixas, anagramas, caminhos e triângulo de Pascal, um evento ou outro, moeda e grandes números, teste positivo e distribuição binomial. Todos os desafios têm solução nos controles e não começam cumpridos.
+- **Cenas antigas refeitas com letra maior**: consórcio de plantas, dados da quermesse e germinação.
+- **Fontes**: OpenStax, Contemporary Mathematics e College Algebra 2e; Wikipédia (placas de veículos, casa dos pombos, triângulo de Pascal, probabilidade, lei dos grandes números, Bayes, binomial); provas do Inep.
+- **Simplificações avisadas**: sementes tratadas como independentes; total de placas é o máximo teórico; a doença do gado e os números do teste são imaginários.
+- **Enem 2021, questão 142**: conferida na página original (dardos), porque o texto do banco tinha erros de leitura.
+- **Pendências**: formato das placas e fatos históricos (Bayes, Bernoulli, triângulo na China) só na Wikipédia; Iezzi não consultado.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

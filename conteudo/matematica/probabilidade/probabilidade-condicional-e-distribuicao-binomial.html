@@ -1,0 +1,118 @@
+<script type="application/json" data-j="meta">
+{"capa": {"exp": "barras-da-binomial", "v": "n=10,p=80,k=8"}, "pre": ["matematica/probabilidade/probabilidade|Probabilidade", "matematica/probabilidade/permutacoes-arranjos-e-combinacoes|Permutações, arranjos e combinações"], "bncc": ["EM13MAT312"], "enem": [{"y": 2019, "n": 173, "c": ["Em um determinado ano, os computadores da receita federal de um país identificaram como inconsistentes 20% das declarações de imposto de renda que lhe foram encaminhadas. Uma declaração é classificada como inconsistente quando apresenta algum tipo de erro ou conflito nas informações prestadas. Essas declarações consideradas inconsistentes foram analisadas pelos auditores, que constataram que 25% delas eram fraudulentas. Constatou-se, ainda, que, dentre as declarações que não apresentaram inconsistências, 6,25% eram fraudulentas."], "f": [], "i": "Qual é a probabilidade de, nesse ano, a declaração de um contribuinte ser considerada inconsistente, dado que ela era fraudulenta?", "o": ["0,0500", "0,1000", "0,1125", "0,3125", "0,5000"], "a": 4, "r": "Inconsistente e fraudulenta: 0,20 · 0,25 = 0,05. Sem inconsistência e fraudulenta: 0,80 · 0,0625 = 0,05. Entre as fraudulentas, que somam 0,10, metade é inconsistente: 0,5000."}, {"y": 2017, "n": 179, "c": ["Um morador de uma região metropolitana tem 50% de probabilidade de atrasar-se para o trabalho quando chove na região; caso não chova, sua probabilidade de atraso é de 25%. Para um determinado dia, o serviço de meteorologia estima em 30% a probabilidade da ocorrência de chuva nessa região."], "f": [], "i": "Qual é a probabilidade de esse morador se atrasar para o serviço no dia para o qual foi dada a estimativa de chuva?", "o": ["0,075", "0,150", "0,325", "0,600", "0,800"], "a": 2, "r": "Com chuva: 0,30 · 0,50 = 0,150. Sem chuva: 0,70 · 0,25 = 0,175. Os casos se excluem: 0,150 + 0,175 = 0,325."}, {"y": 2015, "n": 168, "c": ["Em uma escola, a probabilidade de um aluno compreender e falar inglês é de 30%. Três alunos dessa escola, que estão em fase final de seleção de intercâmbio, aguardam, em uma sala, serem chamados para uma entrevista. Mas, ao invés de chamá-los um a um, o entrevistador entra na sala e faz, oralmente, uma pergunta em inglês que pode ser respondida por qualquer um dos alunos."], "f": [], "i": "A probabilidade de o entrevistador ser entendido e ter sua pergunta oralmente respondida em inglês é", "o": ["23,7%", "30,0%", "44,1%", "65,7%", "90,0%"], "a": 3, "r": "Basta que pelo menos um fale inglês. Nenhum fala: 0,7³ = 0,343. Então 1 − 0,343 = 65,7%. O valor 44,1% é a chance de exatamente um falar."}, {"y": 2021, "n": 142, "c": ["O organizador de uma competição de lançamento de dardos pretende tornar o campeonato mais competitivo. Pelas regras atuais da competição, numa rodada, o jogador lança 3 dardos e pontua caso acerte pelo menos um deles no alvo. O organizador considera que, em média, os jogadores têm, em cada lançamento, \\(\\tfrac{1}{2}\\) de probabilidade de acertar um dardo no alvo.", "A fim de tornar o jogo mais atrativo, planeja modificar as regras de modo que a probabilidade de um jogador pontuar em uma rodada seja igual ou superior a \\(\\tfrac{9}{10}\\). Para isso, decide aumentar a quantidade de dardos a serem lançados em cada rodada."], "f": [], "i": "Com base nos valores considerados pelo organizador da competição, a quantidade mínima de dardos que devem ser disponibilizados em uma rodada para tornar o jogo mais atrativo é", "o": ["2.", "4.", "6.", "9.", "10."], "a": 1, "r": "A chance de errar todos os n dardos é (1/2)ⁿ, e deve ser no máximo 1/10. Com 3 dardos, 1/8 ainda é maior que 1/10. Com 4, 1/16 já serve: 15/16 = 93,75%."}, {"y": 2014, "n": 164, "c": ["O psicólogo de uma empresa aplica um teste para analisar a aptidão de um candidato a determinado cargo. O teste consiste em uma série de perguntas cujas respostas devem ser verdadeiro ou falso e termina quando o psicólogo fizer a décima pergunta ou quando o candidato der a segunda resposta errada. Com base em testes anteriores, o psicólogo sabe que a probabilidade de o candidato errar uma resposta é 0,20."], "f": [], "i": "A probabilidade de o teste terminar na quinta pergunta é", "o": ["0,02048.", "0,08192.", "0,24000.", "0,40960.", "0,49152."], "a": 1, "r": "O segundo erro deve ocorrer na quinta pergunta. Então, nas quatro primeiras há exatamente um erro: 4 · 0,2 · 0,8³ = 0,4096. Depois, um erro na quinta: 0,4096 · 0,2 = 0,08192."}], "ref": ["KIRK, D. <i>Contemporary Mathematics</i>. Houston: OpenStax, 2023. Seções “Conditional Probability and the Multiplication Rule” e “The Binomial Distribution”. Consulta em dezembro de 2026.", "WIKIPÉDIA. <i>Teorema de Bayes</i>. pt.wikipedia.org. Consulta em dezembro de 2026.", "WIKIPÉDIA. <i>Distribuição binomial</i>. pt.wikipedia.org. Consulta em dezembro de 2026.", "INEP. <i>Enem</i>: provas e gabaritos de 2014, 2015, 2017, 2019 e 2021."]}
+</script>
+<header>
+<p>Um teste para uma doença do gado acerta 95 vezes em cada 100, tanto nos animais doentes como nos sadios. Uma vaca foi testada, e deu positivo. A chance de ela estar doente é de 95%?</p>
+<p>Quase todo mundo diz que sim. A resposta pode ser bem menor, e depende de um dado que o texto não informou: quantos animais do rebanho têm a doença. Este capítulo trata do que muda na chance quando se sabe mais alguma coisa.</p>
+</header>
+
+<section data-t="Condicional">
+<h2>Saber algo muda a chance</h2>
+<p>Um dado foi lançado e ficou escondido. A chance de ter saído 6 é \(\tfrac16\). Alguém espia e conta: “saiu um número par”. Agora só restam 2, 4 e 6, e a chance passa a ser \(\tfrac13\).</p>
+<p>A <b>probabilidade condicional</b> de \(A\), sabendo que \(B\) ocorreu, é escrita \(P(A\mid B)\). O que já se sabe reduz o espaço amostral: só contam os casos que estão em \(B\).</p>
+\[P(A\mid B)=\frac{P(A\cap B)}{P(B)}\]
+<p>Expressões como “sabendo que”, “dado que” e “entre os que” avisam que o total mudou.</p>
+<div class="ex"><h3>Exemplo resolvido 1: o transporte escolar</h3>
+<p>Numa turma de 40 estudantes, alguns usam o transporte escolar:</p>
+<table class="tab"><tr><th></th><th>Usam</th><th>Não usam</th></tr><tr><td>Zona rural</td><td>18</td><td>6</td></tr><tr><td>Zona urbana</td><td>4</td><td>12</td></tr></table>
+<p>Sorteia-se um estudante. Sabendo que ele usa o transporte, qual é a probabilidade de que more na zona rural?</p>
+<p>Só contam os que usam: \(18+4=22\). Destes, 18 são da zona rural.</p>
+\[P(R\mid T)=\frac{18}{22}\approx 81{,}8\%\]
+<p>E, sabendo que mora na zona rural, qual é a probabilidade de que use o transporte? Agora o total é \(18+6=24\):</p>
+\[P(T\mid R)=\frac{18}{24}=75\%\]</div>
+<p>As duas perguntas parecem iguais, mas não são. Trocar a condição pelo resultado é o erro mais comum do assunto.</p>
+</section>
+
+<section data-t="Multiplicação">
+<h2>Um evento e depois outro</h2>
+<p>Isolando o numerador da fórmula, chega-se à <b>regra da multiplicação</b>:</p>
+\[P(A\cap B)=P(A)\cdot P(B\mid A)\]
+<p>Em palavras: a chance de ocorrerem os dois é a do primeiro vezes a do segundo, já sabendo que o primeiro ocorreu.</p>
+<div class="ex"><h3>Exemplo resolvido 2: duas bolas</h3>
+<p>Uma urna tem 5 bolas vermelhas e 3 azuis. Tiram-se duas, uma após a outra, sem devolver a primeira. Qual é a probabilidade de as duas serem vermelhas?</p>
+<p>Na primeira retirada, \(\tfrac58\). Se saiu vermelha, restam 7 bolas, e 4 são vermelhas: \(\tfrac47\).</p>
+\[\frac58\cdot\frac47=\frac{20}{56}=\frac{5}{14}\approx 35{,}7\%\]
+<p>Se a primeira bola voltasse para a urna, a segunda chance continuaria \(\tfrac58\), e o resultado seria \(\tfrac{25}{64}\approx 39{,}1\%\).</p></div>
+</section>
+
+<section data-t="Independência">
+<h2>Quando um não interfere no outro</h2>
+<p>Com reposição, a primeira bola não muda a chance da segunda. Os eventos são <b>independentes</b>: \(P(B\mid A)=P(B)\). Nesse caso, basta multiplicar:</p>
+\[P(A\cap B)=P(A)\cdot P(B)\]
+<p>Independente não é o mesmo que mutuamente exclusivo. Se dois eventos possíveis se excluem, a ocorrência de um derruba a chance do outro para zero. É o oposto de não interferir.</p>
+<p>A independência é uma suposição, e precisa ser defendida. Duas sementes da mesma cova recebem a mesma chuva e o mesmo sol. Se faltar água, as duas podem falhar juntas. O experimento a seguir admite que cada semente germina ou não sem depender das vizinhas, o que é uma simplificação.</p>
+<div data-exp="germinacao" data-v="p=60,k=2,n=50" data-desafio="Com sementes de 50%, faça a chance de cada cova nascer passar de 85%." data-ok="v.p===50&&r.P>0.85"></div>
+<p>Com sementes de 60%, cada uma falha em 40% dos casos. As duas falham juntas em \(0{,}4\cdot 0{,}4=16\%\). Logo, pelo menos uma nasce em 84% das covas. É por isso que se põe mais de uma semente por cova.</p>
+<div class="ex"><h3>Exemplo resolvido 3: duas bombas</h3>
+<p>Um poço tem duas bombas. Em certo dia, cada uma tem 10% de chance de falhar, e uma falha não depende da outra. Qual é a chance de haver água, ou seja, de pelo menos uma funcionar?</p>
+\[1-0{,}1\cdot 0{,}1=0{,}99=99\%\]
+<p>Se as duas usam a mesma rede elétrica, a conta deixa de valer. Uma queda de energia para as duas.</p></div>
+<p>O mesmo raciocínio explica um resultado famoso. Num grupo de 23 pessoas, a chance de haver pelo menos dois aniversários no mesmo dia passa de 50%. A chance de todos serem diferentes é \(\tfrac{364}{365}\cdot\tfrac{363}{365}\cdots\tfrac{343}{365}\approx 0{,}493\). O contrário vale cerca de 50,7%. Parece muito porque pensamos em alguém com o <b>nosso</b> aniversário, mas são 253 pares possíveis.</p>
+</section>
+
+<section data-t="Teste">
+<h2>De volta ao teste</h2>
+<p>Agora dá para responder à pergunta da abertura. Falta o dado escondido: suponha que 2% do rebanho tenha a doença.</p>
+<div class="ex"><h3>Exemplo resolvido 4: a vaca com teste positivo</h3>
+<figure><svg viewBox="0 0 480 296" role="img" aria-label="Árvore de probabilidades: rebanho, doente ou sadio, teste positivo ou negativo"><rect width="480" height="296" fill="#f7f1ea"/><path d="M70 150L196 70" stroke="#1a1412" stroke-width="3"/><path d="M70 150L196 230" stroke="#1a1412" stroke-width="3"/><path d="M196 70L352 34" stroke="#1a1412" stroke-width="3"/><path d="M196 70L352 106" stroke="#1a1412" stroke-width="3"/><path d="M196 230L352 194" stroke="#1a1412" stroke-width="3"/><path d="M196 230L352 266" stroke="#1a1412" stroke-width="3"/><rect x="4.0" y="130.0" width="102.0" height="40.0" fill="#fffaf3" stroke="#1a1412" stroke-width="2.5"/><text x="54" y="158" font-size="22" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">rebanho</text><rect x="162.0" y="50.0" width="104.0" height="40.0" fill="#f3b9b9" stroke="#1a1412" stroke-width="2.5"/><text x="214" y="78" font-size="22" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">doente</text><rect x="162.0" y="210.0" width="104.0" height="40.0" fill="#cfe3c8" stroke="#1a1412" stroke-width="2.5"/><text x="214" y="238" font-size="22" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">sadio</text><text x="420" y="42" font-size="24" text-anchor="middle" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">(+) 0,019</text><text x="420" y="114" font-size="24" text-anchor="middle" fill="Aprofundamento" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">(−) 0,001</text><text x="420" y="202" font-size="24" text-anchor="middle" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">(+) 0,049</text><text x="420" y="274" font-size="24" text-anchor="middle" fill="Aprofundamento" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">(−) 0,931</text><text x="112" y="88" font-size="22" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">0,02</text><text x="112" y="226" font-size="22" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">0,98</text><text x="306" y="34" font-size="22" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">0,95</text><text x="306" y="122" font-size="22" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">0,05</text><text x="306" y="194" font-size="22" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">0,05</text><text x="306" y="282" font-size="22" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">0,95</text></svg><figcaption>Árvore do exemplo 4. Ao longo de um caminho, multiplique. Os dois caminhos com resultado positivo estão em vermelho, com o sinal (+).</figcaption></figure>
+<p>Doente <b>e</b> positivo: \(0{,}02\cdot 0{,}95=0{,}019\).</p>
+<p>Sadio <b>e</b> positivo: \(0{,}98\cdot 0{,}05=0{,}049\).</p>
+<p>Só interessam os positivos, que somam \(0{,}068\). Entre eles, os doentes são:</p>
+\[P(D\mid +)=\frac{0{,}019}{0{,}068}\approx 27{,}9\%\]</div>
+<p>A conta teve dois passos. Primeiro, a chance total de um positivo, somando todos os caminhos que levam a ele. Essa soma é a <b>probabilidade total</b>. Depois, a parte que vem dos doentes. Sempre que um resultado pode ter mais de uma causa, desenhe a árvore: multiplique ao longo dos ramos e some os caminhos que interessam.</p>
+<p>Pense em 1 000 animais. Cerca de 20 são doentes, e 19 deles dão positivo. Mas há 980 sadios, e 5% deles, 49, também dão positivo. De 68 positivos, 49 são alarme falso. O teste não é ruim. É que os sadios são muitos.</p>
+<div data-exp="teste-positivo" data-v="p=2,s=95,e=95" data-desafio="Mantenha o teste em 95% e 95% e faça o positivo valer mais de 80%." data-ok="r.q>0.8&&v.s===95&&v.e===95"></div>
+<p>O positivo, mesmo assim, traz informação: a chance subiu de 2% para quase 28%. Por isso, em doenças raras, o primeiro teste costuma ser confirmado por outro. A regra que inverte a condição, usada aqui, é o <b>teorema de Bayes</b>, nome que homenageia o inglês Thomas Bayes, do século XVIII.</p>
+</section>
+
+<section data-t="Binomial">
+<h2>Quantos acertos em várias tentativas</h2>
+<p>Plantam-se 5 sementes, cada uma com 80% de chance de germinar. Qual é a chance de nascerem <b>exatamente</b> 4? Uma sequência possível é: nasce, nasce, nasce, nasce, falha. Sua chance é \(0{,}8^4\cdot 0{,}2\). Mas a que falha pode ser qualquer uma das 5. São \(\tbinom54=5\) sequências, todas com a mesma chance.</p>
+<p>Em geral, com \(n\) tentativas independentes e chance \(p\) de sucesso em cada uma, a probabilidade de exatamente \(k\) sucessos é:</p>
+\[P(k)=\binom{n}{k}\,p^k\,(1-p)^{n-k}\]
+<p>Essa é a <b>distribuição binomial</b>. A combinação conta em quais tentativas os sucessos caem. As potências dão a chance de cada sequência.</p>
+<div data-exp="barras-da-binomial" data-v="n=10,p=50,k=5" data-desafio="Com 10 sementes, faça o 8 ser o resultado mais provável e selecione-o." data-ok="v.n===10&&r.k===8&&r.pk===Math.max(...r.B)"></div>
+<p>As barras se concentram perto de \(n\cdot p\), o número médio de sucessos. Com 10 sementes de 80%, a média é 8. Mesmo assim, saem exatamente 8 em só 30% das vezes. O mais provável não é o garantido.</p>
+<div class="ex"><h3>Exemplo resolvido 5: pelo menos quatro</h3>
+<p>Com 5 sementes de 80%, qual é a chance de nascerem pelo menos 4?</p>
+<p>Exatamente 4:</p>
+\[5\cdot 0{,}8^4\cdot 0{,}2=0{,}4096\]
+<p>As 5:</p>
+\[0{,}8^5=0{,}32768\]
+<p>Os casos não se misturam. Some:</p>
+\[0{,}4096+0{,}32768\approx 73{,}7\%\]</div>
+</section>
+
+<section data-t="Resumo">
+<h2>Para não errar e para lembrar</h2>
+<div class="erros"><h3>Erros comuns</h3><ul>
+<li><b>Inverter a condição.</b> \(P(A\mid B)\) e \(P(B\mid A)\) costumam ser diferentes.</li>
+<li><b>Multiplicar sem conferir a independência.</b> Sem reposição, a segunda chance muda.</li>
+<li><b>Esquecer a combinação na binomial.</b> \(0{,}8^4\cdot 0{,}2\) é a chance de uma só sequência.</li>
+<li><b>Ignorar quão rara é a doença</b> ao ler o resultado de um teste.</li>
+</ul></div>
+<div class="sintese"><h3>Resumo</h3><ul>
+<li>“Sabendo que” reduz o total aos casos da condição.</li>
+<li>\(P(A\cap B)=P(A)\cdot P(B\mid A)\).</li>
+<li>Se são independentes, multiplique as probabilidades.</li>
+<li>Pelo menos um sucesso em \(n\) tentativas independentes: \(1-(1-p)^n\).</li>
+<li>Exatamente \(k\) sucessos: distribuição binomial.</li>
+</ul></div>
+</section>
+
+<script type="application/json" data-j="questoes">
+[
+{"n": "Fixação", "p": "Um dado foi lançado e saiu um número maior que 3. A probabilidade de ele ser par é", "o": ["1/6", "1/3", "1/2", "2/3", "5/6"], "a": 3, "r": "Restam 4, 5 e 6. Dois são pares: 2/3."},
+{"n": "Fixação", "p": "Dois eventos independentes têm probabilidades 0,6 e 0,5. A probabilidade de ocorrerem os dois é", "o": ["0,30", "0,55", "0,80", "0,90", "1,10"], "a": 0, "r": "Independentes: 0,6 · 0,5 = 0,30. O valor 0,80 é o de ocorrer pelo menos um."},
+{"n": "Fixação", "p": "Uma urna tem 4 bolas brancas e 6 pretas. Tirou-se uma branca, que não foi devolvida. A probabilidade de a próxima ser branca é", "o": ["3/10", "1/3", "2/5", "4/9", "2/3"], "a": 1, "r": "Restam 9 bolas, e 3 são brancas: 3/9 = 1/3."},
+{"n": "Fixação", "p": "Em qual caso os dois eventos são independentes?", "o": ["Tirar um rei de um baralho e, sem devolvê-lo, tirar outro rei.", "Chover à noite e a estrada de terra amanhecer com lama.", "Estudar para a prova e ser aprovado nela.", "Ser sorteado em primeiro lugar e em segundo, num sorteio sem repetição.", "Sair cara numa moeda e sair 6 num dado."], "a": 4, "r": "A moeda não interfere no dado. Nos outros casos, saber de um muda a chance do outro."},
+{"n": "Aprofundamento", "p": "Uma urna tem 5 bolas vermelhas e 3 azuis. Tiram-se duas, sem reposição. A probabilidade de saírem cores diferentes é", "o": ["15/64", "15/56", "15/28", "9/14", "3/4"], "a": 2, "r": "Vermelha e azul: 5/8 · 3/7 = 15/56. Azul e vermelha: 3/8 · 5/7 = 15/56. Some: 30/56 = 15/28."},
+{"n": "Aprofundamento", "p": "Numa turma, há 30 meninas, das quais 12 usam óculos, e 20 meninos, dos quais 6 usam óculos. Sorteou-se alguém que usa óculos. A probabilidade de ser menina é", "o": ["6/25", "2/5", "3/5", "2/3", "3/4"], "a": 3, "r": "Usam óculos 12 + 6 = 18 pessoas, e 12 são meninas: 12/18 = 2/3. O valor 2/5 responde à pergunta invertida."},
+{"n": "Aprofundamento", "p": "Uma jogadora acerta 80% dos pênaltis, e cada cobrança é independente das outras. A probabilidade de acertar três seguidos é", "o": ["51,2%", "64%", "80%", "96%", "99,2%"], "a": 0, "r": "0,8³ = 0,512. O valor 99,2% é a chance de acertar pelo menos um."},
+{"n": "Aprofundamento", "p": "Uma moeda é lançada 4 vezes. A probabilidade de saírem exatamente 2 caras é", "o": ["6,25%", "25%", "37,5%", "50%", "62,5%"], "a": 2, "r": "\\(\\tbinom{4}{2}\\cdot\\tfrac{1}{16}=\\tfrac{6}{16}\\) = 37,5%."},
+{"n": "Aprofundamento", "p": "A máquina A faz 60% das peças de uma oficina, e 2% delas têm defeito. A máquina B faz o resto, com 5% de defeito. A probabilidade de uma peça qualquer ter defeito é", "o": ["2%", "3,2%", "3,5%", "5%", "7%"], "a": 1, "r": "0,6 · 0,02 + 0,4 · 0,05 = 0,012 + 0,020 = 0,032. A média simples, 3,5%, ignora que A produz mais."},
+{"n": "Desafio", "p": "Numa oficina, a máquina A faz 60% das peças, com 2% de defeito, e a máquina B faz as outras 40%, com 5% de defeito. Uma peça sorteada tem defeito. A probabilidade de ela ter vindo da máquina B é", "o": ["2%", "40%", "50%", "62,5%", "71,4%"], "a": 3, "r": "Defeito vindo de B: 0,020. Defeito no total: 0,032. 0,020/0,032 = 62,5%."},
+{"n": "Desafio", "p": "Uma semente germina em 70% dos casos, sem depender das outras. O menor número de sementes por cova para que a chance de nascer pelo menos uma passe de 97% é", "o": ["2", "3", "4", "5", "7"], "a": 1, "r": "A chance de todas falharem deve ser menor que 3%. Com 2: 0,3² = 9%. Com 3: 0,3³ = 2,7%. Bastam 3."},
+{"n": "Desafio", "p": "Uma prova tem 5 itens de verdadeiro ou falso. Quem chuta todos acerta pelo menos 4 com probabilidade", "o": ["3,125%", "6,25%", "15,625%", "16%", "18,75%"], "a": 4, "r": "Exatamente 4: 5/32. Os 5: 1/32. Total: 6/32 = 18,75%. O valor 15,625% esquece o caso de acertar todos."}
+]
+</script>
