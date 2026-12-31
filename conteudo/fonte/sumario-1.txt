@@ -211,8 +211,8 @@ Reprodução e desenvolvimento embrionário | B3.2 | | Do zigoto ao embrião | C
 Classificação e árvores filogenéticas | B1.1 | | Monte o cladograma | CNT202 CNT208 | 16
 Vírus e bactérias | B4.1 | resistencia-antibioticos | O vírus invade a célula | CNT202 CNT207 | 14 30
 Protozoários, algas e fungos | B4.2 | | Quem fermenta e quem decompõe | CNT202 | 14 30
-Animais invertebrados | B4.1 | bicho-do-sertao | | CNT202 CNT206 | 14 28
-Animais vertebrados | B4.4 | calango-e-cabra | | CNT202 | 16 28
+Animais invertebrados | B4.1 | bicho-do-sertao | Crescer trocando de casca | CNT202 CNT206 | 14 28
+Animais vertebrados | B4.4 | calango-e-cabra | Quantas câmaras tem o coração? | CNT202 | 16 28
 ## plantas Botânica
 Os grupos de plantas | B4.1 B2.5 | | O ciclo de vida das plantas | CNT202 | 16 28
 Flor, fruto, semente e polinização | B5.1 | abelhas-e-polinizacao | | CNT203 CNT206 | 14 28

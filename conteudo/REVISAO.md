@@ -697,6 +697,17 @@ Estado: revisado por IA. Três capítulos, 2 experimentos novos (`siga-os-cromos
 - **Temas com discussão:** uso de células de Henrietta Lacks sem consentimento; embriões e células-tronco; vantagem evolutiva do sexo.
 - **Pendências:** o número de cromossomos da cabra (60) e da abelha (32) e o diâmetro do ovo de sapo (1,2 mm) são valores de tabela usuais, não conferidos em fonte aberta nesta sessão. Falta comparar os gabaritos de 2009 a 2018 com os oficiais.
 
+## Biologia: Diversidade dos seres vivos (Unidade 4)
+
+Estado: revisado por IA. Cinco capítulos, 5 experimentos novos (`monte-o-cladograma`, `o-virus-invade-a-celula`, `quem-fermenta-e-quem-decompoe`, `cresce-trocando-de-casca`, `o-coracao-dos-vertebrados`) e experimentos antigos nos pontos em que cabem (entre eles `bicho-do-sertao` e `calango-e-cabra`).
+
+- **Fontes abertas:** OpenStax *Biology 2e*, capítulos 20 a 24 e 27 a 29; Ministério da Saúde (Chagas, malária, leishmaniose visceral, toxoplasmose, esquistossomose, escorpiões, acidentes ofídicos, primeiros socorros com animais peçonhentos); Wikipédia (Lineu, cladística, vírus, bactéria, bacteriófago, resistência antibiótica, protozoário, algas, fungo, líquen, Fleming, Chagas, aflatoxina, artrópode, inseto, metamorfose, minhoca, anfíbios, réptil, ornitorrinco, tatu-bola-do-nordeste, vertebrados).
+- **Corrigido na revisão:** a parte dos invertebrados era 95% das espécies e passou a 97%, como na fonte; os primeiros socorros seguem agora a página do Ministério da Saúde; saiu a regra de reconhecer serpente pela cabeça, sem fonte lida; "sangue quente" virou "endotérmico"; rótulos encobertos em figuras.
+- **Contas por script:** duplicações, seleção de resistentes, ciclos do vírus, CO₂ da levedura, mudas (6 × 1,4ⁿ e 5 × 1,3⁴), mistura de sangue (88% e 84,5%) e horários do lagarto. As diferenças de DNA do cladograma foram contadas à mão.
+- **Enem:** 2011 87, 2015 72, 2017 92 e 98, 2018 101 e 119, 2019 114, 2020 104 e 118, 2022 121 e 2023 99, entre as novas e as já no app; e 2012 63 e 87, 2015 83, 2018 133, 2019 93 e 2023 95, já no app. O poema da questão de 2011 está encurtado, com aviso, por ter direitos autorais.
+- **Temas com discussão:** se o vírus é vivo; a posição dos eucariontes em relação às arqueias; "protozoário", "alga", "invertebrado", "peixe" e "réptil" aparecem como apelidos, e não como clados.
+- **Avisos no texto:** características com o mesmo peso no cladograma; 100 vírus por célula; um só bolor; número de mudas e tempos simplificados; mistura no coração com números ilustrativos (95% e 60%), sem o controle que sapos e lagartos fazem.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

@@ -44,7 +44,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Física | F | 15 | 63 | 75 | 86 |
 | Matemática | M | 13 | 45 | 39 | 105 |
 | Química | Q | 16 | 36 | 38 | 31 |
-| Biologia | B | 10 | 44 | 40 | 21 |
+| Biologia | B | 10 | 44 | 40 | 23 |
 | História | H | 12 | 44 | 33 | 28 |
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **400** |
+| **Total** | | **120** | **419** | **396** | **402** |
 
 ## Física
 
@@ -466,11 +466,11 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| B4.1 | Classificação e árvores filogenéticas | B1.1 | – | Monte o cladograma | CNT202, CNT208 | H16 | a fazer |
-| B4.2 | Vírus e bactérias | B4.1 | resistencia-antibioticos | O vírus invade a célula | CNT202, CNT207 | H14, H30 | a fazer |
-| B4.3 | Protozoários, algas e fungos | B4.2 | – | Quem fermenta e quem decompõe | CNT202 | H14, H30 | a fazer |
-| B4.4 | Animais invertebrados | B4.1 | bicho-do-sertao | – | CNT202, CNT206 | H14, H28 | a fazer |
-| B4.5 | Animais vertebrados | B4.4 | calango-e-cabra | – | CNT202 | H16, H28 | a fazer |
+| B4.1 | Classificação e árvores filogenéticas | B1.1 | – | Monte o cladograma | CNT202, CNT208 | H16 | revisado por IA |
+| B4.2 | Vírus e bactérias | B4.1 | resistencia-antibioticos | O vírus invade a célula | CNT202, CNT207 | H14, H30 | revisado por IA |
+| B4.3 | Protozoários, algas e fungos | B4.2 | – | Quem fermenta e quem decompõe | CNT202 | H14, H30 | revisado por IA |
+| B4.4 | Animais invertebrados | B4.1 | bicho-do-sertao | Crescer trocando de casca | CNT202, CNT206 | H14, H28 | revisado por IA |
+| B4.5 | Animais vertebrados | B4.4 | calango-e-cabra | Quantas câmaras tem o coração? | CNT202 | H16, H28 | revisado por IA |
 
 ### B5. Botânica
 
