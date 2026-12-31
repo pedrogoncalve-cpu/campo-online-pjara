@@ -42,7 +42,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
-| Matemática | M | 13 | 45 | 39 | 69 |
+| Matemática | M | 13 | 45 | 39 | 76 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **284** |
+| **Total** | | **120** | **419** | **396** | **291** |
 
 ## Física
 
@@ -268,10 +268,10 @@ Matriz do Enem: Matemática.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| M8.1 | Sólidos, vistas e planificações | M6.1 | vistas-e-planificacoes | Cortes do cubo | MAT309 | H6, H7 | a fazer |
-| M8.2 | Prismas e cilindros | M8.1, M6.5 | solidos-geometricos, volume-cisterna | – | MAT309, MAT504 | H8, H9, H12 | a fazer |
-| M8.3 | Pirâmides, cones e esferas | M8.2 | silo-de-milho | Três cones enchem um cilindro | MAT309, MAT504 | H8, H9, H12 | a fazer |
-| M8.4 | Projeções cartográficas e deformações | M8.3 | projecao-de-mercator\* | – | MAT509 | H6, H7 | a fazer |
+| M8.1 | Sólidos, vistas e planificações | M6.1 | vistas-e-planificacoes | Dobre o molde até fechar o sólido; Que figura aparece quando se corta um cubo? | MAT309 | H6, H7 | revisado por IA |
+| M8.2 | Prismas e cilindros | M8.1, M6.5 | solidos-geometricos, volume-cisterna | Cabe uma vara dentro do depósito?; Empurre a pilha: o volume muda? | MAT309, MAT504 | H8, H9, H12 | revisado por IA |
+| M8.3 | Pirâmides, cones e esferas | M8.2 | silo-de-milho | Quantos cones enchem o cilindro?; Meia altura é meia taça?; Dois sólidos, o mesmo corte | MAT309, MAT504 | H8, H9, H12 | revisado por IA |
+| M8.4 | Projeções cartográficas e deformações | M8.3 | projecao-de-mercator\* | O mesmo círculo em três mapas; A reta do mapa é o caminho mais curto? | MAT509 | H6, H7 | revisado por IA |
 
 ### M9. Matrizes e sistemas lineares
 

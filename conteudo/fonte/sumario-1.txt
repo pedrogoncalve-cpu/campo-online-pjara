@@ -114,10 +114,10 @@ Razões trigonométricas no triângulo retângulo | M6.3 | tesoura-do-telhado | 
 Leis dos senos e dos cossenos | M7.1 | | A distância até a outra margem; Todo triângulo cabe num círculo; Abra o ângulo entre duas varas | MAT308 | 8 9
 Ciclo trigonométrico e funções periódicas | M7.1 M3.1 | roda-dagua-seno | O ciclo trigonométrico; Ajuste a onda | MAT306 | 8 20
 ## espacial Geometria espacial
-Sólidos, vistas e planificações | M6.1 | vistas-e-planificacoes | Cortes do cubo | MAT309 | 6 7
-Prismas e cilindros | M8.1 M6.5 | solidos-geometricos volume-cisterna | | MAT309 MAT504 | 8 9 12
-Pirâmides, cones e esferas | M8.2 | silo-de-milho | Três cones enchem um cilindro | MAT309 MAT504 | 8 9 12
-Projeções cartográficas e deformações | M8.3 | *projecao-de-mercator | | MAT509 | 6 7
+Sólidos, vistas e planificações | M6.1 | vistas-e-planificacoes | Dobre o molde até fechar o sólido; Que figura aparece quando se corta um cubo? | MAT309 | 6 7
+Prismas e cilindros | M8.1 M6.5 | solidos-geometricos volume-cisterna | Cabe uma vara dentro do depósito?; Empurre a pilha: o volume muda? | MAT309 MAT504 | 8 9 12
+Pirâmides, cones e esferas | M8.2 | silo-de-milho | Quantos cones enchem o cilindro?; Meia altura é meia taça?; Dois sólidos, o mesmo corte | MAT309 MAT504 | 8 9 12
+Projeções cartográficas e deformações | M8.3 | *projecao-de-mercator | O mesmo círculo em três mapas; A reta do mapa é o caminho mais curto? | MAT509 | 6 7
 ## matrizes Matrizes e sistemas lineares
 Matrizes | M1.1 | matriz-da-feira | Matrizes que movem figuras | MAT301 | 2 25
 Sistemas lineares e determinantes | M1.6 M9.1 | galinhas-e-porcos | | MAT301 | 19 21

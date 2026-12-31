@@ -310,6 +310,21 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 - Tesoura do telhado e roda d’água: cenas refeitas com letras de 21 a 29 px. Na roda, a curva saía do quadro quando o balde mergulhava.
 - “Caibra” corrigido para “caibro” na tesoura do telhado.
 
+## Matemática: Geometria espacial (4 capítulos, revisados por IA em 31/12/2026)
+
+- **Fontes abertas**: OpenStax, *Contemporary Mathematics* e *Prealgebra 2e* (volume e área de superfície), só para consulta; Wikipédia (poliedro, cubo, característica de Euler, princípio de Cavalieri, esfera, teorema egrégio, projeções cartográficas, bandeira da ONU, Groenlândia, África, Islândia e Minas Gerais); contornos dos continentes da Natural Earth, em domínio público; provas e gabaritos do Enem (Inep).
+- **Contas**: 158 conferidas por script (exemplos, questões, desafios e Enem). Os 11 moldes do cubo foram contados por programa.
+- **Enem**: 19 questões. Em 2010-139, o banco usado para achar as questões marcava 5 cm; a conta dá 6 cm, e a prova com respostas confirma a letra B.
+- **Experimentos novos (9)**: molde que se dobra, cortes do cubo, diagonal da caixa, pilha inclinada, três cones, meia taça, corte da esfera, mapa que deforma e caminho no mapa. Todos os desafios têm solução nos controles e não começam cumpridos.
+- **Avisado no texto**: a pilha aparece em degraus; o silo é tratado como cheio até a ponta, com 750 kg/m³; a Terra é tratada como esfera; os mapas do experimento não mostram a Antártida. No debate entre Mercator e Peters, os números ficam separados da interpretação.
+- **Pendências**: livro do Iezzi não consultado; a área da esfera é enunciada sem demonstração.
+
+### No app (Unidade 8)
+
+- Cinco cenas refeitas, com letras maiores: vistas e planificações, sólidos geométricos, cisterna, silo e projeção de Mercator.
+- Vistas e planificações: a casinha tem 10 vértices, 15 arestas e 7 faces (estava 10, 17 e 9), e a vista superior do prisma triangular foi corrigida.
+- Projeção de Mercator: a comparação da Groenlândia com o Brasil estava errada. No mapa, ela aparenta 36 milhões de km², mais que a África; na realidade tem 2,2 milhões.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
