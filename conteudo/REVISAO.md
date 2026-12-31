@@ -596,6 +596,16 @@ Estado: revisado por IA. Três capítulos, 1 experimento novo (`curva-de-solubil
 - **Avisos no texto:** curvas de solubilidade lidas de gráfico; o experimento do soro não é orientação médica e a primeira escolha é o envelope de sais; simulação de agrotóxico não libera água para beber; fórmulas coligativas só para soluções diluídas.
 - **Pendências:** a dose de 3,5 g de sal e 20 g de açúcar por litro, usada na cena antiga, não foi achada em documento atual do Ministério; aparece só como referência do experimento.
 
+## Química: Termoquímica (Unidade 11)
+
+Estado: revisado por IA. Dois capítulos, 1 experimento novo (`lei-de-hess`) e 3 antigos (`cal-virgem-caiacao`, `lenha-ou-gas`, `biodigestor`).
+
+- **Fontes abertas:** OpenStax *Chemistry 2e*, seções 5.1, 5.2, 5.3 e 7.5 e apêndice G (entalpias de formação e de combustão, energias de ligação); Wikipédia, verbete “Lei de Hess” (data de 1840).
+- **Corrigido na revisão:** duas equações que passavam da largura do celular; pergunta “quantas vezes mais” trocada por “quantas vezes a do etanol”, que não é ambígua.
+- **Contas por script:** exemplos, questões, gráfico de combustíveis e desafios. A hidratação da cal, pelas entalpias de formação, dá −64,5 kJ/mol; o experimento usa −65.
+- **Enem:** 2015 84; 2016 50; 2017 124; 2019 (2ª aplicação) 120 e 122; 2022 (2ª aplicação) 121, conferidas na prova oficial.
+- **Avisos no texto:** cal virgem queima a pele e os olhos; energia de ligação é estimativa; poder calorífico e rendimento são valores típicos; biogás em m³.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

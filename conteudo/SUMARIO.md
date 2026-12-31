@@ -392,8 +392,8 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| Q11.1 | Entalpia e calor das reações | Q5.1, F8.3 | cal-virgem-caiacao | – | CNT101, CNT306 | H17, H21 | a fazer |
-| Q11.2 | Lei de Hess, combustíveis e energia | Q11.1 | lenha-ou-gas, biodigestor | O caminho não importa: lei de Hess | CNT106, CNT309 | H23, H25, H26 | a fazer |
+| Q11.1 | Entalpia e calor das reações | Q5.1, F8.3 | cal-virgem-caiacao | – | CNT101, CNT306 | H17, H21 | revisado por IA |
+| Q11.2 | Lei de Hess, combustíveis e energia | Q11.1 | lenha-ou-gas, biodigestor | O caminho não importa: lei de Hess | CNT106, CNT309 | H23, H25, H26 | revisado por IA |
 
 ### Q12. Cinética química
 
