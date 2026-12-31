@@ -371,8 +371,8 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| Q8.1 | Massa molar e mol | Q2.2, M1.2 | bancada-do-mol | – | CNT101, CNT301 | H17, H25 | a fazer |
-| Q8.2 | Cálculos estequiométricos | Q8.1, Q5.1, M1.4 | ureia-no-milho, botijao-e-co2 | O reagente que acaba primeiro | CNT101, CNT105 | H17, H25 | a fazer |
+| Q8.1 | Massa molar e mol | Q2.2, M1.2 | bancada-do-mol, ureia-no-milho | – | CNT101, CNT301 | H17, H25 | revisado por IA |
+| Q8.2 | Cálculos estequiométricos | Q8.1, Q5.1, M1.4 | botijao-e-co2 | O reagente que acaba primeiro | CNT101, CNT105 | H17, H25 | revisado por IA |
 
 ### Q9. Gases
 

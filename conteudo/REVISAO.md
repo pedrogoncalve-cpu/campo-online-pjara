@@ -565,6 +565,16 @@ Estado: revisado por IA. Um capítulo, 1 experimento novo (`metais-em-fila`) e 1
 - **Enem:** 2015 58, 2021 113 e 2022 113, conferidos com os gabaritos do Inep. A figura da 2021 113 foi passada para texto, etapa por etapa.
 - **Avisos no texto:** Nox é convenção; a fila diz a tendência, não a rapidez; porcentagens da ferrugem são ilustrativas.
 
+## Química: Estequiometria (Unidade 8)
+
+Estado: revisado por IA. Dois capítulos, 1 experimento novo (`reagente-limitante`) e 3 antigos (`bancada-do-mol`, `ureia-no-milho`, `botijao-e-co2`).
+
+- **Fontes abertas:** OpenStax *Chemistry 2e*, seções 3.1, 3.2, 4.3 e 4.4 (mol, valor exato de Avogadro, fórmula mínima, limitante, rendimento e o caso do ibuprofeno).
+- **Corrigido na revisão:** `ureia-no-milho` passou para o capítulo de massa molar, onde está a porcentagem em massa; equação do rendimento cortada a 360 px; moléculas de CO₂ encostadas no experimento novo.
+- **Contas por script:** massas molares, exemplos, 24 questões e os 432 casos do experimento (conservação de átomos).
+- **Enem:** 2012 59 e 90, 2013 47, 2014 88, 2017 122, 2021 (2ª aplicação) 99 e 2023 (2ª aplicação) 121. Na 2017 122, as fórmulas estruturais foram trocadas pelos nomes, com aviso.
+- **Avisos no texto:** gás de botijão tratado como butano puro; porcentagens comerciais dos adubos; reação completa no experimento.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

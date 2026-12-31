@@ -163,8 +163,8 @@ Poluição do ar e química da atmosfera | Q6.2 | chuva-acida *aquecimento-globa
 ## oxirreducao Oxirredução
 Número de oxidação e reações redox | Q5.2 Q4.1 | ferrugem | Metais em fila: quem reage com quem | CNT101 CNT307 | 18 24
 ## estequiometria Estequiometria
-Massa molar e mol | Q2.2 M1.2 | bancada-do-mol | | CNT101 CNT301 | 17 25
-Cálculos estequiométricos | Q8.1 Q5.1 M1.4 | ureia-no-milho botijao-e-co2 | O reagente que acaba primeiro | CNT101 CNT105 | 17 25
+Massa molar e mol | Q2.2 M1.2 | bancada-do-mol ureia-no-milho | | CNT101 CNT301 | 17 25
+Cálculos estequiométricos | Q8.1 Q5.1 M1.4 | botijao-e-co2 | O reagente que acaba primeiro | CNT101 CNT105 | 17 25
 ## gases Gases
 Leis dos gases e misturas gasosas | Q8.1 F8.1 | pistao-dos-gases | | CNT102 CNT301 | 17 21
 ## solucoes Soluções
