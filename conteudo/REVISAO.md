@@ -199,6 +199,23 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 - Efeito fotoelétrico e fogos de São João: a cor da luz não batia com o comprimento de onda (600 nm aparecia verde); corrigida. O painel de energia do fóton foi redesenhado.
 - Gêmeos: boneco cobria o nome. Usina nuclear: legenda escondida e barras chamadas de cinzas.
 
+## Matemática: Números, equações e proporcionalidade (6 capítulos, revisados por IA em 31/12/2026)
+
+- **Fontes abertas**: OpenStax, *Contemporary Mathematics* (caps. 3, 5 e 6), *Prealgebra 2e* e *College Algebra 2e* (“Modeling Using Variation”), só para consulta; Wikipédia (raiz quadrada de dois, número irracional, hemácia, Lua, Everest, prefixos do SI, escala cartográfica, Jaguaretama, Ceará, regra de três, engrenagem, porcentagem, papiro de Rhind, Alcuarismi); provas e gabaritos do Inep.
+- **Contas**: 187 conferidas por script (exemplos, questões, experimentos e Enem), sem erro.
+- **Enem**: 28 questões, com gabarito conferido no Inep. Cinco figuras recortadas das provas oficiais (2009-144, 2012-143, 2018-157, 2021-153, 2024-178).
+- **Experimentos novos (11)**: reta com lupa, frações na barra, papel dobrado, cerco da raiz, suco na proporção, área e volume em escala, engrenagens, aumentos e descontos, secagem do capim, truque do número e cercado. Todos os desafios têm solução nos controles e não começam cumpridos.
+- **Ampliação**: na primeira versão, os capítulos 3 a 6 tinham de 987 a 1 127 palavras, abaixo do menor capítulo de Física (1 152). Ganharam teoria (média de razões, soma de razões iguais, grandezas proporcionais a várias ou ao quadrado, porcentagem de porcentagem, lucro sobre custo e sobre venda, expressões algébricas, duas quantidades com uma incógnita), figuras e experimentos, e passaram por nova revisão.
+- **Corrigido**: habilidades da BNCC trocadas no sumário (MAT301 e MAT101 não tratam desses temas nos caps. 1, 3 e 5); fórmulas e escalas que cortavam ou quebravam no celular; rótulos sobre linhas nas figuras.
+- **Avisado no texto**: dobrar papel dezenas de vezes é imaginário; trabalhadores sempre no mesmo ritmo; consumos de água fixos; na secagem, só a água sai; custo fixo na feira.
+- **Pendências**: habilidades do ensino fundamental (EF) não citadas, porque o texto oficial não pôde ser aberto (gov.br recusou os pedidos); livro do Iezzi não consultado.
+
+### No app
+
+- `agua-do-rebanho`: as barras usavam 14 L por pessoa e 4 L por cabra, e a conta, 20 L e 5 L. Agora são iguais, e o dia não passa do total.
+- `escala-do-mapa`: a etiqueta da escala cobria a régua; mudou de lugar, e o quadro de contas ficou maior.
+- Leitor: fórmulas curtas não quebram no meio, e a pontuação fica junto da fórmula.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

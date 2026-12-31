@@ -42,7 +42,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
-| Matemática | M | 13 | 45 | 39 | 22 |
+| Matemática | M | 13 | 45 | 39 | 31 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **237** |
+| **Total** | | **120** | **419** | **396** | **246** |
 
 ## Física
 
@@ -206,12 +206,12 @@ Matriz do Enem: Matemática.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| M1.1 | Conjuntos numéricos e operações | – | – | A reta numérica e a lupa | MAT301 | H1, H3 | a fazer |
-| M1.2 | Potências, raízes e notação científica | M1.1 | ordem-de-grandeza | – | MAT313 | H1, H3 | a fazer |
-| M1.3 | Razão, proporção e escala | M1.1 | escala-do-mapa | – | MAT314 | H11, H12 | a fazer |
-| M1.4 | Regra de três e grandezas proporcionais | M1.3 | regra-de-tres-colheita, agua-do-rebanho | – | MAT301, MAT314 | H15, H16 | a fazer |
-| M1.5 | Porcentagem | M1.3 | feira-ou-atravessador | Aumentos e descontos seguidos | MAT101, MAT203 | H3, H4 | a fazer |
-| M1.6 | Equações e problemas do 1º grau | M1.1 | equacao-na-balanca | – | MAT301 | H19, H21 | a fazer |
+| M1.1 | Conjuntos numéricos e operações | – | – | A reta numérica e a lupa; Somar frações com pedaços iguais | MAT103 | H1, H3 | revisado por IA |
+| M1.2 | Potências, raízes e notação científica | M1.1 | ordem-de-grandeza | O papel que chega à Lua; Cerque a raiz quadrada | MAT313 | H1, H3 | revisado por IA |
+| M1.3 | Razão, proporção e escala | M1.1 | escala-do-mapa | O suco na mesma proporção; O que cresce mais? | MAT314, MAT103 | H11, H12 | revisado por IA |
+| M1.4 | Regra de três e grandezas proporcionais | M1.3 | regra-de-tres-colheita, agua-do-rebanho | Dentes e voltas | MAT314 | H15, H16 | revisado por IA |
+| M1.5 | Porcentagem | M1.3 | feira-ou-atravessador | Aumentos e descontos seguidos; Secar o capim | MAT104, MAT203 | H3, H4 | revisado por IA |
+| M1.6 | Equações e problemas do 1º grau | M1.1 | equacao-na-balanca | O truque do número pensado; O cercado que virou equação | MAT301, MAT302 | H19, H21 | revisado por IA |
 
 ### M2. Conjuntos, lógica e algoritmos
 

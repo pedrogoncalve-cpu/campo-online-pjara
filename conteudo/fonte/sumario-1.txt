@@ -80,12 +80,12 @@ Semicondutores e a tecnologia do dia a dia | F15.2 F13.1 |  | A cor do LED; O pa
 
 # M matematica Matemática MAT
 ## numeros Números, equações e proporcionalidade
-Conjuntos numéricos e operações | | | A reta numérica e a lupa | MAT301 | 1 3
-Potências, raízes e notação científica | M1.1 | ordem-de-grandeza | | MAT313 | 1 3
-Razão, proporção e escala | M1.1 | escala-do-mapa | | MAT314 | 11 12
-Regra de três e grandezas proporcionais | M1.3 | regra-de-tres-colheita agua-do-rebanho | | MAT301 MAT314 | 15 16
-Porcentagem | M1.3 | feira-ou-atravessador | Aumentos e descontos seguidos | MAT101 MAT203 | 3 4
-Equações e problemas do 1º grau | M1.1 | equacao-na-balanca | | MAT301 | 19 21
+Conjuntos numéricos e operações | | | A reta numérica e a lupa; Somar frações com pedaços iguais | MAT103 | 1 3
+Potências, raízes e notação científica | M1.1 | ordem-de-grandeza | O papel que chega à Lua; Cerque a raiz quadrada | MAT313 | 1 3
+Razão, proporção e escala | M1.1 | escala-do-mapa | O suco na mesma proporção; O que cresce mais? | MAT314 MAT103 | 11 12
+Regra de três e grandezas proporcionais | M1.3 | regra-de-tres-colheita agua-do-rebanho | Dentes e voltas | MAT314 | 15 16
+Porcentagem | M1.3 | feira-ou-atravessador | Aumentos e descontos seguidos; Secar o capim | MAT104 MAT203 | 3 4
+Equações e problemas do 1º grau | M1.1 | equacao-na-balanca | O truque do número pensado; O cercado que virou equação | MAT301 MAT302 | 19 21
 ## logica Conjuntos, lógica e algoritmos
 Conjuntos e diagramas | M1.1 | diagrama-de-venn | | MAT311 | 3 4
 Algoritmos e fluxogramas | M2.1 | | Monte o fluxograma do dia a dia | MAT315 MAT405 | 2 4

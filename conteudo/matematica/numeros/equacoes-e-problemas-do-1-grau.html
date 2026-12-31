@@ -1,0 +1,132 @@
+<script type="application/json" data-j="meta">
+{"capa": {"exp": "equacao-na-balanca", "v": "a=3,b=5,c=0,d=20,k=5"}, "pre": ["matematica/numeros/conjuntos-numericos-e-operacoes|Conjuntos numéricos e operações"], "bncc": ["EM13MAT301", "EM13MAT302"], "enem": [{"y": 2011, "n": 159, "c": ["O prefeito de uma cidade deseja construir uma rodovia para dar acesso a outro município. Para isso, foi aberta uma licitação na qual concorreram duas empresas. A primeira cobrou R$ 100 000,00 por km construído (n), acrescidos de um valor fixo de R$ 350 000,00, enquanto a segunda cobrou R$ 120 000,00 por km construído (n), acrescidos de um valor fixo de R$ 150 000,00. As duas empresas apresentam o mesmo padrão de qualidade dos serviços prestados, mas apenas uma delas poderá ser contratada."], "f": [], "i": "Do ponto de vista econômico, qual equação possibilitaria encontrar a extensão da rodovia que tornaria indiferente para a prefeitura escolher qualquer uma das propostas apresentadas?", "o": ["100n + 350 = 120n + 150", "100n + 150 = 120n + 350", "100(n + 350) = 120(n + 150)", "100(n + 350 000) = 120(n + 150 000)", "350(n + 100 000) = 150(n + 120 000)"], "a": 0, "r": "Em milhares de reais, a primeira cobra 100n + 350, e a segunda, 120n + 150. É indiferente quando são iguais. A solução é n = 10 km."}, {"y": 2009, "n": 151, "c": ["Um grupo de 50 pessoas fez um orçamento inicial para organizar uma festa, que seria dividido entre elas em cotas iguais. Verificou-se ao final que, para arcar com todas as despesas, faltavam R$ 510,00, e que 5 novas pessoas haviam ingressado no grupo. No acerto foi decidido que a despesa total seria dividida em partes iguais pelas 55 pessoas. Quem não havia ainda contribuído pagaria a sua parte, e cada uma das 50 pessoas do grupo inicial deveria contribuir com mais R$ 7,00."], "f": [], "i": "De acordo com essas informações, qual foi o valor da cota calculada no acerto final para cada uma das 55 pessoas?", "o": ["R$ 14,00.", "R$ 17,00.", "R$ 22,00.", "R$ 32,00.", "R$ 57,00."], "a": 3, "r": "Os 510 reais que faltavam vieram dos 50 antigos, com 7 reais cada (350), e das 5 cotas novas: 350 + 5x = 510. Então 5x = 160, e x = 32."}, "2018-178", "2023-158", {"y": 2025, "n": 161, "c": ["Uma empresa produziu, em um determinado mês, 110 toneladas de plástico a partir de derivados de petróleo e 80 toneladas a partir de plásticos reciclados. O custo para reciclar uma tonelada de plástico é de R$ 500,00, que equivale a 5% do custo para produzir a mesma quantidade de plástico a partir de derivados de petróleo. Para o mês seguinte, a meta dessa empresa é produzir a mesma quantidade de plástico que foi produzida nesse mês, mas com redução de, pelo menos, 50% no custo de produção."], "f": [], "i": "Para que no mês seguinte a empresa atinja a meta, a quantidade mínima de toneladas de plástico que devem ser produzidas a partir de reciclagem deverá ser", "o": ["135.", "140.", "155.", "160.", "175."], "a": 1, "r": "A tonelada de petróleo custa 500 ÷ 0,05 = 10 000 reais. O custo do mês foi 110 · 10 000 + 80 · 500 = 1 140 000; a meta é 570 000. Com x toneladas recicladas, em 190: 500x + 10 000(190 − x) = 570 000. Então 9 500x = 1 330 000, e x = 140."}], "ref": ["KIRK, D. et al.. <i>Contemporary Mathematics</i>. Houston: OpenStax, 2023. Capítulo 5, “Linear Equations in One Variable with Applications”. Consulta em dezembro de 2026.", "WIKIPÉDIA. <i>Papiro de Rhind</i>; <i>Alcuarismi</i>. pt.wikipedia.org. Consulta em dezembro de 2026.", "INEP. <i>Enem</i>: provas e gabaritos de 2009, 2011, 2018, 2023 e 2025."]}
+</script>
+<header>
+<p>“Uma quantidade, mais a sua terça parte, mais a sua quarta parte, dá 2. Quanto é?” O problema está em um papiro egípcio escrito por Amósis por volta de 1550 a.C. São mais de três mil e quinhentos anos de alunos procurando um número que não se conhece.</p>
+<p>Hoje, chamamos esse número de \(x\) e escrevemos \(x+\frac{x}{3}+\frac{x}{4}=2\). No fim do capítulo, você resolve em três linhas.</p>
+</header>
+
+<section data-t="O que é equação">
+<h2>Uma igualdade com uma pergunta dentro</h2>
+<p><b>Equação</b> é uma igualdade com um valor desconhecido, a <b>incógnita</b>. Em \(3x+5=20\), a incógnita é \(x\), e \(3x\) quer dizer \(3\cdot x\). O que está antes do sinal de igual é o <b>primeiro membro</b>; o que está depois, o <b>segundo</b>.</p>
+<p>Um número é <b>solução</b>, ou raiz, quando torna a igualdade verdadeira. Teste o 5: \(3\cdot 5+5=20\). Verdadeiro, e 5 é a solução. Teste o 4: \(3\cdot 4+5=17\). Falso.</p>
+<p>A equação é do <b>1º grau</b> quando, depois de arrumada, pode ser escrita na forma \(ax+b=0\), com \(a\) diferente de zero. A incógnita aparece só com expoente 1.</p>
+<div data-exp="equacao-na-balanca" data-v="a=4,b=2,c=1,d=14,k=2,p=0" data-desafio="Sem usar os passos, teste valores de x até a balança de 4x + 2 = x + 14 ficar em equilíbrio." data-ok="v.a===4&&v.b===2&&v.c===1&&v.d===14&&v.p===0&&v.k===4"></div>
+<p>Agora mude o controle dos passos, de 1 a 3, e veja o que sai de cada prato. É o método que a seção 3 explica.</p>
+<p class="at">A balança serve bem para números positivos. Uma equação com solução negativa vale do mesmo jeito, mas uma caixa de massa negativa não existe.</p>
+</section>
+
+<section data-t="Letras">
+<h2>Fazer conta com letras</h2>
+<p>Pense em um número. Some 6, dobre, tire 4, divida por 2 e tire o número que você pensou. Deu 4? Dá sempre 4. O experimento mostra o truque por dentro, com o número e com a letra.</p>
+<div data-exp="truque-do-numero" data-v="x=5,a=6,p=0" data-desafio="Que número é preciso somar, no lugar do 6, para o truque terminar sempre em 7? Vá até o último passo." data-ok="v.a===9&&v.p===5"></div>
+<p>A letra \(x\) guarda o lugar de um número qualquer. Uma conta escrita com letras se chama <b>expressão algébrica</b>. Quando a letra vira um número, a expressão ganha um <b>valor numérico</b>: para \(x=5\), \(2x+8\) vale \(2\cdot 5+8=18\).</p>
+<p>Duas regras resolvem quase tudo neste capítulo:</p>
+<ul>
+<li><b>Juntar termos semelhantes</b>. \(5x-2x=3x\), como 5 caixas menos 2 caixas. Já \(3x+5\) não vira \(8x\): caixas e bolinhas não se misturam.</li>
+<li><b>Distribuir</b>. O número de fora multiplica todos os de dentro: \(2(x+6)=2x+12\). Com um sinal de menos na frente, todos os sinais trocam: \(-(x-3)=-x+3\).</li>
+</ul>
+<p>Agora o truque fica claro. Depois de dobrar e tirar 4, temos \(2x+12-4=2x+8\). A metade é \(x+4\). Tirando o número pensado, sobra 4, seja qual for o \(x\). Com \(a\) no lugar do 6, o final é \(a-2\). Para dar 7, some 9.</p>
+</section>
+
+<section data-t="Resolver">
+<h2>O que se faz de um lado se faz do outro</h2>
+<p>Uma balança em equilíbrio continua em equilíbrio se tirarmos a mesma massa dos dois pratos. Com a igualdade é assim também. Podemos, sem mudar a solução:</p>
+<ul>
+<li><b>somar ou subtrair</b> o mesmo número (ou o mesmo tanto de \(x\)) dos dois lados;</li>
+<li><b>multiplicar ou dividir</b> os dois lados pelo mesmo número, desde que não seja zero.</li>
+</ul>
+<p>O objetivo é deixar o \(x\) sozinho. Veja \(5x+3=2x+18\):</p>
+<figure><svg viewBox="0 0 480 214" role="img" aria-label="Quatro linhas da resolução de 5x + 3 = 2x + 18, até x = 5"><rect width="480" height="214" fill="#f7f1ea"/><text x="12" y="34" font-size="16" text-anchor="start" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">início</text><rect x="150.0" y="10.0" width="150.0" height="36.0" fill="#fdf3d6" stroke="#1a1412" stroke-width="2.5"/><text x="225" y="35" font-size="21" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">5x + 3</text><rect x="318.0" y="10.0" width="150.0" height="36.0" fill="#d3e2ef" stroke="#1a1412" stroke-width="2.5"/><text x="393" y="35" font-size="21" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">2x + 18</text><text x="309" y="36" font-size="22" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">=</text><text x="12" y="86" font-size="16" text-anchor="start" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">tirar 2x</text><rect x="150.0" y="62.0" width="150.0" height="36.0" fill="#fdf3d6" stroke="#1a1412" stroke-width="2.5"/><text x="225" y="87" font-size="21" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">3x + 3</text><rect x="318.0" y="62.0" width="150.0" height="36.0" fill="#d3e2ef" stroke="#1a1412" stroke-width="2.5"/><text x="393" y="87" font-size="21" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">18</text><text x="309" y="88" font-size="22" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">=</text><text x="12" y="138" font-size="16" text-anchor="start" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">tirar 3</text><rect x="150.0" y="114.0" width="150.0" height="36.0" fill="#fdf3d6" stroke="#1a1412" stroke-width="2.5"/><text x="225" y="139" font-size="21" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">3x</text><rect x="318.0" y="114.0" width="150.0" height="36.0" fill="#d3e2ef" stroke="#1a1412" stroke-width="2.5"/><text x="393" y="139" font-size="21" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">15</text><text x="309" y="140" font-size="22" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">=</text><text x="12" y="190" font-size="16" text-anchor="start" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">dividir por 3</text><rect x="150.0" y="166.0" width="150.0" height="36.0" fill="#fdf3d6" stroke="#1a1412" stroke-width="2.5"/><text x="225" y="191" font-size="21" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">x</text><rect x="318.0" y="166.0" width="150.0" height="36.0" fill="#d3e2ef" stroke="#1a1412" stroke-width="2.5"/><text x="393" y="191" font-size="21" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">5</text><text x="309" y="192" font-size="22" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">=</text></svg><figcaption>Cada linha faz a mesma operação dos dois lados. A igualdade continua valendo, e o x fica sozinho.</figcaption></figure>
+<p>Quem diz “o 3 passa para o outro lado com o sinal trocado” está usando um atalho. O que acontece de verdade é que subtraímos 3 dos dois lados. Entender isso evita o erro mais comum: em \(3x=15\), o 3 <b>multiplica</b>; para desfazer, <b>dividimos</b> por 3. Não se subtrai 3.</p>
+<p>A palavra <b>álgebra</b> vem daqui. Entre os anos 813 e 833, em Bagdá, o matemático Alcuarismi escreveu um tratado com duas operações no título: <i>al-jabr</i>, que completa o membro em que algo está sendo subtraído, e <i>al-muqabala</i>, que corta o que há de igual nos dois lados.</p>
+<div class="ex"><h3>Exemplo resolvido 1: com parênteses</h3>
+<p>Resolva \(4(x-2)-3=2x+7\).</p>
+<ol><li>Distribua: \(4x-8-3=2x+7\), ou \(4x-11=2x+7\).</li><li>Subtraia \(2x\) dos dois lados: \(2x-11=7\).</li><li>Some 11: \(2x=18\).</li><li>Divida por 2: <b>\(x=9\)</b>.</li><li>Confira na equação original: \(4\cdot 7-3=25\) e \(2\cdot 9+7=25\).</li></ol></div>
+<div class="ex"><h3>Exemplo resolvido 2: com frações</h3>
+<p>Resolva \(\frac{x-1}{2}+\frac{x}{3}=7\).</p>
+<ol><li>Multiplique <b>todos</b> os termos pelo MMC de 2 e 3, que é 6: \(3(x-1)+2x=42\).</li><li>Distribua e junte: \(5x-3=42\).</li><li>\(5x=45\), e <b>\(x=9\)</b>.</li><li>Confira: \(\frac{8}{2}+\frac{9}{3}=4+3=7\).</li></ol></div>
+</section>
+
+<section data-t="Do texto à equação">
+<h2>Traduzir o problema</h2>
+<p>A parte difícil raramente é a conta. É passar do português para a equação.</p>
+<div class="tab"><table><tr><th>Em português</th><th>Em símbolos</th></tr>
+<tr><td>o dobro de um número, mais 5</td><td>\(2x+5\)</td></tr>
+<tr><td>o dobro da soma de um número com 5</td><td>\(2(x+5)\)</td></tr>
+<tr><td>a terça parte de um número</td><td>\(\frac{x}{3}\)</td></tr>
+<tr><td>três números inteiros seguidos</td><td>\(x\), \(x+1\), \(x+2\)</td></tr>
+<tr><td>30 repartidos em duas partes</td><td>\(x\) e \(30-x\)</td></tr></table></div>
+<ol>
+<li>Decida o que é o \(x\) e <b>escreva</b> isso, com a unidade.</li>
+<li>Escreva as outras quantidades usando esse \(x\).</li>
+<li>Ache no texto a frase que diz que duas coisas são iguais. Ela é a equação.</li>
+<li>Resolva, responda ao que foi <b>perguntado</b> e confira no texto, não só na equação.</li>
+</ol>
+<p>Um cercado retangular vai usar 60 m de tela. O comprimento deve ter 6 m a mais que a largura. Que largura escolher?</p>
+<div data-exp="cercado-e-equacao" data-v="L=60,d=6,x=5" data-desafio="Ache a largura que usa exatamente os 60 m de tela, com 6 m a mais no comprimento." data-ok="v.L===60&&v.d===6&&r.dif===0"></div>
+<div class="ex"><h3>Exemplo resolvido 3: o cercado, sem tentativas</h3>
+<ol><li>Seja \(x\) a largura, em metros. O comprimento é \(x+6\).</li><li>A tela dá a volta: \(x+x+(x+6)+(x+6)=60\), ou \(4x+12=60\).</li><li>\(4x=48\), e \(x=12\).</li><li>O cercado tem <b>12 m por 18 m</b>. Confira: \(12+18+12+18=60\).</li></ol></div>
+<div class="ex"><h3>Exemplo resolvido 4: qual plano compensa?</h3>
+<p>Para alugar uma moto, a loja A cobra R$ 30,00 mais R$ 0,40 por km. A loja B cobra R$ 60,00 mais R$ 0,20 por km. Para que distância o preço é o mesmo?</p>
+<ol><li>Seja \(x\) a distância, em km. A: \(30+0{,}40x\). B: \(60+0{,}20x\).</li><li>Preços iguais: \(30+0{,}40x=60+0{,}20x\).</li><li>\(0{,}20x=30\), e <b>\(x=150\) km</b>. Os dois cobram R$ 90,00.</li><li>Para menos de 150 km, A é mais barata. Para mais, B.</li></ol></div>
+<figure><svg viewBox="0 0 480 240" role="img" aria-label="Gráfico de duas retas crescentes que se cruzam em 150 quilômetros e 90 reais"><rect width="480" height="240" fill="#f7f1ea"/><path d="M70 200L441.8 200.0" stroke="#1a1412" stroke-width="2" fill="none"/><path d="M450 200L441.0 195.1L441.0 204.9z" fill="#1a1412"/><path d="M70 200L70.0 32.2" stroke="#1a1412" stroke-width="2" fill="none"/><path d="M70 24L65.1 33.0L74.9 33.0z" fill="#1a1412"/><text x="450" y="224" font-size="17" text-anchor="end" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">km</text><text x="78" y="32" font-size="17" text-anchor="start" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">reais</text><text x="62" y="161.0" font-size="16" text-anchor="end" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">30</text><path d="M66.0 155.0L70.0 155.0" stroke="#1a1412" stroke-width="2" fill="none" stroke-linejoin="round"/><text x="62" y="116.0" font-size="16" text-anchor="end" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">60</text><path d="M66.0 110.0L70.0 110.0" stroke="#1a1412" stroke-width="2" fill="none" stroke-linejoin="round"/><text x="62" y="71.0" font-size="16" text-anchor="end" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">90</text><path d="M66.0 65.0L70.0 65.0" stroke="#1a1412" stroke-width="2" fill="none" stroke-linejoin="round"/><text x="145.0" y="222" font-size="16" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">50</text><text x="220.0" y="222" font-size="16" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">100</text><text x="295.0" y="222" font-size="16" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">150</text><text x="370.0" y="222" font-size="16" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">200</text><path d="M70.0 155.0L415.0 17.0" stroke="#b3101f" stroke-width="4" fill="none" stroke-linejoin="round"/><path d="M70.0 110.0L415.0 41.0" stroke="#2c78b0" stroke-width="4" fill="none" stroke-linejoin="round"/><circle cx="295.0" cy="65.0" r="8" fill="#f2b61c" stroke="#1a1412" stroke-width="1.5"/><path d="M295.0 65.0L295.0 200.0" stroke="#5b4f4a" stroke-width="2" fill="none" stroke-dasharray="6 5" stroke-linejoin="round"/><text x="364.0" y="23.0" font-size="22" text-anchor="middle" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">A</text><text x="403.0" y="62.0" font-size="22" text-anchor="middle" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">B</text><text x="76.0" y="62.0" font-size="17" text-anchor="start" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">B: 60 + 0,20x</text><text x="154.0" y="149.0" font-size="17" text-anchor="start" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">A: 30 + 0,40x</text></svg><figcaption>Antes de 150 km, o plano A sai mais barato. Depois, o B. Os dois se igualam no ponto em que as retas se cruzam: 150 km e 90 reais.</figcaption></figure>
+<p>Às vezes há <b>duas</b> quantidades desconhecidas, mas uma se escreve com a outra. Em um terreiro há 20 animais, entre galinhas e cabras, com 56 pernas ao todo. Se as galinhas são \(x\), as cabras são \(20-x\), e as pernas somam:</p>
+\[2x+4(20-x)=56\]
+<p>Distribuindo, \(2x+80-4x=56\), ou \(80-2x=56\). Então \(2x=24\) e \(x=12\). São 12 galinhas e 8 cabras. Confira: \(24+32=56\) pernas.</p>
+<p>Nos problemas de <b>idade</b>, lembre que o tempo passa para todos. Daqui a 5 anos, quem tem \(x\) anos terá \(x+5\), e o irmão também terá 5 a mais.</p>
+</section>
+
+<section data-t="Quantas soluções">
+<h2>Nem sempre há uma resposta só</h2>
+<p>Toda equação do 1º grau tem <b>uma</b> solução. Mas, ao arrumar uma igualdade, o \(x\) às vezes desaparece. Aí há dois casos:</p>
+<ul>
+<li>\(2x+3=2x+7\). Tirando \(2x\) dos dois lados, sobra \(3=7\), que é falso. <b>Nenhum</b> número serve.</li>
+<li>\(2(x+3)=2x+6\). Sobra \(6=6\), sempre verdadeiro. <b>Qualquer</b> número serve: são infinitas soluções.</li>
+</ul>
+<p>Experimente no simulador da balança: use 2 caixas de cada lado e mude só as bolinhas.</p>
+<p>Se a incógnita está no <b>denominador</b>, o valor que o zera fica proibido, porque não se divide por zero. Na equação \(\frac{12}{x}=3\), o \(x\) não pode ser 0. Multiplicando os dois lados por \(x\), temos \(12=3x\), e \(x=4\). Como 4 não é o valor proibido, a solução vale.</p>
+</section>
+
+<section data-t="Isolar uma letra">
+<h2>Fórmulas também são equações</h2>
+<p>Na Física e na Química, muitas vezes queremos uma letra que está no meio da fórmula. O método é o mesmo: desfazer as operações, na ordem contrária, dos dois lados.</p>
+<div class="ex"><h3>Exemplo resolvido 5: de Fahrenheit para Celsius</h3>
+<p>A fórmula \(F=1{,}8\cdot C+32\) dá a temperatura em graus Fahrenheit a partir dos graus Celsius. Isole \(C\) e converta 104 °F.</p>
+<ol><li>Subtraia 32: \(F-32=1{,}8\cdot C\).</li><li>Divida por 1,8: \(C=\frac{F-32}{1{,}8}\).</li><li>Para 104 °F: \(\frac{72}{1{,}8}=\) <b>40 °C</b>.</li></ol></div>
+<p>E o problema do papiro? Multiplique \(x+\frac{x}{3}+\frac{x}{4}=2\) por 12: \(12x+4x+3x=24\). Então \(19x=24\), e \(x=\frac{24}{19}\), cerca de 1,26. Confira: \(\frac{24}{19}+\frac{8}{19}+\frac{6}{19}=\frac{38}{19}=2\).</p>
+<p>Dá até para resolver sem letra, com a proporção do capítulo 4. Chute 12, que se divide bem por 3 e por 4: \(12+4+3=19\). Queríamos 2, e não 19. Como tudo ali é proporcional ao número escolhido, a resposta certa é \(12\cdot\frac{2}{19}=\frac{24}{19}\). O truque falha quando há uma parte fixa, como em \(3x+5=20\). A equação serve para os dois casos.</p>
+</section>
+
+<section data-t="Resumo">
+<h2>Erros comuns e resumo</h2>
+<div class="erros"><h3>Erros comuns</h3><ul>
+<li>De \(3x=15\), escrever \(x=15-3\). O 3 multiplica: divida.</li>
+<li>Distribuir só no primeiro termo: \(2(x+5)\) é \(2x+10\), não \(2x+5\).</li>
+<li>Ao tirar os denominadores, esquecer de multiplicar o termo que não é fração.</li>
+<li>Errar o sinal: \(-(x-3)\) é \(-x+3\).</li>
+<li>Achar o \(x\) e parar, quando a pergunta era outra, como a área ou o comprimento.</li></ul></div>
+<div class="sintese"><h3>Resumo</h3><ul>
+<li>Equação: igualdade com incógnita. Solução: valor que a torna verdadeira.</li>
+<li>A mesma operação dos dois lados não muda a solução.</li>
+<li>Parênteses: distribua. Frações: multiplique tudo pelo MMC.</li>
+<li>Problema: defina \(x\), escreva o resto com ele, ache a igualdade, resolva e confira.</li>
+<li>Se o \(x\) some: igualdade falsa, nenhuma solução; verdadeira, infinitas.</li></ul></div>
+</section>
+
+<script type="application/json" data-j="questoes">
+[
+{"n": "Fixação", "p": "A solução de 4x − 7 = 13 é", "o": ["1,5", "5", "13", "20", "80"], "a": 1, "r": "4x = 20, e x = 5. O 1,5 vem de subtrair 7 em vez de somar: 6 ÷ 4."},
+{"n": "Fixação", "p": "A solução de 3(x − 2) = x + 8 é", "o": ["1", "3,5", "5", "7", "14"], "a": 3, "r": "3x − 6 = x + 8; 2x = 14; x = 7. Quem distribui só no x faz 3x − 2 e acha 5."},
+{"n": "Fixação", "p": "“O dobro de um número, menos 5, é igual ao próprio número mais 9.” A equação é", "o": ["2(x − 5) = x + 9", "2x − 5 = 9", "2x + 5 = x − 9", "5 − 2x = x + 9", "2x − 5 = x + 9"], "a": 4, "r": "O dobro é 2x; menos 5, 2x − 5; o número mais 9, x + 9. Em 2(x − 5), o 5 seria tirado antes de dobrar."},
+{"n": "Fixação", "p": "A equação 2x + 6 = 2(x + 3)", "o": ["tem infinitas soluções.", "não tem solução.", "tem só a solução x = 0.", "tem só a solução x = 3.", "tem só a solução x = −3."], "a": 0, "r": "2(x + 3) = 2x + 6: os dois lados são iguais para qualquer x."},
+{"n": "Aprofundamento", "p": "A solução de x/2 + x/3 = 10 é", "o": ["2", "4", "12", "25", "60"], "a": 2, "r": "Multiplicando por 6: 3x + 2x = 60, e x = 12. Confira: 6 + 4 = 10."},
+{"n": "Aprofundamento", "p": "Três irmãos dividem R$ 350,00. O segundo recebe o dobro do primeiro, e o terceiro, R$ 50,00 a mais que o primeiro. O maior valor recebido é de", "o": ["R$ 75,00", "R$ 100,00", "R$ 125,00", "R$ 150,00", "R$ 175,00"], "a": 3, "r": "x + 2x + (x + 50) = 350; 4x = 300; x = 75. Recebem 75, 150 e 125 reais. A pergunta não é o x, e sim o maior."},
+{"n": "Aprofundamento", "p": "Uma corrida de mototáxi custa R$ 5,00 fixos mais R$ 1,80 por quilômetro. Quem pagou R$ 32,00 andou", "o": ["4,7 km", "6,4 km", "15 km", "17,8 km", "20,6 km"], "a": 2, "r": "5 + 1,80x = 32; 1,80x = 27; x = 15."},
+{"n": "Aprofundamento", "p": "O perímetro de um retângulo é de 54 cm, e o comprimento é o dobro da largura. O comprimento mede", "o": ["9 cm", "18 cm", "27 cm", "36 cm", "54 cm"], "a": 1, "r": "Largura x, comprimento 2x: 6x = 54 e x = 9. O comprimento é 18 cm. O 36 aparece quando se soma só metade da volta."},
+{"n": "Aprofundamento", "p": "Isolando F em C = 5(F − 32)/9, obtém-se", "o": ["F = 9C/5 + 32", "F = 5C/9 + 32", "F = 9(C + 32)/5", "F = 9C/5 − 32", "F = (9C + 32)/5"], "a": 0, "r": "9C = 5(F − 32); 9C/5 = F − 32; F = 9C/5 + 32. Teste com C = 0: F deve dar 32."},
+{"n": "Desafio", "p": "Ana tem 38 anos, e a filha, 10. Daqui a quantos anos Ana terá o dobro da idade da filha?", "o": ["9", "14", "18", "19", "28"], "a": 2, "r": "38 + x = 2(10 + x); 38 + x = 20 + 2x; x = 18. Terão 56 e 28 anos. Os anos passam para as duas."},
+{"n": "Desafio", "p": "O plano de telefone A custa R$ 40,00 mais R$ 0,30 por minuto. O B custa R$ 64,00 mais R$ 0,18 por minuto. Os dois custam o mesmo com", "o": ["50 min", "80 min", "100 min", "133 min", "200 min"], "a": 4, "r": "40 + 0,30x = 64 + 0,18x; 0,12x = 24; x = 200. Os dois custam R$ 100,00."},
+{"n": "Desafio", "p": "De um tanque cheio, usou-se 1/3 da água. Depois, usou-se 1/4 do que restava. Sobraram 300 litros. A capacidade do tanque é de", "o": ["450 L", "600 L", "720 L", "900 L", "3 600 L"], "a": 1, "r": "Depois do primeiro uso, 2/3 do tanque. Depois do segundo, 3/4 disso: 2/3 · 3/4 = 1/2. Se x/2 = 300, x = 600. Quem tira 1/3 e 1/4 do tanque inteiro acha 720."}
+]
+</script>
