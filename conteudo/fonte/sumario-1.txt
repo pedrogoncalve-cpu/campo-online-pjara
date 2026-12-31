@@ -87,8 +87,8 @@ Regra de três e grandezas proporcionais | M1.3 | regra-de-tres-colheita agua-do
 Porcentagem | M1.3 | feira-ou-atravessador | Aumentos e descontos seguidos; Secar o capim | MAT104 MAT203 | 3 4
 Equações e problemas do 1º grau | M1.1 | equacao-na-balanca | O truque do número pensado; O cercado que virou equação | MAT301 MAT302 | 19 21
 ## logica Conjuntos, lógica e algoritmos
-Conjuntos e diagramas | M1.1 | diagrama-de-venn | | MAT311 | 3 4
-Algoritmos e fluxogramas | M2.1 | | Monte o fluxograma do dia a dia | MAT315 MAT405 | 2 4
+Conjuntos e diagramas | M1.1 | diagrama-de-venn | Quantas tapiocas diferentes?; Duas operações, uma só região? | MAT311 | 3 4
+Algoritmos e fluxogramas | M2.1 | | Monte o fluxograma do dia a dia; O maior ladrilho quadrado; Adivinhe em até sete tentativas | MAT315 MAT405 | 2 4
 ## funcoes Funções
 A ideia de função | M1.6 | maquina-de-funcoes | | MAT401 MAT302 | 15 20
 Função afim | M3.1 | aluguel-trator | | MAT302 MAT401 MAT501 | 19 20 21

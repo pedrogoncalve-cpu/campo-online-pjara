@@ -216,6 +216,22 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 - `escala-do-mapa`: a etiqueta da escala cobria a régua; mudou de lugar, e o quadro de contas ficou maior.
 - Leitor: fórmulas curtas não quebram no meio, e a pontuação fica junto da fórmula.
 
+## Matemática: Conjuntos, lógica e algoritmos (2 capítulos, revisados por IA em 31/12/2026)
+
+- **Fontes abertas**: OpenStax, *Contemporary Mathematics* (caps. 1, “Sets”, e 2, “Logic”), só para consulta; Wikipédia (diagrama de Venn, contraposição, algoritmo, fluxograma, algoritmo de Euclides, pesquisa binária, sistema binário); provas do Inep de 2004, 2005, 2008, 2013, 2020 e 2021.
+- **Contas**: 62 conferidas por script (conjuntos por enumeração, laços e buscas executados de verdade), sem erro.
+- **Enem**: 7 questões. Gabarito conferido no Inep em 2013-150, 2020-169 e 2021-177. O Inep publica só as provas de 2004, 2005 e 2008: as respostas de 2004-9, 2004-16, 2005-55 e 2008-55 foram resolvidas aqui, e o texto avisa. A figura do fluxograma de 2004 foi dividida em duas para caber no celular.
+- **Experimentos novos (5)**: subconjuntos com tapiocas, comparação de regiões (De Morgan), fluxograma da bomba, ladrilhos de Euclides e busca binária. Todos os desafios têm solução e não começam cumpridos.
+- **Corrigido**: três fórmulas que cortavam a 360 px; números apertados na busca binária; texto cortado nos ladrilhos; rótulos sobre linhas em quatro figuras.
+- **Avisado no texto**: A ⊂ B vale também para conjuntos iguais; o tamanho dos círculos não mede a quantidade; a caixa-d'água só tem dois estados; os símbolos de fluxograma variam.
+- **BNCC**: não há habilidade do ensino médio só de conjuntos. O capítulo 1 cita a MAT311, pela contagem de possibilidades (subconjuntos e regiões).
+- **Pendências**: livro do Iezzi não consultado; gabaritos oficiais do Enem de 2004, 2005 e 2008 não localizados.
+
+### No app (Unidade 2)
+
+- `diagrama-de-venn`: rótulos de 10 a 14 px passaram a 20 a 24 px, e o título saiu de cima da borda.
+- Referência da OpenStax com ponto dobrado (“et al..”), corrigida nos seis capítulos da Unidade 1.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

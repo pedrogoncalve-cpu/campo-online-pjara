@@ -42,7 +42,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
-| Matemática | M | 13 | 45 | 39 | 31 |
+| Matemática | M | 13 | 45 | 39 | 35 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **246** |
+| **Total** | | **120** | **419** | **396** | **250** |
 
 ## Física
 
@@ -217,8 +217,8 @@ Matriz do Enem: Matemática.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| M2.1 | Conjuntos e diagramas | M1.1 | diagrama-de-venn | – | MAT311 | H3, H4 | a fazer |
-| M2.2 | Algoritmos e fluxogramas | M2.1 | – | Monte o fluxograma do dia a dia | MAT315, MAT405 | H2, H4 | a fazer |
+| M2.1 | Conjuntos e diagramas | M1.1 | diagrama-de-venn | Quantas tapiocas diferentes?; Duas operações, uma só região? | MAT311 | H3, H4 | revisado por IA |
+| M2.2 | Algoritmos e fluxogramas | M2.1 | – | Monte o fluxograma do dia a dia; O maior ladrilho quadrado; Adivinhe em até sete tentativas | MAT315, MAT405 | H2, H4 | revisado por IA |
 
 ### M3. Funções
 

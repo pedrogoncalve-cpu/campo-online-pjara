@@ -67,3 +67,4 @@
 .cap p,.cap li,.cap figcaption,.cap .at{text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:5 2 3}
 .cap .ex ol li,.cap .cfon,.cap .cpre p,.cap .cviz p,.cap td p,.cap .lres p{text-align:left;-webkit-hyphens:manual;hyphens:manual}
 .cap .leg,.cap .leg *{text-align:center}
+.cap pre{background:var(--cz);border-left:4px solid var(--gold);border-radius:6px;padding:12px 14px;margin:14px 0;overflow-x:auto;text-align:left;font:15px/1.55 ui-monospace,Consolas,Menlo,monospace;color:var(--ink)}.cap code{font:.92em ui-monospace,Consolas,Menlo,monospace}

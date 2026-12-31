@@ -9938,11 +9938,11 @@ const HQMONEY=(x,y,n,c='#2d8a3a')=>{let g='';for(let i=0;i<Math.min(n,14);i++)g+
 
 /* 1 · diagrama de Venn */
 WRD('diagrama-de-venn',(v,r,t,k)=>{k=k||0;let s=HQBOARD(t);const ok=r.ok;
- const cx1=270,cx2=430,cy=210,R=130;s+=`<rect x="80" y="50" width="540" height="320" rx="20" fill="#fffaf0" stroke="#5a4630" stroke-width="2"/><text x="96" y="74" font-size="13" font-weight="900" fill="#5a4630">U: ${v.T} agricultores</text>`;
+ const cx1=270,cx2=430,cy=210,R=130;s+=`<rect x="80" y="50" width="540" height="320" rx="20" fill="#fffaf0" stroke="#5a4630" stroke-width="2"/><text x="84" y="40" font-size="22" font-weight="900" fill="#5a4630">U: ${v.T} agricultores</text>`;
  s+=`<circle cx="${cx1}" cy="${cy}" r="${R}" fill="#f2d070" opacity=".55" stroke="#c8a020" stroke-width="3"/><circle cx="${cx2}" cy="${cy}" r="${R}" fill="#c87a5a" opacity=".45" stroke="#8a4a2a" stroke-width="3"/>`;
- s+=`<text x="${cx1-70}" y="${cy-80}" font-size="14" font-weight="900" fill="#8a6a10">milho</text><text x="${cx2+70}" y="${cy-80}" font-size="14" font-weight="900" text-anchor="end" fill="#6a2a10">feijão</text>`;
- const num=(x,y,n,l)=>`<text x="${x}" y="${y}" font-size="30" font-weight="900" text-anchor="middle" fill="#3a2a1a">${n}</text><text x="${x}" y="${y+18}" font-size="10" font-weight="800" text-anchor="middle" fill="#5a4630">${l}</text>`;
- s+=num(cx1-60,cy+8,r.sA,'só milho')+num((cx1+cx2)/2,cy+8,r.I,'os dois')+num(cx2+60,cy+8,r.sB,'só feijão')+num(560,330,r.nen,'nenhum');
+ s+=`<text x="${cx1-72}" y="${cy-62}" font-size="24" font-weight="900" fill="#8a6a10">milho</text><text x="${cx2+72}" y="${cy-62}" font-size="24" font-weight="900" text-anchor="end" fill="#6a2a10">feijão</text>`;
+ const num=(x,y,n,l)=>`<text x="${x}" y="${y}" font-size="38" font-weight="900" text-anchor="middle" fill="#3a2a1a">${n}</text><text x="${x}" y="${y+26}" font-size="20" font-weight="800" text-anchor="middle" fill="#5a4630">${l}</text>`;
+ s+=num(cx1-60,cy+8,r.sA,'só milho')+num((cx1+cx2)/2,cy+8,r.I,'os dois')+num(cx2+60,cy+8,r.sB,'só feijão')+num(566,330,r.nen,'nenhum');
  /* bonecos coloridos ao lado */
  s+=`<g transform="translate(650 60)"><rect width="130" height="310" rx="14" fill="#fffaf0"/>${Array.from({length:Math.min(v.T,60)},(_,i)=>{const c=i<r.sA*60/v.T?'#f2d070':i<(r.sA+r.I)*60/v.T?'#d8a060':i<(r.sA+r.I+r.sB)*60/v.T?'#c87a5a':'#c7ced6';return `<g transform="translate(${16+(i%6)*20} ${20+Math.floor(i/6)*28})"><circle r="5" fill="${c}"/><path d="M-6 14 Q0 2 6 14Z" fill="${c}"/></g>`}).join('')}</g>`;
  if(!ok)s+=HQTAG(350,400,'dados impossíveis: confira os números','#c8102e',12);else s+=HQTAG(350,400,`n(A∪B) = n(A) + n(B) − n(A∩B) = ${v.A} + ${v.B} − ${v.I} = ${r.U}`,'#2a4a7a',12);
