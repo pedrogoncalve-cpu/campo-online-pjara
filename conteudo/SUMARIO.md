@@ -497,8 +497,8 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| B7.1 | Arboviroses e outras viroses | B4.2, B6.7 | dengue | Quanto uma epidemia cresce | CNT207, CNT310 | H19, H30 | a fazer |
-| B7.2 | Parasitoses e saneamento | B4.3, B4.4 | esquistossomose-no-acude | O ciclo da doença de Chagas | CNT207, CNT310 | H19, H30 | a fazer |
+| B7.1 | Arboviroses e outras viroses | B4.2, B6.7 | dengue | Quanto uma epidemia cresce | CNT207, CNT310 | H19, H30 | revisado por IA |
+| B7.2 | Parasitoses e saneamento | B4.3, B4.4 | esquistossomose-no-acude | O ciclo da doença de Chagas | CNT207, CNT310 | H19, H30 | revisado por IA |
 
 ### B8. Genética e biotecnologia
 

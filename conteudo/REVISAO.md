@@ -732,6 +732,18 @@ Estado dos 7 capítulos: **revisado por IA**.
 - **Fontes lidas:** OpenStax, Biology 2e (capítulos 33 a 43); Ministério da Saúde (métodos contraceptivos no SUS; IST, sífilis, HIV e PEP; Nota Técnica 376/2023; Calendário Nacional de Vacinação 2026); Ministério da Agricultura (febre aftosa); provas do Inep.
 - **Pendências:** o Guia Alimentar para a População Brasileira não abriu em texto, por isso não foi citado; as taxas de falha dos métodos no experimento do ciclo são valores usuais, sem fonte aberta nesta revisão; meta de 95% para o sarampo e caso do estudo de 1998 sobre vacina e autismo, conhecidos, sem documento aberto nesta revisão; o calendário de vacinação deve ser conferido a cada ano.
 
+## Biologia, Unidade 7: Saúde e ambiente (dezembro de 2026)
+
+Estado dos 2 capítulos: **revisado por IA**.
+
+- **Experimentos novos** (2): Quanto uma epidemia cresce (modelo de contágio por rodadas em 10 mil pessoas) e O ciclo da doença de Chagas. Simplificações avisadas no texto.
+- **Corrigido na revisão:** desafio do quintal, que não tinha solução; contagem das etapas no ciclo de Chagas; figuras com texto cortado; no capítulo do sistema imunitário, a indicação da unidade em que a resistência a antibióticos é estudada.
+- **Contas:** 21 resultados refeitos por script, com a incidência e a letalidade da dengue de 2024 a partir do boletim oficial.
+- **Tema em debate:** a origem do SARS-CoV-2 é apresentada como questão ainda aberta.
+- **Enem:** 2011-64 e 89; 2012-52 e 87; 2015-72; 2019-114; 2020-122; 2021-121; 2022-132; 2023-99.
+- **Fontes lidas:** Ministério da Saúde (Boletim Epidemiológico v. 55, n. 11; páginas de dengue, zika, Chagas, esquistossomose, leishmaniose visceral e malária); Secom, com dados do Censo 2022; provas do Inep.
+- **Pendências:** Censo 2022 lido na divulgação do governo, porque o portal do IBGE não abre daqui; a lei do saneamento e o tempo de resistência do ovo seco do Aedes (mais de um ano) não foram conferidos em documento aberto nesta revisão.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
