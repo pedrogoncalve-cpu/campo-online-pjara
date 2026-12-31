@@ -42,7 +42,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
-| Matemática | M | 13 | 45 | 39 | 54 |
+| Matemática | M | 13 | 45 | 39 | 64 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **269** |
+| **Total** | | **120** | **419** | **396** | **279** |
 
 ## Física
 
@@ -249,12 +249,12 @@ Matriz do Enem: Matemática.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| M6.1 | Ângulos, polígonos e ladrilhamento | M1.6 | angulos-e-poligonos | – | MAT505 | H7, H8 | a fazer |
-| M6.2 | Semelhança e teorema de Tales | M1.3, M6.1 | sombra-do-cajueiro | – | MAT308 | H8, H9 | a fazer |
-| M6.3 | Triângulo retângulo e teorema de Pitágoras | M6.2 | esquadro-do-pedreiro | – | MAT308 | H8 | a fazer |
-| M6.4 | Perímetros e áreas | M6.3 | cerca-do-rocado, area-do-terreno | – | MAT307, MAT506 | H8, H12 | a fazer |
-| M6.5 | Circunferência e círculo | M6.4 | – | Desenrole o círculo e descubra o π; Setor e coroa circular | MAT307 | H8, H12 | a fazer |
-| M6.6 | Simetrias e transformações no plano | M6.1 | simetria-e-padroes\* | Refletir, girar, transladar e ampliar | MAT105 | H6, H7 | a fazer |
+| M6.1 | Ângulos, polígonos e ladrilhamento | M1.6 | angulos-e-poligonos | Uma estrada corta duas cercas paralelas; Três varas fecham um triângulo? | MAT505 | H7, H8 | revisado por IA |
+| M6.2 | Semelhança e teorema de Tales | M1.3, M6.1 | sombra-do-cajueiro | Duas estradas cortam três cercas paralelas; Aumente os lados: e a área? | MAT308 | H8, H9 | revisado por IA |
+| M6.3 | Triângulo retângulo e teorema de Pitágoras | M6.2 | esquadro-do-pedreiro | Até onde a escada alcança?; A altura que divide a hipotenusa | MAT308 | H8 | revisado por IA |
+| M6.4 | Perímetros e áreas | M6.3 | cerca-do-rocado, area-do-terreno | Empurre o lado de cima: e a área? | MAT307, MAT506 | H8, H12 | revisado por IA |
+| M6.5 | Circunferência e círculo | M6.4 | – | Desenrole a roda e descubra o π; Corte o círculo em fatias; Setor e coroa circular; Ande pela roda: o ângulo muda? | MAT307 | H8, H12 | revisado por IA |
+| M6.6 | Simetrias e transformações no plano | M6.1 | simetria-e-padroes\* | Refletir, girar, ampliar e transladar; Dois espelhos fazem um giro | MAT105 | H6, H7 | revisado por IA |
 
 ### M7. Trigonometria
 

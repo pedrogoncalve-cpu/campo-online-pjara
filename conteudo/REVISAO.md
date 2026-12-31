@@ -279,6 +279,22 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 - Enem 2023, questão 161: “aproximação para 28” corrigido para √28.
 - Em todo o livro: a pontuação depois de uma fórmula longa não cai mais sozinha na linha seguinte.
 
+## Matemática: Geometria plana (6 capítulos, revisados por IA em 31/12/2026)
+
+- **Fontes abertas**: OpenStax, *Contemporary Mathematics* (ângulos, triângulos, polígonos, ladrilhamento, áreas, triângulo retângulo), só para consulta; Wikipédia (Tales de Mileto, teorema de Pitágoras, Plimpton 322, pi, ângulo inscrito, tesselação, isometria, homotetia, simetria, hectare, alqueire); provas e gabaritos do Enem (Inep).
+- **Contas**: 113 conferidas por script (exemplos, questões, desafios e Enem).
+- **Enem**: 25 questões com gabarito conferido no Inep; uma (2013-179) já estava no banco do app.
+- **Experimentos novos (13)**: paralelas e transversal, três varas, feixe de Tales, ampliar figura, escada na parede, altura da hipotenusa, mesma base e mesma altura, desenrole a roda, fatias do círculo, setor e coroa, ângulo inscrito, refletir-girar-ampliar e dois espelhos. Todos os desafios têm solução nos controles e não começam cumpridos.
+- **Corrigido**: o desafio do triângulo de menor perímetro só aceitava o paralelogramo; dez fórmulas saíam da tela a 360 px; rótulos do feixe de Tales e da homotetia se cobriam.
+- **Avisado no texto**: relatos sobre Tales foram escritos séculos depois; a sombra pede chão plano e medidas na mesma hora; o experimento da escada trata só da geometria; a simetria na natureza é aproximada.
+- **Pendências**: livro do Iezzi não consultado; fatos históricos conferidos só na Wikipédia.
+
+### No app (Unidade 6)
+
+- Cenas refeitas: ângulos e polígonos, sombra do cajueiro, esquadro do pedreiro, cerca do roçado, área do terreno e simetria radial. Na simetria, as pétalas de cores alternadas quebravam os eixos anunciados.
+- Biotecnologia: “milhãoões” corrigido para “milhões”.
+- No livro, os milhares dentro das cenas aparecem com espaço.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

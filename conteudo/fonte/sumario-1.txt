@@ -103,12 +103,12 @@ Progressão geométrica | M3.5 | palma-em-pg | Um centavo que dobra todo dia; Os
 Juros simples e compostos | M1.5 M3.2 M3.5 | juros-simples-compostos | Quanto custa atrasar o boleto?; De “ao mês” para “ao ano” | MAT303 | 3 4 5
 Financiamentos, inflação e planejamento | M5.1 | financiamento | À vista ou em parcelas?; Juros e amortização em cada parcela; O orçamento do mês e a inflação | MAT101 MAT104 MAT203 | 4 5
 ## plana Geometria plana
-Ângulos, polígonos e ladrilhamento | M1.6 | angulos-e-poligonos | | MAT505 | 7 8
-Semelhança e teorema de Tales | M1.3 M6.1 | sombra-do-cajueiro | | MAT308 | 8 9
-Triângulo retângulo e teorema de Pitágoras | M6.2 | esquadro-do-pedreiro | | MAT308 | 8
-Perímetros e áreas | M6.3 | cerca-do-rocado area-do-terreno | | MAT307 MAT506 | 8 12
-Circunferência e círculo | M6.4 | | Desenrole o círculo e descubra o π; Setor e coroa circular | MAT307 | 8 12
-Simetrias e transformações no plano | M6.1 | *simetria-e-padroes | Refletir, girar, transladar e ampliar | MAT105 | 6 7
+Ângulos, polígonos e ladrilhamento | M1.6 | angulos-e-poligonos | Uma estrada corta duas cercas paralelas; Três varas fecham um triângulo? | MAT505 | 7 8
+Semelhança e teorema de Tales | M1.3 M6.1 | sombra-do-cajueiro | Duas estradas cortam três cercas paralelas; Aumente os lados: e a área? | MAT308 | 8 9
+Triângulo retângulo e teorema de Pitágoras | M6.2 | esquadro-do-pedreiro | Até onde a escada alcança?; A altura que divide a hipotenusa | MAT308 | 8
+Perímetros e áreas | M6.3 | cerca-do-rocado area-do-terreno | Empurre o lado de cima: e a área? | MAT307 MAT506 | 8 12
+Circunferência e círculo | M6.4 | | Desenrole a roda e descubra o π; Corte o círculo em fatias; Setor e coroa circular; Ande pela roda: o ângulo muda? | MAT307 | 8 12
+Simetrias e transformações no plano | M6.1 | *simetria-e-padroes | Refletir, girar, ampliar e transladar; Dois espelhos fazem um giro | MAT105 | 6 7
 ## trigonometria Trigonometria
 Razões trigonométricas no triângulo retângulo | M6.3 | tesoura-do-telhado | | MAT308 | 8 9
 Leis dos senos e dos cossenos | M7.1 | | A distância até a outra margem | MAT308 | 8 9

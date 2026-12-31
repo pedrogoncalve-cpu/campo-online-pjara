@@ -168,7 +168,7 @@ ${EN.length ? `<section id="se"><h2>${qn + (Q.length ? 1 : 0)}. Questões oficia
 
     /* experimentos no texto */
     const labs = [], vivo = () => raiz.isConnected;
-    const pinta = (l, t, kk) => { let s; try { s = l.x.draw(l.v, l.r, t, kk) } catch (e) { console.error(l.x.id, e); return } l.cena.innerHTML = `<svg viewBox="0 0 800 420" role="img" aria-label="${XE('Cena: ' + l.x.t)}">${CENA.uid(s, l.u)}</svg>`; CENA.fit(l.cena, l.leg, l.v) };
+    const pinta = (l, t, kk) => { let s; try { s = l.x.draw(l.v, l.r, t, kk).replace(/>([^<>]*\d\.\d{3}[^<>]*)</g, (m, q) => '>' + mil(q) + '<') } catch (e) { console.error(l.x.id, e); return } l.cena.innerHTML = `<svg viewBox="0 0 800 420" role="img" aria-label="${XE('Cena: ' + l.x.t)}">${CENA.uid(s, l.u)}</svg>`; CENA.fit(l.cena, l.leg, l.v) };
     const olho = new IntersectionObserver(es => es.forEach(e => { const l = labs.find(l => l.cena === e.target); if (!l) return; if (e.isIntersecting && !l.vis && !l.mexeu) l.k0 = performance.now(); l.vis = e.isIntersecting; if (l.vis && (RM || !l.ja)) { l.ja = 1; pinta(l, RM ? 0 : performance.now() / 1000, RM ? 99 : 0) } }), { rootMargin: '80px 0px' });
     const nasce = (cena, x, v, leg) => { const l = { x, v, cena, leg, u: 'c' + labs.length, k0: performance.now(), r: x.run(v) }; labs.push(l); olho.observe(cena); return l };
     const inicial = (x, txt) => { const v = { seed: 7 }; x.c.forEach(c => v[c.id] = c.v); (txt || '').split(',').forEach(p => { const [a, b] = p.split('='); if (b !== undefined) v[a.trim()] = isNaN(+b) ? b.trim() : +b }); return v };
