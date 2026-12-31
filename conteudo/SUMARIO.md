@@ -42,7 +42,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Disciplina | Letra | Unidades | Capítulos | Experimentos existentes | Experimentos novos |
 |---|---|--:|--:|--:|--:|
 | Física | F | 15 | 63 | 75 | 86 |
-| Matemática | M | 13 | 45 | 39 | 64 |
+| Matemática | M | 13 | 45 | 39 | 69 |
 | Química | Q | 16 | 36 | 38 | 18 |
 | Biologia | B | 10 | 44 | 40 | 21 |
 | História | H | 12 | 44 | 33 | 28 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **279** |
+| **Total** | | **120** | **419** | **396** | **284** |
 
 ## Física
 
@@ -260,9 +260,9 @@ Matriz do Enem: Matemática.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| M7.1 | Razões trigonométricas no triângulo retângulo | M6.3 | tesoura-do-telhado | – | MAT308 | H8, H9 | a fazer |
-| M7.2 | Leis dos senos e dos cossenos | M7.1 | – | A distância até a outra margem | MAT308 | H8, H9 | a fazer |
-| M7.3 | Ciclo trigonométrico e funções periódicas | M7.1, M3.1 | roda-dagua-seno | O ciclo trigonométrico | MAT306 | H8, H20 | a fazer |
+| M7.1 | Razões trigonométricas no triângulo retângulo | M6.3 | tesoura-do-telhado | Mude o tamanho: as razões mudam?; Quanto mede a carnaúba? | MAT308 | H8, H9 | revisado por IA |
+| M7.2 | Leis dos senos e dos cossenos | M7.1 | – | A distância até a outra margem; Todo triângulo cabe num círculo; Abra o ângulo entre duas varas | MAT308 | H8, H9 | revisado por IA |
+| M7.3 | Ciclo trigonométrico e funções periódicas | M7.1, M3.1 | roda-dagua-seno | O ciclo trigonométrico; Ajuste a onda | MAT306 | H8, H20 | revisado por IA |
 
 ### M8. Geometria espacial
 

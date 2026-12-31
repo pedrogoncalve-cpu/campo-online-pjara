@@ -110,9 +110,9 @@ Perímetros e áreas | M6.3 | cerca-do-rocado area-do-terreno | Empurre o lado d
 Circunferência e círculo | M6.4 | | Desenrole a roda e descubra o π; Corte o círculo em fatias; Setor e coroa circular; Ande pela roda: o ângulo muda? | MAT307 | 8 12
 Simetrias e transformações no plano | M6.1 | *simetria-e-padroes | Refletir, girar, ampliar e transladar; Dois espelhos fazem um giro | MAT105 | 6 7
 ## trigonometria Trigonometria
-Razões trigonométricas no triângulo retângulo | M6.3 | tesoura-do-telhado | | MAT308 | 8 9
-Leis dos senos e dos cossenos | M7.1 | | A distância até a outra margem | MAT308 | 8 9
-Ciclo trigonométrico e funções periódicas | M7.1 M3.1 | roda-dagua-seno | O ciclo trigonométrico | MAT306 | 8 20
+Razões trigonométricas no triângulo retângulo | M6.3 | tesoura-do-telhado | Mude o tamanho: as razões mudam?; Quanto mede a carnaúba? | MAT308 | 8 9
+Leis dos senos e dos cossenos | M7.1 | | A distância até a outra margem; Todo triângulo cabe num círculo; Abra o ângulo entre duas varas | MAT308 | 8 9
+Ciclo trigonométrico e funções periódicas | M7.1 M3.1 | roda-dagua-seno | O ciclo trigonométrico; Ajuste a onda | MAT306 | 8 20
 ## espacial Geometria espacial
 Sólidos, vistas e planificações | M6.1 | vistas-e-planificacoes | Cortes do cubo | MAT309 | 6 7
 Prismas e cilindros | M8.1 M6.5 | solidos-geometricos volume-cisterna | | MAT309 MAT504 | 8 9 12

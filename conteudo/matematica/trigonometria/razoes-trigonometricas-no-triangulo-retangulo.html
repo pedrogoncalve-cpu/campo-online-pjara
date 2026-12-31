@@ -1,0 +1,129 @@
+<script type="application/json" data-j="meta">
+{"capa": {"exp": "mirar-o-topo", "v": "d=20,a=30,o=1.6"}, "pre": ["matematica/plana/semelhanca-e-teorema-de-tales|Semelhança e teorema de Tales", "matematica/plana/triangulo-retangulo-e-teorema-de-pitagoras|Triângulo retângulo e teorema de Pitágoras"], "bncc": ["EM13MAT308"], "enem": ["2018-149", "2010-160", {"y": 2013, "n": 136, "c": ["As torres Puerta de Europa são duas torres inclinadas uma contra a outra, construídas numa avenida de Madri, na Espanha. A inclinação das torres é de 15° com a vertical e elas têm, cada uma, uma altura de 114 m (a altura é indicada na figura como o segmento AB). Estas torres são um bom exemplo de um prisma oblíquo de base quadrada e uma delas pode ser observada na imagem.", "<img class=\"enim\" src=\"./aprofunda/enem-img/2013-136-0.webp\" width=\"220\" height=\"336\" alt=\"Torre inclinada, com o ponto A no alto e o ponto B no chão, na mesma vertical\" loading=\"lazy\">"], "f": ["Disponível em: www.flickr.com. Acesso em: 27 mar. 2012."], "i": "Utilizando 0,26 como valor aproximado para a tangente de 15° e duas casas decimais nas operações, descobre-se que a área da base desse prédio ocupa na avenida um espaço", "o": ["menor que 100 m².", "entre 100 m² e 300 m².", "entre 300 m² e 500 m².", "entre 500 m² e 700 m².", "maior que 700 m²."], "a": 4, "r": "O ângulo de 15° é com a vertical: a altura AB é o cateto adjacente, e o lado da base, o oposto. Lado: 114 · 0,26 = 29,64 m. Área do quadrado: 29,64² ≈ 878,53 m², maior que 700 m²."}, {"y": 2018, "n": 180, "c": ["Para decorar um cilindro circular reto será usada uma faixa retangular de papel transparente, na qual está desenhada em negrito uma diagonal que forma 30° com a borda inferior. O raio da base do cilindro mede \\(\\dfrac{6}{\\pi}\\) cm, e ao enrolar a faixa obtém-se uma linha em formato de hélice, como na figura.", "<img class=\"enim\" src=\"./aprofunda/enem-img/2018-180-0.webp\" width=\"479\" height=\"238\" alt=\"Cilindro, faixa retangular com a diagonal a 30 graus da base e cilindro com a faixa enrolada, em que a linha dá seis voltas\" loading=\"lazy\">"], "f": [], "i": "O valor da medida da altura do cilindro, em centímetro, é", "o": ["36√3", "24√3", "4√3", "36", "72"], "a": 1, "r": "Uma volta no cilindro mede 2π · 6/π = 12 cm. Na figura, a linha dá 6 voltas; a faixa tem, então, 6 · 12 = 72 cm de base. A altura é o cateto oposto a 30°: h = 72 · tg 30° = 72 · √3/3 = 24√3 cm."}, {"y": "2020, 2ª aplicação", "n": 176, "c": ["Projetado pelo arquiteto Oscar Niemeyer, o Museu de Arte Contemporânea (MAC) tornou-se um dos cartões-postais da cidade de Niterói (Figura 1).", "<img class=\"enim\" src=\"./aprofunda/enem-img/2020p-176-0.webp\" width=\"543\" height=\"272\" alt=\"Figura 1: o museu, em forma de taça, mais largo em cima que embaixo\" loading=\"lazy\">", "Considere que a forma da cúpula do MAC seja a de um tronco de cone circular reto (Figura 2), cujo diâmetro da base maior mede 50 m e 12 m é a distância entre as duas bases. A administração do museu deseja fazer uma reforma revitalizando o piso de seu pátio e, para isso, precisa estimar a sua área. (Utilize 1,7 como valor aproximado para √3 e 3 para π).", "<img class=\"enim\" src=\"./aprofunda/enem-img/2020p-176-1.webp\" width=\"522\" height=\"256\" alt=\"Figura 2: tronco de cone com a base menor embaixo, chamada pátio; a lateral forma 60 graus com a horizontal\" loading=\"lazy\">"], "f": [], "i": "A medida da área do pátio do museu a ser revitalizada, em metro quadrado, está no intervalo", "o": ["[100, 200]", "[300, 400]", "[600, 700]", "[900, 1 000]", "[1 000, 1 100]"], "a": 3, "r": "O raio de cima é 25 m. Num corte vertical, a lateral é a hipotenusa de um triângulo com cateto oposto de 12 m e adjacente x: tg 60° = 12/x, e x = 12 : 1,7 ≈ 7,06 m. O raio do pátio é 25 − 7,06 = 17,94 m. Área: 3 · 17,94² ≈ 966 m²."}], "ref": ["ABRAMSON, J. <i>Algebra and Trigonometry 2e</i>. Houston: OpenStax, 2021. Seção “Right Triangle Trigonometry”. Consulta em dezembro de 2026.", "KIRK, D. et al. <i>Contemporary Mathematics</i>. Houston: OpenStax, 2023. Seção “Right Triangle Trigonometry”. Consulta em dezembro de 2026.", "WIKIPÉDIA. <i>Trigonometria</i>; <i>Teodolito</i>. pt.wikipedia.org. Consulta em dezembro de 2026.", "INEP. <i>Enem</i>: provas e gabaritos de 2010, 2013, 2018 e 2020 (2ª aplicação)."]}
+</script>
+<header>
+<p>Em dia nublado não há sombra, e o truque da vara não serve. Mesmo assim, dá para medir uma carnaúba sem subir nela. Basta uma trena e um transferidor com um fio de prumo: mede-se a distância até o tronco e o ângulo da mira até o topo.</p>
+<p>Como um ângulo pode virar uma altura em metros? A ponte entre as duas medidas tem nome: razões trigonométricas.</p>
+</header>
+
+<section data-t="Três razões">
+<h2>O ângulo decide a forma</h2>
+<p>Dois triângulos retângulos com um mesmo ângulo agudo são semelhantes, porque têm dois ângulos iguais. Um pode ser enorme e o outro, minúsculo, mas as razões entre os lados são as mesmas. Essas razões dependem <b>só do ângulo</b>.</p>
+<p>Para dar nome a elas, escolha um dos ângulos agudos. O cateto em frente a ele é o <b>oposto</b>. O cateto que encosta nele é o <b>adjacente</b>.</p>
+<figure><svg viewBox="0 0 480 222" role="img" aria-label="Dois triângulos retângulos iguais; no primeiro está marcado o ângulo alfa, com cateto oposto vertical; no segundo, o ângulo beta, com cateto oposto horizontal"><rect width="480" height="222" fill="#f7f1ea"/><path d="M26.0 160.0L194.0 160.0L194.0 48.0z" fill="#fff" fill-opacity="1" stroke="#1a1412" stroke-width="2.5" stroke-linejoin="round"/><path d="M181.0 160.0L181.0 147.0L194.0 147.0" fill="none" stroke="#1a1412" stroke-width="2"/><path d="M26.0 160.0L66.0 160.0A40 40 0 0 0 59.3 137.8z" fill="#b3101f" fill-opacity="0.45" stroke="#b3101f" stroke-width="1.5"/><text x="82" y="150" font-size="21" text-anchor="middle" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">α</text><text x="102" y="94" font-size="17" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-33.7 102 94)">hipotenusa</text><text x="110" y="182" font-size="17" text-anchor="middle" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">adjacente</text><text x="216" y="104" font-size="17" text-anchor="middle" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 216 104)">oposto</text><path d="M256.0 160.0L424.0 160.0L424.0 48.0z" fill="#fff" fill-opacity="1" stroke="#1a1412" stroke-width="2.5" stroke-linejoin="round"/><path d="M411.0 160.0L411.0 147.0L424.0 147.0" fill="none" stroke="#1a1412" stroke-width="2"/><path d="M424.0 48.0L397.4 65.8A32 32 0 0 0 424.0 80.0z" fill="#b3101f" fill-opacity="0.45" stroke="#b3101f" stroke-width="1.5"/><text x="402" y="98" font-size="21" text-anchor="middle" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">β</text><text x="332" y="94" font-size="17" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-33.7 332 94)">hipotenusa</text><text x="340" y="182" font-size="17" text-anchor="middle" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">oposto</text><text x="446" y="104" font-size="17" text-anchor="middle" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 446 104)">adjacente</text><text x="110" y="206" font-size="16" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">visto do ângulo α</text><text x="340" y="206" font-size="16" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">visto do ângulo β</text></svg><figcaption>O mesmo triângulo, visto de cada ângulo agudo. O oposto de um é o adjacente do outro.</figcaption></figure>
+<p>As três razões mais usadas são o <b>seno</b>, o <b>cosseno</b> e a <b>tangente</b> do ângulo:</p>
+\[\text{sen}\ \alpha=\frac{\text{oposto}}{\text{hipotenusa}}\]
+\[\cos\alpha=\frac{\text{adjacente}}{\text{hipotenusa}}\]
+\[\text{tg}\ \alpha=\frac{\text{oposto}}{\text{adjacente}}\]
+<div data-exp="razoes-do-angulo" data-v="a=40,c=5" data-desafio="Monte um triângulo de hipotenusa 6 m com o cateto oposto medindo 3 m." data-ok="v.a===30&&v.c===6"></div>
+<p>Mude só a hipotenusa: os lados crescem e as razões ficam paradas. Mude o ângulo: aí tudo muda. Como a hipotenusa é o maior lado, o seno e o cosseno de um ângulo agudo ficam sempre entre 0 e 1. A tangente não tem esse limite.</p>
+<div class="ex"><h3>Exemplo resolvido 1: a rampa do caminhão</h3>
+<p>Uma prancha de 5 m liga o chão à carroceria, que fica a 1,4 m de altura. Calcule o seno, o cosseno e a tangente do ângulo entre a prancha e o chão.</p>
+<p>A prancha é a hipotenusa. A altura está em frente ao ângulo: é o cateto oposto. Falta o adjacente, por Pitágoras:</p>
+\[\begin{aligned}x^2&=5^2-1{,}4^2=23{,}04\\x&=4{,}8\end{aligned}\]
+<p>Agora, as razões:</p>
+\[\begin{aligned}\text{sen}\ \alpha&=\frac{1{,}4}{5}=0{,}28\\[4pt]\cos\alpha&=\frac{4{,}8}{5}=0{,}96\\[4pt]\text{tg}\ \alpha&=\frac{1{,}4}{4{,}8}\approx 0{,}29\end{aligned}\]</div>
+</section>
+
+<section data-t="Relações">
+<h2>Uma razão puxa a outra</h2>
+<p>Chame de \(a\) a hipotenusa, de \(b\) o cateto oposto e de \(c\) o adjacente. Então \(b=a\cdot\text{sen}\ \alpha\) e \(c=a\cdot\cos\alpha\). Dividindo uma igualdade pela outra, a hipotenusa some:</p>
+\[\text{tg}\ \alpha=\frac{\text{sen}\ \alpha}{\cos\alpha}\]
+<p>E, pondo os dois catetos no teorema de Pitágoras, \(b^2+c^2=a^2\), e dividindo tudo por \(a^2\):</p>
+\[\text{sen}^2\alpha+\cos^2\alpha=1\]
+<p>Essa é a <b>relação fundamental</b>. A escrita \(\text{sen}^2\alpha\) quer dizer \((\text{sen}\ \alpha)^2\).</p>
+<p>Há mais uma. Os ângulos agudos \(\alpha\) e \(\beta\) somam 90°, e o oposto de um é o adjacente do outro. Logo, o seno de um ângulo é o cosseno do seu <b>complemento</b>: \(\text{sen}\ 20^\circ=\cos 70^\circ\).</p>
+<div class="ex"><h3>Exemplo resolvido 2: só com o seno</h3>
+<p>Um ângulo agudo tem seno 0,6. Quanto valem o cosseno e a tangente?</p>
+\[\begin{aligned}\cos^2\alpha&=1-0{,}6^2=0{,}64\\\cos\alpha&=0{,}8\end{aligned}\]
+<p>Ficamos com a raiz positiva, porque o ângulo é agudo. A tangente é a razão entre os dois:</p>
+\[\text{tg}\ \alpha=\frac{0{,}6}{0{,}8}=0{,}75\]
+<p>Não foi preciso saber o ângulo nem o tamanho do triângulo.</p></div>
+</section>
+
+<section data-t="30°, 45° e 60°">
+<h2>Três ângulos com valor exato</h2>
+<p>Para quase todos os ângulos, os valores vêm de tabela ou calculadora. Três deles saem de figuras simples, e por isso aparecem tanto. Corte um quadrado pela diagonal, e um triângulo equilátero pela altura.</p>
+<figure><svg viewBox="0 0 480 214" role="img" aria-label="Triângulo retângulo de catetos 1 e 1 e hipotenusa raiz de 2, com ângulo de 45 graus; triângulo retângulo de catetos 1 e raiz de 3 e hipotenusa 2, com ângulos de 60 e 30 graus"><rect width="480" height="214" fill="#f7f1ea"/><path d="M44.0 172.0L156.0 172.0L156.0 60.0z" fill="#fff" fill-opacity="1" stroke="#1a1412" stroke-width="2.5" stroke-linejoin="round"/><path d="M143.0 172.0L143.0 159.0L156.0 159.0" fill="none" stroke="#1a1412" stroke-width="2"/><path d="M44.0 172.0L74.0 172.0A30 30 0 0 0 65.2 150.8z" fill="#b3101f" fill-opacity="0.45" stroke="#b3101f" stroke-width="1.5"/><text x="80" y="164" font-size="17" text-anchor="start" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">45°</text><text x="100" y="196" font-size="20" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">1</text><text x="172" y="122" font-size="20" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">1</text><text x="86" y="108" font-size="21" text-anchor="end" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">√2</text><path d="M375.1 172.0L450.1 172.0" fill="none" stroke="#b9aa9b" stroke-width="2" stroke-dasharray="6 5"/><path d="M450.1 172.0L375.1 42.0" fill="none" stroke="#b9aa9b" stroke-width="2" stroke-dasharray="6 5"/><path d="M300.0 172.0L375.1 172.0L375.1 42.0z" fill="#fff" fill-opacity="1" stroke="#1a1412" stroke-width="2.5" stroke-linejoin="round"/><path d="M362.1 172.0L362.1 159.0L375.1 159.0" fill="none" stroke="#1a1412" stroke-width="2"/><path d="M300.0 172.0L322.0 172.0A22 22 0 0 0 311.0 152.9z" fill="#b3101f" fill-opacity="0.45" stroke="#b3101f" stroke-width="1.5"/><path d="M375.1 42.0L357.1 73.2A36 36 0 0 0 375.1 78.0z" fill="#f2b61c" fill-opacity="0.45" stroke="#f2b61c" stroke-width="1.5"/><text x="292" y="164" font-size="17" text-anchor="end" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">60°</text><text x="369.05553499465134" y="34" font-size="17" text-anchor="middle" fill="#8a5a00" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">30°</text><text x="337.52776749732567" y="196" font-size="20" text-anchor="middle" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">1</text><text x="385.05553499465134" y="116" font-size="20" text-anchor="start" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">√3</text><text x="322" y="98" font-size="20" text-anchor="end" fill="#1a1412" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">2</text></svg><figcaption>À esquerda, meio quadrado de lado 1. À direita, meio triângulo equilátero de lado 2.</figcaption></figure>
+<p>No meio quadrado, \(\text{sen}\ 45^\circ=\tfrac{1}{\sqrt{2}}=\tfrac{\sqrt{2}}{2}\), e a tangente é 1, pois os catetos são iguais. No meio equilátero, o ângulo de 30° tem na frente o cateto 1; o de 60°, o cateto \(\sqrt{3}\).</p>
+<table class="tab"><tr><th></th><th>30°</th><th>45°</th><th>60°</th></tr><tr><td>seno</td><td>\(\tfrac{1}{2}\)</td><td>\(\tfrac{\sqrt{2}}{2}\)</td><td>\(\tfrac{\sqrt{3}}{2}\)</td></tr><tr><td>cosseno</td><td>\(\tfrac{\sqrt{3}}{2}\)</td><td>\(\tfrac{\sqrt{2}}{2}\)</td><td>\(\tfrac{1}{2}\)</td></tr><tr><td>tangente</td><td>\(\tfrac{\sqrt{3}}{3}\)</td><td>1</td><td>\(\sqrt{3}\)</td></tr></table>
+<p>Repare que dobrar o ângulo não dobra o seno: \(\text{sen}\ 30^\circ=0{,}5\), mas \(\text{sen}\ 60^\circ\approx 0{,}87\).</p>
+</section>
+
+<section data-t="Achar um lado">
+<h2>Qual das três usar?</h2>
+<p>Olhe o lado que você conhece e o lado que procura. Se a hipotenusa participa, a conta é com seno ou cosseno. Se participam só os dois catetos, é com tangente.</p>
+<p>Na calculadora, confira se ela está em <b>graus</b> (DEG ou D). Teste com \(\text{sen}\ 30^\circ\), que tem de dar 0,5.</p>
+<p>No telhado de duas águas, metade do vão é o cateto adjacente ao ângulo, a altura da cumeeira é o oposto e o caibro é a hipotenusa.</p>
+<div data-exp="tesoura-do-telhado" data-v="L=8,a=30" data-desafio="Num vão de 10 m, que ângulo deixa a cumeeira a 5 m de altura?" data-ok="v.L===10&&v.a===45"></div>
+<p class="at">O experimento ignora o beiral e a espessura da madeira. A inclinação certa depende do tipo de telha: siga o que o fabricante indica.</p>
+<div class="ex"><h3>Exemplo resolvido 3: a madeira do telhado</h3>
+<p>Um telhado de duas águas iguais cobre um vão de 9 m, com ângulo de 25°. Calcule a altura da cumeeira e o comprimento do caibro. Use \(\text{tg}\ 25^\circ=0{,}466\) e \(\cos 25^\circ=0{,}906\).</p>
+<p>Metade do vão mede 4,5 m. A altura é o cateto oposto:</p>
+\[h=4{,}5\cdot 0{,}466\approx 2{,}10\]
+<p>O caibro \(x\) é a hipotenusa. Como \(\cos 25^\circ=\tfrac{4{,}5}{x}\), o \(x\) fica no denominador, e a conta é uma divisão:</p>
+\[x=\frac{4{,}5}{0{,}906}\approx 4{,}97\]
+<p>A cumeeira fica a cerca de 2,10 m do apoio, e cada caibro mede uns 4,97 m, sem contar o beiral. Faz sentido: a hipotenusa tem de passar de 4,5 m.</p></div>
+</section>
+
+<section data-t="Medir de longe">
+<h2>Altura sem subir, distância sem atravessar</h2>
+<p>O <b>ângulo de elevação</b> é formado pela horizontal e pela linha de visada de quem olha para cima. Olhando para baixo, o ângulo com a horizontal é o de <b>depressão</b>.</p>
+<figure><svg viewBox="0 0 480 220" role="img" aria-label="Torre à esquerda e ponto no chão à direita, ligados por uma linha de visada; os dois ângulos com a horizontal são iguais"><rect width="480" height="220" fill="#f7f1ea"/><rect x="0" y="176" width="480" height="44" fill="#d9b98c"/><rect x="52.0" y="76.0" width="34.0" height="100.0" fill="#cfc3b4" stroke="#1a1412" stroke-width="2.5"/><path d="M86.0 70.0L430.0 70.0" fill="none" stroke="#5b4f4a" stroke-width="2" stroke-dasharray="7 6"/><path d="M86.0 176.0L430.0 176.0" fill="none" stroke="#5b4f4a" stroke-width="2" stroke-dasharray="7 6"/><path d="M86.0 70.0L400.0 176.0" fill="none" stroke="#b3101f" stroke-width="3.5"/><path d="M86.0 70.0L156.1 93.7A74 74 0 0 0 160.0 70.0z" fill="#b3101f" fill-opacity="0.45" stroke="#b3101f" stroke-width="1.5"/><path d="M400.0 176.0L329.9 152.3A74 74 0 0 0 326.0 176.0z" fill="#2c78b0" fill-opacity="0.45" stroke="#2c78b0" stroke-width="1.5"/><circle cx="86.0" cy="70.0" r="5" fill="#1a1412" stroke="#1a1412" stroke-width="1.5"/><circle cx="400.0" cy="176.0" r="5" fill="#1a1412" stroke="#1a1412" stroke-width="1.5"/><text x="176" y="90" font-size="17" text-anchor="start" fill="#b3101f" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">depressão</text><text x="314" y="168" font-size="17" text-anchor="end" fill="#2c78b0" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">elevação</text><text x="300" y="58" font-size="15" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">horizontal</text><text x="268" y="200" font-size="15" text-anchor="middle" fill="#5b4f4a" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif">horizontal</text></svg><figcaption>Quem está no alto olha para baixo com o ângulo de depressão. Quem está no chão olha para cima com o ângulo de elevação. Os dois são iguais: alternos internos entre paralelas.</figcaption></figure>
+<p>O instrumento profissional que mede esses ângulos é o <b>teodolito</b>. Na escola, um transferidor com canudo e fio de prumo faz o mesmo, com menos precisão. Nos dois casos, o ângulo sai da altura dos olhos, e não do chão.</p>
+<div data-exp="mirar-o-topo" data-v="d=20,a=30,o=1.6" data-desafio="A 15 m do tronco e com os olhos a 1,6 m do chão, que ângulo indica uma carnaúba de 16,6 m?" data-ok="v.d===15&&v.a===45&&Math.abs(v.o-1.6)<.01"></div>
+<div class="ex"><h3>Exemplo resolvido 4: a carnaúba</h3>
+<p>A 18 m de uma carnaúba, o topo é visto com ângulo de elevação de 35°. Os olhos do observador estão a 1,6 m do chão, que é plano. Qual é a altura dela? Use \(\text{tg}\ 35^\circ=0{,}70\).</p>
+<p>A distância é o cateto adjacente. O oposto é a parte da árvore acima dos olhos:</p>
+\[x=18\cdot 0{,}70=12{,}6\]
+<p>Falta somar a altura dos olhos: \(12{,}6+1{,}6=14{,}2\) m.</p></div>
+<div class="ex"><h3>Exemplo resolvido 5: o serrote, com duas miras</h3>
+<p>Não dá para chegar ao pé do serrote. De um ponto do chão, o topo é visto a 30°. Andando 60 m em linha reta na direção dele, o ângulo passa a 45°. Que altura tem o serrote? Despreze a altura dos olhos.</p>
+<p>Sejam \(h\) a altura e \(x\) a distância do segundo ponto até o pé da vertical. Com 45°, \(\text{tg}\ 45^\circ=1\); logo, \(x=h\). No primeiro ponto, a distância é \(h+60\):</p>
+\[\begin{aligned}\text{tg}\ 30^\circ&=\frac{h}{h+60}\\[4pt]\frac{1}{\sqrt{3}}&=\frac{h}{h+60}\end{aligned}\]
+<p>Multiplicando em cruz, \(h+60=h\sqrt{3}\). Então:</p>
+\[h=\frac{60}{\sqrt{3}-1}\approx\frac{60}{0{,}732}\approx 82\]
+<p>O serrote tem cerca de 82 m. Conferindo: \(82:142\approx 0{,}577\), que é a tangente de 30°.</p></div>
+</section>
+
+<section data-t="Achar o ângulo">
+<h2>O caminho de volta</h2>
+<p>Às vezes, os lados são conhecidos e falta o ângulo. Calcule a razão e procure que ângulo tem esse valor. Na calculadora, são as teclas \(\text{sen}^{-1}\), \(\cos^{-1}\) e \(\text{tg}^{-1}\). O −1, aqui, não é expoente: indica a função inversa.</p>
+<p>Uma rampa que sobe 1 m a cada 12 m na horizontal tem \(\text{tg}\ \alpha=\tfrac{1}{12}\approx 0{,}083\). A tecla \(\text{tg}^{-1}\) devolve cerca de 4,8°. Essa mesma razão, escrita como porcentagem, é a <b>inclinação</b> da rampa: 8,3%.</p>
+<p>Porcentagem e grau não são a mesma coisa. Uma ladeira de 100% sobe 1 m a cada metro andado na horizontal: a tangente é 1, e o ângulo, 45°.</p>
+</section>
+
+<section data-t="Resumo">
+<h2>Para não errar e para lembrar</h2>
+<div class="erros"><h3>Erros comuns</h3><ul>
+<li><b>Decorar “oposto” como o cateto em pé.</b> Oposto é o que está em frente ao ângulo escolhido, em qualquer posição do desenho.</li>
+<li><b>Dobrar o seno junto com o ângulo.</b> As razões não são proporcionais ao ângulo.</li>
+<li><b>Multiplicar quando o lado procurado está embaixo.</b> Em \(\cos\alpha=\tfrac{c}{x}\), o \(x\) sai por divisão.</li>
+<li><b>Esquecer a altura dos olhos.</b> A mira não parte do chão.</li>
+<li><b>Deixar a calculadora em radianos.</b> Teste sempre com \(\text{sen}\ 30^\circ\).</li>
+</ul></div>
+<div class="sintese"><h3>Resumo</h3><ul>
+<li>Seno: oposto por hipotenusa. Cosseno: adjacente por hipotenusa. Tangente: oposto por adjacente.</li>
+<li>As razões dependem do ângulo, e não do tamanho do triângulo.</li>
+<li>\(\text{sen}^2\alpha+\cos^2\alpha=1\) e \(\text{tg}\ \alpha=\tfrac{\text{sen}\ \alpha}{\cos\alpha}\).</li>
+<li>O seno de um ângulo é o cosseno do complemento dele.</li>
+<li>Inclinação em porcentagem é a tangente do ângulo multiplicada por 100.</li>
+</ul></div>
+</section>
+
+<script type="application/json" data-j="questoes">
+[
+{"n": "Fixação", "p": "Num triângulo retângulo de lados 5 cm, 12 cm e 13 cm, o seno do ângulo oposto ao lado de 5 cm é", "o": ["5/13", "5/12", "12/13", "12/5", "13/5"], "a": 0, "r": "Oposto 5, hipotenusa 13: 5/13. O 5/12 é a tangente, e o 12/13, o cosseno do mesmo ângulo."},
+{"n": "Fixação", "p": "Uma escada de 6 m, encostada na parede, forma 60° com o chão. Ela alcança a altura de", "o": ["3 m", "3√2 m", "3√3 m", "6 m", "6√3 m"], "a": 2, "r": "A altura é o cateto oposto: 6 · sen 60° = 6 · √3/2 = 3√3 m, cerca de 5,2 m. Os 3 m são a distância do pé à parede. O 6√3 passaria do tamanho da escada."},
+{"n": "Fixação", "p": "Um ângulo agudo tem seno 0,8. A tangente dele vale", "o": ["0,6", "0,75", "0,8", "4/3", "5/3"], "a": 3, "r": "cos² = 1 − 0,64 = 0,36, e o cosseno é 0,6. A tangente é 0,8 : 0,6 = 4/3. O 0,75 inverte a divisão, e o 0,6 é o cosseno."},
+{"n": "Fixação", "p": "O seno de 25° é igual ao cosseno de", "o": ["25°", "35°", "45°", "55°", "65°"], "a": 4, "r": "O seno de um ângulo é o cosseno do complemento: 90° − 25° = 65°."},
+{"n": "Aprofundamento", "p": "A linha esticada de uma pipa mede 80 m e forma 30° com a horizontal. A mão de quem a empina está a 1,5 m do chão. A pipa está a uma altura de", "o": ["40 m", "41,5 m", "69,3 m", "70,8 m", "81,5 m"], "a": 1, "r": "Acima da mão: 80 · sen 30° = 40 m. Somando a altura da mão, 41,5 m. O 69,3 usa o cosseno, e o 40 esquece a mão."},
+{"n": "Aprofundamento", "p": "Uma rampa sobe 90 cm e forma 10° com a horizontal. Use sen 10° = 0,17, cos 10° = 0,98 e tg 10° = 0,18. O comprimento da rampa é de cerca de", "o": ["0,15 m", "0,92 m", "5,0 m", "5,3 m", "9,0 m"], "a": 3, "r": "A rampa é a hipotenusa: 0,9 : 0,17 ≈ 5,3 m. O 5,0 divide pela tangente e dá a distância horizontal. O 0,15 multiplica em vez de dividir."},
+{"n": "Aprofundamento", "p": "Do alto de uma caixa-d’água, a 20 m do chão, vê-se um carro sob ângulo de depressão de 30°. A distância do carro até o pé da caixa-d’água é de cerca de", "o": ["10 m", "11,5 m", "17,3 m", "20 m", "34,6 m"], "a": 4, "r": "A depressão é igual à elevação vista do carro: tg 30° = 20/d. Então d = 20 : 0,577 ≈ 34,6 m. O 11,5 multiplica por tg 30°."},
+{"n": "Aprofundamento", "p": "Um poste de 10 m faz uma sombra de 10√3 m num chão plano. O ângulo de elevação do Sol é de", "o": ["15°", "30°", "45°", "60°", "75°"], "a": 1, "r": "tg α = 10 : 10√3 = 1/√3, a tangente de 30°. O 60° inverte os catetos. Sombra maior que o poste indica Sol baixo, com menos de 45°."},
+{"n": "Aprofundamento", "p": "Uma estrada sobe 45 m enquanto avança 750 m na horizontal. A inclinação dela é de", "o": ["0,6%", "4,5%", "6%", "16,7%", "60%"], "a": 2, "r": "45 : 750 = 0,06 = 6%. O 16,7 vem da divisão invertida."},
+{"n": "Desafio", "p": "O topo de uma torre é visto a 30°. Andando 40 m na direção dela, o ângulo passa a 60°. Sem contar a altura dos olhos, a torre mede cerca de", "o": ["20 m", "23,1 m", "34,6 m", "40 m", "69,3 m"], "a": 2, "r": "O triângulo formado pelos dois pontos e o topo tem ângulos de 30°, 120° e 30°; é isósceles, e a segunda linha de visada mede 40 m. A altura é 40 · sen 60° ≈ 34,6 m."},
+{"n": "Desafio", "p": "Num triângulo isósceles, os dois lados iguais medem 10 cm e formam 120°. O terceiro lado mede cerca de", "o": ["5 cm", "8,7 cm", "10 cm", "17,3 cm", "20 cm"], "a": 3, "r": "A altura divide o ângulo em dois de 60°. Metade do terceiro lado é 10 · sen 60° ≈ 8,66 cm; o lado inteiro, 17,3 cm. O 8,7 é só a metade."},
+{"n": "Desafio", "p": "Para qualquer ângulo agudo x, a expressão tg x · cos x − sen x é igual a", "o": ["0", "1", "sen x", "cos x", "2 sen x"], "a": 0, "r": "tg x · cos x = (sen x : cos x) · cos x = sen x. Tirando sen x, sobra 0."}
+]
+</script>

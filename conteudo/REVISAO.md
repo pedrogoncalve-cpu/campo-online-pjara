@@ -295,6 +295,21 @@ O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar
 - Biotecnologia: “milhãoões” corrigido para “milhões”.
 - No livro, os milhares dentro das cenas aparecem com espaço.
 
+## Matemática: Trigonometria (3 capítulos, revisados por IA em 31/12/2026)
+
+- **Fontes abertas**: OpenStax, *Algebra and Trigonometry 2e* (ângulos, triângulo retângulo, ciclo, gráficos, soma de ângulos, leis dos senos e dos cossenos) e *Contemporary Mathematics* (triângulo retângulo), só para consulta; Wikipédia (trigonometria, teodolito, leis dos senos e dos cossenos, radiano, maré); provas e gabaritos do Enem (Inep).
+- **Contas**: 139 conferidas por script (exemplos, questões, desafios e Enem).
+- **Enem**: 14 questões com gabarito conferido no Inep; três (2010-160, 2018-149 e 2023-177) já estavam no banco do app.
+- **Experimentos novos (7)**: razões do ângulo, altura da carnaúba, outra margem, triângulo no círculo, ângulo entre duas varas, ciclo trigonométrico e ajuste da onda. Todos os desafios têm solução nos controles e não começam cumpridos.
+- **Corrigido**: três fórmulas saíam da tela a 360 px; rótulos do eixo eram cobertos pelas curvas; na figura dos dois triângulos, o ângulo de 40° se confundia com o vizinho.
+- **Avisado no texto**: o telhado ignora beiral e espessura, e a inclinação depende da telha; a maré do exemplo é inventada e não serve para navegar; o Enem de 2021 chama de frequência a frequência angular; com dois lados e um ângulo que não está entre eles, pode haver dois triângulos.
+- **Pendências**: livro do Iezzi não consultado; as fórmulas de soma de ângulos são enunciadas sem demonstração.
+
+### No app (Unidade 7)
+
+- Tesoura do telhado e roda d’água: cenas refeitas com letras de 21 a 29 px. Na roda, a curva saía do quadro quando o balde mergulhava.
+- “Caibra” corrigido para “caibro” na tesoura do telhado.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
