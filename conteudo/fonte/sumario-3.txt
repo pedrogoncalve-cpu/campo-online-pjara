@@ -27,9 +27,9 @@ Regência e crase | P4.5 | uso-da-crase | A fábrica da crase; Uma letra, outro 
 Colocação pronominal | P4.6 | | Antes, no meio ou depois?; Onde Machado punha o pronome? | LP08 LP09 LP10 | 25 27
 Pontuação | P4.5 P4.6 | virgula-muda-sentido | Onde cabe a vírgula?; O bilhete sem pontuação | LP06 LP08 | 18 27
 ## argumentacao Coesão e argumentação
-Coesão e coerência | P4.6 | conectivos-e-coesao | | LP02 LP08 | 18
-Argumentação: tese e tipos de argumento | P5.1 | tipos-de-argumento | | LP05 LP07 LGG302 | 22 24
-Clareza, paragrafação e reescrita | P5.1 | legibilidade-do-texto | | LP15 | 18 24
+Coesão e coerência | P4.6 | conectivos-e-coesao | O fio que liga duas frases; Ponha o parágrafo em ordem | LP02 LP08 | 18
+Argumentação: tese e tipos de argumento | P5.1 | tipos-de-argumento | O que sustenta a tese?; Quem você ouviu? | LP05 LP07 LGG302 | 22 24
+Clareza, paragrafação e reescrita | P5.1 | legibilidade-do-texto | Corte a frase, troque a palavra; A frase intrusa | LP15 | 18 24
 ## redacao Redação do Enem
 A redação do Enem e as cinco competências | P5.2 | nota-da-redacao | | LP15 LP05 | 18 24 27
 Repertório, projeto de texto e desenvolvimento | P6.1 | | Monte o projeto de texto | LP11 LP12 LP15 | 22 24

@@ -446,6 +446,16 @@ Capítulos: fonética, ortografia e acentuação; formação de palavras; classe
 - **Fontes**: Acordo Ortográfico de 1990 (Wikisource), material do Inep para avaliadores da redação (Competência I, 2020), Wikipédia (verbetes citados em cada capítulo), Projeto Gutenberg e provas do Inep.
 - **Pendências**: Cereja e Magalhães, Bechara e Cunha e Cintra não consultados; Manual de Redação da Presidência inacessível; origem tupi, árabe ou africana das palavras citadas (caju, açúcar, quiabo e outras) sem dicionário etimológico de apoio.
 
+## Português: Coesão e argumentação (3 capítulos, revisados por IA em 31/12/2026)
+
+- **Conceitos**: coesão referencial e sequencial, operadores argumentativos, projeto de texto e desenvolvimento conferidos na cartilha *A redação do Enem 2025* e nos materiais do Inep para avaliadores (Competências III e IV, 2020). Falácias conferidas no verbete *Falácia*. Técnicas de linguagem simples conferidas no texto da Lei 15.263/2025 (Diário Oficial, 17 nov. 2025).
+- **Textos citados**: “Um apólogo”, de Machado de Assis, e *O abolicionismo* (cap. X), de Joaquim Nabuco, em domínio público, comparados por script com o Wikisource.
+- **Contas**: índice de legibilidade recalculado nas seis versões do aviso (1,0; 18,1; 34,5; 52,5; 69,8; 80,5), com palavras e sílabas contadas por script e conferidas à mão. A constante 248,835 foi conferida na documentação do NILC-Metrix (USP).
+- **Experimento “Quem você ouviu?”**: a escola e os 40% são inventados, e o texto avisa. O sorteio é pseudoaleatório fixo, com dispersão próxima da teórica para cada tamanho de amostra.
+- **Corrigido na revisão**: “16 palavras” para 17 e “31 palavras” para 32 na contagem de duas frases; enunciado da vacina, que não dizia qual; exemplo do recreio, sem o tempo atual; figuras com texto cortado na borda; transcrições do Enem 2013-121, 2015-123, 2018-17, 2018-18 e 2018-43 (espaços, quebras de linha e crase).
+- **Enem**: 10 questões oficiais (2009, 2011, 2013, 2014, 2015 e 2018), com gabarito conferido; as que o script não lê (2011 e 2018) foram conferidas por imagem.
+- **Pendências**: as faixas do índice de Flesch (25, 50 e 75 pontos) não foram conferidas no trabalho original de Martins e outros (1996), que não abriu na rede liberada; o capítulo diz que são aproximadas. A cartilha da redação do Enem 2026 já saiu, mas o arquivo não foi localizado no endereço do Inep; foi usada a de 2025.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

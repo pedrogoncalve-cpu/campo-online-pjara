@@ -49,12 +49,12 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
-| Português e Literatura | P | 8 | 44 | 28 | 59 |
+| Português e Literatura | P | 8 | 44 | 28 | 65 |
 | Inglês | N | 4 | 16 | 13 | 5 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **358** |
+| **Total** | | **120** | **419** | **396** | **364** |
 
 ## Física
 
@@ -920,9 +920,9 @@ Matriz do Enem: Linguagens.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| P5.1 | Coesão e coerência | P4.6 | conectivos-e-coesao | – | LP02, LP08 | H18 | a fazer |
-| P5.2 | Argumentação: tese e tipos de argumento | P5.1 | tipos-de-argumento | – | LP05, LP07, LGG302 | H22, H24 | a fazer |
-| P5.3 | Clareza, paragrafação e reescrita | P5.1 | legibilidade-do-texto | – | LP15 | H18, H24 | a fazer |
+| P5.1 | Coesão e coerência | P4.6 | conectivos-e-coesao | O fio que liga duas frases; Ponha o parágrafo em ordem | LP02, LP08 | H18 | revisado por IA |
+| P5.2 | Argumentação: tese e tipos de argumento | P5.1 | tipos-de-argumento | O que sustenta a tese?; Quem você ouviu? | LP05, LP07, LGG302 | H22, H24 | revisado por IA |
+| P5.3 | Clareza, paragrafação e reescrita | P5.1 | legibilidade-do-texto | Corte a frase, troque a palavra; A frase intrusa | LP15 | H18, H24 | revisado por IA |
 
 ### P6. Redação do Enem
 
