@@ -365,7 +365,7 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| Q7.1 | Número de oxidação e reações redox | Q5.1, Q2.2 | ferrugem | Metais em fila: quem reage com quem | CNT101, CNT307 | H18, H24 | a fazer |
+| Q7.1 | Número de oxidação e reações redox | Q5.2, Q4.1 | ferrugem | Metais em fila: quem reage com quem | CNT101, CNT307 | H18, H24 | revisado por IA |
 
 ### Q8. Estequiometria
 

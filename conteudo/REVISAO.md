@@ -555,6 +555,16 @@ Estado: revisado por IA. Três capítulos, 3 experimentos novos (`forte-ou-fraco
 - **Avisos no texto:** modelos lineares da calagem e da chuva ácida; fórmula aproximada do índice UV; lâmpada ilustrativa.
 - **Pendências:** o artigo original da fórmula do índice UV (Madronich, 2007) não pôde ser aberto; a fórmula foi conferida em programas públicos que a citam. Falta uma fonte de solos do Ceará para a calagem (Embrapa e Funceme estão fora da rede liberada).
 
+## Química: Oxirredução (Unidade 7)
+
+Estado: revisado por IA. Um capítulo, 1 experimento novo (`metais-em-fila`) e 1 antigo (`ferrugem`).
+
+- **Fontes abertas:** OpenStax *Chemistry 2e*, seções 4.2, 17.1 e 17.6 e apêndice L (potenciais padrão que dão a ordem dos metais).
+- **Corrigido na revisão:** figura da gota com rótulos sobrepostos; enunciado que chamava de fermentação do suco de uva a passagem do vinho a vinagre.
+- **Contas por script:** Nox, balanço das equações redox e os 30 pares de lâmina e solução do experimento, conferidos com os potenciais padrão.
+- **Enem:** 2015 58, 2021 113 e 2022 113, conferidos com os gabaritos do Inep. A figura da 2021 113 foi passada para texto, etapa por etapa.
+- **Avisos no texto:** Nox é convenção; a fila diz a tendência, não a rapidez; porcentagens da ferrugem são ilustrativas.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
