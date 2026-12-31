@@ -405,8 +405,8 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| Q13.1 | Equilíbrio e princípio de Le Chatelier | Q12.1 | refrigerante-e-gas | O equilíbrio é dinâmico | CNT205 | H17, H24 | a fazer |
-| Q13.2 | pH, hidrólise e solução-tampão | Q13.1, Q6.1, M3.6 | hidrolise-de-sais | Titulação gota a gota | CNT205 | H17, H24 | a fazer |
+| Q13.1 | Equilíbrio e princípio de Le Chatelier | Q12.1 | refrigerante-e-gas | O equilíbrio é dinâmico | CNT205 | H17, H24 | revisado por IA |
+| Q13.2 | pH, hidrólise e solução-tampão | Q13.1, Q6.1, M3.6 | hidrolise-de-sais | Titulação gota a gota | CNT205 | H17, H24 | revisado por IA |
 
 ### Q14. Eletroquímica
 

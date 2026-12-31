@@ -616,6 +616,16 @@ Estado: revisado por IA. Um capítulo, 1 experimento novo (`caminho-do-catalisad
 - **Enem:** 2020 96, 2020 (2ª aplicação) 114 e 2019 122, conferidas na prova oficial.
 - **Avisos no texto:** a regra dos 10 °C é estimativa; a queda de 30% na energia de ativação e o número de bolinhas são ilustrativos; leite cru deve ser fervido.
 
+## Química: Equilíbrio (Unidade 13)
+
+Estado: revisado por IA. Dois capítulos, 2 experimentos novos (`equilibrio-dinamico`, `titulacao`) e 2 antigos (`refrigerante-e-gas`, `hidrolise-de-sais`).
+
+- **Fontes abertas:** OpenStax *Chemistry 2e*, capítulos 13 (equilíbrio, constantes, Le Chatelier, cálculos) e 14 (ácidos e bases, pH, hidrólise, tampões, titulação).
+- **Corrigido na revisão:** rótulos sobrepostos na figura dos balões; legenda do experimento cortada na margem; nome do indicador sobre a curva de titulação; equações que estouravam no celular; gabaritos numéricos sem as letras A e E.
+- **Contas por script:** exemplos, questões, desafios e a curva de titulação (balanço de cargas, Ka = 1,8 × 10⁻⁵, 25 °C; ácido fraco a 0,10 mol/L tem pH 2,88 e equivalência em 8,7).
+- **Enem:** 2015 71, 2017 119, 2019 129, 2023 104 e 2023 (2ª aplicação) 99, conferidas na prova oficial.
+- **Avisos no texto:** equilíbrio exige sistema fechado; pressão e temperatura do refrigerante são ajustadas em separado; pH dos sais são valores típicos; H⁺ é abreviação de H₃O⁺.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
