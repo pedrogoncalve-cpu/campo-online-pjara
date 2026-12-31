@@ -34,7 +34,7 @@ window.CENA = (() => {
         // cartão de rodapé (grupo largo e baixo): vai inteiro para a legenda, sem deixar caixa vazia
         const b = p !== svg && p.getBoundingClientRect();
         if (b && b.width > L * .6 && b.height < svg.clientHeight * .36) { some.add(p); p.style.display = 'none'; for (let q = its.length - 1; q >= 0; q--) if (its[q].el.parentNode === p) { const [m] = its.splice(q, 1); if (m.tx.length > 14) fora.push(m.tx) } fora.push(tx) }
-        else { fora.push(tx); el.style.display = 'none' }
+        else { fora.push(tx); (p.firstElementChild.getAttribute('rx') === '20' && p.firstElementChild.getAttribute('opacity') === '.14' ? p : el).style.display = 'none' } // balão de fala some inteiro, sem ficar vazio
         return
       }
       its.push({ el, g: null, tx });

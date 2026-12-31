@@ -4,10 +4,10 @@ Linguagem, língua e funções da linguagem | | funcoes-da-linguagem | Ruído no
 Variação linguística e preconceito | P1.1 | variacao-linguistica | Que nome a raiz tem aqui?; O tom certo para cada situação | LP10 LGG401 LGG402 | 25 26 27
 Oralidade e escrita | P1.1 P1.2 | | Fala e escrita não são opostos; Da fala à escrita | LP16 LGG402 | 25 26
 ## leitura Leitura e sentido
-Estratégias de leitura: tema, ideia central e inferência | P1.1 | inferencia-e-pressupostos | | LP01 LP07 LGG103 | 18 22 23
-Denotação, conotação e figuras de linguagem | P2.1 | denotacao-conotacao figuras-de-linguagem | | LP06 | 16 18
-Ironia, humor e ambiguidade | P2.2 | ironia-e-humor | | LP06 | 21 23
-Intertextualidade | P2.1 | intertextualidade | | LP03 LP50 | 16 22
+Estratégias de leitura: tema, ideia central e inferência | P1.1 | inferencia-e-pressupostos | O título que cabe no texto; O texto autoriza essa conclusão?; Quanta certeza? E quem garante? | LP01 LP07 LGG103 | 18 22 23
+Denotação, conotação e figuras de linguagem | P2.1 | denotacao-conotacao figuras-de-linguagem | O que a metáfora toma emprestado; Suavizar ou exagerar | LP06 | 16 18
+Ironia, humor e ambiguidade | P2.2 | ironia-e-humor | “Que pontualidade!”; Uma frase, duas cenas | LP06 | 21 23
+Intertextualidade | P2.1 | intertextualidade | Quanto resta do original? | LP03 LP50 | 16 22
 ## generos Gêneros e textos
 Gêneros e tipos textuais | P2.1 | generos-textuais | | LP01 LP49 | 1 18
 A narrativa e os tipos de discurso | P3.1 | tipos-de-discurso | | LP07 LP49 | 16 18

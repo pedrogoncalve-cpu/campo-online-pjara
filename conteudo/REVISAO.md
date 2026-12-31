@@ -404,6 +404,20 @@ Capítulos: linguagem, língua e funções da linguagem; variação linguística
 - **Fontes**: Romano (Porto das Letras, 2020, dados do ALiB); Wikipédia (funções da linguagem, Jakobson, Saussure, signo, variação, preconceito linguístico, Libras, português brasileiro, mandioca, você, oralidade, Marcuschi); Dom Casmurro e Canção do exílio; provas do Inep.
 - **Pendências**: Cereja e Magalhães não consultado; livro de Marcuschi não consultado, só o trecho da prova de 2016; os dados por estado do ALiB existem aqui só para a Região Norte.
 
+## Português: Leitura e sentido (4 capítulos, revisados por IA em 31/12/2026)
+
+Capítulos: estratégias de leitura; denotação, conotação e figuras de linguagem; ironia, humor e ambiguidade; intertextualidade.
+
+- **Corrigido na revisão**: quatro erros de transcrição no texto da questão 10 do Enem 2021 (nome do ator, "seja com um close", título do filme, palavra repetida); contagem de palavras na abertura do capítulo 1; textos que encostavam na borda de figuras; títulos de duas análises que não batiam com o conteúdo.
+- **Corrigido no leitor**: no celular, o balão de fala com texto longo ficava vazio na cena. Agora o balão some e o texto aparece na legenda.
+- **Questões oficiais (9)**: gabaritos conferidos com os do Inep e textos comparados com as provas originais, por script ou, em 2011 e 2021, pela imagem da página.
+- **Textos literários**: Machado de Assis, Camões, Augusto dos Anjos, Gonçalves Dias, Casimiro de Abreu, Hino Nacional e Oswald de Andrade (em domínio público desde 1/1/2025), conferidos por script com edições digitais. Só a grafia foi atualizada.
+- **Experimentos novos (8)**: título que cabe no texto, veredito sobre a conclusão, força e autoria da afirmação, traço emprestado pela metáfora, eufemismo e hipérbole, contexto da ironia, frase com duas cenas e palavras retomadas de um poema. Todos os desafios têm solução nos controles e não começam cumpridos.
+- **Simplificações avisadas**: os minutos que tornam a frase irônica são inventados; a contagem de palavras é pista, não medida de semelhança.
+- **Divergências indicadas**: sinédoque como figura própria ou tipo de metonímia; falta de definição única de ironia.
+- **Fontes**: Wikipédia (implicatura, inferência, conotação, metáfora, metonímia, catacrese, antítese, ironia, ambiguidade, humor, Jonathan Swift, intertextualidade, paródia, Canção do Exílio, Hino Nacional, Oswald de Andrade); Wikisource; Projeto Gutenberg; provas do Inep.
+- **Pendências**: Cereja e Magalhães não consultado; o conteúdo de "Uma modesta proposta" foi resumido de conhecimento geral, e só a data e o caráter satírico foram conferidos; o trecho de Oswald foi conferido apenas na Wikipédia.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

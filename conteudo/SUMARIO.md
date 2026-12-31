@@ -49,12 +49,12 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
-| Português e Literatura | P | 8 | 44 | 28 | 25 |
+| Português e Literatura | P | 8 | 44 | 28 | 33 |
 | Inglês | N | 4 | 16 | 13 | 5 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **324** |
+| **Total** | | **120** | **419** | **396** | **332** |
 
 ## Física
 
@@ -885,10 +885,10 @@ Matriz do Enem: Linguagens.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| P2.1 | Estratégias de leitura: tema, ideia central e inferência | P1.1 | inferencia-e-pressupostos | – | LP01, LP07, LGG103 | H18, H22, H23 | a fazer |
-| P2.2 | Denotação, conotação e figuras de linguagem | P2.1 | denotacao-conotacao, figuras-de-linguagem | – | LP06 | H16, H18 | a fazer |
-| P2.3 | Ironia, humor e ambiguidade | P2.2 | ironia-e-humor | – | LP06 | H21, H23 | a fazer |
-| P2.4 | Intertextualidade | P2.1 | intertextualidade | – | LP03, LP50 | H16, H22 | a fazer |
+| P2.1 | Estratégias de leitura: tema, ideia central e inferência | P1.1 | inferencia-e-pressupostos | O título que cabe no texto; O texto autoriza essa conclusão?; Quanta certeza? E quem garante? | LP01, LP07, LGG103 | H18, H22, H23 | revisado por IA |
+| P2.2 | Denotação, conotação e figuras de linguagem | P2.1 | denotacao-conotacao, figuras-de-linguagem | O que a metáfora toma emprestado; Suavizar ou exagerar | LP06 | H16, H18 | revisado por IA |
+| P2.3 | Ironia, humor e ambiguidade | P2.2 | ironia-e-humor | “Que pontualidade!”; Uma frase, duas cenas | LP06 | H21, H23 | revisado por IA |
+| P2.4 | Intertextualidade | P2.1 | intertextualidade | Quanto resta do original? | LP03, LP50 | H16, H22 | revisado por IA |
 
 ### P3. Gêneros e textos
 
