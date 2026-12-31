@@ -384,9 +384,9 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| Q10.1 | Solubilidade e concentração | Q4.3, Q8.1 | soro-caseiro, salinizacao | A curva de solubilidade | CNT104, CNT207 | H17, H24, H25 | a fazer |
-| Q10.2 | Diluição, mistura e contaminação da água | Q10.1 | diluicao-de-solucoes, agrotoxico-na-agua | – | CNT104, CNT306 | H10, H24, H27 | a fazer |
-| Q10.3 | Propriedades coligativas | Q10.1, Q4.3 | charque-na-salmoura, celula-no-sal\* | – | CNT101, CNT307 | H17, H24 | a fazer |
+| Q10.1 | Solubilidade e concentração | Q4.3, Q8.1 | soro-caseiro, salinizacao | A curva de solubilidade | CNT104, CNT207 | H17, H24, H25 | revisado por IA |
+| Q10.2 | Diluição, mistura e contaminação da água | Q10.1 | diluicao-de-solucoes, agrotoxico-na-agua | – | CNT104, CNT306 | H10, H24, H27 | revisado por IA |
+| Q10.3 | Propriedades coligativas | Q10.1, Q4.3 | charque-na-salmoura, celula-no-sal\* | – | CNT101, CNT307 | H17, H24 | revisado por IA |
 
 ### Q11. Termoquímica
 

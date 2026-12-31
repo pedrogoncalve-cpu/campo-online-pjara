@@ -9172,7 +9172,7 @@ WRD('salinizacao',(v,r,t,k)=>{k=k||0;const G=250;let s=HQDEFS()+HQSKY(t,{sx:680,
  s+=`<g transform="translate(40 290)">${[...Array(11)].map((_,i)=>'').join('')}</g>`;
  /* gráfico 10 anos */
  const gx=440,gy=290,gw=320,gh=90,pts=r.a.map((a,i)=>[i/10*gw,gh*(1-a/40)]);s+=HQGRAPH(gx,gy,gw,gh,pts,{title:'sal acumulado no solo (t/ha)',xl:`anos (0 a 10) — ano ${yr}`,yl:'t/ha',dot:pts[yr],lines:[[gh*(1-20/40),'produção cai','#c8102e']]});
- s+=HQTAG(200,320,`irrigação ${v.I} mm/ano com ${v.C} g/L · chuva ${v.R} mm/ano lava parte`,'#3a2a1a',10.5);
+ s+=HQTAG(200,320,`irrigação ${v.I} mm/ano com ${String(v.C).replace('.',',')} g/L · chuva ${v.R} mm/ano lava parte`,'#3a2a1a',10.5);
  s+=HQCARD(560,18,222,'sal no solo após 10 anos',r.big,HQCOL(r.st),r.st[1]);
  return s});
 
@@ -9229,7 +9229,7 @@ WRD('charque-na-salmoura',(v,r,t,k)=>{k=k||0;let s=HQKITCHEN(t,{wx:600,F:320});s
  s+=HQTAG(260,180,'o sal puxa a água de dentro da carne (osmose)','#2a4a9a',10.5);
  /* termômetros de fervura e congelamento */
  s+=`<g transform="translate(560 140)"><rect width="220" height="150" rx="14" fill="#fffaf0"/><text x="110" y="24" font-size="11.5" font-weight="900" text-anchor="middle" fill="#3a2a1a">a salmoura muda a água</text><text x="20" y="58" font-size="11" font-weight="800" fill="#c8102e">ferve a</text><text x="200" y="58" font-size="16" font-weight="900" text-anchor="end" fill="#c8102e">${br(100+r.dTe,1)} °C</text><text x="20" y="92" font-size="11" font-weight="800" fill="#2a6ab8">congela a</text><text x="200" y="92" font-size="16" font-weight="900" text-anchor="end" fill="#2a6ab8">${br(-r.dTc,1)} °C</text><text x="110" y="126" font-size="10.5" font-weight="800" text-anchor="middle" fill="#5a4630">${br(r.mol*2,2)} mol de íons por litro</text></g>`;
- s+=HQTAG(260,370,`${v.sal} g de sal por litro · carne perde ${r.perda}% da água`,'#fffaf0'.replace('#fffaf0','#3a2a1a'),11);
+ s+=HQTAG(260,370,`${v.sal} g de sal por litro · carne perde ${String(r.perda).replace('.',',')}% da água`,'#fffaf0'.replace('#fffaf0','#3a2a1a'),11);
  s+=HQCARD(560,18,222,'fervura da salmoura',r.big,HQCOL(r.st),r.st[1]);
  return s});
 

@@ -585,6 +585,17 @@ Estado: revisado por IA. Um capítulo, 1 experimento novo (`pressao-parcial`) e 
 - **Enem:** 2022 (2ª aplicação) 105, 2023 119 e 2023 (2ª aplicação) 105, conferidas na prova oficial.
 - **Avisos no texto:** 22,4 L só a 0 °C e 1 atm; gases ideais; o experimento não é receita de mistura para mergulho.
 
+## Química: Soluções (Unidade 10)
+
+Estado: revisado por IA. Três capítulos, 1 experimento novo (`curva-de-solubilidade`) e 6 antigos (`soro-caseiro`, `salinizacao`, `diluicao-de-solucoes`, `agrotoxico-na-agua`, `charque-na-salmoura`, `celula-no-sal`).
+
+- **Fontes abertas:** OpenStax *Chemistry 2e*, seções 3.3, 3.4, 11.1, 11.3 e 11.4; Ministério da Saúde, guia da norma de qualidade da água (2024) e Caderneta de Saúde da Criança (5ª ed.); Jornal de Pediatria (SciELO), sobre soro de reidratação.
+- **Corrigido na revisão:** duas tabelas quebradas; conta e rótulo que passavam da margem; “sal na estrada” trocado para países frios; “quatro vezes o limite” no lugar de “quatro vezes acima”; decimais com ponto em duas cenas antigas (`salinizacao` e `charque-na-salmoura`).
+- **Contas por script:** exemplos, questões e soluções dos sete desafios.
+- **Enem:** 2010 60 e 83; 2012 86; 2016 68; 2017 120 e 132; 2019 (2ª aplicação) 131; 2020 (2ª aplicação) 101; 2022 (2ª aplicação) 113.
+- **Avisos no texto:** curvas de solubilidade lidas de gráfico; o experimento do soro não é orientação médica e a primeira escolha é o envelope de sais; simulação de agrotóxico não libera água para beber; fórmulas coligativas só para soluções diluídas.
+- **Pendências:** a dose de 3,5 g de sal e 20 g de açúcar por litro, usada na cena antiga, não foi achada em documento atual do Ministério; aparece só como referência do experimento.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
