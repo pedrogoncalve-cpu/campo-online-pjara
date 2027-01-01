@@ -45,7 +45,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Matemática | M | 13 | 45 | 39 | 105 |
 | Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 26 |
-| História | H | 12 | 44 | 33 | 60 |
+| História | H | 12 | 44 | 33 | 72 |
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **437** |
+| **Total** | | **120** | **419** | **396** | **449** |
 
 ## Física
 
@@ -620,13 +620,13 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| H11.1 | Primeira Guerra Mundial | H9.1 | primeira-guerra-mundial | – | CHS503, CHS603 | H7, H15 | a fazer |
-| H11.2 | Revolução Russa | H11.1 | revolucao-russa | – | CHS401, CHS603 | H9, H13, H15 | a fazer |
-| H11.3 | Crise de 1929 | H11.1 | crise-de-1929-e-cafe | – | CHS306, CHS402 | H9, H18 | a fazer |
-| H11.4 | Totalitarismos, Segunda Guerra e Holocausto | H11.3 | segunda-guerra-e-totalitarismos | Propaganda: leia o cartaz | CHS503, CHS602, CHS605 | H7, H15, H21, H23 | a fazer |
-| H11.5 | Guerra Fria | H11.4 | guerra-fria-ogivas | – | CHS603, CHS604 | H7, H9 | a fazer |
-| H11.6 | Independências na África e na Ásia e o apartheid | H9.1, H11.5 | – | Mapa: a África ano a ano | CHS603, CHS604 | H7, H10, H13 | a fazer |
-| H11.7 | O mundo depois de 1989 | H11.5 | – | Linha do tempo: do Muro ao século XXI | CHS603, CHS604 | H7, H9, H15 | a fazer |
+| H11.1 | Primeira Guerra Mundial | H9.1 | primeira-guerra-mundial | Agosto de 1914: o efeito dominó; Mapa: a Europa antes e depois da guerra | CHS503, CHS603 | H7, H15 | revisado por IA |
+| H11.2 | Revolução Russa | H11.1 | revolucao-russa | Rússia, 1917: quem manda?; A requisição e o imposto da NEP | CHS401, CHS603 | H9, H13, H15 | revisado por IA |
+| H11.3 | Crise de 1929 | H11.1 | crise-de-1929-e-cafe | Comprar ações a crédito; O gasto que vira renda | CHS306, CHS402 | H9, H18 | revisado por IA |
+| H11.4 | Totalitarismos, Segunda Guerra e Holocausto | H11.3 | segunda-guerra-e-totalitarismos | Como o nazismo chegou ao poder; Propaganda: leia o cartaz; Os mortos da Segunda Guerra | CHS503, CHS602, CHS605 | H7, H15, H21, H23 | revisado por IA |
+| H11.5 | Guerra Fria | H11.4 | guerra-fria-ogivas | O dilema dos arsenais; Mapa: as guerras da Guerra Fria | CHS603, CHS604 | H7, H9 | revisado por IA |
+| H11.6 | Independências na África e na Ásia e o apartheid | H9.1, H11.5 | – | Mapa: a África ano a ano; Apartheid: terra e gente | CHS603, CHS604 | H7, H10, H13 | revisado por IA |
+| H11.7 | O mundo depois de 1989 | H11.5 | – | Linha do tempo: do Muro ao século XXI; Mapa: o fim da União Soviética | CHS603, CHS604 | H7, H9, H15 | revisado por IA |
 
 ### H12. Brasil República
 

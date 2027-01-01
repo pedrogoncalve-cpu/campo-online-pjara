@@ -931,6 +931,26 @@ Capítulos: A República oligárquica; Canudos e os conflitos no campo; Cangaço
 
 **Pendências**: gabarito oficial de 2011 não baixado; frase de Euclides sobre o seringueiro e a de Lobato sobre Anita Malfatti conferidas só em reproduções; mortos de Canudos, do Contestado, do Caldeirão e das secas são estimativas; bombardeio aéreo no Caldeirão é discutido; valores do seringueiro e salário de mulheres e crianças são suposições avisadas.
 
+## História, Unidade 11: Século XX no mundo (`historia/seculo-xx`)
+Capítulos: Primeira Guerra Mundial; Revolução Russa; Crise de 1929; Totalitarismos, Segunda Guerra e Holocausto; Guerra Fria; Independências na África e na Ásia e o apartheid; O mundo depois de 1989. Estado: revisado por IA.
+
+**Erros corrigidos na revisão**
+- Revolução Russa: retirada a afirmação sobre um livro de 1968 que falaria em "vários milhões" de executados; jornada operária média de dez horas; faixa do Holodomor (3,3 a 7,5 milhões).
+- Queima de livros de 1933: lista de autores reduzida.
+- Leis de Nuremberg: "casamento com não judeus", e não "com alemães" (os judeus alemães eram alemães).
+- Chile: contagem oficial de 2011 (3 065 mortos e desaparecidos).
+- Independências: em 1960, 27 dos 54 países de hoje eram independentes, exatamente a metade; o desafio dizia "mais da metade". Sharpeville foi convocado pelo Congresso Pan-Africano.
+- Submarino B-59: retirada a temperatura, não confirmada na fonte lida.
+- Slides: frases soltas reescritas; o slide sobre Gaza agora traz os dois lados dos dados.
+
+**Conferido**: contas de exemplos, questões e experimentos por script; contagem das independências recalculada com os dados do mapa; questões novas do Enem (2012-6, 2013-21, 2014-41, 2017-75, 2019-76, 2019-83, 2023-51) comparadas com o caderno do Inep; gabaritos de 2013, 2019 e 2023 com o oficial, os de 2012 e 2014 com o caderno marcado e o de 2017 com o banco de questões.
+
+**Fontes consultadas**: Wikipédia em português (verbetes citados em cada capítulo); documentos citados em tradução própria (Wilson, 1918; Mandela, 1964); resumos de busca para arsenais (FAS), ONU, Gaza, terras e censo da África do Sul, desemprego de 1929 a 1935; Natural Earth (mapas, domínio público).
+
+**Temas controversos, com as correntes apresentadas**: culpa pela guerra de 1914; outubro de 1917, golpe ou revolução; Holodomor; causas da crise de 1929; conceito de totalitarismo; bombas atômicas; origem da Guerra Fria; neocolonialismo; Israel e Palestina; guerra na Ucrânia.
+
+**Pendências**: números de mortos são estimativas, com faixas no texto; dados de Gaza e da Ucrânia vão até dezembro de 2026 e precisam de atualização; o modelo da NEP e os pontos do dilema dos arsenais são inventados e avisados; gabarito oficial de 2017 não baixado.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
