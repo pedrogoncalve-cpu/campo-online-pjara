@@ -792,6 +792,14 @@ Estado dos 6 capítulos: **revisado por IA**.
 - **Simplificações avisadas**: ano islâmico aproximado; setas do mapa; camadas ilustrativas da escavação; carbono-14 sem calibração.
 - **Pendências**: gabarito oficial das questões 2010-20 e 2015-111 não localizado no site do Inep (usado o do banco público, resolvido à parte com o mesmo resultado); revisão na SciELO sobre a Serra da Capivara (acesso recusado pelo site); data de abolição no Ceará (1884) a reconferir na Unidade do Império.
 
+## História, Unidade 2: Antiguidade (revisado por IA)
+- **Capítulos**: Primeiras cidades: Mesopotâmia e Egito; Grécia Antiga; Roma Antiga. Experimentos novos: O rio, a cheia e a colheita no Nilo; Sorteado para o Conselho; Quem mandava em Roma?; Votar por centúrias; Mapa: a expansão romana.
+- **Conferido**: datas e números na Wikipédia em português (lista em cada capítulo); documentos antigos em traduções inglesas da Perseus (Heródoto, Tucídides, Plutarco, Plínio, Tito Lívio, Eurípides, Aristóteles), vertidos para o português por este livro; §§ 196 e 198 de Hamurabi em tese da UFSC; questões do Enem de 2009, 2015, 2016, 2017 e 2020 no PDF do Inep. Contas refeitas por script.
+- **Corrigido na revisão**: cheia de 18 côvados no mês da semeadura mostrava campo seco; monoteísmo hebreu descrito como processo; morte de Caio Graco; ajuste de rótulos nos mapas e nas figuras de Roma.
+- **Ressalvas no texto**: o Enem 2020 chama o Código de Hamurabi de mais antigo (Ur-Nammu é anterior) e o de 2009 fala em escravização nas pirâmides (a arqueologia indica trabalho obrigatório de egípcios); área do Império em 117: de 5 a 6,5 milhões de km² conforme o autor.
+- **Simplificações avisadas**: corte do vale do Nilo sem escala; Conselho sem repetição de membros; largura das faixas em Roma indica importância; porcentagens do voto por cabeça inventadas; fronteiras romanas e de Alexandre aproximadas.
+- **Pendências**: gabaritos de 2009 e 2017 conferidos só no banco de questões, sem gabarito oficial aberto; datas de algumas províncias variam entre fontes; população de Atenas é estimativa.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

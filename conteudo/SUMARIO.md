@@ -545,9 +545,9 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| H2.1 | Primeiras cidades: Mesopotâmia e Egito | H1.2 | – | O rio, a cheia e a colheita no Nilo | CHS204, CHS206 | H11, H26 | a fazer |
-| H2.2 | Grécia Antiga | H2.1 | democracia-ateniense | – | CHS601, CHS603 | H1, H24 | a fazer |
-| H2.3 | Roma Antiga | H2.2 | – | Mapa: a expansão romana; Quem mandava em Roma? | CHS204, CHS603 | H9, H11 | a fazer |
+| H2.1 | Primeiras cidades: Mesopotâmia e Egito | H1.2 | – | O rio, a cheia e a colheita no Nilo | CHS204, CHS206 | H11, H26 | revisado por IA |
+| H2.2 | Grécia Antiga | H2.1 | democracia-ateniense | – | CHS601, CHS603 | H1, H24 | revisado por IA |
+| H2.3 | Roma Antiga | H2.2 | – | Mapa: a expansão romana; Quem mandava em Roma? | CHS204, CHS603 | H9, H11 | revisado por IA |
 
 ### H3. Idade Média
 
