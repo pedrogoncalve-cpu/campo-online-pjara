@@ -1188,6 +1188,24 @@ Um capítulo: O belo, o gosto e a arte. Experimento novo: Isto é arte?
 - **Debates:** gosto e classe social, arte e artesanato, arte pela arte e arte engajada.
 - Enem: 2019-40 e 2022-10.
 
+## Sociologia, Unidade 1: O que é Sociologia (`sociologia/introducao`)
+Três capítulos. Experimentos novos: Dez pessoas, quatro vagas; Um dia, cinco papéis; Monte um questionário sem viés.
+- **Corrigido na revisão:** barra da figura da eleição de 1936 refeita em escala (2,4 milhões para 50 mil); referência do estudo de Lusinchi; desafio da socialização, que aceitava um dia com zero hora.
+- **Mito desfeito:** o caso das “meninas-lobo” aparece como contestado, com sinais de fraude (Aroles, 2007).
+- **Tema sensível:** Durkheim e o suicídio sem detalhes, sempre com o aviso do CVV (188).
+- **Dados com fonte:** TIC Kids Online Brasil 2025 (92%, 96%, 75% e 91%); experimento de Rugg, 1941 (75% e 54%, em números divulgados pela CBS). **Pendência:** conferir no artigo original de Rugg.
+- **Contas refeitas por script:** margens de erro (6,9; 4,9; 2,45; 7), evasão (15% e 70%), partes do dia.
+- **Pendências:** Mills, Mead, Goffman, Elias e Bourdieu conferidos em resumo de busca ou pelo conhecimento geral.
+- Enem: 2016-32, 2023-75, 2011-27, 2015-43, 2018-89 e 2011-2.
+
+## Sociologia, Unidade 2: Os clássicos (`sociologia/classicos`)
+Três capítulos. Experimentos novos: Se um parar, quem sente?; Máquina nova: quem fica com o tempo?
+- **Cuidados:** Durkheim deixou de usar “mecânica” e “orgânica” depois de 1893 (Unesp); Weber apontou afinidade, e não causa única, entre protestantismo e capitalismo; “jaula de ferro” com a tradução mais fiel.
+- **Críticas apresentadas:** à teoria do valor-trabalho, às duas classes, às revoluções, à visão de coesão e à tese da ética protestante.
+- **Contas refeitas por script:** mais-valia (500%, 150%, 433%), taxas de brigas (4 e 10 por mil) e de furtos (3 e 2 por mil), jornada com máquina nova.
+- **Pendência:** trechos do Manifesto em tradução nossa; conferir em edição impressa.
+- Enem: 2019-51, 2019-71, 2011-30, 2015-40 e 2020-63.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).

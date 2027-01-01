@@ -48,13 +48,13 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | História | H | 12 | 44 | 33 | 80 |
 | Geografia | G | 12 | 31 | 33 | 38 |
 | Filosofia | I | 9 | 25 | 24 | 26 |
-| Sociologia | S | 7 | 23 | 23 | 3 |
+| Sociologia | S | 7 | 23 | 23 | 7 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
 | Inglês | N | 4 | 16 | 13 | 5 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **498** |
+| **Total** | | **120** | **419** | **396** | **502** |
 
 ## Física
 
@@ -815,17 +815,17 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| S1.1 | O olhar sociológico e o surgimento da Sociologia | H7.2, H7.3 | fato-social | – | CHS101, CHS102 | H1, H4, H11 | a fazer |
-| S1.2 | Indivíduo, sociedade e socialização | S1.1 | socializacao | – | CHS102, CHS502 | H11, H14 | a fazer |
-| S1.3 | Como se pesquisa a sociedade | S1.1, M11.1 | – | Monte um questionário sem viés | CHS103, MAT202 | H1, H14 | a fazer |
+| S1.1 | O olhar sociológico e o surgimento da Sociologia | H7.2, H7.3 | fato-social | Dez pessoas, quatro vagas | CHS101, CHS102 | H1, H4, H11 | revisado por IA |
+| S1.2 | Indivíduo, sociedade e socialização | S1.1 | socializacao | Um dia, cinco papéis | CHS102, CHS502 | H11, H14 | revisado por IA |
+| S1.3 | Como se pesquisa a sociedade | S1.1, M11.1 | – | Monte um questionário sem viés | CHS103, MAT202 | H1, H14 | revisado por IA |
 
 ### S2. Os clássicos
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| S2.1 | Durkheim: coesão e solidariedade | S1.1 | solidariedade-durkheim | – | CHS102, CHS401 | H11, H14 | a fazer |
-| S2.2 | Marx: classes e trabalho | S1.1 | mais-valia | – | CHS401, CHS404 | H15, H18 | a fazer |
-| S2.3 | Weber: ação social e dominação | S1.1 | acao-social-weber, dominacao-weber | – | CHS102, CHS602 | H11, H14 | a fazer |
+| S2.1 | Durkheim: coesão e solidariedade | S1.1 | solidariedade-durkheim | Se um parar, quem sente? | CHS102, CHS401 | H11, H14 | revisado por IA |
+| S2.2 | Marx: classes e trabalho | S1.1 | mais-valia | Máquina nova: quem fica com o tempo? | CHS401, CHS404 | H15, H18 | revisado por IA |
+| S2.3 | Weber: ação social e dominação | S1.1 | acao-social-weber, dominacao-weber | – | CHS102, CHS602 | H11, H14 | revisado por IA |
 
 ### S3. Cultura
 
