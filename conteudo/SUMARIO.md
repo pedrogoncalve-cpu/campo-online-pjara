@@ -47,14 +47,14 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Biologia | B | 10 | 44 | 40 | 26 |
 | História | H | 12 | 44 | 33 | 80 |
 | Geografia | G | 12 | 31 | 33 | 38 |
-| Filosofia | I | 9 | 25 | 24 | 10 |
+| Filosofia | I | 9 | 25 | 24 | 17 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
 | Inglês | N | 4 | 16 | 13 | 5 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **482** |
+| **Total** | | **120** | **419** | **396** | **489** |
 
 ## Física
 
@@ -748,17 +748,17 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| I2.1 | Sócrates e os sofistas | I1.2, H2.2 | socrates-e-sofistas | – | CHS103, CHS501 | H1, H23, H24 | a fazer |
-| I2.2 | Platão | I2.1 | alegoria-da-caverna | – | CHS101, CHS501 | H1, H4, H23 | a fazer |
-| I2.3 | Lógica: argumentos válidos e falácias | I2.1 | silogismo-e-venn, falacias | – | CHS103 | H1, H4 | a fazer |
-| I2.4 | Aristóteles: ética e política | I2.2 | justa-medida | – | CHS501, CHS502 | H23, H24 | a fazer |
-| I2.5 | Filosofias helenísticas | I2.4 | – | O que depende de você? O teste estoico | CHS501 | H1, H23 | a fazer |
+| I2.1 | Sócrates e os sofistas | I1.2, H2.2 | socrates-e-sofistas | Teste a definição | CHS103, CHS501 | H1, H23, H24 | revisado por IA |
+| I2.2 | Platão | I2.1 | alegoria-da-caverna | A sombra engana | CHS101, CHS501 | H1, H4, H23 | revisado por IA |
+| I2.3 | Lógica: argumentos válidos e falácias | I2.1 | silogismo-e-venn, falacias | Quais cartas virar? | CHS103 | H1, H4 | revisado por IA |
+| I2.4 | Aristóteles: ética e política | I2.2 | justa-medida | A quem serve o governo? | CHS501, CHS502 | H23, H24 | revisado por IA |
+| I2.5 | Filosofias helenísticas | I2.4 | – | O que depende de você? O teste estoico; Quatro escolas, uma situação | CHS501 | H1, H23 | revisado por IA |
 
 ### I3. Filosofia medieval
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| I3.1 | Fé e razão: Agostinho e Tomás de Aquino | I2.2, I2.4, H3.2 | fe-e-razao | – | CHS101, CHS501 | H1, H4, H23 | a fazer |
+| I3.1 | Fé e razão: Agostinho e Tomás de Aquino | I2.2, I2.4, H3.2 | fe-e-razao | Uma fila sem começo; A navalha de Ockham | CHS101, CHS501 | H1, H4, H23 | revisado por IA |
 
 ### I4. Filosofia moderna: conhecimento e ciência
 

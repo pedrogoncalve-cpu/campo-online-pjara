@@ -1129,6 +1129,21 @@ Capítulos: Estrutura fundiária e conflitos no campo; Agricultura familiar, agr
 - **Debates apresentados com as correntes:** ruptura ou continuidade entre mito e razão; origem grega, africana ou plural; autenticidade das frases do rio.
 - Enem: 2015-34, 2012-28, 2016-23 e 2017-65, com texto e gabarito do Inep.
 
+## Filosofia, Unidade 2: Filosofia antiga (`filosofia/antiga`)
+- **Textos gregos** (Projeto Perseus, tradução nossa): Platão, Apologia 21d, 23d, 30e e 38a, Teeteto 149a–152a, República 338c, 473d, 508e, 514a–517c; Aristóteles, Metafísica 1005b, Ética a Nicômaco 1103a–b, 1107a–b e 1109a, Política 1253a, 1254a–1255a, 1279a–b e 1295b; Diógenes Laércio, livros V a X; Epicteto, Manual 1, 5 e 17.
+- **Conferidos só em resumo de busca:** reabilitação dos sofistas (Kerferd), crítica de Popper a Platão, tarefa de Wason (as taxas de acerto variam conforme a fonte; o texto só diz que a maioria erra), controvérsia de Valladolid, estoicismo atual.
+- **Correções:** o silogismo antigo do app não supõe que os termos tenham exemplos, e o texto agora avisa; figura da caverna refeita, com as sombras na parede; círculo de Epicteto alargado; “democracia” em Aristóteles explicada para não se confundir com a atual.
+- **Debates com as correntes:** sofistas vilões ou educadores; causas da condenação de Sócrates; Platão autoritário ou não; escravidão natural; estoicismo e conformismo.
+- **Experimentos:** todos os desafios testados por varredura; nenhum começa cumprido. O julgamento dos casos de coragem e a porcentagem de tranquilidade são regras nossas, avisadas no texto.
+- Enem: 2015-13, 2017-66, 2012-25, 2021-82, 2016-20, 2022-80, 2017-88, 2020-77, 2014-24 e 2016-28.
+
+## Filosofia, Unidade 3: Filosofia medieval (`filosofia/medieval`)
+- **Conferidos só em resumo de busca:** Agostinho, filosofia em terras do Islã, Tomás de Aquino, argumento ontológico (Stanford), Ockham e Hildegarda.
+- **Cuidado registrado:** a questão 51 de 2018 atribui a Tomás o argumento que ele expõe para rejeitar; a resolução avisa, sem mudar o gabarito.
+- **Debates:** objeções à primeira via, problema do mal, lei natural e positivismo. O capítulo avalia argumentos e não toma partido sobre a fé.
+- Enem: 2019-58 e 2018-51.
+- **Correção em capítulos já publicados:** um “@” aparecia antes do título do texto em questões do Enem de quatro capítulos (Filosofia 1, Nordeste e Ceará, Ordem mundial). Retirado.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).
