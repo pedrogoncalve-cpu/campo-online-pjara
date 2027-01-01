@@ -769,6 +769,20 @@ Estado dos 3 capítulos: **revisado por IA**.
 - **Fontes lidas:** OpenStax Biology 2e (caps. 18, 19, 23 e 29); Wikipédia (abiogênese, Pasteur, Miller e Urey, oxigenação, Darwin, Wallace, Lamarck, deriva, evolução humana, neandertal, Luzia, povoamento da América, mula); provas do Inep.
 - **Pendências:** datas de *Homo habilis* e da extinção dos neandertais variam entre as fontes; gabarito das questões de 2012 conferido por resolução própria e pela base aberta.
 
+## Biologia, Unidade 10: Ecologia (janeiro de 2027)
+
+Estado dos 6 capítulos: **revisado por IA**.
+
+- **Experimentos novos** (2): O ciclo do carbono (mar e plantas retiram uma fração fixa do excesso acima de 280 ppm; serve para tendência, não para previsão) e Predador e presa (Lotka-Volterra com limite de alimento, números inventados). Simplificações avisadas no texto.
+- **Mapa dos biomas**: limites do IBGE (2019), obtidos da malha simplificada do geobr (Ipea) e redesenhados com menos pontos. As áreas calculadas no mapa foram conferidas com as oficiais.
+- **Corrigido na revisão:** chumbo separado da magnificação trófica (o texto agora cita metilmercúrio e DDT); rótulos sobrepostos em figuras; origem da algaroba (Peru, década de 1940).
+- **Contas:** 58 resultados refeitos por script.
+- **Dados com fonte e ano:** CO₂ de Mauna Loa, 1959 a 2025 (NOAA); desmatamento de 2024/2025 e 2025/2026 (Inpe, Prodes); 788 animais terrestres ameaçados (ICMBio, 2026); 18% do território suscetível à desertificação (Insa/MCTI, 2025).
+- **Temas em debate:** ciclos de lince e lebre (mais de uma causa), áreas protegidas com ou sem moradores, clímax como ponto final.
+- **Enem:** 2009-28; 2011-62 e 82; 2013-80; 2014-61 e 81; 2015-61; 2016-71 e 80; 2018-98; 2019-96 e 97; 2020-119; 2022-129; 2023-116, além das já publicadas no app.
+- **Fontes lidas:** OpenStax Biology 2e (caps. 44 a 47); NOAA; Inpe; ICMBio; MCTI; Lei 9.985/2000 (edição do ICMBio); Wikipédia (biomas, ciclos, Minamata, mexilhão-dourado, algarobeira, camada de ozônio, população mundial).
+- **Pendências:** a taxa do Prodes 2026 para a Amazônia é estimativa e pode mudar na consolidação; notícias do ICMBio dão 788 e 798 espécies em trechos diferentes, a conferir na portaria; capacidade de suporte da caatinga (1,2 cabra por hectare) é só número de exemplo; gabaritos de 2009, 2011 e 2018 conferidos por resolução própria e pela base aberta.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

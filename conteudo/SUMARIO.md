@@ -523,12 +523,12 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| B10.1 | Cadeias alimentares e fluxo de energia | B2.5 | piramide-energia, magnificacao-trofica | – | CNT203, CNT101 | H9, H10 | a fazer |
-| B10.2 | Ciclos da matéria | B10.1 | leguminosa-nitrogenio, compostagem | O ciclo do carbono | CNT105 | H9 | a fazer |
-| B10.3 | Relações entre os seres vivos | B10.1 | relacoes-ecologicas, controle-biologico | – | CNT203, CNT206 | H14, H28 | a fazer |
-| B10.4 | Dinâmica de populações | B10.3, M3.5 | cabras-capacidade-suporte | Predador e presa | CNT203 | H10, H14 | a fazer |
-| B10.5 | Sucessão ecológica e biomas | B10.4 | sucessao-ecologica, biomas-brasileiros\* | – | CNT203, CNT206 | H28 | a fazer |
-| B10.6 | Impactos ambientais e conservação | B10.2, B10.5 | eutrofizacao-do-acude, caatinga-e-erosao | – | CNT105, CNT203, CNT206 | H4, H10, H12 | a fazer |
+| B10.1 | Cadeias alimentares e fluxo de energia | B2.5 | piramide-energia, magnificacao-trofica | – | CNT203, CNT101 | H9, H10 | revisado por IA |
+| B10.2 | Ciclos da matéria | B10.1 | leguminosa-nitrogenio, compostagem | O ciclo do carbono | CNT105 | H9 | revisado por IA |
+| B10.3 | Relações entre os seres vivos | B10.1 | relacoes-ecologicas, controle-biologico | – | CNT203, CNT206 | H14, H28 | revisado por IA |
+| B10.4 | Dinâmica de populações | B10.3, M3.5 | cabras-capacidade-suporte | Predador e presa | CNT203 | H10, H14 | revisado por IA |
+| B10.5 | Sucessão ecológica e biomas | B10.4 | sucessao-ecologica, biomas-brasileiros\* | – | CNT203, CNT206 | H28 | revisado por IA |
+| B10.6 | Impactos ambientais e conservação | B10.2, B10.5 | eutrofizacao-do-acude, caatinga-e-erosao | – | CNT105, CNT203, CNT206 | H4, H10, H12 | revisado por IA |
 
 ## História
 
