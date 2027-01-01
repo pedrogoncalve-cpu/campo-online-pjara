@@ -57,7 +57,7 @@
 .dli .sv{display:none}
 /* em pé (celular) */
 .vert .dli .sv{display:flex}.vert .dbar [data-b=cheia],.vert .dbar [data-b=notas]:not([aria-pressed=true]),.vert:not(.risca) .dbar [data-b=cane]{display:none}.vert .muitos .dex .lg>div:first-child,.vert .muitos .dex .des{grid-row:auto}
-.vert .ds{padding:calc(var(--u)*36) calc(var(--u)*34) 92px}.vert .dnu{display:none}.vert .k-capa .dco,.vert .k-fig .dco{flex-direction:column;align-items:stretch}.vert .k-capa .dco{justify-content:center}.vert .dcp,.vert .dce,.vert .dtx,.vert .dfg{flex:none}.vert .k-rot .dco{grid-template-columns:1fr}.vert .k-fig .dco{justify-content:center}
+.vert .ds{padding:calc(var(--u)*36) calc(var(--u)*34) 92px}.vert .dnu{display:none}.vert .k-capa .dco,.vert .k-fig .dco{flex-direction:column;align-items:stretch}.vert .k-capa .dco{justify-content:center}.vert .dcp,.vert .dce,.vert .dtx,.vert .dfg{flex:none}.vert .k-rot .dco{grid-template-columns:1fr}.vert .k-fig .dco{justify-content:center}.dk.vert .dfg>figure>img{max-height:40vh}
 .vert .dex{font-size:calc(var(--u)*25*var(--k))}.vert .dex .lab-l{display:flex;flex-direction:column;gap:10px}.vert .dex .ctl,.vert .dex .lbig,.vert .dex .des{margin:0;padding-left:0}.vert .dex .lbig,.vert .dex .des{padding:10px 14px}.vert .dex .lg>div:first-child{align-self:stretch}.vert .dco{justify-content:safe center}
 @media(pointer:coarse){.dbar button{min-height:44px}.dk:not(.vert) .ds{padding-bottom:78px}.dk:not(.vert) .dnu{display:none}.quieto .dbar{opacity:1;pointer-events:auto}}
 @media(prefers-reduced-motion:reduce){.dit{transition:none}}

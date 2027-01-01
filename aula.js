@@ -59,7 +59,7 @@ window.AULA = X => {
   const comFigura = (no, leg, ar, tipo) => {
     let L = []; if (ar < 2.15) { while (fila.length && L.length < 3 && peso(L) + fila[fila.length - 1].peso <= 52) L.unshift(fila.pop()) }
     const meus = notas; if (fila.length) { notas = []; solta() } notas = meus; slide({ k: 'fig', no, leg, itens: L, largo: ar >= 2.15, tipo }) };
-  const legenda = c => { if (!c) return null; par('<b>Figura.</b> ' + c.innerHTML); const F = frases(c), s = cria('p', 'dleg'); let m = 0; for (const f of F) { if (m && m + f._n > 26) break; m += f._n; s.append(f, ' ') } return s };
+  const legenda = c => { if (!c) return null; par('<b>Figura.</b> ' + c.innerHTML); const q = c.cloneNode(true), cr = $('small', q); if (cr) cr.remove(); const F = frases(q), s = cria('p', 'dleg'); let m = 0; for (const f of F) { if (m && m + f._n > 26) break; m += f._n; s.append(f, ' ') } if (cr) { const d = cria('small'); d.textContent = cr.textContent; s.append(d) } return s }; // o crédito da foto aparece sempre
   const tabela = el => { solta(); const t = el.tagName === 'TABLE' ? el : $('table', el), cab = $$('tr', t).filter(r => $('th', r) && !$('td', r)), L = $$('tr', t).filter(r => !cab.includes(r)), cp = $('caption', t), por = L.length > 9 ? Math.ceil(L.length / Math.ceil(L.length / 7)) : L.length;
     for (let i = 0; i < L.length; i += por) { const N = cria('table'); cab.forEach(r => N.append(r.cloneNode(true))); L.slice(i, i + por).forEach(r => N.append(r.cloneNode(true))); const d = cria('div', 'dtab'); d.append(N); if (cp) d.append(cria('p', 'dleg', cp.innerHTML)); slide({ k: 'tab', itens: [item(d, 1, 'x')] }) } };
   const verso = c => { if ($$('br', c).length + $$('.v', c).length > 11) c.classList.add('poema'); return c };
