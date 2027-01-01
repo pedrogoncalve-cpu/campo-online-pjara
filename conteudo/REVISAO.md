@@ -1121,6 +1121,14 @@ Capítulos: Estrutura fundiária e conflitos no campo; Agricultura familiar, agr
 - Enem: 2022-62, 2023-85, 2019-53 e 2022-69, com texto e gabarito do Inep.
 - **Pendências:** é a unidade que envelhece mais depressa. Reler a cada semestre a tabela de conflitos, os membros dos grupos (a Arábia Saudita no Brics varia conforme a fonte) e a situação do acordo Mercosul–União Europeia.
 
+## Filosofia, Unidade 1: Origem da filosofia (`filosofia/origem`)
+- **Textos gregos:** lidos nas versões inglesas do Projeto Perseus (Evelyn-White, Fowler, Tredennick, Rackham, Hicks) e traduzidos por nós. Passagens conferidas: Hesíodo, Teogonia 116–129; Platão, Teeteto 152e, 155d e 174a, Crátilo 402a, Sofista 237a; Aristóteles, Metafísica 982b–986a e Política 1259a; Diógenes Laércio, livros I, II e IX.
+- **Conferidos só em resumo de busca:** datas dos pré-socráticos, Chaui, Vernant, Cornford, Noguera e Munduruku.
+- **Correções:** o motivo de Anaximandro recusar a água é reconstrução dos estudiosos, e o texto agora avisa; as falas da figura de Mileto são nossas; “quase todas as células foram trocadas” virou “muitas”; rótulos do mapa (Itália, Grécia e Jônia) mudaram de lugar.
+- **Contas refeitas:** Aquiles a 10 m/s, 111,1 m; a 8 m/s, 10 s e 80 m; soma 60 ÷ (1 − 1/4) = 80 m; arranjos n elevado a k.
+- **Debates apresentados com as correntes:** ruptura ou continuidade entre mito e razão; origem grega, africana ou plural; autenticidade das frases do rio.
+- Enem: 2015-34, 2012-28, 2016-23 e 2017-65, com texto e gabarito do Inep.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).

@@ -103,8 +103,8 @@ Ordem mundial e conflitos atuais | G12.1 | conflitos-e-recursos | Mapa: quem est
 
 # I filosofia Filosofia CHS
 ## origem Origem da filosofia
-O que é filosofia? Do mito ao logos | | mito-e-logos | | CHS101 CHS103 | 1 4 23
-Os pré-socráticos e o problema da mudança | I1.1 | aquiles-e-a-tartaruga | Fragmentos: de que tudo é feito? | CHS101 CHS103 | 1 4
+O que é filosofia? Do mito ao logos | | mito-e-logos | Que ferramenta responde? | CHS101 CHS103 | 1 4 23
+Os pré-socráticos e o problema da mudança | I1.1 | aquiles-e-a-tartaruga | Fragmentos: de que tudo é feito?; Poucas letras, muitas coisas | CHS101 CHS103 | 1 4
 ## antiga Filosofia antiga
 Sócrates e os sofistas | I1.2 H2.2 | socrates-e-sofistas | | CHS103 CHS501 | 1 23 24
 Platão | I2.1 | alegoria-da-caverna | | CHS101 CHS501 | 1 4 23

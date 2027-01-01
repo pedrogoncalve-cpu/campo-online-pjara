@@ -47,14 +47,14 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Biologia | B | 10 | 44 | 40 | 26 |
 | História | H | 12 | 44 | 33 | 80 |
 | Geografia | G | 12 | 31 | 33 | 38 |
-| Filosofia | I | 9 | 25 | 24 | 8 |
+| Filosofia | I | 9 | 25 | 24 | 10 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
 | Inglês | N | 4 | 16 | 13 | 5 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **480** |
+| **Total** | | **120** | **419** | **396** | **482** |
 
 ## Física
 
@@ -741,8 +741,8 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| I1.1 | O que é filosofia? Do mito ao logos | – | mito-e-logos | – | CHS101, CHS103 | H1, H4, H23 | a fazer |
-| I1.2 | Os pré-socráticos e o problema da mudança | I1.1 | aquiles-e-a-tartaruga | Fragmentos: de que tudo é feito? | CHS101, CHS103 | H1, H4 | a fazer |
+| I1.1 | O que é filosofia? Do mito ao logos | – | mito-e-logos | Que ferramenta responde? | CHS101, CHS103 | H1, H4, H23 | revisado por IA |
+| I1.2 | Os pré-socráticos e o problema da mudança | I1.1 | aquiles-e-a-tartaruga | Fragmentos: de que tudo é feito?; Poucas letras, muitas coisas | CHS101, CHS103 | H1, H4 | revisado por IA |
 
 ### I2. Filosofia antiga
 
