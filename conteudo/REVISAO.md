@@ -800,6 +800,9 @@ Estado dos 6 capítulos: **revisado por IA**.
 - **Simplificações avisadas**: corte do vale do Nilo sem escala; Conselho sem repetição de membros; largura das faixas em Roma indica importância; porcentagens do voto por cabeça inventadas; fronteiras romanas e de Alexandre aproximadas.
 - **Pendências**: gabaritos de 2009 e 2017 conferidos só no banco de questões, sem gabarito oficial aberto; datas de algumas províncias variam entre fontes; população de Atenas é estimativa.
 
+## Correção de 1º/1/2027 (História, Unidade 2)
+Nos três capítulos da Antiguidade, "Erros comuns" e "Resumo" estavam fora de uma seção e o leitor não os mostrava. Corrigido; o `medir.js` agora acusa esse erro em qualquer capítulo (varredura dos 237: nenhum outro).
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

@@ -17,6 +17,8 @@ Usuário: Pedro, professor de física em Jaguaretama (CE). Responder sempre em p
 ## O livro (aba "Estudar")
 - Objetivo: livro didático completo, com os experimentos dentro da explicação. Um arquivo por capítulo em `conteudo/<disciplina>/<unidade>/<capitulo>.html`; experimentos novos da unidade em `experimentos.js` na mesma pasta (formato: ver `conteudo/fisica/termologia/`).
 - `estudar.js` + `estudar.css`: leitor. Rotas `#estudar`, `#estudar?d=<disc>`, `#ler?c=<disc>/<unid>/<cap>`. O script do `app.html` roda em bloco; a ponte é `window.ESTUDAR(LAB)`.
+- **Modo aula** = apresentação de slides nativa: `aula.js` + `aula.css`, carregados só ao tocar no botão `#aula`. Os slides são montados do próprio capítulo (capa, perguntas, roteiro, conceitos, figuras, experimentos vivos, exemplos por passos, erros, resumo, 3 questões + 2 do Enem, fechamento). O texto do slide é a frase mais importante de cada parágrafo (preferência para a que tem termo em `<strong>`); o parágrafo inteiro vai para as notas do professor. Para mandar no slide: `<p data-slide="frase curta">` troca o texto; `data-slide=""` deixa só nas notas. **Usar `data-slide` nos capítulos novos quando a frase escolhida ficar solta.** Teste: `node testes/testar.js slides`.
+- O leitor só mostra o que está dentro de `<section>`: erros comuns e resumo vão em `<section data-t="Resumo">` (o `medir.js` acusa se ficar fora).
 - `CENA.uid` (ids únicos nos SVG) e `CENA.fit` (textos maiores no celular) valem para todas as cenas.
 - Sumário: editar só `conteudo/fonte/sumario-1.txt` (F, M, Q, B), `-2` (H, G, I, S), `-3` (P, N, E, A, X) e `estado.json`; depois `node conteudo/fonte/gerar.js` valida e gera `conteudo/indice.js` e `conteudo/SUMARIO.md`.
 - Capítulo: `<script data-j="meta">` (capa, pré, bncc, enem, ref), `<header>` de abertura, `<section data-t="rótulo">`, `<div data-exp="id" data-nome data-v="a=1" data-desafio data-ok="expressão com v e r">`, `data-fig` para figura sem controles, classes `.ex .at .sintese .erros .onde .tab`, `<script data-j="questoes">[{n,p,o,a,r}]`. Não usar `data-t/q/o/f/k/ar` em elementos novos fora disso: têm tratadores antigos.
@@ -30,12 +32,12 @@ Usuário: Pedro, professor de física em Jaguaretama (CE). Responder sempre em p
 1. Editar arquivos (python com substituição de string exata; conferir `count==1`).
 2. Subir o número em `sw.js`: `const CACHE='campo-online-vNNN'`.
 3. Se criar arquivo novo, incluir na lista de cache do `sw.js` (menos os capítulos: `conteudo/` tem cache próprio, automático).
-4. Testar: `python3 -m http.server 8765` e `node testes/testar.js` (partes: `livro`, `cenas`, `offline`, `livro` e `paginas` aceitam `PARTE=1/3`…; rodar em paralelo). Sem erros de JS, sem NaN, sem estouro a 360px.
+4. Testar: `python3 -m http.server 8765` e `node testes/testar.js` (partes: `livro`, `slides`, `cenas`, `paginas`, `offline`; `livro`, `slides` e `paginas` aceitam `PARTE=1/3`…; rodar em paralelo). Sem erros de JS, sem NaN, sem estouro a 360px.
 5. `git add -A; git -c user.name="Lab do Campo" -c user.email="lab@labdocampo.com.br" commit -qm "..."; git push -q origin HEAD`
 
 ## Preferências do Pedro
 - Qualidade de livro didático; fórmulas bem escritas; nada de erro.
-- Cores vermelho, dourado e preto nos designs.
+- Cores vermelho, dourado e preto nos designs. Manter o visual atual: o redesign (bento etc.) foi testado e recusado.
 - Textos justificados com hifenização (regras em `estudar.css` e em `.lv` no `app.html`); contas passo a passo, alternativas e controles ficam à esquerda.
 - Contexto do campo só onde for pertinente; seguir a sequência didática tradicional e mostrar os pré-requisitos.
 - Não precisa ficar perguntando; deixar reserva de uso para a semana dele.

@@ -1,5 +1,5 @@
-/* Testes do Lab do Campo.  Uso: python3 -m http.server 8765 &  node testes/testar.js [livro|cenas|paginas|offline]
-   livro: capítulos publicados; cenas: contas e desenhos dos experimentos; paginas: links antigos a 360 px; offline: sem internet.
+/* Testes do Lab do Campo.  Uso: python3 -m http.server 8765 &  node testes/testar.js [livro|slides|cenas|paginas|offline]
+   livro: capítulos publicados; slides: modo aula de cada capítulo; cenas: contas e desenhos dos experimentos; paginas: links antigos a 360 px; offline: sem internet.
    Para dividir as páginas: PARTE=1/3, PARTE=2/3, PARTE=3/3. */
 const { chromium } = require('playwright'), U = 'http://localhost:8765/app.html', so = process.argv.slice(2), faz = x => !so.length || so.includes(x);
 let falhas = 0; const falha = (...a) => { falhas++; console.log('FALHA', ...a) };
@@ -25,6 +25,28 @@ let falhas = 0; const falha = (...a) => { falhas++; console.log('FALHA', ...a) }
           const cq = [...document.querySelectorAll('.cq')]; cq.forEach(q => { for (const b of q.querySelectorAll('button')) { b.click(); break } if (q.querySelector('.cr').hidden || !q.querySelector('.c')) des.push('questão ' + q.dataset.lq + ' não corrige') }); document.querySelector('.cap main>section').click(); if (!document.querySelector('.cap')) des.push('clique no texto tira do capítulo');
           const kx = document.querySelectorAll('.cap .katex-error').length + [...document.querySelectorAll('.cap p,.cap button,.cap li')].filter(e => /\\[([]/.test(e.textContent)).length; return { rep, des, kx, px: Math.min(...[...document.querySelectorAll('.cap .cena text')].filter(t => t.getBoundingClientRect().height > 0).map(t => { const m = t.getCTM(); return parseFloat(getComputedStyle(t).fontSize) * Math.hypot(m.a, m.b) })) } });
         if (r.rep.length) falha(c, 'ids repetidos', r.rep); r.des.forEach(x => falha(c, x)); if (r.kx) falha(c, 'fórmula com erro', r.kx); console.log('ok?', c, w, 'menor texto de cena', r.px.toFixed(1) + 'px');
+      }
+      await p.context().close()
+    }
+  }
+  if (faz('slides')) {
+    const [pk, pn] = (process.env.PARTE || '1/1').split('/').map(Number);
+    for (const [w, h] of [[1280, 720], [390, 844]]) {
+      const p = await nova(w, h); await p.goto(U + '#estudar'); await p.waitForSelector('.lds');
+      const caps = (await p.evaluate(() => Object.entries(INDICE).flatMap(([d, D]) => D.u.flatMap(u => u.c.filter(c => c.s).map(c => `${d}/${u.id}/${c.id}`))))).filter((_, i) => i % pn === pk - 1);
+      for (const c of caps) {
+        await p.goto(U + '#ler?c=' + c); try { await p.waitForSelector(`.cap[data-cap="${c}"]`, { timeout: 8000 }); await p.evaluate(() => document.querySelector('#aula').click()); await p.waitForSelector('#deck .ds h1', { timeout: 8000 }) } catch (e) { falha(c, 'slides não abriram'); continue }
+        const r = await p.evaluate(deitado => { const A = AULA.viva, o = [], exps = new Set(); A.SL.forEach((s, i) => { A.ir(i); for (let j = A.passosDe(s); j > 0; j--)A.avanca(); const e = document.querySelector('#deck .ds'), n = `slide ${i + 1} (${s.k}) `, L = document.documentElement.clientWidth;
+          if (/NaN(?!O(₂|₃|<sub>)|₃|<sub>3)|undefined/.test(e.innerHTML)) o.push(n + 'valor inválido'); if (e.querySelector('.katex-error')) o.push(n + 'fórmula com erro'); if (e.textContent.replace(/\s+/g, '').length < 12) o.push(n + 'vazio'); if (deitado && !s.fit) o.push(n + 'não coube');
+          const x = [...e.querySelectorAll('p,li,h1,h2,button,td,th,figure,.katex-display>.katex>.katex-html>.base,.cena')].find(q => { const b = q.getBoundingClientRect(); return b.width && b.right > L + 1 && !q.closest('.dtab,svg') }); if (x) o.push(n + 'estouro em ' + x.tagName + ' ' + x.textContent.slice(0, 40)); if (s.k === 'exp') exps.add(s.no) });
+          const q = A.SL.length, antes = document.querySelectorAll('[data-exp]').length; A.sair(); const fora = [...exps].filter(e => !e.isConnected || !e.closest('.cap main>section')).length; if (fora || document.querySelectorAll('.cap [data-exp]').length !== antes) o.push('experimento não voltou ao texto'); if (document.querySelector('#deck') || document.documentElement.classList.contains('emaula')) o.push('não saiu'); if (q < 15 || q > 70) o.push(q + ' slides'); return { o, q } }, w > h);
+        r.o.forEach(x => falha(c, w, x)); if (p.erros.length) { falha(c, w, p.erros.slice(0, 3)); p.erros.length = 0 } console.log('ok?', c, w, r.q, 'slides');
+      }
+      if (pk === 1 && w > h) { // comandos de quem apresenta
+        await p.evaluate(() => document.querySelector('#aula').click()); await p.waitForSelector('#deck .dco'); const at = () => p.evaluate(() => AULA.viva.estado().at), K = k => p.keyboard.press(k), diz = async (x, m) => { if (!x) falha('slides', m) };
+        await K('End'); const fim = await at(); await K('Home'); await diz(fim > 10 && await at() === 0, 'Home e End'); await K('ArrowRight'); await diz(await at() === 1, 'seta'); await K('ArrowLeft'); await diz(await at() === 0, 'voltar'); await K('5'); await K('Enter'); await diz(await at() === 4, 'número e Enter');
+        const q = await p.evaluate(() => AULA.viva.SL.findIndex(s => s.k === 'qst')); await p.evaluate(i => AULA.viva.ir(i), q); await diz(!await p.$('#deck .dqo .c'), 'gabarito aparece antes da hora'); await K('g'); await diz(await p.$('#deck .dqo .c'), 'gabarito'); await K('b'); await diz(await p.isVisible('#deck .dpt'), 'tela escura'); await K('b'); await K('n'); await diz(await p.isVisible('#deck .dno'), 'notas'); await K('n'); await K('i'); await diz(await p.isVisible('#deck .dpn'), 'lista'); await K('i');
+        await K('c'); await p.mouse.move(300, 300); await p.mouse.down(); await p.mouse.move(500, 400); await p.mouse.up(); await diz(await p.evaluate(() => { const c = document.querySelector('.dcv'); return c.getContext('2d').getImageData(0, 0, c.width, c.height).data.some(Boolean) }), 'caneta'); await K('c'); await K('Escape'); await diz(!await p.$('#deck'), 'sair'); if (p.erros.length) falha('slides, comandos', p.erros.slice(0, 3));
       }
       await p.context().close()
     }

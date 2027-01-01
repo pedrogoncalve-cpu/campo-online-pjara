@@ -156,7 +156,7 @@ window.ESTUDAR = LAB => {
     const pre = (meta.pre || []).map(p => { const m = String(p).match(/^([a-z-]+\/[a-z0-9-]+\/[a-z0-9-]+)\|(.+)$/); return m ? `<a href="#ler?c=${m[1]}">${m[2]}</a>` : p });
     const qn = secs.length + 1, NIV = ['Fixação', 'Aprofundamento', 'Desafio'];
     const viz = i => U.c[i] && U.c[i].s ? `<a href="#ler?c=${A.d}/${A.u}/${U.c[i].id}"><small>${i < k ? 'Capítulo anterior' : 'Próximo capítulo'}</small>${i + 1}. ${U.c[i].t}</a>` : '<span></span>';
-    app.innerHTML = `<div class="cap" data-cap="${id}"><div class="cbar"><div class="cw"><a href="#estudar?d=${A.d}">← ${D.n}</a><button type="button" id="aula">Modo aula</button></div></div>
+    app.innerHTML = `<div class="cap" data-cap="${id}"><div class="cbar"><div class="cw"><a href="#estudar?d=${A.d}">← ${D.n}</a><button type="button" id="aula">Modo aula (slides)</button></div></div>
 <header class="capa"><div class="cw cg${meta.capa ? '' : ' so'}"><div><div class="csup">${D.n} · Unidade ${ui}: ${U.t} · Capítulo ${n}</div><h1>${C.t}</h1>${ab ? ab.innerHTML : ''}</div>${meta.capa ? `<div class="cena" data-capa></div>` : ''}</div>
 <div class="rot"><nav class="cw" aria-label="Seções do capítulo">${secs.map((s, i) => `<button type="button" data-vai="${s.id}">${rot[i] || (s.querySelector('h2') || {}).textContent || ''}</button>`).join('')}${Q.length ? '<button type="button" data-vai="sq">Questões</button>' : ''}</nav></div></header>
 ${C.s === 'rascunho' ? '<p class="casc cw">Capítulo em rascunho: o texto ainda vai passar por revisão.</p>' : ''}${pre.length ? `<div class="cw cpre"><b>Antes de começar, vale saber:</b> ${pre.join('; ')}.</div>` : ''}
@@ -164,7 +164,7 @@ ${C.s === 'rascunho' ? '<p class="casc cw">Capítulo em rascunho: o texto ainda 
 ${Q.length ? `<section id="sq"><h2>${qn}. Questões</h2><p class="qpl" aria-live="polite"></p>${NIV.map(nv => { const L = Q.map((q, i) => [q, i]).filter(([q]) => q.n === nv); return L.length ? `<h3>${nv}</h3>` + L.map(([q, i]) => `<div class="cq" data-lq="${i}"><div class="cqp"><b>${i + 1}.</b> ${tex(q.p)}</div>${q.o.map((o, j) => `<button type="button" data-lo="${j}"><b>${'ABCDE'[j]}</b><span>${tex(o)}</span></button>`).join('')}<div class="cr" hidden></div></div>`).join('') : '' }).join('')}</section>` : ''}
 ${EN.length ? `<section id="se"><h2>${qn + (Q.length ? 1 : 0)}. Questões oficiais do Enem</h2><p>Questões de provas aplicadas pelo Inep. A resolução é do Lab do Campo.</p>${EN.map(q => `<div class="qq enqq" data-ea="${q.a}"><p class="enqs"><b>Enem ${q.y}</b>, questão ${q.n}</p>${q.c.map(p => /^<table/.test(p) ? `<div class="tab">${tex(p)}</div>` : `<p>${tex(p)}</p>`).join('')}${q.f.length ? `<p class="cfon">${q.f.join(' ')}</p>` : ''}<p><b>${tex(q.i)}</b></p>${q.o.map((o, j) => `<button type="button" class="aop" data-ej="${j}"><b>${'ABCDE'[j]})</b> ${tex(o)}</button>`).join('')}<div class="fb enr" hidden><p></p><p><b>Resolução:</b> ${LAB.KIN(q.r)}</p></div></div>`).join('')}</section>` : ''}
 <section id="sr" class="cref">${hab ? `<h2>Habilidades da BNCC</h2><ul>${hab}</ul>` : ''}${(meta.ref || []).length ? `<h2>Referências</h2><ul>${meta.ref.map(r => `<li>${r}</li>`).join('')}</ul>` : ''}</section></main>
-<div class="cw cviz">${viz(k - 1)}${viz(k + 1)}</div><div id="cnav"><button type="button" id="ant">Anterior</button><span id="cpos"></span><button type="button" id="prox">Próxima</button></div></div>` + foot;
+<div class="cw cviz">${viz(k - 1)}${viz(k + 1)}</div></div>` + foot;
     const raiz = $('.cap'); document.documentElement.classList.remove('emaula'); junta(raiz);
 
     /* experimentos no texto */
@@ -195,25 +195,26 @@ ${EN.length ? `<section id="se"><h2>${qn + (Q.length ? 1 : 0)}. Questões oficia
     });
     if (meta.capa) { const x = LAB.exp(meta.capa.exp); if (x) nasce($('[data-capa]', raiz), x, inicial(x, meta.capa.v)) }
     // só as cenas visíveis são redesenhadas, no máximo ~18 vezes por segundo
-    let ult = 0; const roda = a => { if (!vivo()) { olho.disconnect(); removeEventListener('scroll', rola); removeEventListener('keydown', tecla); removeEventListener('resize', gira); document.documentElement.classList.remove('emaula'); return } requestAnimationFrame(roda); if (RM || document.hidden || a - ult < 55) return; ult = a; labs.forEach(l => { if (l.vis) pinta(l, a / 1000, Math.max(0, (a - l.k0) / 1000)) }) };
+    let ult = 0; const roda = a => { if (!vivo()) { olho.disconnect(); removeEventListener('scroll', rola); removeEventListener('resize', gira); document.documentElement.classList.remove('emaula'); return } requestAnimationFrame(roda); if (RM || document.hidden || a - ult < 55) return; ult = a; labs.forEach(l => { if (l.vis) pinta(l, a / 1000, Math.max(0, (a - l.k0) / 1000)) }) };
     requestAnimationFrame(roda);
     const gira = () => { if (RM) labs.forEach(l => l.ja && pinta(l, 0, 99)) }; addEventListener('resize', gira);
 
     /* questões */
     const placar = () => { const p = $('.qpl', raiz); if (p) p.textContent = `Você acertou ${pg(id).q.length} de ${Q.length}.` }; placar();
     raiz.addEventListener('click', e => {
-      const vai = e.target.closest('[data-vai]'); if (vai) { document.documentElement.classList.contains('emaula') ? ir(S.findIndex(s => s.id === vai.dataset.vai)) : $('#' + vai.dataset.vai).scrollIntoView({ behavior: RM ? 'auto' : 'smooth' }); return }
+      const vai = e.target.closest('[data-vai]'); if (vai) { $('#' + vai.dataset.vai).scrollIntoView({ behavior: RM ? 'auto' : 'smooth' }); return }
       const b = e.target.closest('.cq [data-lo]'); if (!b || b.disabled) return; const p = b.closest('.cq'), q = Q[p.dataset.lq], ok = +b.dataset.lo === q.a;
       $$('[data-lo]', p).forEach((x, j) => { x.disabled = true; if (j === q.a) x.classList.add('c') }); if (!ok) b.classList.add('e'); else { marca(id, 'q', +p.dataset.lq); placar() }
       const r = $('.cr', p); r.hidden = false; r.innerHTML = `<b>${ok ? 'Certo.' : `Não foi dessa vez. A resposta é ${'ABCDE'[q.a]}.`}</b> ${tex(q.r)}`
     });
 
-    /* modo aula: uma seção por vez */
-    const S = $$('main>section', raiz); let at = 0;
-    const ir = i => { at = Math.max(0, Math.min(S.length - 1, i)); S.forEach((s, j) => s.classList.toggle('on', j === at)); $('#cpos').textContent = `${at + 1} de ${S.length}`; $('#ant').disabled = !at; $('#prox').disabled = at === S.length - 1; scrollTo(0, 0) };
-    $('#aula').onclick = () => { const on = document.documentElement.classList.toggle('emaula'); $('#aula').textContent = on ? 'Sair da aula' : 'Modo aula'; if (on) ir(0); else S[at].scrollIntoView() };
-    $('#ant').onclick = () => ir(at - 1); $('#prox').onclick = () => ir(at + 1);
-    const tecla = e => { if (!document.documentElement.classList.contains('emaula') || e.target.matches('input,select')) return; if (e.key === 'ArrowRight') ir(at + 1); if (e.key === 'ArrowLeft') ir(at - 1) }; addEventListener('keydown', tecla);
+    /* modo aula: o capítulo vira uma apresentação de slides (aula.js) */
+    let onde = 0;
+    $('#aula').onclick = async () => {
+      try { if (!$('#aula-css')) { const l = document.createElement('link'); l.id = 'aula-css'; l.rel = 'stylesheet'; l.href = 'aula.css'; await new Promise((ok, no) => { l.onload = ok; l.onerror = () => { l.remove(); no(Error('aula.css')) }; document.head.append(l) }) } await script('aula.js') } catch (e) { $('#aula').textContent = 'Sem internet para abrir os slides'; return }
+      if (!vivo() || window.AULA.viva) return; POS[id] = scrollY; const pc = U.c[k + 1];
+      window.AULA({ raiz, LAB, tex, Q, EN, meta, C, D, U, n, ui, rot, RM, prox: pc && pc.s ? pc.t : '', de: onde, cheia: 1, saiu: (i, s) => { onde = i; const e = s && $('#' + s); e ? e.scrollIntoView() : scrollTo(0, 0); $('#aula').focus({ preventScroll: true }) } })
+    };
     const rola = () => { if (vivo() && !document.documentElement.classList.contains('emaula')) POS[id] = scrollY }; const t0 = POS[id]; setTimeout(() => { if (vivo()) { if (t0) scrollTo(0, t0); addEventListener('scroll', rola, { passive: true }) } }, 80);
     LAB._labs = labs; // usado nos testes
   }
