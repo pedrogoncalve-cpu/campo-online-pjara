@@ -46,7 +46,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 26 |
 | História | H | 12 | 44 | 33 | 80 |
-| Geografia | G | 12 | 31 | 33 | 24 |
+| Geografia | G | 12 | 31 | 33 | 26 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **466** |
+| **Total** | | **120** | **419** | **396** | **468** |
 
 ## Física
 
@@ -683,9 +683,9 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| G6.1 | Mudanças climáticas | G3.1 | aquecimento-global | – | CHS304, CNT105 | H28, H30 | a fazer |
-| G6.2 | Desmatamento e desertificação | G5.1 | desmatamento-amazonia, desertificacao | – | CHS302, CHS304 | H28, H29, H30 | a fazer |
-| G6.3 | Conferências, leis e gestão ambiental | G6.1, G6.2 | – | Linha do tempo: de Estocolmo à COP30; O lixo da cidade | CHS304, CHS305 | H22, H28, H30 | a fazer |
+| G6.1 | Mudanças climáticas | G3.1 | aquecimento-global | Cortar quanto, e a partir de quando? | CHS304, CNT105 | H28, H30 | revisado por IA |
+| G6.2 | Desmatamento e desertificação | G5.1 | desmatamento-amazonia, desertificacao | Prodes: a floresta vista do satélite | CHS302, CHS304 | H28, H29, H30 | revisado por IA |
+| G6.3 | Conferências, leis e gestão ambiental | G6.1, G6.2 | – | Linha do tempo: de Estocolmo à COP30; O lixo da cidade | CHS304, CHS305 | H22, H28, H30 | revisado por IA |
 
 ### G7. População
 

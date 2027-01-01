@@ -75,8 +75,8 @@ Ciclo da água e bacias hidrográficas | G2.2 G3.1 | bacias-hidrograficas | Águ
 ## biomas Biomas
 Biomas e domínios do Brasil e do mundo | G3.2 G2.2 | biomas-brasileiros | Mapa: os grandes biomas da Terra | CHS304 CNT206 | 26 30
 ## ambiente Questões ambientais
-Mudanças climáticas | G3.1 | aquecimento-global | | CHS304 CNT105 | 28 30
-Desmatamento e desertificação | G5.1 | desmatamento-amazonia desertificacao | | CHS302 CHS304 | 28 29 30
+Mudanças climáticas | G3.1 | aquecimento-global | Cortar quanto, e a partir de quando? | CHS304 CNT105 | 28 30
+Desmatamento e desertificação | G5.1 | desmatamento-amazonia desertificacao | Prodes: a floresta vista do satélite | CHS302 CHS304 | 28 29 30
 Conferências, leis e gestão ambiental | G6.1 G6.2 | | Linha do tempo: de Estocolmo à COP30; O lixo da cidade | CHS304 CHS305 | 22 28 30
 ## populacao População
 Crescimento e transição demográfica | | transicao-demografica | | CHS201 | 6 8

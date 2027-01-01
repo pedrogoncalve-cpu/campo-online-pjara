@@ -1045,6 +1045,21 @@ Capítulo: Biomas e domínios do Brasil e do mundo. Estado: revisado por IA.
 
 **Pendências**: o mapa da Terra mostra a vegetação favorecida pelo clima, com ajustes manuais (pampas, pradarias, estepes, sul da China e litoral do Brasil).
 
+## Geografia, Unidade 6: Questões ambientais (`geografia/ambiente`)
+Capítulos: Mudanças climáticas; Desmatamento e desertificação; Conferências, leis e gestão ambiental. Estado: revisado por IA.
+
+**Erros corrigidos na revisão**
+- Número de lixões do Ceará sem fonte conferida, trocado pelo do IBGE: 99 dos 184 municípios ainda usavam lixão em 2024.
+- Causas dos núcleos de desertificação: retirada a salinização como causa em Cabrobó, não confirmada; incluídos o garimpo em Gilbués e a retirada de argila no Seridó.
+- Frase de Indira Gandhi em 1972 ajustada: foi uma pergunta sobre a pobreza e a necessidade, e não a afirmação que ficou famosa.
+- Linha do tempo das conferências e experimento do lixo: rótulos que se sobrepunham.
+
+**Conferido**: contas das análises e questões por script; os 7 desafios têm solução e nenhum começa cumprido; questões do Enem (2009-1, 2009-23, 2011-4, 2012-26, 2014-20, 2015-45) lidas nos cadernos do Inep.
+
+**Fontes lidas**: IPCC AR6 (sumário do Grupo I, em português); NOAA, série de Mauna Loa; nota do Prodes 2025, do Inpe; boletim da Sudene sobre desertificação; Pesquisa Fapesp; Wikipédia em português. **Em resumo de busca**: Copernicus, OMM, Global Carbon Project, SEEG, MapBiomas, Abrema, IBGE, Câmara, Senado, COP30 e COP31, estudos de Embrapa, Insa e UFC.
+
+**Pendências**: a composição do lixo no experimento (45% orgânico, 34% seco, 21% rejeito) é um valor usual, não confirmado em fonte aberta, e está avisada como suposição; rendimento de lenha da caatinga é dado suposto do enunciado; conferir nas páginas oficiais os números lidos só em resumo de busca; as ações no STF sobre a lei de licenciamento podem ter mudado.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).
