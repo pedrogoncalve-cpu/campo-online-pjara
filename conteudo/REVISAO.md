@@ -1144,6 +1144,21 @@ Capítulos: Estrutura fundiária e conflitos no campo; Agricultura familiar, agr
 - Enem: 2019-58 e 2018-51.
 - **Correção em capítulos já publicados:** um “@” aparecia antes do título do texto em questões do Enem de quatro capítulos (Filosofia 1, Nordeste e Ceará, Ordem mundial). Retirado.
 
+## Filosofia, Unidade 4: Filosofia moderna: conhecimento e ciência (`filosofia/conhecimento`)
+- **Lido no original:** Revista Pesquisa Fapesp, “Quando a luz se curvou” (eclipse de Sobral, 1919: 0,87 e 1,75 segundo de arco; a acusação de manipulação dos dados não se sustenta).
+- **Conferidos só em resumo de busca:** Bacon e os ídolos, caso Galileu (1633 e 1992), Elisabeth da Boêmia, Hume, Crítica da razão pura, debate Popper, Kuhn, Lakatos e Feyerabend, Netuno e Vulcano, Harding e Longino, mulheres em ensaios clínicos.
+- **Contas refeitas por script:** rampa de Galileu (esfera que rola: 5/7 de g vezes o seno; 0,73 m/s² a 6°) e faixa da medida de 1919.
+- **Cuidados:** o peru indutivista é versão popular de um exemplo de Russell; “a natureza sob tortura” é citada como no Enem; racismo e sexismo de Kant registrados com fontes.
+- **Aviso nos textos:** o desenho da rampa exagera o ângulo; o limite que inicia a crise no experimento dos paradigmas é arbitrário.
+- Enem: 2014-29, 2019-75, 2012-30, 2015-16, 2013-36, 2012-2, 2019-64 e 2011-23.
+
+## Filosofia, Unidade 5: Filosofia moderna: política (`filosofia/politica`)
+- **Conferidos só em resumo de busca:** virtù, fortuna e leitura republicana de Maquiavel; contratualistas; Pateman e Mills; Locke, colônias e escravidão (as fontes divergem sobre o peso do envolvimento, e o texto diz isso); vontade geral; Berlin; Constituição (art. 2º e art. 5º, II).
+- **Pendente:** arts. 60 e 66 da Constituição não foram abertos no site oficial, que recusa nosso acesso.
+- **Contas refeitas por script:** dilema dos pescadores (ganhos 8, 6, 3 e 2; multa 3) e a questão da multa mínima.
+- **Debates com as correntes:** leituras de Maquiavel; resistência ao tirano; quem ficou fora do contrato; liberais clássicos, igualitários, socialistas e republicanos; papel dos juízes.
+- Enem: 2012-31, 2013-10, 2015-26, 2018-52, 2012-7 e 2013-22.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).

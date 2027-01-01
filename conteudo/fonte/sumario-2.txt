@@ -114,14 +114,14 @@ Filosofias helenísticas | I2.4 | | O que depende de você? O teste estoico; Qua
 ## medieval Filosofia medieval
 Fé e razão: Agostinho e Tomás de Aquino | I2.2 I2.4 H3.2 | fe-e-razao | Uma fila sem começo; A navalha de Ockham | CHS101 CHS501 | 1 4 23
 ## conhecimento Filosofia moderna: conhecimento e ciência
-Bacon, Galileu e a ciência moderna | I2.3 | bacon-metodo | | CHS103 CNT201 | 1 4 16
+Bacon, Galileu e a ciência moderna | I2.3 | bacon-metodo | A rampa de Galileu | CHS103 CNT201 | 1 4 16
 Racionalismo e empirismo | I4.1 | duvida-metodica empirismo-racionalismo | | CHS101 CHS103 | 1 4
 Kant e os limites do conhecimento | I4.2 | | Os óculos da razão | CHS101 CHS103 | 1 4
 Filosofia da ciência | I4.1 | inducao-e-falseabilidade | Paradigmas: quando a ciência muda | CHS103 CNT201 | 4 16
 ## politica Filosofia moderna: política
-Maquiavel e o poder | H5.2 | maquiavel-o-principe | | CHS601 CHS602 | 9 14 24
-O contrato social: Hobbes, Locke e Rousseau | I5.1 | contrato-social | | CHS601 CHS603 | 14 23 24
-Montesquieu, liberalismo e o Estado de direito | I5.2 | separacao-dos-poderes | | CHS601 CHS605 | 12 22 24
+Maquiavel e o poder | H5.2 | maquiavel-o-principe | O rio e os diques | CHS601 CHS602 | 9 14 24
+O contrato social: Hobbes, Locke e Rousseau | I5.1 | contrato-social | O pacto dos dois pescadores | CHS601 CHS603 | 14 23 24
+Montesquieu, liberalismo e o Estado de direito | I5.2 | separacao-dos-poderes | A lei está valendo? | CHS601 CHS605 | 12 22 24
 ## etica Ética moderna
 Kant e o utilitarismo | I4.3 I2.4 | imperativo-categorico | O dilema do trem: dever ou consequência? | CHS501 CHS502 | 23
 ## contemporanea Filosofia contemporânea

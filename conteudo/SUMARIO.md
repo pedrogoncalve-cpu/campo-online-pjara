@@ -47,14 +47,14 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Biologia | B | 10 | 44 | 40 | 26 |
 | História | H | 12 | 44 | 33 | 80 |
 | Geografia | G | 12 | 31 | 33 | 38 |
-| Filosofia | I | 9 | 25 | 24 | 17 |
+| Filosofia | I | 9 | 25 | 24 | 21 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
 | Inglês | N | 4 | 16 | 13 | 5 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **489** |
+| **Total** | | **120** | **419** | **396** | **493** |
 
 ## Física
 
@@ -764,18 +764,18 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| I4.1 | Bacon, Galileu e a ciência moderna | I2.3 | bacon-metodo | – | CHS103, CNT201 | H1, H4, H16 | a fazer |
-| I4.2 | Racionalismo e empirismo | I4.1 | duvida-metodica, empirismo-racionalismo | – | CHS101, CHS103 | H1, H4 | a fazer |
-| I4.3 | Kant e os limites do conhecimento | I4.2 | – | Os óculos da razão | CHS101, CHS103 | H1, H4 | a fazer |
-| I4.4 | Filosofia da ciência | I4.1 | inducao-e-falseabilidade | Paradigmas: quando a ciência muda | CHS103, CNT201 | H4, H16 | a fazer |
+| I4.1 | Bacon, Galileu e a ciência moderna | I2.3 | bacon-metodo | A rampa de Galileu | CHS103, CNT201 | H1, H4, H16 | revisado por IA |
+| I4.2 | Racionalismo e empirismo | I4.1 | duvida-metodica, empirismo-racionalismo | – | CHS101, CHS103 | H1, H4 | revisado por IA |
+| I4.3 | Kant e os limites do conhecimento | I4.2 | – | Os óculos da razão | CHS101, CHS103 | H1, H4 | revisado por IA |
+| I4.4 | Filosofia da ciência | I4.1 | inducao-e-falseabilidade | Paradigmas: quando a ciência muda | CHS103, CNT201 | H4, H16 | revisado por IA |
 
 ### I5. Filosofia moderna: política
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| I5.1 | Maquiavel e o poder | H5.2 | maquiavel-o-principe | – | CHS601, CHS602 | H9, H14, H24 | a fazer |
-| I5.2 | O contrato social: Hobbes, Locke e Rousseau | I5.1 | contrato-social | – | CHS601, CHS603 | H14, H23, H24 | a fazer |
-| I5.3 | Montesquieu, liberalismo e o Estado de direito | I5.2 | separacao-dos-poderes | – | CHS601, CHS605 | H12, H22, H24 | a fazer |
+| I5.1 | Maquiavel e o poder | H5.2 | maquiavel-o-principe | O rio e os diques | CHS601, CHS602 | H9, H14, H24 | revisado por IA |
+| I5.2 | O contrato social: Hobbes, Locke e Rousseau | I5.1 | contrato-social | O pacto dos dois pescadores | CHS601, CHS603 | H14, H23, H24 | revisado por IA |
+| I5.3 | Montesquieu, liberalismo e o Estado de direito | I5.2 | separacao-dos-poderes | A lei está valendo? | CHS601, CHS605 | H12, H22, H24 | revisado por IA |
 
 ### I6. Ética moderna
 
