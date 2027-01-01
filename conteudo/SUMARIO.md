@@ -46,7 +46,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 26 |
 | História | H | 12 | 44 | 33 | 80 |
-| Geografia | G | 12 | 31 | 33 | 22 |
+| Geografia | G | 12 | 31 | 33 | 24 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **464** |
+| **Total** | | **120** | **419** | **396** | **466** |
 
 ## Física
 
@@ -662,9 +662,9 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| G3.1 | Atmosfera e fatores do clima | G1.3 | climograma-do-sertao | – | CHS106 | H6, H27 | a fazer |
-| G3.2 | Climas do Brasil e do mundo | G3.1 | climas-do-brasil, chuva-orografica | – | CHS106, CHS206 | H6, H26, H27 | a fazer |
-| G3.3 | A chuva no Nordeste e as secas | G3.2 | zcit-e-chuva, el-nino-e-seca | – | CHS106, CHS206 | H27, H28 | a fazer |
+| G3.1 | Atmosfera e fatores do clima | G1.3 | climograma-do-sertao, chuva-orografica | Por que aqui é mais frio? | CHS106 | H6, H27 | revisado por IA |
+| G3.2 | Climas do Brasil e do mundo | G3.1 | climas-do-brasil | Dois climogramas, lado a lado | CHS106, CHS206 | H6, H26, H27 | revisado por IA |
+| G3.3 | A chuva no Nordeste e as secas | G3.2 | zcit-e-chuva, el-nino-e-seca | – | CHS106, CHS206 | H27, H28 | revisado por IA |
 
 ### G4. Hidrografia
 

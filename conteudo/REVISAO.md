@@ -1002,9 +1002,25 @@ Capítulos: Estrutura da Terra e placas tectônicas; Rochas, relevo e solos. Est
 
 **Pendências**: magnitudes dos sismos brasileiros variam entre fontes (Pacajus de 5,2 a 5,5); temperatura do núcleo é estimativa; páginas da Funceme e da Embrapa não abertas direto.
 
+## Geografia, Unidade 3: Clima (`geografia/clima`)
+Capítulos: Atmosfera e fatores do clima; Climas do Brasil e do mundo; A chuva no Nordeste e as secas. Estado: revisado por IA.
+
+**Erros corrigidos na revisão**
+- Experimento "Por que aqui é mais frio?": a neve no topo aparecia até no Equador a 3 000 m; agora só em latitudes frias.
+- Seca de 2012 a 2017: trocado "sem êxodo em massa" por uma redação mais exata, porque estudos registram mudança de famílias para as cidades; acrescentado o volume do Castanhão no fim de 2017 (3,4%).
+- Vento Aracati: explicado como brisa do mar mais forte na época seca, com alcance de cerca de 300 km.
+- Figuras das chuvas: rótulos sobrepostos separados.
+
+**Conferido**: climogramas das 11 cidades com as tabelas de normais (soma do ano, mês mais frio, meses abaixo de 60 mm); contas da cisterna, da altitude e da evaporação; os 7 desafios têm solução e nenhum começa cumprido; questões do Enem (2011-9, 2012-32, 2014-35, 2017-59, 2017-72, 2018-77, 2019-57, 2021-59) lidas nos cadernos do Inep.
+
+**Fontes consultadas**: Wikipédia em português (verbetes citados nos capítulos); Pesquisa Fapesp de janeiro de 2020, aberta direto; resumos de busca para Sudene e IBGE, Funceme, Fiocruz, cisternas, vento Aracati e seca de 2012 a 2017.
+
+**Pendências**: totais de cisternas divergem entre fontes e não foram citados; número de mortos das secas de 1877 e 1915 não confirmado e não citado; 50 dos 1 477 municípios do semiárido foram mantidos por prazo em 2024, conferir se a lista mudou.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).
+Biologia, uma foto em cada um de 11 capítulos: mitocôndrias, cloroplastos, hemácias e leucócitos, mitose em raiz de cebola, líquen, tentilhões de Galápagos, cromossomos humanos, estômato, *Aedes aegypti*, barbeiro e *Escherichia coli*.
 
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.

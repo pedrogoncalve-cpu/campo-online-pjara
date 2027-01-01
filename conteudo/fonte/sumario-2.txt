@@ -66,8 +66,8 @@ Mapas: escala, projeções e curvas de nível | G1.2 M1.3 | projecao-de-mercator
 Estrutura da Terra e placas tectônicas | G1.4 | placas-tectonicas | Viagem ao centro da Terra; Monte um vulcão, um terremoto, uma cordilheira | CHS106 CNT201 | 6 26
 Rochas, relevo e solos | G2.1 | relevo-e-intemperismo *caatinga-e-erosao | O ciclo das rochas; Perfil do solo do sertão | CHS106 CHS206 | 26 27 29
 ## clima Clima
-Atmosfera e fatores do clima | G1.3 | climograma-do-sertao | | CHS106 | 6 27
-Climas do Brasil e do mundo | G3.1 | climas-do-brasil chuva-orografica | | CHS106 CHS206 | 6 26 27
+Atmosfera e fatores do clima | G1.3 | climograma-do-sertao chuva-orografica | Por que aqui é mais frio? | CHS106 | 6 27
+Climas do Brasil e do mundo | G3.1 | climas-do-brasil | Dois climogramas, lado a lado | CHS106 CHS206 | 6 26 27
 A chuva no Nordeste e as secas | G3.2 | zcit-e-chuva el-nino-e-seca | | CHS106 CHS206 | 27 28
 ## hidrografia Hidrografia
 Ciclo da água e bacias hidrográficas | G2.2 G3.1 | bacias-hidrograficas | Água subterrânea: por que o poço seca | CHS206 CHS302 | 26 29
