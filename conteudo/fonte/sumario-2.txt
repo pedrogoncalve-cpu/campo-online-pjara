@@ -50,11 +50,11 @@ Guerra Fria | H11.4 | guerra-fria-ogivas | O dilema dos arsenais; Mapa: as guerr
 Independências na África e na Ásia e o apartheid | H9.1 H11.5 | | Mapa: a África ano a ano; Apartheid: terra e gente | CHS603 CHS604 | 7 10 13
 O mundo depois de 1989 | H11.5 | | Linha do tempo: do Muro ao século XXI; Mapa: o fim da União Soviética | CHS603 CHS604 | 7 9 15
 ## republica Brasil República
-Era Vargas | H10.1 H11.3 | era-vargas-direitos | | CHS404 CHS602 | 14 22 24
-A experiência democrática de 1945 a 1964 | H12.1 | brasil-1945-1964 | | CHS602 CHS606 | 9 14 15
-Ditadura militar | H12.2 H11.5 | ditadura-militar | Censurado: o que saiu do jornal | CHS602 CHS605 | 14 15 21 24
-Redemocratização e Constituição de 1988 | H12.3 | voto-no-brasil | A inflação antes do real | CHS601 CHS605 CHS606 | 13 22 24
-A luta pela terra e os movimentos do campo | H12.3 | movimentos-do-campo | | CHS601 CHS606 | 10 13 25
+Era Vargas | H10.1 H11.3 | era-vargas-direitos | Quem a lei do trabalho protegia?; Mapa: de 1930 a 1937 | CHS404 CHS602 | 14 22 24
+A experiência democrática de 1945 a 1964 | H12.1 | brasil-1945-1964 | As eleições de 1945 a 1960; De Jânio ao golpe | CHS602 CHS606 | 9 14 15
+Ditadura militar | H12.2 H11.5 | ditadura-militar | Censurado: o que saiu do jornal; O bolo cresceu: e a fatia? | CHS602 CHS605 | 14 15 21 24
+Redemocratização e Constituição de 1988 | H12.3 | voto-no-brasil | A inflação antes do real; As Constituições lado a lado | CHS601 CHS605 CHS606 | 13 22 24
+A luta pela terra e os movimentos do campo | H12.3 | movimentos-do-campo | A terra repartida; A função social da terra | CHS601 CHS606 | 10 13 25
 
 # G geografia Geografia CHS
 ## cartografia Cartografia

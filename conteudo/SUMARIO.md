@@ -45,7 +45,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Matemática | M | 13 | 45 | 39 | 105 |
 | Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 26 |
-| História | H | 12 | 44 | 33 | 72 |
+| História | H | 12 | 44 | 33 | 80 |
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **449** |
+| **Total** | | **120** | **419** | **396** | **457** |
 
 ## Física
 
@@ -632,11 +632,11 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| H12.1 | Era Vargas | H10.1, H11.3 | era-vargas-direitos | – | CHS404, CHS602 | H14, H22, H24 | a fazer |
-| H12.2 | A experiência democrática de 1945 a 1964 | H12.1 | brasil-1945-1964 | – | CHS602, CHS606 | H9, H14, H15 | a fazer |
-| H12.3 | Ditadura militar | H12.2, H11.5 | ditadura-militar | Censurado: o que saiu do jornal | CHS602, CHS605 | H14, H15, H21, H24 | a fazer |
-| H12.4 | Redemocratização e Constituição de 1988 | H12.3 | voto-no-brasil | A inflação antes do real | CHS601, CHS605, CHS606 | H13, H22, H24 | a fazer |
-| H12.5 | A luta pela terra e os movimentos do campo | H12.3 | movimentos-do-campo | – | CHS601, CHS606 | H10, H13, H25 | a fazer |
+| H12.1 | Era Vargas | H10.1, H11.3 | era-vargas-direitos | Quem a lei do trabalho protegia?; Mapa: de 1930 a 1937 | CHS404, CHS602 | H14, H22, H24 | revisado por IA |
+| H12.2 | A experiência democrática de 1945 a 1964 | H12.1 | brasil-1945-1964 | As eleições de 1945 a 1960; De Jânio ao golpe | CHS602, CHS606 | H9, H14, H15 | revisado por IA |
+| H12.3 | Ditadura militar | H12.2, H11.5 | ditadura-militar | Censurado: o que saiu do jornal; O bolo cresceu: e a fatia? | CHS602, CHS605 | H14, H15, H21, H24 | revisado por IA |
+| H12.4 | Redemocratização e Constituição de 1988 | H12.3 | voto-no-brasil | A inflação antes do real; As Constituições lado a lado | CHS601, CHS605, CHS606 | H13, H22, H24 | revisado por IA |
+| H12.5 | A luta pela terra e os movimentos do campo | H12.3 | movimentos-do-campo | A terra repartida; A função social da terra | CHS601, CHS606 | H10, H13, H25 | revisado por IA |
 
 ## Geografia
 

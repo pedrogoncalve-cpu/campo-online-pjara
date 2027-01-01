@@ -951,6 +951,25 @@ Capítulos: Primeira Guerra Mundial; Revolução Russa; Crise de 1929; Totalitar
 
 **Pendências**: números de mortos são estimativas, com faixas no texto; dados de Gaza e da Ucrânia vão até dezembro de 2026 e precisam de atualização; o modelo da NEP e os pontos do dilema dos arsenais são inventados e avisados; gabarito oficial de 2017 não baixado.
 
+## História, Unidade 12: Brasil República (`historia/republica`)
+Capítulos: Era Vargas; A experiência democrática de 1945 a 1964; Ditadura militar; Redemocratização e Constituição de 1988; A luta pela terra e os movimentos do campo. Estado: revisado por IA.
+
+**Erros corrigidos na revisão**
+- Era Vargas: domésticas tinham férias pela lei de 1972 (o experimento dizia "em parte"); trabalhador rural com direitos "só no papel" em 1943, e não sem direito algum.
+- 1945 a 1964: Jânio proibiu o biquíni em concursos de miss, e não nas praias; trecho da carta-testamento acertado pela versão da Câmara; o Congresso declarou vaga a Presidência em 2 de abril.
+- Ditadura: Itaipu retirada das obras de 1968 a 1973; número de mortos pela luta armada não confirmado, retirado.
+- Redemocratização: exemplo da URV refeito com os dois valores confirmados (647,50 e 2 750 cruzeiros reais); ressalva sobre o primeiro presidente de 1891 e de 1934; legenda do gráfico das diretas.
+- Terra: a Liga foi notícia em Nova York em 1960, seis anos depois da fundação, e não dez.
+- Slides: frases soltas reescritas; slides dos governos de 1995 a 2026 com os dois lados.
+
+**Conferido**: contas de análises, questões e experimentos; os 15 desafios testados um a um no navegador; questões novas do Enem (2014-28, 2014-33, 2015-20, 2017-50, 2017-78, 2018-61, 2018-69, 2019-82, 2020-49, 2020-80, 2021-69, 2023-70) comparadas com os cadernos do Inep (o banco de questões tinha vários trechos diferentes do caderno).
+
+**Fontes consultadas**: Wikipédia em português (verbetes citados em cada capítulo); resumos de busca para CLT, AI-5, Constituição, STF, IBGE (Censo Agropecuário 2017 e IPCA), TSE, Ministério do Trabalho, Câmara e imprensa.
+
+**Temas controversos, com as correntes apresentadas**: 1930, revolução ou troca de elites; 1932; doação ou conquista das leis do trabalho; populismo; causas de 1964; origem da desigualdade nos anos 1960; Lei da Anistia; impeachment de 2016; Lava Jato; 8 de janeiro; ocupações de terra.
+
+**Pendências**: leis citadas sem abrir o Planalto (fora da rede); fatos de 2023 a 2026 precisam de atualização; mortos de 1932 são estimativas; gabarito oficial de 2017 não baixado.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
