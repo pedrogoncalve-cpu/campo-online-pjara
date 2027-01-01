@@ -1043,45 +1043,45 @@ Matriz do Enem: Linguagens.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| A1.1 | O que é arte? Elementos da linguagem visual | – | – | Ponto, linha e plano: componha | LGG602, LGG603 | H12, H13 | a fazer |
-| A1.2 | Cor | A1.1 | circulo-cromatico, cor-luz-rgb | – | LGG602, LGG603 | H12, H13 | a fazer |
-| A1.3 | Espaço, perspectiva e proporção | A1.1 | perspectiva-ponto-de-fuga, proporcao-aurea | – | LGG601, LGG603 | H12, H13 | a fazer |
-| A1.4 | Simetria, padrões e composição | A1.1 | simetria-e-padroes | – | LGG603, MAT105 | H12, H13 | a fazer |
+| A1.1 | O que é arte? Elementos da linguagem visual | – | – | Ponto, linha e plano: componha | LGG602, LGG603 | H12, H13 | revisado por IA |
+| A1.2 | Cor | A1.1 | circulo-cromatico, cor-luz-rgb | – | LGG602, LGG603 | H12, H13 | revisado por IA |
+| A1.3 | Espaço, perspectiva e proporção | A1.1 | perspectiva-ponto-de-fuga, proporcao-aurea | – | LGG601, LGG603 | H12, H13 | revisado por IA |
+| A1.4 | Simetria, padrões e composição | A1.1 | simetria-e-padroes | – | LGG603, MAT105 | H12, H13 | revisado por IA |
 
 ### A2. Técnicas e linguagens
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| A2.1 | Gravura e xilogravura | A1.4 | xilogravura-espelhada | – | LGG601, LGG603 | H12, H13, H14 | a fazer |
-| A2.2 | Fotografia | A1.2 | fotografia-exposicao | – | LGG603, LGG703 | H12, H13 | a fazer |
-| A2.3 | Cinema e audiovisual | A2.2 | cinema-linguagem | – | LGG103, LGG703 | H12, H13 | a fazer |
+| A2.1 | Gravura e xilogravura | A1.4 | xilogravura-espelhada | – | LGG601, LGG603 | H12, H13, H14 | revisado por IA |
+| A2.2 | Fotografia | A1.2 | fotografia-exposicao | – | LGG603, LGG703 | H12, H13 | revisado por IA |
+| A2.3 | Cinema e audiovisual | A2.2 | cinema-linguagem | – | LGG103, LGG703 | H12, H13 | revisado por IA |
 
 ### A3. Música
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| A3.1 | Ritmo, melodia e harmonia | – | ritmo-e-andamento, notas-e-frequencias | – | LGG201, LGG603 | H12, H13 | a fazer |
-| A3.2 | Música nordestina | A3.1 | trio-pe-de-serra | – | LGG601, LGG604 | H12, H14 | a fazer |
-| A3.3 | Música brasileira e história | A3.2 | tropicalia-e-mpb | – | LGG601, LGG604 | H12, H13, H14 | a fazer |
+| A3.1 | Ritmo, melodia e harmonia | – | ritmo-e-andamento, notas-e-frequencias | – | LGG201, LGG603 | H12, H13 | revisado por IA |
+| A3.2 | Música nordestina | A3.1 | trio-pe-de-serra | – | LGG601, LGG604 | H12, H14 | revisado por IA |
+| A3.3 | Música brasileira e história | A3.2 | tropicalia-e-mpb | – | LGG601, LGG604 | H12, H13, H14 | revisado por IA |
 
 ### A4. História da arte
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| A4.1 | Da arte rupestre à Idade Média | A1.1, H1.2 | linha-do-tempo-da-arte | – | LGG601 | H12, H13 | a fazer |
-| A4.2 | Do Renascimento ao século XIX | A4.1, H5.1 | – | A luz de Caravaggio e a de Monet | LGG601, LGG602 | H12, H13 | a fazer |
-| A4.3 | Arte indígena, africana e afro-brasileira | A4.1, H4.1 | arte-afro-indigena | – | LGG601, LGG604 | H12, H14 | a fazer |
-| A4.4 | Vanguardas europeias e modernismo brasileiro | A4.2 | vanguardas-europeias | – | LGG601, LGG602 | H12, H13 | a fazer |
-| A4.5 | Arte pop e arte contemporânea | A4.4 | pop-art, arte-urbana | – | LGG601, LGG604 | H12, H13 | a fazer |
+| A4.1 | Da arte rupestre à Idade Média | A1.1, H1.2 | linha-do-tempo-da-arte | – | LGG601 | H12, H13 | revisado por IA |
+| A4.2 | Do Renascimento ao século XIX | A4.1, H5.1 | – | A luz de Caravaggio e a de Monet | LGG601, LGG602 | H12, H13 | revisado por IA |
+| A4.3 | Arte indígena, africana e afro-brasileira | A4.1, H4.1 | arte-afro-indigena | – | LGG601, LGG604 | H12, H14 | revisado por IA |
+| A4.4 | Vanguardas europeias e modernismo brasileiro | A4.2 | vanguardas-europeias | – | LGG601, LGG602 | H12, H13 | revisado por IA |
+| A4.5 | Arte pop e arte contemporânea | A4.4 | pop-art, arte-urbana | – | LGG601, LGG604 | H12, H13 | revisado por IA |
 
 ### A5. Cultura popular, dança e teatro
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| A5.1 | Patrimônio cultural | A4.1 | patrimonio-cultural | – | LGG601, CHS104 | H12, H14 | a fazer |
-| A5.2 | Manifestações da cultura popular | A5.1 | manifestacoes-populares | – | LGG601, LGG604 | H12, H14 | a fazer |
-| A5.3 | Dança: corpo, espaço e tempo | A3.1 | dancas-populares\* | Níveis, direções e tempos do movimento | LGG501, LGG603 | H12, H13 | a fazer |
-| A5.4 | Teatro | A5.2 | teatro-do-oprimido | Do teatro grego ao palco de hoje | LGG603, LGG604 | H12, H13 | a fazer |
+| A5.1 | Patrimônio cultural | A4.1 | patrimonio-cultural | – | LGG601, CHS104 | H12, H14 | revisado por IA |
+| A5.2 | Manifestações da cultura popular | A5.1 | manifestacoes-populares | – | LGG601, LGG604 | H12, H14 | revisado por IA |
+| A5.3 | Dança: corpo, espaço e tempo | A3.1 | dancas-populares\* | Níveis, direções e tempos do movimento | LGG501, LGG603 | H12, H13 | revisado por IA |
+| A5.4 | Teatro | A5.2 | teatro-do-oprimido | Do teatro grego ao palco de hoje | LGG603, LGG604 | H12, H13 | revisado por IA |
 
 ## Educação Física
 

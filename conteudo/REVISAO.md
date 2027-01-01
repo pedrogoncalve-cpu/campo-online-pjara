@@ -1287,10 +1287,19 @@ Três capítulos. Experimentos novos: Que palavras carregam a ideia?; Confie no 
 - **Temas controversos**: linguagem inclusiva; causas da desigualdade na América Latina; número de desaparecidos argentinos (com a fonte de cada número).
 - **Pendências**: gramática e história literária por conhecimento geral; número de falantes (Instituto Cervantes, 2025) conferido em resumo de busca; pontuação do poema de Martí varia entre edições.
 
+## Artes, Unidades 1 a 5 (19 capítulos, revisado por IA)
+- **Conteúdo**: Cor, forma e imagem (4); Técnicas e linguagens (3); Música (3); História da arte (5); Cultura popular, dança e teatro (4). 4 experimentos novos: ponto, linha e plano; a luz de Caravaggio e a de Monet; níveis, direções e tempos do movimento; do teatro grego ao palco de hoje.
+- **Enem** (texto do banco comparado por script com o caderno do Inep): 35 questões, de 2009 a 2023. Erros de digitalização corrigidos em 2014-50, 2015-110, 2020-14, 2020-21, 2022-39 e 2022-79. As imagens das provas não são reproduzidas: aparecem descritas entre colchetes. A questão 2014-117 (xilogravura) aparece também em Português, no capítulo de cordel.
+- **Corrigido na revisão**: resoluções de 2010-21 (ruínas de Canudos), 2022-79 (tamborete) e 2020-21 reescritas depois de reler o enunciado completo; desafios de patrimônio, cultura popular, dança e teatro ajustados às opções reais dos experimentos; anedota da loja vizinha à exposição de Warhol sem o preço, que varia conforme a fonte.
+- **Simplificações avisadas**: datas de estilos são aproximadas; círculo cromático das tintas é o tradicional, diferente do das luzes.
+- **Temas controversos**: função da arte rupestre; origem da palavra forró; grafite e pichação; rosto pintado nos reisados; vaquejada; repatriação de peças africanas e indígenas; elogio ou crítica na Pop Art.
+- **Pendências**: datas, obras e biografias por conhecimento geral, sem livro consultado; número de etnias e línguas (IBGE, Censo 2022) e leis citadas não conferidos na página de origem nesta etapa.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).
 Biologia, uma foto em cada um de 11 capítulos: mitocôndrias, cloroplastos, hemácias e leucócitos, mitose em raiz de cebola, líquen, tentilhões de Galápagos, cromossomos humanos, estômato, *Aedes aegypti*, barbeiro e *Escherichia coli*.
+Artes, acervos do Smithsonian (CC0): jardim de Hassam, vista em perspectiva de c. 1750, pescador de Hokusai, autorretrato de Henry Fitz Jr. (1839), disco de fenacistoscópio, fonógrafo de folha de estanho, autorretrato de Rembrandt (1633), máscara mende e máscara de nô.
 
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
