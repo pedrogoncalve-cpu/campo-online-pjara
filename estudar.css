@@ -22,7 +22,7 @@
 .cap button,.cap select{font:inherit;color:inherit;cursor:pointer;min-height:44px}
 .cap :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .cbar{position:sticky;top:0;z-index:20;background:#1a1412;color:#fff}.cbar .cw{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px}
-.cbar a{color:#fff;text-decoration:none;font-weight:700;padding:10px 0}.cbar button{background:var(--gold);color:#1a1412;border:0;border-radius:6px;padding:0 16px;font-weight:700}
+.cbar a{color:#fff;text-decoration:none;font-weight:700;padding:10px 0}.cbar .cini{color:var(--gold);margin-left:auto}.cbar .cw>a:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cbar #aula{flex:none;min-height:44px}@media(max-width:430px){.cbar #aula span{display:none}}.cbar button{background:var(--gold);color:#1a1412;border:0;border-radius:6px;padding:0 16px;font-weight:700}
 .capa{background:var(--red);color:#fff;padding-top:32px}.cg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:34px;align-items:center}.cg.so{grid-template-columns:minmax(0,46em)}
 .capa h1{font-size:clamp(34px,6vw,52px);line-height:1.03;margin:6px 0 14px}.capa p{font-size:18px;max-width:34em}
 .capa .cena{border:6px solid var(--gold);border-radius:4px}

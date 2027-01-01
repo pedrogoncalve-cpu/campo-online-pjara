@@ -160,7 +160,7 @@ window.ESTUDAR = LAB => {
     const pre = (meta.pre || []).map(p => { const m = String(p).match(/^([a-z-]+\/[a-z0-9-]+\/[a-z0-9-]+)\|(.+)$/); return m ? `<a href="#ler?c=${m[1]}">${m[2]}</a>` : p });
     const qn = secs.length + 1, NIV = ['Fixação', 'Aprofundamento', 'Desafio'];
     const viz = i => U.c[i] && U.c[i].s ? `<a href="#ler?c=${A.d}/${A.u}/${U.c[i].id}"><small>${i < k ? 'Capítulo anterior' : 'Próximo capítulo'}</small>${i + 1}. ${U.c[i].t}</a>` : '<span></span>';
-    app.innerHTML = `<div class="cap" data-cap="${id}"><div class="cbar"><div class="cw"><a href="#${param().get('aula') ? 'aulas' : 'estudar'}?d=${A.d}">← ${D.n}</a><button type="button" id="aula">Modo aula (slides)</button></div></div>
+    app.innerHTML = `<div class="cap" data-cap="${id}"><div class="cbar"><div class="cw"><a href="#${param().get('aula') ? 'aulas' : 'estudar'}?d=${A.d}">← ${D.n}</a><a class="cini" href="#inicio">Início</a><button type="button" id="aula">Modo aula<span> (slides)</span></button></div></div>
 <header class="capa"><div class="cw cg${meta.capa ? '' : ' so'}"><div><div class="csup">${D.n} · Unidade ${ui}: ${U.t} · Capítulo ${n}</div><h1>${C.t}</h1>${ab ? ab.innerHTML : ''}</div>${meta.capa ? `<div class="cena" data-capa></div>` : ''}</div>
 <div class="rot"><nav class="cw" aria-label="Seções do capítulo">${secs.map((s, i) => `<button type="button" data-vai="${s.id}">${rot[i] || (s.querySelector('h2') || {}).textContent || ''}</button>`).join('')}${Q.length ? '<button type="button" data-vai="sq">Questões</button>' : ''}</nav></div></header>
 ${C.s === 'rascunho' ? '<p class="casc cw">Capítulo em rascunho: o texto ainda vai passar por revisão.</p>' : ''}${pre.length ? `<div class="cw cpre"><b>Antes de começar, vale saber:</b> ${pre.join('; ')}.</div>` : ''}
@@ -217,7 +217,7 @@ ${EN.length ? `<section id="se"><h2>${qn + (Q.length ? 1 : 0)}. Questões oficia
     $('#aula').onclick = async () => {
       try { if (!$('#aula-css')) { const l = document.createElement('link'); l.id = 'aula-css'; l.rel = 'stylesheet'; l.href = 'aula.css'; await new Promise((ok, no) => { l.onload = ok; l.onerror = () => { l.remove(); no(Error('aula.css')) }; document.head.append(l) }) } await script('aula.js') } catch (e) { $('#aula').textContent = 'Sem internet para abrir os slides'; return }
       if (!vivo() || window.AULA.viva) return; POS[id] = scrollY; const pc = U.c[k + 1];
-      window.AULA({ raiz, LAB, tex, Q, EN, meta, C, D, U, n, ui, rot, RM, prox: pc && pc.s ? pc.t : '', de: onde, cheia: 1, saiu: (i, s) => { onde = i; const e = s && $('#' + s); e ? e.scrollIntoView() : scrollTo(0, 0); $('#aula').focus({ preventScroll: true }) } })
+      window.AULA({ raiz, LAB, tex, Q, EN, meta, C, D, U, n, ui, rot, RM, prox: pc && pc.s ? pc.t : '', de: onde, cheia: 1, saiu: (i, s) => { onde = i; const e = s && $('#' + s); e ? e.scrollIntoView() : scrollTo(0, 0); $('#aula').focus({ preventScroll: true }) } }); if (history.state && !param().get('aula')) { history.scrollRestoration = 'manual'; LAB.NAV.abre({ aula: 1 }) }
     };
     const rola = () => { if (vivo() && !document.documentElement.classList.contains('emaula')) POS[id] = scrollY }; const t0 = POS[id]; setTimeout(() => { if (vivo()) { if (t0) scrollTo(0, t0); addEventListener('scroll', rola, { passive: true }) } }, 80);
     LAB._labs = labs; // usado nos testes

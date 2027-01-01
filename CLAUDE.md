@@ -45,3 +45,6 @@ Usuário: Pedro, professor de física em Jaguaretama (CE). Responder sempre em p
 
 ## Pendências
 - Aguardando o Pedro: URL e chave "anon public" do Supabase (preencher `const SB={url:'',key:''}` em app.html; nunca senha) e verificação no Google Search Console.
+
+## Navegação
+Barra fixa `#navb` (Voltar e Início) em todas as telas, menos a inicial e os capítulos, que têm a `.cbar` própria. O objeto `NAV` do `app.html` numera as telas no histórico: os links de subir (`a.back`, `.cbar a`, Início) voltam até a tela já aberta em vez de empilhar outra. O Modo aula aberto pelo capítulo ganha uma entrada no histórico, para o Voltar do celular fechar só os slides.

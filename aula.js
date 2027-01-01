@@ -219,7 +219,7 @@ window.AULA = X => {
   const tam_ = () => { medida(); SL[at].fit = cabe(); limpaCv() }, tique = setInterval(() => { if (!raiz.isConnected) return fim(); if (jan && !jan.closed) jan.document.getElementById('t').textContent = relogio() }, 1000);
   const naoDorme = () => { if (navigator.wakeLock && !document.hidden) navigator.wakeLock.request('screen').then(x => trava = x).catch(() => { }) };
   const fim = () => { clearInterval(tique); clearTimeout(rel); removeEventListener('keydown', tecla); removeEventListener('resize', tam_); document.removeEventListener('visibilitychange', naoDorme); removeEventListener('hashchange', fim); H.classList.remove('emaula'); if (trava) trava.release().catch(() => { }); if (jan && !jan.closed) jan.close(); if (document.fullscreenElement) document.exitFullscreen().catch(() => { }); window.AULA.viva = null };
-  const sair = () => { const s = SL[at]; guarda(); d.remove(); fim(); X.saiu(at, s.sec ? 's' + s.sec : s.k === 'qst' ? 'sq' : '') };
+  const sair = () => { const s = SL[at]; guarda(); d.remove(); fim(); X.saiu(at, s.sec ? 's' + s.sec : s.k === 'qst' ? 'sq' : ''); if (history.state && history.state.aula) history.back() };
   raiz.append(d); H.classList.add('emaula'); addEventListener('keydown', tecla); addEventListener('resize', tam_); document.addEventListener('visibilitychange', naoDorme); addEventListener('hashchange', fim);
   t0 = Date.now(); medida(); naoDorme(); acorda(); mostra(Math.min(SL.length - 1, X.de || 0));
   if (X.cheia && H.requestFullscreen && !document.fullscreenElement) H.requestFullscreen().catch(() => { });
