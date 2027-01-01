@@ -670,8 +670,8 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| G4.1 | Ciclo da água e bacias hidrográficas | G2.2, G3.1 | bacias-hidrograficas | Água subterrânea: por que o poço seca | CHS206, CHS302 | H26, H29 | a fazer |
-| G4.2 | Água no semiárido: açudes, cisternas e transposição | G4.1, G3.3 | acude-que-seca, transposicao-sao-francisco, volume-cisterna\* | – | CHS301, CHS302, CHS306 | H28, H29, H30 | a fazer |
+| G4.1 | Ciclo da água e bacias hidrográficas | G2.2, G3.1 | bacias-hidrograficas | Água subterrânea: por que o poço seca | CHS206, CHS302 | H26, H29 | revisado por IA |
+| G4.2 | Água no semiárido: açudes, cisternas e transposição | G4.1, G3.3 | acude-que-seca, transposicao-sao-francisco, volume-cisterna\* | – | CHS301, CHS302, CHS306 | H28, H29, H30 | revisado por IA |
 
 ### G5. Biomas
 

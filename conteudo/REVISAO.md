@@ -1017,6 +1017,20 @@ Capítulos: Atmosfera e fatores do clima; Climas do Brasil e do mundo; A chuva n
 
 **Pendências**: totais de cisternas divergem entre fontes e não foram citados; número de mortos das secas de 1877 e 1915 não confirmado e não citado; 50 dos 1 477 municípios do semiárido foram mantidos por prazo em 2024, conferir se a lista mudou.
 
+## Geografia, Unidade 4: Hidrografia (`geografia/hidrografia`)
+Capítulos: Ciclo da água e bacias hidrográficas; Água no semiárido: açudes, cisternas e transposição. Estado: revisado por IA.
+
+**Erros corrigidos na revisão**
+- Número de açudes do Ceará: "cerca de 150" trocado por 144, o total acompanhado pela Cogerh em novembro de 2026.
+- Questão 38 do Enem 2012 não foi usada: duas alternativas parecem defensáveis, e o gabarito oficial não estava à mão.
+- Figuras: seta de evaporação saía da terra; rótulo do divisor de águas sobre a linha; rio em degraus no mapa da transposição.
+
+**Conferido**: contas das análises e questões (volumes de chuva, evaporação, reserva de aquífero, população atendida); os 5 desafios têm solução e nenhum começa cumprido; questões do Enem (2014-3, 2015-32, 2020-56, 2021-51) lidas nos cadernos do Inep; vazão contínua da transposição (26,4 m³/s) em documentos da ANA.
+
+**Fontes consultadas**: boletim da ANA de novembro de 2026, aberto direto; Wikipédia em português; Natural Earth (rios); resumos de busca para usos da água (ANA), lei nº 9.433, vento e poços do Ceará, transposição e cisternas.
+
+**Pendências**: percentuais da água do planeta variam um pouco entre fontes; dado de poços do Ceará é de 2003; a autorização da transposição estava em renovação em 2025 e 2026, conferir se a vazão mudou.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).
