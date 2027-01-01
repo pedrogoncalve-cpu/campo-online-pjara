@@ -46,7 +46,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 26 |
 | História | H | 12 | 44 | 33 | 80 |
-| Geografia | G | 12 | 31 | 33 | 29 |
+| Geografia | G | 12 | 31 | 33 | 32 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **471** |
+| **Total** | | **120** | **419** | **396** | **474** |
 
 ## Física
 
@@ -706,10 +706,10 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| G9.1 | Industrialização no mundo | H7.2 | – | Fordismo ou toyotismo? | CHS202, CHS403 | H16, H18 | a fazer |
-| G9.2 | Industrialização brasileira | G9.1, H12.1 | industrializacao-brasileira | – | CHS202, CHS403 | H17, H18 | a fazer |
-| G9.3 | Energia | G9.2, F3.4 | matriz-energetica | – | CHS302, CNT309 | H18, H28, H29 | a fazer |
-| G9.4 | Transportes, comunicação e logística | G9.2 | transportes-e-logistica | – | CHS201, CHS202 | H17, H18 | a fazer |
+| G9.1 | Industrialização no mundo | H7.2 | – | Fordismo ou toyotismo? | CHS202, CHS403 | H16, H18 | revisado por IA |
+| G9.2 | Industrialização brasileira | G9.1, H12.1 | industrializacao-brasileira | Onde instalar a fábrica? | CHS202, CHS403 | H17, H18 | revisado por IA |
+| G9.3 | Energia | G9.2, F3.4 | matriz-energetica | Um dia no sistema elétrico | CHS302, CNT309 | H18, H28, H29 | revisado por IA |
+| G9.4 | Transportes, comunicação e logística | G9.2 | transportes-e-logistica | Da fazenda ao porto | CHS201, CHS202 | H17, H18 | revisado por IA |
 
 ### G10. Urbanização
 

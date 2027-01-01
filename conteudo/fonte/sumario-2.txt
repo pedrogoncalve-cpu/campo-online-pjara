@@ -87,9 +87,9 @@ Estrutura fundiária e conflitos no campo | H12.5 | estrutura-fundiaria | A terr
 Agricultura familiar, agronegócio e agroecologia | G8.1 | agricultura-familiar | O caminho do alimento até o prato | CHS301 CHS302 CHS402 | 18 19 28
 ## industria Indústria, energia e transportes
 Industrialização no mundo | H7.2 | | Fordismo ou toyotismo? | CHS202 CHS403 | 16 18
-Industrialização brasileira | G9.1 H12.1 | industrializacao-brasileira | | CHS202 CHS403 | 17 18
-Energia | G9.2 F3.4 | matriz-energetica | | CHS302 CNT309 | 18 28 29
-Transportes, comunicação e logística | G9.2 | transportes-e-logistica | | CHS201 CHS202 | 17 18
+Industrialização brasileira | G9.1 H12.1 | industrializacao-brasileira | Onde instalar a fábrica? | CHS202 CHS403 | 17 18
+Energia | G9.2 F3.4 | matriz-energetica | Um dia no sistema elétrico | CHS302 CNT309 | 18 28 29
+Transportes, comunicação e logística | G9.2 | transportes-e-logistica | Da fazenda ao porto | CHS201 CHS202 | 17 18
 ## cidades Urbanização
 Urbanização e rede urbana | G7.3 G9.2 | urbanizacao-brasil | | CHS201 CHS206 | 18 19
 Problemas urbanos e direito à cidade | G10.1 | segregacao-urbana ilha-de-calor | | CHS206 CHS304 CHS606 | 15 25 28

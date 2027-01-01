@@ -1089,6 +1089,16 @@ Capítulos: Estrutura fundiária e conflitos no campo; Agricultura familiar, agr
 
 **Pendências**: o mapa dos destaques da agropecuária usa áreas esquemáticas. Os valores do caminho do alimento são ilustrativos. As estimativas de perdas (30% a 45%) têm medição fraca, e o texto avisa.
 
+### Geografia, Unidade 9: Indústria, energia e transportes (revisado por IA, jan. 2027)
+- **Industrialização no mundo.** Datas e números da Ford, do Rana Plaza, de Detroit e da fatia dos países na indústria mundial (Unido/IEDI) conferidos em resumo de busca. Corrigido: mapa com círculos sobrepostos no Japão.
+- **Industrialização brasileira.** Participação da indústria no PIB, de São Paulo e do Sudeste conferida em resumo de busca. Corrigido: legenda citava um destaque do Sudeste que o mapa não tinha.
+- **Energia.** Balanço Energético 2025 (ano 2024); "as demais" (15,6%) obtido por diferença. Corrigidos: valores do gráfico passaram a uma casa decimal (a soma arredondada não fechava); "hidrelétrica quase não emite" trocado por "não queima combustível", pois o próprio texto trata do metano; abertura sem fato local não confirmado.
+- **Transportes, comunicação e logística.** Divisão da carga por modal, malha abandonada, andamento da Transnordestina (até dez. 2026), cabos de Fortaleza e domicílios com internet conferidos em resumo de busca. Desafio do frete ganhou a exigência de usar navio, para não aceitar soja por duto.
+- Referências corrigidas na revisão: verbetes da Wikipédia citados sem consulta foram retirados (o site passou a recusar os acessos), e os fatos, conferidos em outras fontes, agora citadas.
+- Experimentos novos: "Fordismo ou toyotismo?", "Onde instalar a fábrica?", "Um dia no sistema elétrico", "Da fazenda ao porto". São modelos simplificados, com aviso no texto. Desafios testados em todas as combinações.
+- Enem: 2020-78, 2019-56, 2017-69, 2021-62, 2013-43, 2017-71, 2013-9 e 2017-56, com texto e gabarito do Inep.
+- **Pendências:** situação do pré-sal, da Foz do Amazonas, do hidrogênio verde, da Transnordestina e dos data centers muda rápido: reler a cada ano. Fotos previstas (linha da Ford, CSN, eólica de Paracuru, caminhões de soja) não entraram, porque o Wikimedia recusou o download automático.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).
