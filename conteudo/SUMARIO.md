@@ -48,13 +48,13 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | História | H | 12 | 44 | 33 | 80 |
 | Geografia | G | 12 | 31 | 33 | 38 |
 | Filosofia | I | 9 | 25 | 24 | 26 |
-| Sociologia | S | 7 | 23 | 23 | 7 |
+| Sociologia | S | 7 | 23 | 23 | 13 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
 | Inglês | N | 4 | 16 | 13 | 5 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **502** |
+| **Total** | | **120** | **419** | **396** | **508** |
 
 ## Física
 
@@ -831,18 +831,18 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| S3.1 | Cultura, etnocentrismo e relativismo | S1.2 | etnocentrismo | – | CHS102, CHS502 | H1, H3, H15 | a fazer |
-| S3.2 | Identidade e diversidade cultural | S3.1 | identidade-cultural | – | CHS205, CHS502 | H2, H3, H5 | a fazer |
-| S3.3 | Indústria cultural, mídia e redes | S3.1, S2.2 | industria-cultural | A bolha: o que o algoritmo mostra | CHS303, LGG702 | H20, H21 | a fazer |
+| S3.1 | Cultura, etnocentrismo e relativismo | S1.2 | etnocentrismo | De onde veio o café da manhã? | CHS102, CHS502 | H1, H3, H15 | revisado por IA |
+| S3.2 | Identidade e diversidade cultural | S3.1 | identidade-cultural | Quem é Raimunda? | CHS205, CHS502 | H2, H3, H5 | revisado por IA |
+| S3.3 | Indústria cultural, mídia e redes | S3.1, S2.2 | industria-cultural | A bolha: o que o algoritmo mostra | CHS303, LGG702 | H20, H21 | revisado por IA |
 
 ### S4. Desigualdades
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| S4.1 | Estratificação e classes sociais | S2.2, S2.3 | estratificacao-social | – | CHS401, CHS606 | H9, H11, H15 | a fazer |
-| S4.2 | Pobreza, renda e meritocracia | S4.1 | desigualdade-gini, meritocracia-largada | – | CHS402, CHS606, MAT104 | H8, H25 | a fazer |
-| S4.3 | Raça e racismo no Brasil | S4.1, H8.4 | racismo-estrutural | – | CHS502, CHS503 | H3, H15, H25 | a fazer |
-| S4.4 | Gênero e trabalho | S4.1 | trabalho-domestico-genero | – | CHS404, CHS502 | H11, H22, H25 | a fazer |
+| S4.1 | Estratificação e classes sociais | S2.2, S2.3 | estratificacao-social | Quantas gerações até a média? | CHS401, CHS606 | H9, H11, H15 | revisado por IA |
+| S4.2 | Pobreza, renda e meritocracia | S4.1 | desigualdade-gini, meritocracia-largada | Onde passa a linha da pobreza? | CHS402, CHS606, MAT104 | H8, H25 | revisado por IA |
+| S4.3 | Raça e racismo no Brasil | S4.1, H8.4 | racismo-estrutural | Uma barreira em cada porta | CHS502, CHS503 | H3, H15, H25 | revisado por IA |
+| S4.4 | Gênero e trabalho | S4.1 | trabalho-domestico-genero | A semana de 168 horas | CHS404, CHS502 | H11, H22, H25 | revisado por IA |
 
 ### S5. Trabalho e consumo
 

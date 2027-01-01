@@ -1206,6 +1206,26 @@ Três capítulos. Experimentos novos: Se um parar, quem sente?; Máquina nova: q
 - **Pendência:** trechos do Manifesto em tradução nossa; conferir em edição impressa.
 - Enem: 2019-51, 2019-71, 2011-30, 2015-40 e 2020-63.
 
+## Sociologia, Unidade 3: Cultura (`sociologia/cultura`)
+Três capítulos. Experimentos novos: De onde veio o café da manhã?; Quem é Raimunda?; A bolha: o que o algoritmo mostra.
+- **Temas controversos, com as correntes:** relativismo e direitos humanos; apropriação cultural; invenção do Nordeste (tese de Durval Muniz e críticas); política de identidade; regulação das redes.
+- **Cuidado principal:** a “bolha de filtro” é apresentada como hipótese. A revisão do Reuters Institute e da Royal Society (2022) encontrou câmaras de eco menos comuns do que se supõe, e outros estudos divergem. O experimento avisa que exagera de propósito.
+- **Dados com fonte:** Censo 2022 (391 etnias e 295 línguas indígenas; 305 e 274 em 2010); TIC Kids Online 2025 (65% usaram IA generativa); registros do Iphan (2018 e 2021).
+- **Contas refeitas por script:** aumento de 28% nas etnias, anúncios (R$ 262,80 por ano; 1 095 h), partes de 50 e de 40 vídeos.
+- **Pendências:** origem das plantas do experimento, obras de 1919 e Congresso de 1926, Canclini, Hobsbawm, Hall (Estudos Culturais), Benjamin e Nancy Fraser pelo conhecimento geral; Montaigne em tradução nossa.
+- Enem: 2014-8, 2017-58, 2016-44, 2022-90, 2017-89 e 2023-55.
+
+## Sociologia, Unidade 4: Desigualdades (`sociologia/desigualdade`)
+Quatro capítulos. Experimentos novos: Quantas gerações até a média?; Onde passa a linha da pobreza?; Uma barreira em cada porta; A semana de 168 horas.
+- **Corrigido na revisão:** duração da escravidão (“mais de três séculos”); decisão do caso General Motors descrita com mais exatidão; desafio da linha da pobreza, com uma só resposta (650 reais).
+- **Corrigido no app:** o experimento antigo sobre racismo dizia que a diferença de 40% valia “mesmo com escolaridade semelhante”. Esse número é a média geral; entre pessoas de mesma escolaridade, a diferença diminui e continua.
+- **Modelo conferido:** o experimento das gerações reproduz a simulação da OCDE (2018): persistência de 70% dá 9 gerações, e de 20%, 2.
+- **Dados com fonte:** SIS 2025 (23,1%, 28,7%, 3,5% e 10,0%), PNAD (Gini de 0,545 em 2018 e 0,506 em 2024; 13,4 vezes), IBGE 2026 (rendimento por hora por cor ou raça), Atlas da Violência 2026 (77% e 2,7 vezes), PNAD 2022 (21,3 h e 11,7 h), Transparência Salarial (20,9% e 73,2%). A PNAD divulgada em 2026 revisou o Gini de 2024 para 0,504, segundo uma tabela lida só em resumo: conferir.
+- **Temas controversos, com as correntes:** função da desigualdade, meritocracia, racismo estrutural, cotas, causas da diferença salarial.
+- **Contas refeitas por script:** gerações (225 anos), renda por pessoa (660 e 450), média e mediana, 69% e 41%, 0,9 à quarta (66%), horas (499,2) e valor (R$ 11 076).
+- **Pendências:** datas de 1951, 1962, 1978, 2013 e 2015 e da Frente Negra (1936 e 1937), Davis e Moore, Sen, Beauvoir e Gonzalez pelo conhecimento geral.
+- Enem: 2017-19, 2021-65, 2020-64, 2021-47, 2011-32, 2017-47, 2021-66, 2017-74, 2020-48 e 2023-60.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).

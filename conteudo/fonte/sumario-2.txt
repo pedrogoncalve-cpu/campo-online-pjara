@@ -147,14 +147,14 @@ Durkheim: coesão e solidariedade | S1.1 | solidariedade-durkheim | Se um parar,
 Marx: classes e trabalho | S1.1 | mais-valia | Máquina nova: quem fica com o tempo? | CHS401 CHS404 | 15 18
 Weber: ação social e dominação | S1.1 | acao-social-weber dominacao-weber | | CHS102 CHS602 | 11 14
 ## cultura Cultura
-Cultura, etnocentrismo e relativismo | S1.2 | etnocentrismo | | CHS102 CHS502 | 1 3 15
-Identidade e diversidade cultural | S3.1 | identidade-cultural | | CHS205 CHS502 | 2 3 5
+Cultura, etnocentrismo e relativismo | S1.2 | etnocentrismo | De onde veio o café da manhã? | CHS102 CHS502 | 1 3 15
+Identidade e diversidade cultural | S3.1 | identidade-cultural | Quem é Raimunda? | CHS205 CHS502 | 2 3 5
 Indústria cultural, mídia e redes | S3.1 S2.2 | industria-cultural | A bolha: o que o algoritmo mostra | CHS303 LGG702 | 20 21
 ## desigualdade Desigualdades
-Estratificação e classes sociais | S2.2 S2.3 | estratificacao-social | | CHS401 CHS606 | 9 11 15
-Pobreza, renda e meritocracia | S4.1 | desigualdade-gini meritocracia-largada | | CHS402 CHS606 MAT104 | 8 25
-Raça e racismo no Brasil | S4.1 H8.4 | racismo-estrutural | | CHS502 CHS503 | 3 15 25
-Gênero e trabalho | S4.1 | trabalho-domestico-genero | | CHS404 CHS502 | 11 22 25
+Estratificação e classes sociais | S2.2 S2.3 | estratificacao-social | Quantas gerações até a média? | CHS401 CHS606 | 9 11 15
+Pobreza, renda e meritocracia | S4.1 | desigualdade-gini meritocracia-largada | Onde passa a linha da pobreza? | CHS402 CHS606 MAT104 | 8 25
+Raça e racismo no Brasil | S4.1 H8.4 | racismo-estrutural | Uma barreira em cada porta | CHS502 CHS503 | 3 15 25
+Gênero e trabalho | S4.1 | trabalho-domestico-genero | A semana de 168 horas | CHS404 CHS502 | 11 22 25
 ## trabalho Trabalho e consumo
 O trabalho e suas transformações | S2.2 G9.1 | uberizacao | | CHS403 CHS404 | 16 18 20
 Economia solidária e cooperativismo | S5.1 | cooperativismo | | CHS301 CHS404 | 10 18
