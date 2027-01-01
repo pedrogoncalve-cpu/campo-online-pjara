@@ -46,7 +46,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 26 |
 | História | H | 12 | 44 | 33 | 80 |
-| Geografia | G | 12 | 31 | 33 | 15 |
+| Geografia | G | 12 | 31 | 33 | 21 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **457** |
+| **Total** | | **120** | **419** | **396** | **463** |
 
 ## Física
 
@@ -646,10 +646,10 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| G1.1 | Espaço, lugar, paisagem e território | – | – | A mesma paisagem em três épocas | CHS203, CHS206 | H6, H26 | a fazer |
-| G1.2 | Localização e coordenadas geográficas | G1.1 | coordenadas-geograficas | – | CHS106 | H6 | a fazer |
-| G1.3 | Movimentos da Terra e fusos horários | G1.2 | fuso-horario | Estações do ano: a Terra inclinada | CHS106 | H6, H27 | a fazer |
-| G1.4 | Mapas: escala, projeções e curvas de nível | G1.2, M1.3 | projecao-de-mercator, curvas-de-nivel, escala-do-mapa\* | Mapa temático e sensoriamento remoto | CHS106 | H6 | a fazer |
+| G1.1 | Espaço, lugar, paisagem e território | – | – | A mesma paisagem em três épocas; Qual conceito explica?; Quantos territórios há aqui? | CHS203, CHS206 | H6, H26 | revisado por IA |
+| G1.2 | Localização e coordenadas geográficas | G1.1 | coordenadas-geograficas | O ponto no mapa-múndi; Como o GPS encontra você | CHS106 | H6 | revisado por IA |
+| G1.3 | Movimentos da Terra e fusos horários | G1.2 | fuso-horario | Que horas são no Brasil?; Estações do ano: a Terra inclinada | CHS106 | H6, H27 | revisado por IA |
+| G1.4 | Mapas: escala, projeções e curvas de nível | G1.2, M1.3 | projecao-de-mercator, curvas-de-nivel, escala-do-mapa\* | Mapa temático e sensoriamento remoto; Anamorfose: o Brasil deformado | CHS106 | H6 | revisado por IA |
 
 ### G2. Geologia e relevo
 

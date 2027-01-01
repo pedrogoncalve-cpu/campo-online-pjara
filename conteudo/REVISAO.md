@@ -970,6 +970,24 @@ Capítulos: Era Vargas; A experiência democrática de 1945 a 1964; Ditadura mil
 
 **Pendências**: leis citadas sem abrir o Planalto (fora da rede); fatos de 2023 a 2026 precisam de atualização; mortos de 1932 são estimativas; gabarito oficial de 2017 não baixado.
 
+## Geografia, Unidade 1: Cartografia (`geografia/cartografia`)
+Capítulos: Espaço, lugar, paisagem e território; Localização e coordenadas geográficas; Movimentos da Terra e fusos horários; Mapas: escala, projeções e curvas de nível. Estado: revisado por IA.
+
+**Erros corrigidos na revisão**
+- Movimentos da Terra: março e setembro estavam trocados na figura da órbita (a Terra gira em torno do Sol no sentido anti-horário, vista do norte); motivo não confirmado da volta do horário do Acre retirado e trocado pelos dados do referendo de 2010; hora de Lisboa na abertura.
+- Coordenadas: o desafio das cidades não tinha solução (nenhuma cidade da lista fica a leste de Greenwich) e foi refeito.
+- Fórmulas dos capítulos 2 a 4 passadas para o formato que o leitor reconhece.
+- Enem 2018-73 no banco de questões: a alternativa C repetia a B; texto refeito pelo caderno.
+- Slides: frases soltas reescritas.
+
+**Conferido**: contas de análises, questões, figuras e experimentos por script (duração do dia, fusos, graus em quilômetros, escalas, declividade, 1/cos² da latitude); os 14 desafios têm solução e nenhum começa cumprido; questões novas do Enem (2012-171, 2013-3, 2018-56, 2021-61, 2022-78) comparadas com os cadernos do Inep.
+
+**Fontes consultadas**: Wikipédia em português (verbetes citados em cada capítulo); resumos de busca para Castanhão, terras indígenas, Milton Santos, horário de verão, linha de data e mapa invertido do IBGE. Contornos: Natural Earth (domínio público).
+
+**Temas controversos, com as posições apresentadas**: definições de espaço geográfico; Mercator e Peters; mapa com o Sul no topo.
+
+**Pendências**: homologação da Terra Indígena Tapeba e horário de verão precisam de atualização; páginas do IBGE e do Inpe não abertas direto (fora da rede).
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
