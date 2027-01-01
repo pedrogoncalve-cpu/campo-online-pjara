@@ -567,10 +567,10 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| H5.1 | Renascimento, imprensa e Reforma | H3.3 | imprensa-de-gutenberg | Duas pinturas, dois mundos | CHS101, CHS202 | H1, H3, H16 | a fazer |
-| H5.2 | Estados nacionais, absolutismo e mercantilismo | H3.3 | absolutismo-e-mercantilismo | – | CHS201, CHS603 | H7, H9 | a fazer |
-| H5.3 | Grandes navegações e conquista da América | H5.2 | grandes-navegacoes | Mapa: rotas e encontros | CHS201, CHS204 | H7, H8, H15 | a fazer |
-| H5.4 | Povos da América e a conquista espanhola | H1.2, H5.3 | – | Astecas, maias e incas: três territórios | CHS204, CHS603 | H1, H7, H15 | a fazer |
+| H5.1 | Renascimento, imprensa e Reforma | H3.3 | imprensa-de-gutenberg | Duas pinturas, dois mundos | CHS101, CHS202 | H1, H3, H16 | revisado por IA |
+| H5.2 | Estados nacionais, absolutismo e mercantilismo | H3.3 | absolutismo-e-mercantilismo | – | CHS201, CHS603 | H7, H9 | revisado por IA |
+| H5.3 | Grandes navegações e conquista da América | H5.2 | grandes-navegacoes | Mapa: rotas e encontros | CHS201, CHS204 | H7, H8, H15 | revisado por IA |
+| H5.4 | Povos da América e a conquista espanhola | H1.2, H5.3 | – | Astecas, maias e incas: três territórios | CHS204, CHS603 | H1, H7, H15 | revisado por IA |
 
 ### H6. Brasil Colônia
 

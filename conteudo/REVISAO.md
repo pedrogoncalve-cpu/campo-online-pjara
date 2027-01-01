@@ -823,6 +823,17 @@ Estado: revisado por IA. Três capítulos, 9 experimentos no texto (8 novos), 12
 - Fontes: verbetes da Wikipédia em português listados no capítulo; Natural Earth; cadernos e gabaritos do Inep.
 - Pendente: confirmar população do Grande Zimbábue (até 20 mil) e as datas da expansão banta em obra acadêmica.
 
+## História, Unidade 5: Idade Moderna (4 capítulos) — revisado por IA em 1/1/2027
+- **Renascimento, imprensa e Reforma**; **Estados nacionais, absolutismo e mercantilismo**; **Grandes navegações e conquista da América**; **Povos da América e a conquista espanhola**: 48 questões, 16 análises comentadas, 16 figuras, 12 experimentos (9 novos).
+- Corrigido na revisão: retirado o número de cidades alemãs com prensa até 1470 (sem fonte); altura da Polar é quase igual à latitude, e não idêntica; Malinche chegou a Cortés entre mulheres escravizadas dadas de presente; altitude de Potosí (cerca de quatro mil metros); sobreviventes da volta ao mundo (18, num navio dos cinco); opção C do Enem 2022, questão 89, ajustada ao caderno; rótulos sobrepostos no mapa das rotas.
+- Contas refeitas por script: 180 livros (72 anos de um copista, 15 dias de uma prensa); saldos do reino; inflação média de 1,2% ao ano para preços seis vezes maiores em 150 anos; 158 km por dia em 1492; 45 dias no modelo da viagem de Cabral (real: 44); três epidemias de 40% (perda de 78,4%); quipos.
+- Temas com mais de uma interpretação: Renascimento como ruptura ou continuidade; Contrarreforma ou Reforma Católica; alcance do absolutismo; acaso ou intenção em 1500; descobrimento, encontro ou conquista; causas do abandono das cidades maias e da queda dos impérios.
+- Lendas sinalizadas: “O Estado sou eu”, Escola de Sagres, Terra plana, fechamento total da rota em 1453.
+- Simplificações avisadas: religiões dominantes e fronteiras aproximadas; posição da linha de Tordesilhas (46,6° oeste); modelo de preços sem velocidade da moeda; epidemias com mortalidade igual; nós das unidades no quipo; preços da pimenta inventados para o exercício.
+- Enem conferido no caderno azul: 2010, 2011, 2012, 2013, 2018, 2019, 2020, 2022 e 2023.
+- Fontes: verbetes da Wikipédia em português listados nos capítulos; Natural Earth; cadernos do Inep.
+- Pendente: confirmar em obra acadêmica as estimativas de população (América em 1492, Império Inca, Tenochtitlán, Potosí) e os mortos das guerras de religião; gabarito oficial de 2011 (questão 40).
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
