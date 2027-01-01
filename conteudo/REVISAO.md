@@ -881,6 +881,23 @@ Capítulos: Iluminismo e independência dos Estados Unidos; Revolução Industri
 - Parte das despesas da França gasta com a dívida em 1788 (cerca de metade) e reconhecimento do Haiti pelos Estados Unidos (1862): confirmar em obra acadêmica.
 - Gabarito oficial de 2009 (questões 65 e 67).
 
+## História, Unidade 8: Brasil Império (`historia/imperio`)
+Capítulos: Independência e Primeiro Reinado; Regências e Segundo Reinado; Guerra do Paraguai; Abolição e crise do Império. Estado: revisado por IA.
+
+**Erros corrigidos na revisão**
+- Regência una: o regente único foi votado pelos eleitores das províncias, e não escolhido pelo Parlamento.
+- Licutan: era escravizado, e não liberto.
+- A República foi proclamada horas depois da queda do ministério, e não "à noite".
+- Revolta do Vintém: virada de 1879 para 1880.
+- Experimento antigo da Guerra do Paraguai: mortos "de 50% a 70%" trocados pela faixa das estimativas (7% a 69%); brasileiros mobilizados, cerca de 146 mil.
+- Mapas: rótulos cortados ou encostados refeitos; frases soltas dos slides ajustadas.
+
+**Conferido**: Constituição de 1824, voto de Frei Caneca, *O Abolicionismo* (capítulo III) e Lei Áurea lidos no Wikisource; contas de exemplos, questões e experimentos refeitas por script; as 7 questões novas do Enem (2012-17, 2013-32, 2014-32, 2014-44, 2014-45, 2019-55, 2022-54) comparadas com o caderno do Inep; gabaritos de 2013, 2019 e 2022 com o oficial, e os de 2012 e 2014 com o banco de questões e o caderno marcado.
+
+**Fontes consultadas**: Wikisource e Wikipédia em português (verbetes citados em cada capítulo); resumos de busca para série do café, tráfico (Hansard), censo de 1872, população paraguaia, greve dos jangadeiros e Confederação do Equador no Ceará; Natural Earth (mapas, domínio público).
+
+**Pendências**: série do café de Hélio Schlittler Silva vista só em reproduções; dia da morte de Tristão Gonçalves (30 ou 31/10/1824); frase de Aristides Lobo não conferida no jornal; números do Jenipapo e da Cabanagem são estimativas; lugar exato do monumento de Santa Rosa vem da imprensa (Diário do Nordeste).
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

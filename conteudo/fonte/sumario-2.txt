@@ -30,10 +30,10 @@ Revolução Industrial | H5.2 | revolucao-industrial | Carvão para trabalhar: N
 Revolução Francesa e Napoleão | H7.1 | revolucao-francesa | O preço do pão em 1789; Mapa: a Europa de Napoleão | CHS603 CHS605 | 15 22 24
 Independências na América | H7.1 H7.3 | independencias-america | A Revolução do Haiti, passo a passo; Mapa: as campanhas de San Martín e Bolívar | CHS204 CHS603 | 7 13 15
 ## imperio Brasil Império
-Independência e Primeiro Reinado | H7.4 | independencia-e-imperio | A Confederação do Equador no Ceará | CHS602 CHS603 | 11 14 15
-Regências e Segundo Reinado | H8.1 | | Mapa: as revoltas regenciais; O café em números | CHS602 CHS603 | 9 15 18
-Guerra do Paraguai | H8.2 | guerra-do-paraguai | | CHS503 CHS603 | 7 15
-Abolição e crise do Império | H6.3 H8.2 | abolicao-e-o-ceara | | CHS601 CHS605 | 13 22 25
+Independência e Primeiro Reinado | H7.4 | independencia-e-imperio | Mapa: as guerras da independência; Quem podia votar em 1824?; A Confederação do Equador no Ceará | CHS602 CHS603 | 11 14 15
+Regências e Segundo Reinado | H8.1 | | Mapa: as revoltas regenciais; Parlamentarismo às avessas; O café em números | CHS602 CHS603 | 9 15 18
+Guerra do Paraguai | H8.2 | guerra-do-paraguai | Mapa: a Guerra do Paraguai; Quantos morreram no Paraguai? | CHS503 CHS603 | 7 15
+Abolição e crise do Império | H6.3 H8.2 | abolicao-e-o-ceara | De que lei veio a liberdade?; Os pilares do Império | CHS601 CHS605 | 13 22 25
 ## imperialismo Imperialismo
 Nacionalismos e imperialismo na África e na Ásia | H7.2 H4.1 | partilha-da-africa | | CHS203 CHS204 | 7 9 15
 ## primeira-republica Primeira República

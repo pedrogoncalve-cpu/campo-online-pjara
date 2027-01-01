@@ -45,7 +45,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Matemática | M | 13 | 45 | 39 | 105 |
 | Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 26 |
-| História | H | 12 | 44 | 33 | 44 |
+| História | H | 12 | 44 | 33 | 51 |
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **421** |
+| **Total** | | **120** | **419** | **396** | **428** |
 
 ## Física
 
@@ -596,10 +596,10 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| H8.1 | Independência e Primeiro Reinado | H7.4 | independencia-e-imperio | A Confederação do Equador no Ceará | CHS602, CHS603 | H11, H14, H15 | a fazer |
-| H8.2 | Regências e Segundo Reinado | H8.1 | – | Mapa: as revoltas regenciais; O café em números | CHS602, CHS603 | H9, H15, H18 | a fazer |
-| H8.3 | Guerra do Paraguai | H8.2 | guerra-do-paraguai | – | CHS503, CHS603 | H7, H15 | a fazer |
-| H8.4 | Abolição e crise do Império | H6.3, H8.2 | abolicao-e-o-ceara | – | CHS601, CHS605 | H13, H22, H25 | a fazer |
+| H8.1 | Independência e Primeiro Reinado | H7.4 | independencia-e-imperio | Mapa: as guerras da independência; Quem podia votar em 1824?; A Confederação do Equador no Ceará | CHS602, CHS603 | H11, H14, H15 | revisado por IA |
+| H8.2 | Regências e Segundo Reinado | H8.1 | – | Mapa: as revoltas regenciais; Parlamentarismo às avessas; O café em números | CHS602, CHS603 | H9, H15, H18 | revisado por IA |
+| H8.3 | Guerra do Paraguai | H8.2 | guerra-do-paraguai | Mapa: a Guerra do Paraguai; Quantos morreram no Paraguai? | CHS503, CHS603 | H7, H15 | revisado por IA |
+| H8.4 | Abolição e crise do Império | H6.3, H8.2 | abolicao-e-o-ceara | De que lei veio a liberdade?; Os pilares do Império | CHS601, CHS605 | H13, H22, H25 | revisado por IA |
 
 ### H9. Imperialismo
 
