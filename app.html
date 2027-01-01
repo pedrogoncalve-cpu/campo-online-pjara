@@ -2347,7 +2347,7 @@ return s+T(700,90,z[0],20,'middle')+T(700,130,br(r.tot,0)+' mm/ano',16,'middle',
 SIMS.sort((a,b)=>ORD[a.d]-ORD[b.d]);
 /*B:geo2*/
 const ZPIR={1980:[38.2,57.7,4.0,.028],2000:[29.6,64.5,5.9,.018],2022:[19.8,69.3,10.9,.005],2050:[15,63,22,-.008]};
-const ZURB=[[1940,31.2],[1950,36.2],[1960,45.1],[1970,55.9],[1980,67.6],[1991,75.6],[2000,81.2],[2010,84.4]];
+const ZURB=[[1940,31.2],[1950,36.2],[1960,45.1],[1970,55.9],[1980,67.6],[1991,75.6],[2000,81.2],[2010,84.4],[2022,87.4]];
 const ZFASE=[['1. Pré-transição',40,38,'muitos nascimentos e muitas mortes (doenças, fome, falta de saneamento)'],['2. Queda da mortalidade',42,20,'vacinas, saneamento e antibióticos reduzem as mortes; a população explode'],['3. Queda da natalidade',26,10,'urbanização, estudo e trabalho das mulheres e métodos contraceptivos reduzem os filhos'],['4. Pós-transição',13,7,'natalidade e mortalidade baixas; crescimento lento e envelhecimento'],['5. Declínio',9,11,'morrem mais pessoas do que nascem; a população diminui']];
 const ZFUND=[['Menos de 10 ha',50,2.3,'minifúndios e pequenas roças'],['De 10 a 1 000 ha',49,50.1,'médias propriedades'],['1 000 ha ou mais',1,47.6,'latifúndios']];
 const ZPESS=(x,y,c,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><circle cy="-22" r="6" fill="${c}"/><path d="M-7 0 V-10 a7 7 0 0 1 14 0 V0z" fill="${c}"/></g>`;
@@ -2365,14 +2365,14 @@ return s+ZCARD(660,120,130,170)+T(725,150,'0–14',14,'middle','#4f7a3a')+T(725,
 {id:'urbanizacao-brasil',d:'Geografia',t:'Do campo para a cidade: urbanização',enem:'Urbanização brasileira e êxodo rural',
 ctx:'Em 1940, de cada 10 brasileiros, 7 moravam no campo. Mova o tempo e veja a população se mudar para as cidades.',
 con:'A <b>urbanização</b> é o aumento da proporção de pessoas que vivem em cidades. No Brasil ela foi <b>rápida</b> (entre 1950 e 1980) e ligada ao <b>êxodo rural</b>: a mecanização e a concentração de terras expulsaram trabalhadores do campo, e a industrialização do Sudeste atraiu migrantes. Como as cidades cresceram sem planejamento, surgiram <b>periferias</b>, favelas e falta de saneamento e moradia. A <b>taxa de urbanização</b> é a população urbana dividida pela população total.',
-c:[{id:'i',l:'Ano do censo',min:0,max:7,s:1,v:3,u:''}],
+c:[{id:'i',l:'Ano do censo',min:0,max:8,s:1,v:3,u:''}],
 run:v=>{const [a,u]=ZURB[v.i],ru=100-u;return{a,u,ru,big:br(u,1)+'%',bl:'População urbana em '+a,st:u<50?['warn','Brasil majoritariamente rural']:['ok','Brasil majoritariamente urbano'],m:[['População rural',br(ru,1)+'%'],['A cada 10 brasileiros',Math.round(u/10)+' na cidade e '+(10-Math.round(u/10))+' no campo'],['Mudança desde 1940','+'+br(u-31.2,1)+' pontos percentuais']],fx:`taxa de urbanização = população urbana / população total × 100 = ${br(u,1)}% (IBGE)`}},
 draw:(v,r,t)=>{let s=`<rect width="800" height="420" fill="var(--sky)"/><rect y="300" width="800" height="120" fill="var(--ground)"/>`;const nu=Math.round(r.u/10);
 for(let i=0;i<6;i++){const h=60+((i*37)%5)*25*(.4+r.u/100);s+=`<rect x="${470+i*52}" y="${300-h}" width="44" height="${h}" fill="#8a8a9a" stroke="#16100c" stroke-width="2"/>`;for(let j=0;j<h/22-1;j++)s+=`<rect x="${478+i*52}" y="${300-h+8+j*22}" width="10" height="10" fill="#f2e6a0"/><rect x="${494+i*52}" y="${300-h+8+j*22}" width="10" height="10" fill="#f2e6a0"/>`}
 s+=`<path d="M40 300 l40 -40 l40 40z" fill="var(--red)"/><rect x="50" y="300" width="60" height="0"/>`+`<path d="M150 300 l30 -30 l30 30z" fill="var(--red)"/>`;for(let i=0;i<6;i++)s+=`<path d="M${240+i*25} 300 v-22" stroke="var(--leaf)" stroke-width="4"/>`;
 for(let i=0;i<10;i++){const city=i<nu,x=city?480+(i%5)*55:60+(i%5)*55,y=city?370+(i>=5?-0:0)+(i>=5?30:0):370+(i>=5?30:0);s+=ZPESS(x+(city?0:0),y-20,city?'var(--red)':'#4f7a3a',1.2)}
 const p=(t*.25)%1;s+=ZPESS(160+p*300,330,'var(--gold)',1.2)+seta(160+p*300+14,318,160+p*300+44,318,'var(--gold)');
-s+=T(140,240,'Campo',22,'middle')+T(620,120,'Cidade',22,'middle');let tl='';ZURB.forEach(([a],i)=>tl+=`<circle cx="${80+i*92}" cy="40" r="${i===v.i?11:6}" fill="${i===v.i?'var(--red)':'var(--dark)'}"/>`+T(80+i*92,70,a,13,'middle'));
+s+=T(140,240,'Campo',22,'middle')+T(620,120,'Cidade',22,'middle');let tl='';ZURB.forEach(([a],i)=>tl+=`<circle cx="${80+i*80}" cy="40" r="${i===v.i?11:6}" fill="${i===v.i?'var(--red)':'var(--dark)'}"/>`+T(80+i*80,70,a,13,'middle'));
 return s+`<path d="M80 40H724" stroke="var(--dark)" stroke-width="3"/>`+tl}},
 
 {id:'transicao-demografica',d:'Geografia',t:'A transição demográfica',enem:'População: crescimento vegetativo e transição demográfica',

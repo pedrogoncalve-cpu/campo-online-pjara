@@ -46,7 +46,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 26 |
 | História | H | 12 | 44 | 33 | 80 |
-| Geografia | G | 12 | 31 | 33 | 32 |
+| Geografia | G | 12 | 31 | 33 | 34 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **474** |
+| **Total** | | **120** | **419** | **396** | **476** |
 
 ## Física
 
@@ -715,8 +715,8 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| G10.1 | Urbanização e rede urbana | G7.3, G9.2 | urbanizacao-brasil | – | CHS201, CHS206 | H18, H19 | a fazer |
-| G10.2 | Problemas urbanos e direito à cidade | G10.1 | segregacao-urbana, ilha-de-calor | – | CHS206, CHS304, CHS606 | H15, H25, H28 | a fazer |
+| G10.1 | Urbanização e rede urbana | G7.3, G9.2 | urbanizacao-brasil | Que serviço cabe na cidade? | CHS201, CHS206 | H18, H19 | revisado por IA |
+| G10.2 | Problemas urbanos e direito à cidade | G10.1 | segregacao-urbana, ilha-de-calor | A rua que alaga | CHS206, CHS304, CHS606 | H15, H25, H28 | revisado por IA |
 
 ### G11. Regionalização e desenvolvimento
 

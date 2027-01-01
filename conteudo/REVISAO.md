@@ -1099,6 +1099,13 @@ Capítulos: Estrutura fundiária e conflitos no campo; Agricultura familiar, agr
 - Enem: 2020-78, 2019-56, 2017-69, 2021-62, 2013-43, 2017-71, 2013-9 e 2017-56, com texto e gabarito do Inep.
 - **Pendências:** situação do pré-sal, da Foz do Amazonas, do hidrogênio verde, da Transnordestina e dos data centers muda rápido: reler a cada ano. Fotos previstas (linha da Ford, CSN, eólica de Paracuru, caminhões de soja) não entraram, porque o Wikimedia recusou o download automático.
 
+### Geografia, Unidade 10: Urbanização (revisado por IA, jan. 2027)
+- **Urbanização e rede urbana.** Taxas dos censos de 1940 a 2022, hierarquia da REGIC 2018, megacidades da ONU (2025) e estimativas de 2026 conferidas em resumo de busca. Corrigido: comparação errada da população rural com a da Austrália, trocada pela de Portugal; aviso de que o critério de área urbana mudou em 2022; debate Veiga e Ana Fani Carlos com as duas posições.
+- **Problemas urbanos e direito à cidade.** Déficit habitacional (FJP 2024), domicílios vagos, favelas, modo de ir ao trabalho (Censo 2022) e esgoto (Sinisa 2023) conferidos em resumo de busca. Corrigido: usucapião urbano dá a propriedade, e não só a posse.
+- Experimentos novos: "Que serviço cabe na cidade?" (públicos mínimos ilustrativos) e "A rua que alaga" (modelo simplificado, com aviso). O experimento antigo "Urbanização do Brasil" ganhou o Censo de 2022. Desafios testados em todas as combinações.
+- Enem: 2016-4, 2015-12, 2014-22 e 2016-29, com texto e gabarito do Inep.
+- **Pendências:** tarifa zero na Grande Fortaleza e situação dos lixões mudam rápido: reler a cada ano. Sem fotos, pelo mesmo motivo da Unidade 9.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).

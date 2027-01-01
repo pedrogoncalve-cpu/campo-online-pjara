@@ -91,8 +91,8 @@ Industrialização brasileira | G9.1 H12.1 | industrializacao-brasileira | Onde 
 Energia | G9.2 F3.4 | matriz-energetica | Um dia no sistema elétrico | CHS302 CNT309 | 18 28 29
 Transportes, comunicação e logística | G9.2 | transportes-e-logistica | Da fazenda ao porto | CHS201 CHS202 | 17 18
 ## cidades Urbanização
-Urbanização e rede urbana | G7.3 G9.2 | urbanizacao-brasil | | CHS201 CHS206 | 18 19
-Problemas urbanos e direito à cidade | G10.1 | segregacao-urbana ilha-de-calor | | CHS206 CHS304 CHS606 | 15 25 28
+Urbanização e rede urbana | G7.3 G9.2 | urbanizacao-brasil | Que serviço cabe na cidade? | CHS201 CHS206 | 18 19
+Problemas urbanos e direito à cidade | G10.1 | segregacao-urbana ilha-de-calor | A rua que alaga | CHS206 CHS304 CHS606 | 15 25 28
 ## regionalizacao Regionalização e desenvolvimento
 Regionalizações do Brasil | G1.4 | regionalizacoes-do-brasil | | CHS106 CHS203 | 6 9
 O Nordeste e o Ceará | G11.1 G4.2 | | Mapa: as regiões de planejamento do Ceará | CHS203 CHS206 CHS606 | 6 9 26
