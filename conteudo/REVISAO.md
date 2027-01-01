@@ -857,6 +857,30 @@ Capítulos: povos indígenas do Brasil; colonização, açúcar e pacto colonial
 - Censo 2022, quilombolas no Ceará: fontes trazem 23 955 e 23 994; o texto usa "cerca de 24 mil".
 - Valor da oitava de ouro em réis: variou; usado só como ordem de grandeza.
 
+## História, Unidade 7: Era das Revoluções (`historia/revolucoes`)
+Capítulos: Iluminismo e independência dos Estados Unidos; Revolução Industrial; Revolução Francesa e Napoleão; Independências na América. Estado: revisado por IA.
+
+**Erros corrigidos na revisão**
+- Origem de "direita e esquerda": o lugar na sala vem da assembleia de 1789, e não só da Convenção.
+- Ordem dos fatos de 1791: a fuga do rei (junho) é anterior ao juramento da Constituição (setembro).
+- "Liberalismo nasceu da fábrica" trocado pela disputa entre liberalismo e socialismo; o liberalismo já tinha aparecido com Adam Smith.
+- Watt: a precisão dos cilindros veio de quem furava canhões, e não canos.
+- Receita anual do Haiti em milhões de francos: sem fonte segura, trocada pela proporção (indenização de pelo menos dez anos de receita).
+- Grã-Colômbia: desfeita em 1830.
+- Mapas e cenas: rótulos sobrepostos refeitos; no experimento antigo das independências, a legenda ficava sobreposta e o texto sumia no celular.
+
+**Conferido**: contas de exemplos, questões e experimentos refeitas por script; as 4 questões novas do Enem (2009-67, 2010-40, 2019-54, 2009-65) comparadas com o caderno do Inep; gabaritos de 2010 e 2019 com o oficial, e os de 2009 com o banco de questões.
+
+**Fontes consultadas**: Wikipédia em português (verbetes citados em cada capítulo); resumos de busca para preço do pão, leis das fábricas, depoimento de Bentley, censo de São Domingos e dívida do Haiti; cadernos do Enem (Inep); Natural Earth (mapas, domínio público).
+
+**Simplificações avisadas nos capítulos**: fronteiras de 1763 a 1824 desenhadas sobre contornos atuais; consumo de carvão em valores redondos; um só salário por casa no cálculo do pão.
+
+**Pendências**
+- Baixas na campanha da Rússia, mortos da Vendeia e população de Manchester: estimativas que variam conforme o autor.
+- Salário real inglês entre 1780 e 1850 (cerca de 15%): conferir no artigo original de Feinstein (1998).
+- Parte das despesas da França gasta com a dívida em 1788 (cerca de metade) e reconhecimento do Haiti pelos Estados Unidos (1862): confirmar em obra acadêmica.
+- Gabarito oficial de 2009 (questões 65 e 67).
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

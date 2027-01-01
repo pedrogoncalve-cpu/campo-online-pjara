@@ -45,7 +45,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Matemática | M | 13 | 45 | 39 | 105 |
 | Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 26 |
-| História | H | 12 | 44 | 33 | 39 |
+| História | H | 12 | 44 | 33 | 44 |
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **416** |
+| **Total** | | **120** | **419** | **396** | **421** |
 
 ## Física
 
@@ -587,10 +587,10 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| H7.1 | Iluminismo e independência dos Estados Unidos | H5.2 | – | A Enciclopédia: que ideia é de quem? | CHS101, CHS603 | H1, H23, H24 | a fazer |
-| H7.2 | Revolução Industrial | H5.2 | revolucao-industrial | O dia de trabalho em 1840 | CHS202, CHS403 | H16, H18, H19 | a fazer |
-| H7.3 | Revolução Francesa e Napoleão | H7.1 | revolucao-francesa | Mapa: a Europa de Napoleão | CHS603, CHS605 | H15, H22, H24 | a fazer |
-| H7.4 | Independências na América | H7.1, H7.3 | independencias-america | A Revolução do Haiti | CHS204, CHS603 | H7, H13, H15 | a fazer |
+| H7.1 | Iluminismo e independência dos Estados Unidos | H5.2 | – | A Enciclopédia: que ideia é de quem?; Mapa: das treze colônias a um país; O caminho de uma lei, com freios | CHS101, CHS603 | H1, H23, H24 | revisado por IA |
+| H7.2 | Revolução Industrial | H5.2 | revolucao-industrial | Carvão para trabalhar: Newcomen e Watt; O dia de trabalho na fábrica | CHS202, CHS403 | H16, H18, H19 | revisado por IA |
+| H7.3 | Revolução Francesa e Napoleão | H7.1 | revolucao-francesa | O preço do pão em 1789; Mapa: a Europa de Napoleão | CHS603, CHS605 | H15, H22, H24 | revisado por IA |
+| H7.4 | Independências na América | H7.1, H7.3 | independencias-america | A Revolução do Haiti, passo a passo; Mapa: as campanhas de San Martín e Bolívar | CHS204, CHS603 | H7, H13, H15 | revisado por IA |
 
 ### H8. Brasil Império
 
