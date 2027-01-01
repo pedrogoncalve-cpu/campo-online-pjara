@@ -553,9 +553,9 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| H3.1 | Império Bizantino e mundo islâmico | H2.3 | – | Mapa: a expansão do islã | CHS102, CHS204 | H3, H9 | a fazer |
-| H3.2 | Feudalismo e Igreja na Europa | H2.3 | feudalismo-e-servidao | – | CHS204, CHS401 | H9, H11 | a fazer |
-| H3.3 | Crise do feudalismo e renascimento das cidades | H3.2 | – | A peste negra e a falta de braços | CHS204, CHS206 | H15, H18 | a fazer |
+| H3.1 | Império Bizantino e mundo islâmico | H2.3 | – | Mapa: a expansão do islã | CHS102, CHS204 | H3, H9 | revisado por IA |
+| H3.2 | Feudalismo e Igreja na Europa | H2.3 | feudalismo-e-servidao | – | CHS204, CHS401 | H9, H11 | revisado por IA |
+| H3.3 | Crise do feudalismo e renascimento das cidades | H3.2 | – | A peste negra e a falta de braços | CHS204, CHS206 | H15, H18 | revisado por IA |
 
 ### H4. África antes da colonização
 

@@ -803,6 +803,17 @@ Estado dos 6 capítulos: **revisado por IA**.
 ## Correção de 1º/1/2027 (História, Unidade 2)
 Nos três capítulos da Antiguidade, "Erros comuns" e "Resumo" estavam fora de uma seção e o leitor não os mostrava. Corrigido; o `medir.js` agora acusa esse erro em qualquer capítulo (varredura dos 237: nenhum outro).
 
+## História, Unidade 3: Idade Média
+
+Estado: revisado por IA. Três capítulos, 9 experimentos no texto (8 novos), 12 figuras, 12 análises comentadas, 36 questões próprias e 16 do Enem.
+
+- **Conferido**: datas de Bizâncio, islã, feudalismo, Cruzadas, Grande Fome, peste e revoltas nas páginas citadas em cada capítulo. Questões do Enem comparadas com os cadernos azuis do Inep (2009, 2011, 2013, 2014, 2015, 2018, 2019, 2021 e 2022); gabarito de 2018 no arquivo oficial do Inep.
+- **Contas refeitas**: terra por trabalhador depois da peste, área plantada em dois e três campos, sustento da família servil, conta da semente, dias do ano lunar.
+- **Corrigido na revisão**: quarentena de Ragusa (a espera de quarenta dias é posterior a 1377); mortos em Florença (Boccaccio fala em cem mil; a estimativa atual é de 60 a 70 mil); gráfico da população termina com a recuperação por volta de 1550; o que Gregório VII afirmou em 1075; jejum do Ramadã começa ao amanhecer; textos de 2013, 2015 e 2019 do Enem ajustados ao caderno.
+- **Simplificações avisadas no texto**: fronteiras e rotas dos mapas aproximadas; índice de salários com números inventados, só para mostrar a direção; rede de senhores e vassalos imaginária; talha e dízimo do modelo são suposições.
+- **Temas com mais de uma interpretação**: conceito de feudalismo (Ganshof, Bloch, marxismo, Brown e Reynolds), batalha de Poitiers, motivos das Cruzadas, causas da crise do século XIV.
+- **Pendências**: gabaritos oficiais de 2009, 2011 e 2014 ainda não abertos (respostas conferidas pelo texto); grafias árabes em transcrição simplificada.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
