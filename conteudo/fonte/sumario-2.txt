@@ -79,9 +79,9 @@ Mudanças climáticas | G3.1 | aquecimento-global | Cortar quanto, e a partir de
 Desmatamento e desertificação | G5.1 | desmatamento-amazonia desertificacao | Prodes: a floresta vista do satélite | CHS302 CHS304 | 28 29 30
 Conferências, leis e gestão ambiental | G6.1 G6.2 | | Linha do tempo: de Estocolmo à COP30; O lixo da cidade | CHS304 CHS305 | 22 28 30
 ## populacao População
-Crescimento e transição demográfica | | transicao-demografica | | CHS201 | 6 8
+Crescimento e transição demográfica | | transicao-demografica | A família e o tamanho do país | CHS201 | 6 8
 Estrutura da população brasileira | G7.1 | piramide-etaria | O Censo 2022 do seu município | CHS201 MAT406 | 6 8
-Migrações e refugiados | G7.1 | migracoes-e-refugiados | | CHS201 CHS605 | 8 15 25
+Migrações e refugiados | G7.1 | migracoes-e-refugiados | A conta da população | CHS201 CHS605 | 8 15 25
 ## agrario Espaço agrário
 Estrutura fundiária e conflitos no campo | H12.5 | estrutura-fundiaria | | CHS204 CHS606 | 10 15 19
 Agricultura familiar, agronegócio e agroecologia | G8.1 | agricultura-familiar | O caminho do alimento até o prato | CHS301 CHS302 CHS402 | 18 19 28

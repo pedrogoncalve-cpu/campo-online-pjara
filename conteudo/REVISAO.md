@@ -1060,6 +1060,20 @@ Capítulos: Mudanças climáticas; Desmatamento e desertificação; Conferência
 
 **Pendências**: a composição do lixo no experimento (45% orgânico, 34% seco, 21% rejeito) é um valor usual, não confirmado em fonte aberta, e está avisada como suposição; rendimento de lenha da caatinga é dado suposto do enunciado; conferir nas páginas oficiais os números lidos só em resumo de busca; as ações no STF sobre a lei de licenciamento podem ter mudado.
 
+## Geografia, Unidade 7: População (`geografia/populacao`)
+Capítulos: Crescimento e transição demográfica; Estrutura da população brasileira; Migrações e refugiados. Estado: revisado por IA.
+
+**Erros corrigidos na revisão**
+- Desafio do tamanho do país tinha só duas soluções e excluía, por 1 milhão, a da expectativa de 80 anos; a faixa passou a ser de 193 a 213 milhões, com uma solução para cada expectativa de vida.
+- "A maioria dos refugiados não está na Europa" trocado pelo dado do Acnur: dois em cada três estão em um país vizinho.
+- Manchete "saída cai 64%" virou análise: o que caiu 64% foi o saldo negativo, e não a saída.
+
+**Conferido**: contas das análises, questões e razões de dependência por script; somas das pirâmides iguais às dos censos de 1980 e 2022; os 6 desafios têm solução e nenhum começa cumprido; questões do Enem (2018-75, 2019-88, 2012-24, 2016-45, 2009-75, 2021-55) lidas nos cadernos do Inep.
+
+**Fontes consultadas**: Pesquisa Fapesp (envelhecimento, fecundidade e população mundial); Wikipédia em português; em resumo de busca: IBGE (Censo 2022, Tábuas de 2024, projeções de 2024), Agência Brasil, Fundaj, ONU (WPP 2024) e Acnur (2026).
+
+**Pendências**: a distribuição por faixa de 5 anos nas pirâmides é aproximada (só as somas por cor são as do IBGE). A projeção do experimento é ilustrativa e não inclui migração. O efeito da imigração sobre salários está descrito em termos gerais, sem estudo específico citado.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).

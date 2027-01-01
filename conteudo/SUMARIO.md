@@ -46,7 +46,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 26 |
 | História | H | 12 | 44 | 33 | 80 |
-| Geografia | G | 12 | 31 | 33 | 26 |
+| Geografia | G | 12 | 31 | 33 | 28 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **468** |
+| **Total** | | **120** | **419** | **396** | **470** |
 
 ## Física
 
@@ -691,9 +691,9 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| G7.1 | Crescimento e transição demográfica | – | transicao-demografica | – | CHS201 | H6, H8 | a fazer |
-| G7.2 | Estrutura da população brasileira | G7.1 | piramide-etaria | O Censo 2022 do seu município | CHS201, MAT406 | H6, H8 | a fazer |
-| G7.3 | Migrações e refugiados | G7.1 | migracoes-e-refugiados | – | CHS201, CHS605 | H8, H15, H25 | a fazer |
+| G7.1 | Crescimento e transição demográfica | – | transicao-demografica | A família e o tamanho do país | CHS201 | H6, H8 | revisado por IA |
+| G7.2 | Estrutura da população brasileira | G7.1 | piramide-etaria | O Censo 2022 do seu município | CHS201, MAT406 | H6, H8 | revisado por IA |
+| G7.3 | Migrações e refugiados | G7.1 | migracoes-e-refugiados | A conta da população | CHS201, CHS605 | H8, H15, H25 | revisado por IA |
 
 ### G8. Espaço agrário
 
