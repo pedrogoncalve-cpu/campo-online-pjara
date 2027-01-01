@@ -1,0 +1,46 @@
+/* Experimentos novos da unidade de Ética moderna (só existem no livro). */
+{
+const { novo } = LAB, br = (x, d = 0) => (+x).toLocaleString('pt-BR', { maximumFractionDigits: d }).replace(/^-0$/, '0').replace('-', '−').replace(/\./g, '\u202f'), F = 'Source Sans 3,Segoe UI,sans-serif';
+const R = '#b3101f', O = '#f2b61c', P = '#1a1412', A = '#2c78b0', C = '#5b4f4a';
+const tx = (x, y, s, f = 24, a = 'middle', c = P, w = 700) => `<text x="${(+x).toFixed(1)}" y="${(+y).toFixed(1)}" font-size="${f}" text-anchor="${a}" fill="${c}" font-weight="${w}" font-family="${F}">${s}</text>`;
+const FUNDO = '<rect width="800" height="420" fill="#f7f1ea"/>', n1 = x => (+x).toFixed(1);
+const ln = (x1, y1, x2, y2, c = P, w = 3, d = '') => `<path d="M${n1(x1)} ${n1(y1)}L${n1(x2)} ${n1(y2)}" stroke="${c}" stroke-width="${w}" fill="none"${d ? ` stroke-dasharray="${d}"` : ''}/>`;
+const seta = (x1, y1, x2, y2, c = R, w = 6) => { const L = Math.hypot(x2 - x1, y2 - y1); if (L < 3) return ''; const h = Math.min(L, 9 + w * 1.7), a = Math.atan2(y2 - y1, x2 - x1), q = d => n1(x2 - Math.cos(a + d) * h) + ' ' + n1(y2 - Math.sin(a + d) * h); return ln(x1, y1, x2 - Math.cos(a) * h * .8, y2 - Math.sin(a) * h * .8, c, w) + `<path d="M${n1(x2)} ${n1(y2)}L${q(.5)}L${q(-.5)}z" fill="${c}"/>` };
+
+const VD = '#2e8b57', NEG = '#2c78b0', MAD = '#d8b98a';
+const poli = (p, c = P, w = 5) => `<path d="M${p.map(q => n1(q[0]) + ' ' + n1(q[1])).join('L')}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"/>`;
+const caixa = (x, y, w, h, t, c = '#fff', f = 26) => `<rect x="${n1(x)}" y="${n1(y)}" width="${w}" height="${h}" rx="6" fill="${c}" stroke="${P}" stroke-width="4"/>` + tx(x + w / 2, y + h / 2 + f * .35, t, f);
+
+/* Gráficos: leva (x, y) do plano para a tela; eixos com marcas. */
+const G = (x0, y0, w, h, a, b, c, d) => ({ X: x => x0 + (x - a) / (b - a) * w, Y: y => y0 + h - (y - c) / (d - c) * h, x0, y0, w, h, a, b, c, d });
+const halo = q => q.replace('<text', '<text stroke="#f7f1ea" stroke-width="6" paint-order="stroke"');
+const eix = (g, px, py, lx, ly, f = 22) => { const yb = g.Y(Math.max(g.c, Math.min(g.d, 0))), xb = g.X(Math.max(g.a, Math.min(g.b, 0))); let s = ''; px.forEach(p => { const x = g.X(p); s += ln(x, g.y0, x, g.y0 + g.h, '#dccfc2', 2) + (p || g.a === 0 ? tx(x, yb + 25, br(p, 1), f, 'middle', C) : '') }); py.forEach(p => { const y = g.Y(p); s += ln(g.x0, y, g.x0 + g.w, y, '#dccfc2', 2) + (p ? tx(xb - 8, y + 8, br(p), f, 'end', C) : '') }); return s + seta(g.x0, yb, g.x0 + g.w + 14, yb, P, 4) + seta(xb, g.y0 + g.h, xb, g.y0 - 14, P, 4) + halo(tx(g.x0 + g.w + 12, yb - 12, lx, 24, 'end')) + halo(tx(xb + 12, g.y0 + 6, ly, 24, 'start')) };
+const curva = (g, f, a, b, c = R, w = 6, n = 120) => { let p = [], s = ''; const sai = () => { if (p.length > 1) s += poli(p, c, w); p = [] }; for (let i = 0; i <= n; i++) { const x = a + (b - a) * i / n, y = f(x); if (y >= g.c - 1e-9 && y <= g.d + 1e-9) p.push([g.X(x), g.Y(y)]); else { if (p.length || i < n) { const xa = a + (b - a) * (i + (p.length ? -1 : 1)) / n, ya = f(xa), lim = y > g.d ? g.d : g.c; if (ya >= g.c && ya <= g.d) { const q = xa + (x - xa) * (lim - ya) / (y - ya); if (p.length) { p.push([g.X(q), g.Y(lim)]); sai() } else p.push([g.X(q), g.Y(lim)]) } } else sai() } } sai(); return s };
+const bola = (x, y, c = O, r = 11) => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${r}" fill="${c}" stroke="${P}" stroke-width="4"/>`;
+const sg = (x, d) => (x < 0 ? '− ' : '+ ') + br(Math.abs(x), d);
+
+const ret2 = (x, y, w, h, c, l = 2) => `<rect x="${n1(x)}" y="${n1(y)}" width="${n1(Math.max(w, 0))}" height="${n1(Math.max(h, 0))}" fill="${c}" stroke="${P}" stroke-width="${l}"/>`;
+const GR = Math.PI / 180, gz = (x, d = 1) => br(x, d) + '°', FO = '#f7f1ea';
+const pt = (x, y, a, r) => [x + Math.cos(a * GR) * r, y - Math.sin(a * GR) * r];
+/* Setor de a até b (graus, sentido anti-horário). */
+const setor = (x, y, r, a, b, c = O, op = 1, w = 3) => { const [x1, y1] = pt(x, y, a, r), [x2, y2] = pt(x, y, b, r); return `<path d="M${n1(x)} ${n1(y)}L${n1(x1)} ${n1(y1)}A${n1(r)} ${n1(r)} 0 ${b - a > 180 ? 1 : 0} 0 ${n1(x2)} ${n1(y2)}z" fill="${c}" fill-opacity="${op}" stroke="${P}" stroke-width="${w}"/>` };
+const area = (p, c, op = 1, l = P, w = 4) => `<path d="M${p.map(q => n1(q[0]) + ' ' + n1(q[1])).join('L')}z" fill="${c}" fill-opacity="${op}" stroke="${l}" stroke-width="${w}" stroke-linejoin="round"/>`;
+/* Coluna de texto à direita: [texto, tamanho, cor, espaço antes]. */
+const colu = (L, x = 566, y = 26) => L.map(([a, f = 24, c = P, g = 8]) => { y += f + g; return tx(x, y, a, f, 'start', c) }).join('');
+const reto = (p, a, b, u = 18) => { const n = q => { const L = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1; return [(q[0] - p[0]) / L * u, (q[1] - p[1]) / L * u] }, i = n(a), j = n(b); return poli([[p[0] + i[0], p[1] + i[1]], [p[0] + i[0] + j[0], p[1] + i[1] + j[1]], [p[0] + j[0], p[1] + j[1]]], P, 3) };
+const meio = (a, b, d = 0) => { const L = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; return [(a[0] + b[0]) / 2 - (b[1] - a[1]) / L * d, (a[1] + b[1]) / 2 + (b[0] - a[0]) / L * d + 8] };
+const rot = (a, b, d, s, c = P, f = 26, an = 'middle') => { const m = meio(a, b, d); return halo(tx(m[0], m[1], s, f, an, c)) };
+const ig = (x, d = 2) => (Math.abs(x * 10 ** d - Math.round(x * 10 ** d)) < 1e-7 ? ' = ' : ' ≈ ') + br(x, d);
+
+const ig2 = x => Math.abs(x * 100 - Math.round(x * 100)) < 1e-6 ? '=' : '\\approx ';
+
+const cz = '#5b4f4a', VM = '#b3101f', AZ = '#2c78b0', TI = '#1a1412', VDE = '#2e6b3a';
+const vg = (x, d) => (+x).toFixed(d).replace('.', ',').replace('-', '−');
+const lin = (d, c, w, f = 'none') => `<path d="${d}" stroke="${c}" stroke-width="${w}" fill="${f}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const ps = (i, k) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x) };
+const PS = (x, y, c, k = 1) => `<g transform="translate(${n1(x)} ${n1(y)}) scale(${k})"><circle cx="0" cy="-44" r="11" fill="${c}"/><path d="M-15 0V-18q0 -12 15 -12t15 12V0Z" fill="${c}"/></g>`;
+novo('o-dilema-do-trem-dever-ou-consequencia', { t: 'O dilema do trem: dever ou consequência?', c: [{ id: 's', l: 'Caso', opts: [[0, 'Puxar a alavanca'], [1, 'Empurrar o homem'], [2, 'O médico e os órgãos']], v: 0 }, { id: 'n', l: 'Pessoas em perigo', min: 1, max: 10, s: 1, v: 5 }, { id: 'a', l: 'O que você faz?', opts: [[0, 'não age'], [1, 'age']], v: 0 }],
+  run: v => { const m = v.a ? 1 : v.n, o = v.a ? v.n : 1, u = m < o ? 1 : m == o ? 0 : -1, k = v.a ? (v.s ? -1 : 0) : 1; return { m, u, k, big: m + (m > 1 ? ' mortes' : ' morte'), bl: 'pela conta: ' + ['errado', 'tanto faz', 'certo'][u + 1] + ' · pelo dever: ' + ['proibido', 'há debate', 'permitido'][k + 1], tex: v.a ? (v.s ? 'Alguém foi usado como instrumento para salvar os outros. Para Kant, isso nenhum número compensa.' : 'A morte não era o meio de salvar ninguém. Por isso kantianos discordam entre si neste caso.') : (v.n > 1 ? 'Ninguém foi usado. Mas a conta pergunta: omitir-se também não é escolher?' : 'Uma vida de cada lado: a conta não decide nada.') } },
+  draw: (v, r, t) => { let s = '<rect width="800" height="420" fill="#fbf6ee"/>'; const gente = (x, y, n, on) => { let z = ''; for (let i = 0; i < n; i++) z += PS(x + (i % 5) * 38, y + Math.floor(i / 5) * 62, on ? cz : VDE); return z }, mn = v.a == 0, q = Math.min(1, (t % 5) / 2.2); const ty = n => n > 5 ? 120 : 151; if (v.s < 2) { s += `<path d="M20 172H780" stroke="#8a5a2b" stroke-width="8"/><path d="M20 172H780" stroke="#16100c" stroke-width="22" stroke-dasharray="5 22" opacity=".35"/>`; if (v.s == 0) s += `<path d="M250 172L360 292H780" stroke="#8a5a2b" stroke-width="8" fill="none"/>` + PS(560, 286, v.a ? cz : VDE) + `<path d="M300 236l${v.a ? 22 : -14} -44" stroke="${VM}" stroke-width="8"/><circle cx="300" cy="238" r="10" fill="${TI}"/>`; else s += `<path d="M330 172V70H430V172" stroke="#777" stroke-width="10" fill="none"/>` + (v.a ? PS(400, 166, cz) : PS(380, 64, VDE)); const L = v.s == 1 && v.a ? 270 : v.s == 0 && v.a ? 320 : 440, x = 40 + q * (L - 40), y = v.s == 0 && v.a && x > 190 ? 172 + (x - 190) * .92 : 172; s += `<g transform="translate(${n1(x)} ${n1(y)})"><rect x="-44" y="-62" width="88" height="52" rx="8" fill="${VM}"/><path d="M-32 -52h26v20h-26zM6 -52h26v20H6z" fill="#fff"/><circle cx="-24" cy="-6" r="9" fill="${TI}"/><circle cx="24" cy="-6" r="9" fill="${TI}"/></g>`; for (let i = 0; i < v.n; i++) s += PS(520 + (i % 5) * 50, i < 5 ? 166 : 112, mn ? cz : VDE, .92) } else { s += `<rect x="20" y="70" width="340" height="230" rx="12" fill="#e6f0f5"/><rect x="440" y="70" width="340" height="230" rx="12" fill="#e6f0f5"/>` + tx(190, 106, 'precisam de órgãos', 26, 'middle', TI) + tx(610, 106, 'pessoa saudável', 26, 'middle', TI); for (let i = 0; i < v.n; i++) s += PS(80 + (i % 5) * 55, 196 + Math.floor(i / 5) * 74, mn ? cz : VDE, 1.1); s += PS(610, 250, v.a ? cz : VDE, 2) } const B = (x, l, k, w) => `<rect x="${x}" y="322" width="372" height="76" rx="14" fill="${k > 0 ? VDE : k < 0 ? VM : '#8a7d72'}"/>` + tx(x + 186, 354, l, 26, 'middle', '#fff') + tx(x + 186, 386, w, 28, 'middle', '#fff'); return s + tx(24, 40, r.big, 32, 'start', TI) + B(20, 'pela conta (Bentham)', r.u, ['errado', 'tanto faz', 'certo'][r.u + 1]) + B(408, 'pelo dever (Kant)', r.k, ['proibido', 'há debate', 'permitido'][r.k + 1]) } });
+
+}
