@@ -515,9 +515,9 @@ Matriz do Enem: Ciências da Natureza.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| B9.1 | A origem da vida | B2.1 | – | Pasteur e Miller: dois experimentos históricos | CNT201, CNT209 | H3, H15, H16 | a fazer |
-| B9.2 | Seleção natural e outros fatores evolutivos | B8.2, B9.1 | camuflagem-selecao, resistencia | Deriva genética: o acaso nas populações pequenas | CNT208 | H16 | a fazer |
-| B9.3 | Especiação e evolução humana | B9.2 | – | Uma barreira, duas espécies | CNT208, CNT305 | H16 | a fazer |
+| B9.1 | A origem da vida | B2.1 | – | Pasteur e Miller: dois experimentos históricos | CNT201, CNT209 | H3, H15, H16 | revisado por IA |
+| B9.2 | Seleção natural e outros fatores evolutivos | B8.2, B9.1 | camuflagem-selecao, resistencia | Deriva genética: o acaso nas populações pequenas | CNT208 | H16 | revisado por IA |
+| B9.3 | Especiação e evolução humana | B9.2 | – | Uma barreira, duas espécies | CNT208, CNT305 | H16 | revisado por IA |
 
 ### B10. Ecologia
 

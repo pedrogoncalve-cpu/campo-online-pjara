@@ -757,6 +757,18 @@ Estado dos 6 capítulos: **revisado por IA**.
 - **Fontes lidas:** OpenStax Biology 2e (caps. 12 a 17); Ministério da Saúde (doença falciforme, fenilcetonúria, doença hemolítica perinatal, coagulopatias 2023); Lei 11.105/2005; CTNBio; Wikipédia (Mendel, ABO, Franklin, Dolly, CRISPR, daltonismo e síndromes); provas do Inep.
 - **Pendências:** gabaritos de 2009, 2014 e 2018 desta unidade conferidos por resolução própria e pela base aberta, sem o arquivo oficial; frequência da síndrome de Down varia entre as fontes (1 em 660 a 1 em 1 000); perfil nacional dos grupos sanguíneos sem fonte única aberta.
 
+## Biologia, Unidade 9: Evolução (janeiro de 2027)
+
+Estado dos 3 capítulos: **revisado por IA**.
+
+- **Experimentos novos** (4): O caldo de Pasteur, A faísca de Miller, Deriva genética (sorteio geração por geração em seis populações) e Uma barreira, duas espécies (modelo inventado, só de tendências). Simplificações avisadas no texto.
+- **Corrigido na revisão:** data do oxigênio no calendário da Terra (22 de junho); sorteio da deriva, que travava o navegador, refeito com média, variância e perda de variedade conferidas; desafio da resistência, que não tinha solução com 3 aplicações; explicação do resultado, que aparecia com código; cor da pele (muitos genes, parte mínima do DNA); alternativa da questão 64 do Enem 2010, conferida na prova original.
+- **Contas:** 28 resultados refeitos por script, com as datas do calendário.
+- **Temas em debate:** origem da vida (hipóteses separadas do que foi medido), ciência e religião, entrada na América, Luzia e a revisão pelo DNA, raça como categoria social.
+- **Enem:** 2009-33; 2010-64; 2012-62, 75 e 81; 2014-53; 2016-70; 2020-101; 2022-110.
+- **Fontes lidas:** OpenStax Biology 2e (caps. 18, 19, 23 e 29); Wikipédia (abiogênese, Pasteur, Miller e Urey, oxigenação, Darwin, Wallace, Lamarck, deriva, evolução humana, neandertal, Luzia, povoamento da América, mula); provas do Inep.
+- **Pendências:** datas de *Homo habilis* e da extinção dos neandertais variam entre as fontes; gabarito das questões de 2012 conferido por resolução própria e pela base aberta.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
