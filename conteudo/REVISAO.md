@@ -3,6 +3,10 @@
 Estados: **rascunho**, **revisado por IA**, **revisado por professor** (só o Pedro marca o último).
 O estado de cada capítulo fica em `conteudo/fonte/estado.json`; depois de mudar, rode `node conteudo/fonte/gerar.js`.
 
+## Conferência geral dos gabaritos do Enem (janeiro de 2027)
+- **Gabaritos**: as respostas das 809 questões do Enem usadas nos capítulos foram comparadas com os arquivos oficiais do Inep: a tabela `ITENS_PROVA` dos microdados de 2009 a 2025 (caderno azul; amarelo do 2º dia em 2024 e 2025) e os gabaritos da prova amarela de 2004, 2005 e 2008. **Nenhuma divergência.** Ficam resolvidas todas as pendências de gabarito anotadas abaixo nas unidades.
+- **Textos**: as questões de 2018 e 2021, antes só do banco público, foram comparadas com os cadernos dos microdados. Corrigidos 2018-12 ("wi-fi", "filmes"), 2018-29 ("fotografia") e 2018-31 ("à alegria"). Trechos do caderno de 2021 com fonte sem texto legível por máquina foram conferidos só em parte.
+
 ## Física: Termologia (6 capítulos, revisados por IA em 30/12/2026)
 
 **Como foi revisado**: contas de todas as questões numéricas e dos exemplos refeitas por script a partir do enunciado; questões conceituais relidas uma a uma; todo desafio testado por programa (tem solução e não começa cumprido); páginas testadas por programa a 360 e 1200 px e conferidas a olho por amostra.
@@ -1294,6 +1298,16 @@ Três capítulos. Experimentos novos: Que palavras carregam a ideia?; Confie no 
 - **Simplificações avisadas**: datas de estilos são aproximadas; círculo cromático das tintas é o tradicional, diferente do das luzes.
 - **Temas controversos**: função da arte rupestre; origem da palavra forró; grafite e pichação; rosto pintado nos reisados; vaquejada; repatriação de peças africanas e indígenas; elogio ou crítica na Pop Art.
 - **Pendências**: datas, obras e biografias por conhecimento geral, sem livro consultado; número de etnias e línguas (IBGE, Censo 2022) e leis citadas não conferidos na página de origem nesta etapa.
+
+## Educação Física, Unidades 1 a 5 (15 capítulos, revisado por IA)
+- **Conteúdo**: Jogos, danças e lutas (3); Corpo e exercício (4); Saúde (3); Esportes e aventura (3); Corpo, esporte e sociedade (2). 2 experimentos novos: compressões no ritmo certo; três contra dois.
+- **Enem** (texto do banco comparado por script com o caderno do Inep): 29 questões, de 2009 a 2023, incluídas as de outras provas que tratam do corpo (2009-176 e 2022-151, Matemática; 2012-96, 2015-78 e 2019-95, Ciências da Natureza). Erros de digitalização corrigidos em 2020-15, 2022-18, 2022-25 e 2023-40; figuras descritas entre colchetes depois de vistas no caderno.
+- **Corrigido na revisão**: batida do baião harmonizada com o capítulo de Música (1, 4 e 7); citação da questão 2022-25; estatística sem fonte sobre carreira no futebol retirada; manchetes fictícias identificadas como tais; figuras com texto pequeno ou ambíguo refeitas.
+- **Contas** recalculadas por script: frequência cardíaca, débito, gasto por MET, taxa de suor, alavanca da lombar, volume de treino, regra de Naismith, apostas.
+- **Fontes**: OMS, Ministério da Saúde/OPAS, American Heart Association (2025) e Agência Gov consultadas por resumo de busca; páginas originais bloqueadas pela rede desta etapa.
+- **Simplificações avisadas**: 220 − idade é média; carga no pescoço é modelo de computador; alavanca da lombar só com a carga; índice de cuidados na aventura é ilustrativo.
+- **Temas controversos**: paradoxo da atividade física no trabalho; mochila e dor; atletas trans; jogos eletrônicos como esporte; esporte olímpico e liberdade no skate.
+- **Pendências**: primeiros socorros e saúde merecem leitura de profissional da área; demais dados por conhecimento geral, sem livro consultado.
 
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.

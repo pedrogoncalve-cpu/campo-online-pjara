@@ -1091,38 +1091,38 @@ Matriz do Enem: Linguagens.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| X1.1 | Jogos e brincadeiras | – | jogos-populares, jogos-indigenas | – | LGG501, LGG503 | H9, H11 | a fazer |
-| X1.2 | Danças | X1.1 | dancas-populares | – | LGG501, LGG503 | H9, H11 | a fazer |
-| X1.3 | Capoeira e outras lutas | X1.1 | capoeira, lutas-e-capoeira | – | LGG502, LGG503 | H9, H11 | a fazer |
+| X1.1 | Jogos e brincadeiras | – | jogos-populares, jogos-indigenas | – | LGG501, LGG503 | H9, H11 | revisado por IA |
+| X1.2 | Danças | X1.1 | dancas-populares | – | LGG501, LGG503 | H9, H11 | revisado por IA |
+| X1.3 | Capoeira e outras lutas | X1.1 | capoeira, lutas-e-capoeira | – | LGG502, LGG503 | H9, H11 | revisado por IA |
 
 ### X2. Corpo e exercício
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| X2.1 | Capacidades físicas e movimento | B6.4 | capacidades-fisicas | – | LGG501 | H9, H10 | a fazer |
-| X2.2 | Coração, energia e esforço | X2.1, B6.3, B2.4 | frequencia-cardiaca, sistemas-energeticos | – | LGG501, CNT207 | H9, H10 | a fazer |
-| X2.3 | Ginástica e princípios do treinamento | X2.2 | principios-do-treinamento | – | LGG501, LGG503 | H9, H10 | a fazer |
-| X2.4 | Hidratação, alimentação e calor | X2.2 | hidratacao-no-calor | – | LGG503, CNT207 | H9, H10 | a fazer |
+| X2.1 | Capacidades físicas e movimento | B6.4 | capacidades-fisicas | – | LGG501 | H9, H10 | revisado por IA |
+| X2.2 | Coração, energia e esforço | X2.1, B6.3, B2.4 | frequencia-cardiaca, sistemas-energeticos | – | LGG501, CNT207 | H9, H10 | revisado por IA |
+| X2.3 | Ginástica e princípios do treinamento | X2.2 | principios-do-treinamento | – | LGG501, LGG503 | H9, H10 | revisado por IA |
+| X2.4 | Hidratação, alimentação e calor | X2.2 | hidratacao-no-calor | – | LGG503, CNT207 | H9, H10 | revisado por IA |
 
 ### X3. Saúde
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| X3.1 | Atividade física e saúde | X2.2 | atividade-fisica-oms | – | LGG503, CNT207 | H10, H11 | a fazer |
-| X3.2 | Postura e ergonomia | X2.1, F6.2 | ergonomia-da-carga, postura-no-celular | – | LGG501, CNT306 | H9, H10 | a fazer |
-| X3.3 | Primeiros socorros no esporte | X3.1 | – | Compressões no ritmo certo | CNT207, CNT306 | H10 | a fazer |
+| X3.1 | Atividade física e saúde | X2.2 | atividade-fisica-oms | – | LGG503, CNT207 | H10, H11 | revisado por IA |
+| X3.2 | Postura e ergonomia | X2.1, F6.2 | ergonomia-da-carga, postura-no-celular | – | LGG501, CNT306 | H9, H10 | revisado por IA |
+| X3.3 | Primeiros socorros no esporte | X3.1 | – | Compressões no ritmo certo | CNT207, CNT306 | H10 | revisado por IA |
 
 ### X4. Esportes e aventura
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| X4.1 | Esportes: classificação, regras e tática | X2.1 | esportes-coletivos | Três contra dois: crie a superioridade | LGG501, LGG503 | H9, H11 | a fazer |
-| X4.2 | Esportes paralímpicos e inclusão | X4.1 | esportes-paralimpicos | – | LGG502, LGG503 | H10, H11 | a fazer |
-| X4.3 | Práticas corporais de aventura | X3.2 | praticas-de-aventura | – | LGG503, CNT306 | H9, H11 | a fazer |
+| X4.1 | Esportes: classificação, regras e tática | X2.1 | esportes-coletivos | Três contra dois: crie a superioridade | LGG501, LGG503 | H9, H11 | revisado por IA |
+| X4.2 | Esportes paralímpicos e inclusão | X4.1 | esportes-paralimpicos | – | LGG502, LGG503 | H10, H11 | revisado por IA |
+| X4.3 | Práticas corporais de aventura | X3.2 | praticas-de-aventura | – | LGG503, CNT306 | H9, H11 | revisado por IA |
 
 ### X5. Corpo, esporte e sociedade
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| X5.1 | Esporte, mídia, negócio e doping | X4.1 | esporte-espetaculo-doping | – | LGG502, CHS303 | H10, H11 | a fazer |
-| X5.2 | Corpo, mídia e padrões de beleza | X3.1 | corpo-e-midia | – | LGG502 | H10, H11 | a fazer |
+| X5.1 | Esporte, mídia, negócio e doping | X4.1 | esporte-espetaculo-doping | – | LGG502, CHS303 | H10, H11 | revisado por IA |
+| X5.2 | Corpo, mídia e padrões de beleza | X3.1 | corpo-e-midia | – | LGG502 | H10, H11 | revisado por IA |
