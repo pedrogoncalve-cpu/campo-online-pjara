@@ -1031,6 +1031,20 @@ Capítulos: Ciclo da água e bacias hidrográficas; Água no semiárido: açudes
 
 **Pendências**: percentuais da água do planeta variam um pouco entre fontes; dado de poços do Ceará é de 2003; a autorização da transposição estava em renovação em 2025 e 2026, conferir se a vazão mudou.
 
+## Geografia, Unidade 5: Biomas (`geografia/biomas`)
+Capítulo: Biomas e domínios do Brasil e do mundo. Estado: revisado por IA.
+
+**Erros corrigidos na revisão**
+- "Que vegetação cresce aqui?" fazia nascer taiga com 50 mm de chuva; abaixo de 150 mm, agora é deserto frio.
+- "A Amazônia se estende por nove países" trocado por oito países e a Guiana Francesa, que é território da França.
+- Mapa dos biomas da Terra: o ajuste do litoral brasileiro atingia também a África e a Austrália.
+
+**Conferido**: contas das análises e questões; os 3 desafios têm solução e nenhum começa cumprido; questões do Enem (2015-1, 2018-72) lidas nos cadernos do Inep; áreas do mapa simplificado dos biomas brasileiros medidas por script (48,4%, 23,1%, 14,4%, 9,5%, 2,2% e 2,1%), próximas das oficiais do IBGE, que são as citadas.
+
+**Fontes consultadas**: Wikipédia em português (também para os percentuais de reserva legal); mapa de climas de Beck e outros (1991–2020, CC BY 4.0), base do mapa de biomas da Terra; IBGE, em resumo de busca.
+
+**Pendências**: o mapa da Terra mostra a vegetação favorecida pelo clima, com ajustes manuais (pampas, pradarias, estepes, sul da China e litoral do Brasil).
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).

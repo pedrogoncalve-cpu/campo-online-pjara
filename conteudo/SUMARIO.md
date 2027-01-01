@@ -677,7 +677,7 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| G5.1 | Biomas e domínios do Brasil e do mundo | G3.2, G2.2 | biomas-brasileiros | Mapa: os grandes biomas da Terra | CHS304, CNT206 | H26, H30 | a fazer |
+| G5.1 | Biomas e domínios do Brasil e do mundo | G3.2, G2.2 | biomas-brasileiros | Mapa: os grandes biomas da Terra | CHS304, CNT206 | H26, H30 | revisado por IA |
 
 ### G6. Questões ambientais
 
