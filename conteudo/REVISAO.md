@@ -1226,6 +1226,33 @@ Quatro capítulos. Experimentos novos: Quantas gerações até a média?; Onde p
 - **Pendências:** datas de 1951, 1962, 1978, 2013 e 2015 e da Frente Negra (1936 e 1937), Davis e Moore, Sen, Beauvoir e Gonzalez pelo conhecimento geral.
 - Enem: 2017-19, 2021-65, 2020-64, 2021-47, 2011-32, 2017-47, 2021-66, 2017-74, 2020-48 e 2023-60.
 
+## Sociologia, Unidade 5: Trabalho e consumo (`sociologia/trabalho`)
+Três capítulos. Experimentos novos: Estoque cheio ou na medida?; O dinheiro que fica na vila; Consertar ou trocar?.
+- **Corrigido na revisão:** duração da escravidão; retirado o percentual de informalidade nos aplicativos, que não foi possível confirmar; milhar com espaço no experimento das fábricas.
+- **Dados com fonte:** PNAD Contínua sobre plataformas (3º trimestre de 2024: 1,7 milhão, R$ 2 996 e R$ 2 875, 44,8 h e 39,3 h, 8,3% a menos por hora), desocupação de 5,6% e informalidade de 38,1% em 2025 (IBGE); Global E-waste Monitor 2024; Peic de maio de 2026 (81,6% e 29,9%); Lei 15.068/2024; Banco Palmas (1998).
+- **Contas refeitas por script:** ganho de Davi (R$ 14 por hora, R$ 3 311), preço de empate (R$ 14, R$ 17 e R$ 13), sobras, soma das vendas (R$ 1 875), custo por ano de uso, desconto de 15%.
+- **Temas controversos, com as correntes:** vínculo nas plataformas, alcance da economia solidária, responsabilidade do consumidor.
+- **Pendências:** datas de Taylor, Ford, CLT, Veblen (1899), Baudrillard (1970) e do cartel das lâmpadas (1924), e a proporção da informalidade no Ceará, pelo conhecimento geral ou só em resumo.
+- Enem: 2013-16, 2023-61, 2012-27, 2014-7, 2021-57 e 2021-50.
+
+## Sociologia, Unidade 6: Cidadania e Estado (`sociologia/cidadania`)
+Cinco capítulos. Experimentos novos: Do voto à cadeira: como se elegem os deputados; Quem segura quem?; A fila do voto; Quantos precisam começar?; Para todos ou para os mais pobres?; Número ou taxa?.
+- **Modelos conferidos:** as cadeiras seguem quociente eleitoral, quociente partidário e maior média, com desempate pela votação. O texto avisa das votações mínimas (10%, 80% e 20%) e da decisão do Supremo de 2024. A mobilização usa limiares em sequência: 9 iniciadores, e não 8, levam os 40 à rua.
+- **Dados com fonte:** 20º Anuário de Segurança Pública (2025: 40 775 mortes, 19,1 por 100 mil, 79,7% negros, 90,8% homens, 1 571 feminicídios, 6 602 mortes por policiais); FAO 2025; Bolsa Família (R$ 218, 18,8 milhões de famílias em janeiro de 2026); participação eleitoral em 1881 e 1930 (Jairo Nicolau).
+- **Contas refeitas por script:** 5, 2 e 1 cadeiras; benefício de R$ 800; limite de R$ 872; taxas de 20, 30 e 50 por 100 mil.
+- **Temas controversos, com as correntes:** natureza do Estado, democracia minimalista e participativa, ocupações e bloqueios, transferência de renda, letalidade policial, universalidade dos direitos humanos.
+- **Pendências:** participação em 1945 (13%) e em 1989 (50%), história de Jaguaribara, datas do caso Maria da Penha, Galtung, Bourdieu, Clastres e Wanderley Guilherme dos Santos pelo conhecimento geral. O reajuste do Bolsa Família em setembro de 2026 apareceu só na imprensa: conferir.
+- Enem: 2022-71, 2018-48, 2016-24, 2018-78, 2019-66, 2015-25, 2013-106, 2014-30, 2020-73, 2012-3 e 2023-69.
+
+## Sociologia, Unidade 7: Brasil e sociedade contemporânea (`sociologia/brasil`)
+Dois capítulos. Experimentos novos: Que óculos serve para esta cena?; Derrube um nó da rede.
+- **Corrigido na revisão:** a questão sobre nepotismo tratava de secretarias, caso em que a proibição tem exceções; passou a falar de cargos de confiança.
+- **Modelo conferido:** a rede calcula o maior grupo ligado depois da retirada, um a um, dos nós com mais ligações.
+- **Dados com fonte:** TIC Domicílios 2025 (85% de usuários; 77% no campo; só pelo celular: 5%, 67% e 87%, conforme a classe).
+- **Temas controversos, com as correntes:** Freyre e o mito da democracia racial, patrimonialismo, críticas a Bauman e a Beck.
+- **Pendências:** as obras dos intérpretes foram apresentadas pelo conhecimento geral, sem consulta aos livros.
+- Enem: 2015-14, 2018-9, 2018-70 e 2022-51.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).

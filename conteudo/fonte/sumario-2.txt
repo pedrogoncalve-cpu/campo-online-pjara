@@ -156,15 +156,15 @@ Pobreza, renda e meritocracia | S4.1 | desigualdade-gini meritocracia-largada | 
 Raça e racismo no Brasil | S4.1 H8.4 | racismo-estrutural | Uma barreira em cada porta | CHS502 CHS503 | 3 15 25
 Gênero e trabalho | S4.1 | trabalho-domestico-genero | A semana de 168 horas | CHS404 CHS502 | 11 22 25
 ## trabalho Trabalho e consumo
-O trabalho e suas transformações | S2.2 G9.1 | uberizacao | | CHS403 CHS404 | 16 18 20
-Economia solidária e cooperativismo | S5.1 | cooperativismo | | CHS301 CHS404 | 10 18
-Consumo e sustentabilidade | S3.3 | consumo-obsolescencia | | CHS301 CHS303 | 18 28 30
+O trabalho e suas transformações | S2.2 G9.1 | uberizacao | Estoque cheio ou na medida? | CHS403 CHS404 | 16 18 20
+Economia solidária e cooperativismo | S5.1 | cooperativismo | O dinheiro que fica na vila | CHS301 CHS404 | 10 18
+Consumo e sustentabilidade | S3.3 | consumo-obsolescencia | Consertar ou trocar? | CHS301 CHS303 | 18 28 30
 ## cidadania Cidadania e Estado
-Estado, poder e democracia | S2.3 I5.2 | | Do voto à cadeira: como se elegem os deputados | CHS602 CHS603 | 9 14 24
-Direitos e cidadania | S6.1 | cidadania-marshall | | CHS601 CHS605 | 22 24 25
-Movimentos sociais | S6.2 | movimentos-sociais | | CHS601 CHS605 | 10 13 22
-Políticas públicas e proteção social | S6.2 S4.2 | bolsa-familia | | CHS402 CHS606 | 8 22 25
-Violência e direitos humanos | S6.2 | violencia-e-direitos | | CHS503 CHS605 | 12 15 25
+Estado, poder e democracia | S2.3 I5.2 | | Do voto à cadeira: como se elegem os deputados; Quem segura quem? | CHS602 CHS603 | 9 14 24
+Direitos e cidadania | S6.1 | cidadania-marshall | A fila do voto | CHS601 CHS605 | 22 24 25
+Movimentos sociais | S6.2 | movimentos-sociais | Quantos precisam começar? | CHS601 CHS605 | 10 13 22
+Políticas públicas e proteção social | S6.2 S4.2 | bolsa-familia | Para todos ou para os mais pobres? | CHS402 CHS606 | 8 22 25
+Violência e direitos humanos | S6.2 | violencia-e-direitos | Número ou taxa? | CHS503 CHS605 | 12 15 25
 ## brasil Brasil e sociedade contemporânea
-Intérpretes do Brasil | S3.1 S4.3 | interpretes-do-brasil | | CHS102 CHS606 | 1 3 4
-Modernidade líquida e sociedade em rede | S3.3 S5.3 | modernidade-liquida | | CHS303 CHS504 | 16 20 21
+Intérpretes do Brasil | S3.1 S4.3 | interpretes-do-brasil | Que óculos serve para esta cena? | CHS102 CHS606 | 1 3 4
+Modernidade líquida e sociedade em rede | S3.3 S5.3 | modernidade-liquida | Derrube um nó da rede | CHS303 CHS504 | 16 20 21

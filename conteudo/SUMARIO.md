@@ -48,13 +48,13 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | História | H | 12 | 44 | 33 | 80 |
 | Geografia | G | 12 | 31 | 33 | 38 |
 | Filosofia | I | 9 | 25 | 24 | 26 |
-| Sociologia | S | 7 | 23 | 23 | 13 |
+| Sociologia | S | 7 | 23 | 23 | 23 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
 | Inglês | N | 4 | 16 | 13 | 5 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **508** |
+| **Total** | | **120** | **419** | **396** | **518** |
 
 ## Física
 
@@ -848,26 +848,26 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| S5.1 | O trabalho e suas transformações | S2.2, G9.1 | uberizacao | – | CHS403, CHS404 | H16, H18, H20 | a fazer |
-| S5.2 | Economia solidária e cooperativismo | S5.1 | cooperativismo | – | CHS301, CHS404 | H10, H18 | a fazer |
-| S5.3 | Consumo e sustentabilidade | S3.3 | consumo-obsolescencia | – | CHS301, CHS303 | H18, H28, H30 | a fazer |
+| S5.1 | O trabalho e suas transformações | S2.2, G9.1 | uberizacao | Estoque cheio ou na medida? | CHS403, CHS404 | H16, H18, H20 | revisado por IA |
+| S5.2 | Economia solidária e cooperativismo | S5.1 | cooperativismo | O dinheiro que fica na vila | CHS301, CHS404 | H10, H18 | revisado por IA |
+| S5.3 | Consumo e sustentabilidade | S3.3 | consumo-obsolescencia | Consertar ou trocar? | CHS301, CHS303 | H18, H28, H30 | revisado por IA |
 
 ### S6. Cidadania e Estado
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| S6.1 | Estado, poder e democracia | S2.3, I5.2 | – | Do voto à cadeira: como se elegem os deputados | CHS602, CHS603 | H9, H14, H24 | a fazer |
-| S6.2 | Direitos e cidadania | S6.1 | cidadania-marshall | – | CHS601, CHS605 | H22, H24, H25 | a fazer |
-| S6.3 | Movimentos sociais | S6.2 | movimentos-sociais | – | CHS601, CHS605 | H10, H13, H22 | a fazer |
-| S6.4 | Políticas públicas e proteção social | S6.2, S4.2 | bolsa-familia | – | CHS402, CHS606 | H8, H22, H25 | a fazer |
-| S6.5 | Violência e direitos humanos | S6.2 | violencia-e-direitos | – | CHS503, CHS605 | H12, H15, H25 | a fazer |
+| S6.1 | Estado, poder e democracia | S2.3, I5.2 | – | Do voto à cadeira: como se elegem os deputados; Quem segura quem? | CHS602, CHS603 | H9, H14, H24 | revisado por IA |
+| S6.2 | Direitos e cidadania | S6.1 | cidadania-marshall | A fila do voto | CHS601, CHS605 | H22, H24, H25 | revisado por IA |
+| S6.3 | Movimentos sociais | S6.2 | movimentos-sociais | Quantos precisam começar? | CHS601, CHS605 | H10, H13, H22 | revisado por IA |
+| S6.4 | Políticas públicas e proteção social | S6.2, S4.2 | bolsa-familia | Para todos ou para os mais pobres? | CHS402, CHS606 | H8, H22, H25 | revisado por IA |
+| S6.5 | Violência e direitos humanos | S6.2 | violencia-e-direitos | Número ou taxa? | CHS503, CHS605 | H12, H15, H25 | revisado por IA |
 
 ### S7. Brasil e sociedade contemporânea
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| S7.1 | Intérpretes do Brasil | S3.1, S4.3 | interpretes-do-brasil | – | CHS102, CHS606 | H1, H3, H4 | a fazer |
-| S7.2 | Modernidade líquida e sociedade em rede | S3.3, S5.3 | modernidade-liquida | – | CHS303, CHS504 | H16, H20, H21 | a fazer |
+| S7.1 | Intérpretes do Brasil | S3.1, S4.3 | interpretes-do-brasil | Que óculos serve para esta cena? | CHS102, CHS606 | H1, H3, H4 | revisado por IA |
+| S7.2 | Modernidade líquida e sociedade em rede | S3.3, S5.3 | modernidade-liquida | Derrube um nó da rede | CHS303, CHS504 | H16, H20, H21 | revisado por IA |
 
 ## Português e Literatura
 
