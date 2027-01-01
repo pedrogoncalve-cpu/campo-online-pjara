@@ -18,12 +18,12 @@ Estados nacionais, absolutismo e mercantilismo | H3.3 | absolutismo-e-mercantili
 Grandes navegações e conquista da América | H5.2 | grandes-navegacoes | Mapa: rotas e encontros | CHS201 CHS204 | 7 8 15
 Povos da América e a conquista espanhola | H1.2 H5.3 | | Astecas, maias e incas: três territórios | CHS204 CHS603 | 1 7 15
 ## colonia Brasil Colônia
-Povos indígenas do Brasil | H1.2 | populacao-indigena | | CHS105 CHS206 CHS601 | 1 3 15
-Colonização, açúcar e pacto colonial | H5.2 H5.3 | ciclo-do-acucar | | CHS204 CHS401 | 9 11 18
-Escravidão e tráfico atlântico | H4.1 H6.2 | trafico-atlantico | | CHS201 CHS503 | 8 11 15
-Resistência negra e quilombos | H6.3 | quilombo-dos-palmares | | CHS503 CHS601 | 3 13 15
-O sertão, o gado e a ocupação do Ceará | H6.1 H6.2 | | Mapa: os caminhos do gado; As charqueadas do Aracati | CHS204 CHS206 | 11 18 26
-Mineração e revoltas coloniais | H6.2 | mineracao-e-inconfidencia | | CHS204 CHS603 | 9 15 18
+Povos indígenas do Brasil | H1.2 | populacao-indigena | Mapa: povos e línguas por volta de 1500; A roça de coivara | CHS105 CHS206 CHS601 | 1 3 15
+Colonização, açúcar e pacto colonial | H5.2 H5.3 | ciclo-do-acucar | Mapa: das capitanias ao Brasil holandês; Por dentro do engenho | CHS204 CHS401 | 9 11 18
+Escravidão e tráfico atlântico | H4.1 H6.2 | trafico-atlantico | Mapa: as rotas do tráfico; O preço da liberdade | CHS201 CHS503 | 8 11 15
+Resistência negra e quilombos | H6.3 | quilombo-dos-palmares | Mapa: lugares da resistência; Formas de resistir | CHS503 CHS601 | 3 13 15
+O sertão, o gado e a ocupação do Ceará | H6.1 H6.2 | | Mapa: os caminhos do gado; A quarta do vaqueiro; As charqueadas do Aracati | CHS204 CHS206 | 11 18 26
+Mineração e revoltas coloniais | H6.2 | mineracao-e-inconfidencia | Mapa: ouro, caminhos e revoltas; Duas conjurações, dois projetos | CHS204 CHS603 | 9 15 18
 ## revolucoes Era das Revoluções
 Iluminismo e independência dos Estados Unidos | H5.2 | | A Enciclopédia: que ideia é de quem? | CHS101 CHS603 | 1 23 24
 Revolução Industrial | H5.2 | revolucao-industrial | O dia de trabalho em 1840 | CHS202 CHS403 | 16 18 19

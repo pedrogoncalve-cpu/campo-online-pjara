@@ -834,6 +834,29 @@ Estado: revisado por IA. Três capítulos, 9 experimentos no texto (8 novos), 12
 - Fontes: verbetes da Wikipédia em português listados nos capítulos; Natural Earth; cadernos do Inep.
 - Pendente: confirmar em obra acadêmica as estimativas de população (América em 1492, Império Inca, Tenochtitlán, Potosí) e os mortos das guerras de religião; gabarito oficial de 2011 (questão 40).
 
+## História, Unidade 6: Brasil colonial (`historia/colonia`)
+Capítulos: povos indígenas do Brasil; colonização, açúcar e pacto colonial; escravidão e tráfico atlântico; resistência negra e quilombos; o sertão, o gado e a ocupação do Ceará; mineração e revoltas coloniais. Estado: revisado por IA.
+
+**Erros corrigidos na revisão**
+- Enem 2019, questão 81: o texto diz "segunda metade do século XVIII", e a cópia trazia XVII.
+- Carta régia de 1701 sobre a distância dos currais: não confirmada, retirada.
+- "Inventários registram vaqueiros escravizados" trocado pelo que as pesquisas do Baixo Jaguaribe indicam.
+- "Todo o açúcar vinha do Brasil" virou "a maior parte"; "a maioria dos senhores era analfabeta" virou "muitos senhores não sabiam ler"; retirado "com ouro no bolso", sem apoio em Antonil.
+- Mapas: rótulos sobrepostos, rota de Moçambique cortada e relevo do corte do Nordeste refeitos.
+- Frases dos slides ajustadas nos capítulos 4, 5 e 6.
+
+**Conferido**: contas de exemplos, questões e experimentos refeitas por script; as 10 questões novas do Enem comparadas com o caderno azul do Inep, e os gabaritos com a lista oficial (2013, 2016, 2019 a 2023) ou com o banco de questões (2011, 2012, 2017, 2018).
+
+**Fontes consultadas**: Carta de Caminha, Capistrano de Abreu (*Capítulos de História Colonial*), Machado de Assis ("Pai contra mãe") e Castro Alves ("O navio negreiro") no Wikisource; Wikipédia em português (verbetes citados em cada capítulo); cadernos do Enem (Inep); Natural Earth (mapas, domínio público).
+
+**Pendências**
+- Frase de Antonil sobre "as mãos e os pés do senhor do engenho": conferida por citação em artigo, não na edição de 1711.
+- Escravizados no Baixo Jaguaribe: dissertação da UFC vista só no resumo.
+- Limites das capitanias do norte, localização do quilombo do Ambrósio, número de moradores de Palmares e duração média das travessias: estimativas.
+- Livro dos Heróis da Pátria (2011) e feriado de 20 de novembro (lei de dezembro de 2023): conferir no Planalto.
+- Censo 2022, quilombolas no Ceará: fontes trazem 23 955 e 23 994; o texto usa "cerca de 24 mil".
+- Valor da oitava de ouro em réis: variou; usado só como ordem de grandeza.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

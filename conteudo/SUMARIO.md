@@ -45,7 +45,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Matemática | M | 13 | 45 | 39 | 105 |
 | Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 26 |
-| História | H | 12 | 44 | 33 | 28 |
+| História | H | 12 | 44 | 33 | 39 |
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **405** |
+| **Total** | | **120** | **419** | **396** | **416** |
 
 ## Física
 
@@ -576,12 +576,12 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| H6.1 | Povos indígenas do Brasil | H1.2 | populacao-indigena | – | CHS105, CHS206, CHS601 | H1, H3, H15 | a fazer |
-| H6.2 | Colonização, açúcar e pacto colonial | H5.2, H5.3 | ciclo-do-acucar | – | CHS204, CHS401 | H9, H11, H18 | a fazer |
-| H6.3 | Escravidão e tráfico atlântico | H4.1, H6.2 | trafico-atlantico | – | CHS201, CHS503 | H8, H11, H15 | a fazer |
-| H6.4 | Resistência negra e quilombos | H6.3 | quilombo-dos-palmares | – | CHS503, CHS601 | H3, H13, H15 | a fazer |
-| H6.5 | O sertão, o gado e a ocupação do Ceará | H6.1, H6.2 | – | Mapa: os caminhos do gado; As charqueadas do Aracati | CHS204, CHS206 | H11, H18, H26 | a fazer |
-| H6.6 | Mineração e revoltas coloniais | H6.2 | mineracao-e-inconfidencia | – | CHS204, CHS603 | H9, H15, H18 | a fazer |
+| H6.1 | Povos indígenas do Brasil | H1.2 | populacao-indigena | Mapa: povos e línguas por volta de 1500; A roça de coivara | CHS105, CHS206, CHS601 | H1, H3, H15 | revisado por IA |
+| H6.2 | Colonização, açúcar e pacto colonial | H5.2, H5.3 | ciclo-do-acucar | Mapa: das capitanias ao Brasil holandês; Por dentro do engenho | CHS204, CHS401 | H9, H11, H18 | revisado por IA |
+| H6.3 | Escravidão e tráfico atlântico | H4.1, H6.2 | trafico-atlantico | Mapa: as rotas do tráfico; O preço da liberdade | CHS201, CHS503 | H8, H11, H15 | revisado por IA |
+| H6.4 | Resistência negra e quilombos | H6.3 | quilombo-dos-palmares | Mapa: lugares da resistência; Formas de resistir | CHS503, CHS601 | H3, H13, H15 | revisado por IA |
+| H6.5 | O sertão, o gado e a ocupação do Ceará | H6.1, H6.2 | – | Mapa: os caminhos do gado; A quarta do vaqueiro; As charqueadas do Aracati | CHS204, CHS206 | H11, H18, H26 | revisado por IA |
+| H6.6 | Mineração e revoltas coloniais | H6.2 | mineracao-e-inconfidencia | Mapa: ouro, caminhos e revoltas; Duas conjurações, dois projetos | CHS204, CHS603 | H9, H15, H18 | revisado por IA |
 
 ### H7. Era das Revoluções
 
