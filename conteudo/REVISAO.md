@@ -814,6 +814,15 @@ Estado: revisado por IA. Três capítulos, 9 experimentos no texto (8 novos), 12
 - **Temas com mais de uma interpretação**: conceito de feudalismo (Ganshof, Bloch, marxismo, Brown e Reynolds), batalha de Poitiers, motivos das Cruzadas, causas da crise do século XIV.
 - **Pendências**: gabaritos oficiais de 2009, 2011 e 2014 ainda não abertos (respostas conferidas pelo texto); grafias árabes em transcrição simplificada.
 
+## História, Unidade 4: África antes da colonização (1 capítulo) — revisado por IA em 1/1/2027
+- **Reinos e sociedades africanas**: 12 questões, 4 análises comentadas, 4 figuras, 3 experimentos (2 novos: *Mapa: as rotas do Saara* e *Atravessar o Saara*), 7 questões do Enem.
+- Corrigido na revisão: a língua meroítica é que se entende pouco (a escrita já foi lida em parte); duração da queda do ouro no Cairo (cerca de 12 anos, segundo a fonte); faixa do Saara no mapa; rótulo de Songai na linha do tempo; textos do Enem 2013, 2020 e 2021 ajustados ao caderno azul; frase sobre Ibn Battuta e as mulheres do Mali.
+- Contas refeitas por script: 4 a 24 t de ouro; caravana de 100 camelos (10,6 t, 71%); 50 camelos com 30% de mantimentos (5 250 kg).
+- Tema controverso (escravidão na África e tráfico atlântico): fatos separados das interpretações, com as duas correntes.
+- Simplificações avisadas: áreas e rotas aproximadas; carga de 150 kg, 5 L de água e 1 kg de comida por pessoa ao dia.
+- Fontes: verbetes da Wikipédia em português listados no capítulo; Natural Earth; cadernos e gabaritos do Inep.
+- Pendente: confirmar população do Grande Zimbábue (até 20 mil) e as datas da expansão banta em obra acadêmica.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

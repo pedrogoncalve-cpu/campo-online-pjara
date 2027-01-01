@@ -561,7 +561,7 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| H4.1 | Reinos e sociedades africanas | H3.1 | reinos-africanos | Mapa: as rotas do Saara | CHS204, CHS603 | H1, H3, H9 | a fazer |
+| H4.1 | Reinos e sociedades africanas | H3.1 | reinos-africanos | Mapa: as rotas do Saara | CHS204, CHS603 | H1, H3, H9 | revisado por IA |
 
 ### H5. Idade Moderna
 
