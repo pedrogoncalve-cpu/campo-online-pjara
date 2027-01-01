@@ -1279,6 +1279,14 @@ Três capítulos. Experimentos novos: Que palavras carregam a ideia?; Confie no 
 - **Temas controversos**: língua franca como ponte ou imperialismo linguístico; estrangeirismos; nomes dados a migrantes. Apresentadas as posições.
 - **Pendências**: número de falantes conferido em resumo de busca; os três círculos de Kachru e a história da expansão, por conhecimento geral.
 
+## Espanhol, Unidades 1 a 4 (14 capítulos, revisado por IA)
+- **Conteúdo**: O espanhol no mundo (1); Primeiros passos (7); Português e espanhol: diferenças (2); Leitura em espanhol (4). 6 experimentos novos. Textos em espanhol escritos para o livro; poemas de José Martí (1891) e Rubén Darío (1905) em domínio público.
+- **Enem** (texto do banco comparado por script com o caderno do Inep; erros de digitalização corrigidos): 2010 (91, 94), 2011 (92), 2012 (91, 92, 93), 2013 (95), 2014 (93, 94, 95), 2015 (91, 92, 94, 95), 2016 (91, 92, 94), 2017 (1, 2, 3, 5), 2019 (3, 4, 5), 2020 (1, 2), 2022 (2, 3).
+- **Corrigido na revisão**: exemplo de vosotros trocado de Sevilha (onde se usa muito ustedes) para Valladolid; lista de heterotônicos refeita (democracia, gaucho, elogio); resoluções do Enem 2017-1, 2020-2 e 2012-93 refeitas depois da leitura do texto completo.
+- **Simplificações avisadas**: sons aproximados com o português do Brasil; divisão entre hice e he hecho.
+- **Temas controversos**: linguagem inclusiva; causas da desigualdade na América Latina; número de desaparecidos argentinos (com a fonte de cada número).
+- **Pendências**: gramática e história literária por conhecimento geral; número de falantes (Instituto Cervantes, 2025) conferido em resumo de busca; pontuação do poema de Martí varia entre edições.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).

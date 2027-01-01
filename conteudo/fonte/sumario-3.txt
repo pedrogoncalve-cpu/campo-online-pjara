@@ -76,9 +76,9 @@ Temas globais em inglês | N3.1 | global-issues | O mesmo fato, quatro manchetes
 
 # E espanhol Espanhol LGG
 ## mundo O espanhol no mundo
-O espanhol no mundo | | paises-hispanos | | LGG401 LGG102 | 8
+O espanhol no mundo | | paises-hispanos | Onde se fala espanhol | LGG401 LGG102 | 8
 ## primeiros-passos Primeiros passos
-Sons, letras e saudações | E1.1 | | Escute e escolha: os sons do espanhol | LGG401 LGG402 | 6 7
+Sons, letras e saudações | E1.1 | | Letra e som em espanhol | LGG401 LGG402 | 6 7
 Números, horas e datas | E2.1 | numeros-en-espanol que-hora-es | | LGG401 | 6 7
 Artigos, contrações e substantivos | E2.1 | articulos-contracciones | | LGG401 | 6 7
 Verbos no presente | E2.1 | conjugacion-presente | | LGG401 | 6 7
@@ -86,7 +86,7 @@ Verbos no passado e no futuro | E2.4 | | Hice ou he hecho? | LGG401 | 6 7
 Pronomes e formas de tratamento | E2.4 | | Tú, vos ou usted? | LGG401 LGG402 | 6 7 8
 Muy, mucho e outros intensificadores | E2.3 | muy-mucho | | LGG401 | 6 7
 ## diferencas Português e espanhol: diferenças
-Falsos amigos | E1.1 | heterosemanticos | | LGG401 | 5
+Falsos amigos | E1.1 | heterosemanticos | O que o brasileiro entende | LGG401 | 5
 Heterogenéricos e heterotônicos | E2.3 | heterogenericos heterotonicos | | LGG401 | 5
 ## leitura Leitura em espanhol
 Estratégias de leitura e conectores | E3.1 P2.1 | marcadores-del-discurso | | LGG401 LGG103 | 5 6

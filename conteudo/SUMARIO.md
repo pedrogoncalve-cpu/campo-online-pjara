@@ -51,10 +51,10 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Sociologia | S | 7 | 23 | 23 | 23 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
 | Inglês | N | 4 | 16 | 13 | 16 |
-| Espanhol | E | 4 | 14 | 12 | 4 |
+| Espanhol | E | 4 | 14 | 12 | 6 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **529** |
+| **Total** | | **120** | **419** | **396** | **531** |
 
 ## Física
 
@@ -1005,35 +1005,35 @@ Matriz do Enem: Linguagens.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| E1.1 | O espanhol no mundo | – | paises-hispanos | – | LGG401, LGG102 | H8 | a fazer |
+| E1.1 | O espanhol no mundo | – | paises-hispanos | Onde se fala espanhol | LGG401, LGG102 | H8 | revisado por IA |
 
 ### E2. Primeiros passos
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| E2.1 | Sons, letras e saudações | E1.1 | – | Escute e escolha: os sons do espanhol | LGG401, LGG402 | H6, H7 | a fazer |
-| E2.2 | Números, horas e datas | E2.1 | numeros-en-espanol, que-hora-es | – | LGG401 | H6, H7 | a fazer |
-| E2.3 | Artigos, contrações e substantivos | E2.1 | articulos-contracciones | – | LGG401 | H6, H7 | a fazer |
-| E2.4 | Verbos no presente | E2.1 | conjugacion-presente | – | LGG401 | H6, H7 | a fazer |
-| E2.5 | Verbos no passado e no futuro | E2.4 | – | Hice ou he hecho? | LGG401 | H6, H7 | a fazer |
-| E2.6 | Pronomes e formas de tratamento | E2.4 | – | Tú, vos ou usted? | LGG401, LGG402 | H6, H7, H8 | a fazer |
-| E2.7 | Muy, mucho e outros intensificadores | E2.3 | muy-mucho | – | LGG401 | H6, H7 | a fazer |
+| E2.1 | Sons, letras e saudações | E1.1 | – | Letra e som em espanhol | LGG401, LGG402 | H6, H7 | revisado por IA |
+| E2.2 | Números, horas e datas | E2.1 | numeros-en-espanol, que-hora-es | – | LGG401 | H6, H7 | revisado por IA |
+| E2.3 | Artigos, contrações e substantivos | E2.1 | articulos-contracciones | – | LGG401 | H6, H7 | revisado por IA |
+| E2.4 | Verbos no presente | E2.1 | conjugacion-presente | – | LGG401 | H6, H7 | revisado por IA |
+| E2.5 | Verbos no passado e no futuro | E2.4 | – | Hice ou he hecho? | LGG401 | H6, H7 | revisado por IA |
+| E2.6 | Pronomes e formas de tratamento | E2.4 | – | Tú, vos ou usted? | LGG401, LGG402 | H6, H7, H8 | revisado por IA |
+| E2.7 | Muy, mucho e outros intensificadores | E2.3 | muy-mucho | – | LGG401 | H6, H7 | revisado por IA |
 
 ### E3. Português e espanhol: diferenças
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| E3.1 | Falsos amigos | E1.1 | heterosemanticos | – | LGG401 | H5 | a fazer |
-| E3.2 | Heterogenéricos e heterotônicos | E2.3 | heterogenericos, heterotonicos | – | LGG401 | H5 | a fazer |
+| E3.1 | Falsos amigos | E1.1 | heterosemanticos | O que o brasileiro entende | LGG401 | H5 | revisado por IA |
+| E3.2 | Heterogenéricos e heterotônicos | E2.3 | heterogenericos, heterotonicos | – | LGG401 | H5 | revisado por IA |
 
 ### E4. Leitura em espanhol
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| E4.1 | Estratégias de leitura e conectores | E3.1, P2.1 | marcadores-del-discurso | – | LGG401, LGG103 | H5, H6 | a fazer |
-| E4.2 | Gêneros textuais em espanhol | E4.1 | generos-en-espanol | – | LGG401, LGG103 | H6, H7 | a fazer |
-| E4.3 | Literatura e canção hispânicas | E4.2 | – | Um poema de Rubén Darío, verso a verso | LGG401, LGG602 | H7, H8 | a fazer |
-| E4.4 | América Latina: cultura, memória e diversidade | E4.2 | america-latina-temas | – | LGG102, LGG401 | H7, H8 | a fazer |
+| E4.1 | Estratégias de leitura e conectores | E3.1, P2.1 | marcadores-del-discurso | – | LGG401, LGG103 | H5, H6 | revisado por IA |
+| E4.2 | Gêneros textuais em espanhol | E4.1 | generos-en-espanol | – | LGG401, LGG103 | H6, H7 | revisado por IA |
+| E4.3 | Literatura e canção hispânicas | E4.2 | – | Um poema de Rubén Darío, verso a verso | LGG401, LGG602 | H7, H8 | revisado por IA |
+| E4.4 | América Latina: cultura, memória e diversidade | E4.2 | america-latina-temas | – | LGG102, LGG401 | H7, H8 | revisado por IA |
 
 ## Artes
 
