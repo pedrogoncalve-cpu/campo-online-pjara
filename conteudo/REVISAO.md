@@ -1106,6 +1106,14 @@ Capítulos: Estrutura fundiária e conflitos no campo; Agricultura familiar, agr
 - Enem: 2016-4, 2015-12, 2014-22 e 2016-29, com texto e gabarito do Inep.
 - **Pendências:** tarifa zero na Grande Fortaleza e situação dos lixões mudam rápido: reler a cada ano. Sem fotos, pelo mesmo motivo da Unidade 9.
 
+### Geografia, Unidade 11: Regionalização e desenvolvimento (revisado por IA, jan. 2027)
+- **Regionalizações do Brasil.** Divisões de 1942, 1970, 1988 e 2017 conferidas na revista Pesquisa Fapesp (lida) e em resumo de busca do IBGE. Geiger (1967; uma fonte data de 1964) e Santos e Silveira (2001) conferidos em resumo de busca. Corrigidos: abertura com data anterior à primeira divisão; aviso sobre estados que não existiam em 1942; rótulos sobrepostos em duas figuras.
+- **O Nordeste e o Ceará.** População, PIB, rendimento, energia eólica, Sudene, Banco do Nordeste e regiões de planejamento conferidos em resumo de busca. Retirada a afirmação de que os açudes ficavam em terra de fazendeiro (sem fonte direta). Áreas das regiões calculadas por script sobre a malha municipal.
+- **Desenvolvimento e desigualdade no mundo.** IDH de 2026, Gini, pobreza extrema, renda e riqueza mundiais conferidos em resumo de busca. Retirada a frase "poucos países perdem tanto" no IDH ajustado, que não se sustentava. Faixas do PNUD e data de Rostow são de conhecimento geral, sem página consultada.
+- Experimentos novos: "Mapa: cinco maneiras de dividir o Brasil", "Mapa: as regiões de planejamento do Ceará" e "A fatia de cada um" (três grupos, com aviso de que o Gini sai menor que o real). Desafios testados em todas as combinações.
+- Enem: 2012-36, 2013-37, 2020-51, 2011-12, 2019-90 e 2016-19, com texto e gabarito do Inep.
+- **Pendências para o professor:** a lista completa dos municípios de cada região de planejamento do Ceará foi conferida por inteiro em cinco regiões; nas outras, conferi a quantidade e parte dos nomes. Vale comparar com a lei. Dados de renda, IDH e pobreza mudam a cada ano.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).

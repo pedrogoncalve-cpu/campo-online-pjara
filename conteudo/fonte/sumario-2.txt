@@ -94,9 +94,9 @@ Transportes, comunicação e logística | G9.2 | transportes-e-logistica | Da fa
 Urbanização e rede urbana | G7.3 G9.2 | urbanizacao-brasil | Que serviço cabe na cidade? | CHS201 CHS206 | 18 19
 Problemas urbanos e direito à cidade | G10.1 | segregacao-urbana ilha-de-calor | A rua que alaga | CHS206 CHS304 CHS606 | 15 25 28
 ## regionalizacao Regionalização e desenvolvimento
-Regionalizações do Brasil | G1.4 | regionalizacoes-do-brasil | | CHS106 CHS203 | 6 9
+Regionalizações do Brasil | G1.4 | regionalizacoes-do-brasil | Mapa: cinco maneiras de dividir o Brasil | CHS106 CHS203 | 6 9
 O Nordeste e o Ceará | G11.1 G4.2 | | Mapa: as regiões de planejamento do Ceará | CHS203 CHS206 CHS606 | 6 9 26
-Desenvolvimento e desigualdade no mundo | G11.1 | idh-do-municipio | | CHS606 MAT104 | 9 25
+Desenvolvimento e desigualdade no mundo | G11.1 | idh-do-municipio | A fatia de cada um | CHS606 MAT104 | 9 25
 ## geopolitica Geopolítica
 Globalização e blocos econômicos | G9.4 H11.7 | globalizacao-e-blocos | | CHS202 CHS604 | 7 9 18
 Ordem mundial e conflitos atuais | G12.1 | conflitos-e-recursos | Mapa: quem está em cada organização | CHS603 CHS604 | 7 9 15
