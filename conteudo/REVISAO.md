@@ -914,6 +914,23 @@ Capítulo: Nacionalismos e imperialismo na África e na Ásia. Estado: revisado 
 
 **Pendências**: texto integral do Ato de Berlim e da ordem de von Trotha não lidos no original (tradução nossa a partir de reproduções); mortos do Congo, de Maji Maji e dos hererós são estimativas; áreas dos povos no mapa são aproximadas; fala de Yaa Asantewaa vem da tradição oral.
 
+## História, Unidade 10: Primeira República (`historia/primeira-republica`)
+Capítulos: A República oligárquica; Canudos e os conflitos no campo; Cangaço, secas e migrações; Operários, tenentes e modernistas. Estado: revisado por IA.
+
+**Erros corrigidos na revisão**
+- Comparecimento eleitoral: 1894 de 2,3% para 2,2% e 1930 de 5,6% para 5,7%. No experimento antigo "Quem podia votar no Brasil?", o rótulo agora separa quem votou (1894 e 1930) de quem tinha título (1945 em diante).
+- Degola: o texto apresenta os dados recentes (8,7% dos diplomas, quase tudo em 1900, 1912 e 1915) ao lado da visão clássica.
+- Poder de compra de 1914 a 1923: queda de 41% (1,71 ÷ 2,89), e não de dois terços, como aparece em parte das fontes.
+- Campos de 1932: retirados detalhes não confirmados (corte de cabelo, disenteria).
+- 18 do Forte: número marcado como incerto; mortos de 1924, maioria de civis.
+- Frases soltas dos slides ajustadas.
+
+**Conferido**: trechos de *Os sertões* e de "Canção de piratas" lidos no Wikisource; tabelas de comparecimento e de degola lidas nos artigos; contas de exemplos, questões e experimentos por script; as 9 questões novas do Enem (2010-13, 2011-22, 2011-43, 2015-18, 2018-71, 2018-84, 2019-80, 2022-58, 2022-76) comparadas com o caderno do Inep; gabaritos de 2015, 2018, 2019 e 2022 com o oficial, e os de 2010 e 2011 com o banco de questões e o caderno marcado.
+
+**Fontes consultadas**: Ricci e Zulini (2013) e Souza (2020), na Redalyc; *Pesquisa FAPESP*, ed. 287; Wikisource e Wikipédia em português (verbetes citados em cada capítulo); resumos de busca para os campos de 1932, o Caldeirão, a população de Canudos e a historiografia do cangaço; Natural Earth (mapas, domínio público).
+
+**Pendências**: gabarito oficial de 2011 não baixado; frase de Euclides sobre o seringueiro e a de Lobato sobre Anita Malfatti conferidas só em reproduções; mortos de Canudos, do Contestado, do Caldeirão e das secas são estimativas; bombardeio aéreo no Caldeirão é discutido; valores do seringueiro e salário de mulheres e crianças são suposições avisadas.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

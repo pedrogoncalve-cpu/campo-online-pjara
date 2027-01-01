@@ -45,7 +45,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Matemática | M | 13 | 45 | 39 | 105 |
 | Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 26 |
-| História | H | 12 | 44 | 33 | 54 |
+| História | H | 12 | 44 | 33 | 60 |
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **431** |
+| **Total** | | **120** | **419** | **396** | **437** |
 
 ## Física
 
@@ -611,10 +611,10 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| H10.1 | A República oligárquica | H8.4 | voto-no-brasil\* | O voto de cabresto e a comissão que decidia | CHS602, CHS606 | H9, H14, H24 | a fazer |
-| H10.2 | Canudos e os conflitos no campo | H9.1, H10.1 | guerra-de-canudos | O Caldeirão do Crato | CHS503, CHS601 | H13, H15 | a fazer |
-| H10.3 | Cangaço, secas e migrações | H10.1 | cangaco-e-lampiao, secas-e-retirantes | – | CHS201, CHS602, CHS606 | H8, H15, H27 | a fazer |
-| H10.4 | Operários, tenentes e modernistas | H10.1 | – | Linha do tempo: a crise dos anos 1920 | CHS404, CHS601 | H13, H15, H18 | a fazer |
+| H10.1 | A República oligárquica | H8.4 | voto-no-brasil\* | O voto de cabresto e a comissão que decidia; Presidentes da Primeira República | CHS602, CHS606 | H9, H14, H24 | revisado por IA |
+| H10.2 | Canudos e os conflitos no campo | H9.1, H10.1 | guerra-de-canudos | O Caldeirão do Crato; Mapa: conflitos no campo | CHS503, CHS601 | H13, H15 | revisado por IA |
+| H10.3 | Cangaço, secas e migrações | H10.1 | cangaco-e-lampiao, secas-e-retirantes | Os campos de 1932 no Ceará; A dívida do seringueiro | CHS201, CHS602, CHS606 | H8, H15, H27 | revisado por IA |
+| H10.4 | Operários, tenentes e modernistas | H10.1 | – | Linha do tempo: a crise dos anos 1920; Mapa da Coluna Prestes; As contas da família operária | CHS404, CHS601 | H13, H15, H18 | revisado por IA |
 
 ### H11. Século XX no mundo
 

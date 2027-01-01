@@ -37,10 +37,10 @@ Abolição e crise do Império | H6.3 H8.2 | abolicao-e-o-ceara | De que lei vei
 ## imperialismo Imperialismo
 Nacionalismos e imperialismo na África e na Ásia | H7.2 H4.1 | partilha-da-africa | Pelo Cabo ou por Suez?; Mapa: resistências na África; Um povo, várias fronteiras | CHS203 CHS204 | 7 9 15
 ## primeira-republica Primeira República
-A República oligárquica | H8.4 | *voto-no-brasil | O voto de cabresto e a comissão que decidia | CHS602 CHS606 | 9 14 24
-Canudos e os conflitos no campo | H9.1 H10.1 | guerra-de-canudos | O Caldeirão do Crato | CHS503 CHS601 | 13 15
-Cangaço, secas e migrações | H10.1 | cangaco-e-lampiao secas-e-retirantes | | CHS201 CHS602 CHS606 | 8 15 27
-Operários, tenentes e modernistas | H10.1 | | Linha do tempo: a crise dos anos 1920 | CHS404 CHS601 | 13 15 18
+A República oligárquica | H8.4 | *voto-no-brasil | O voto de cabresto e a comissão que decidia; Presidentes da Primeira República | CHS602 CHS606 | 9 14 24
+Canudos e os conflitos no campo | H9.1 H10.1 | guerra-de-canudos | O Caldeirão do Crato; Mapa: conflitos no campo | CHS503 CHS601 | 13 15
+Cangaço, secas e migrações | H10.1 | cangaco-e-lampiao secas-e-retirantes | Os campos de 1932 no Ceará; A dívida do seringueiro | CHS201 CHS602 CHS606 | 8 15 27
+Operários, tenentes e modernistas | H10.1 | | Linha do tempo: a crise dos anos 1920; Mapa da Coluna Prestes; As contas da família operária | CHS404 CHS601 | 13 15 18
 ## seculo-xx Século XX no mundo
 Primeira Guerra Mundial | H9.1 | primeira-guerra-mundial | | CHS503 CHS603 | 7 15
 Revolução Russa | H11.1 | revolucao-russa | | CHS401 CHS603 | 9 13 15
