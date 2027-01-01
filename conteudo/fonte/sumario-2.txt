@@ -63,7 +63,7 @@ Localização e coordenadas geográficas | G1.1 | coordenadas-geograficas | O po
 Movimentos da Terra e fusos horários | G1.2 | fuso-horario | Que horas são no Brasil?; Estações do ano: a Terra inclinada | CHS106 | 6 27
 Mapas: escala, projeções e curvas de nível | G1.2 M1.3 | projecao-de-mercator curvas-de-nivel *escala-do-mapa | Mapa temático e sensoriamento remoto; Anamorfose: o Brasil deformado | CHS106 | 6
 ## relevo Geologia e relevo
-Estrutura da Terra e placas tectônicas | G1.4 | placas-tectonicas | Monte um vulcão, um terremoto, uma cordilheira | CHS106 CNT201 | 6 26
+Estrutura da Terra e placas tectônicas | G1.4 | placas-tectonicas | Viagem ao centro da Terra; Monte um vulcão, um terremoto, uma cordilheira | CHS106 CNT201 | 6 26
 Rochas, relevo e solos | G2.1 | relevo-e-intemperismo *caatinga-e-erosao | O ciclo das rochas; Perfil do solo do sertão | CHS106 CHS206 | 26 27 29
 ## clima Clima
 Atmosfera e fatores do clima | G1.3 | climograma-do-sertao | | CHS106 | 6 27

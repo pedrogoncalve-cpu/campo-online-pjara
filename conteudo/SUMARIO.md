@@ -46,7 +46,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 26 |
 | História | H | 12 | 44 | 33 | 80 |
-| Geografia | G | 12 | 31 | 33 | 21 |
+| Geografia | G | 12 | 31 | 33 | 22 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **463** |
+| **Total** | | **120** | **419** | **396** | **464** |
 
 ## Física
 
@@ -655,8 +655,8 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| G2.1 | Estrutura da Terra e placas tectônicas | G1.4 | placas-tectonicas | Monte um vulcão, um terremoto, uma cordilheira | CHS106, CNT201 | H6, H26 | a fazer |
-| G2.2 | Rochas, relevo e solos | G2.1 | relevo-e-intemperismo, caatinga-e-erosao\* | O ciclo das rochas; Perfil do solo do sertão | CHS106, CHS206 | H26, H27, H29 | a fazer |
+| G2.1 | Estrutura da Terra e placas tectônicas | G1.4 | placas-tectonicas | Viagem ao centro da Terra; Monte um vulcão, um terremoto, uma cordilheira | CHS106, CNT201 | H6, H26 | revisado por IA |
+| G2.2 | Rochas, relevo e solos | G2.1 | relevo-e-intemperismo, caatinga-e-erosao\* | O ciclo das rochas; Perfil do solo do sertão | CHS106, CHS206 | H26, H27, H29 | revisado por IA |
 
 ### G3. Clima
 

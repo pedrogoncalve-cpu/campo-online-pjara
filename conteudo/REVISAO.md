@@ -988,6 +988,24 @@ Capítulos: Espaço, lugar, paisagem e território; Localização e coordenadas 
 
 **Pendências**: homologação da Terra Indígena Tapeba e horário de verão precisam de atualização; páginas do IBGE e do Inpe não abertas direto (fora da rede).
 
+## Geografia, Unidade 2: Geologia e relevo (`geografia/relevo`)
+Capítulos: Estrutura da Terra e placas tectônicas; Rochas, relevo e solos. Estado: revisado por IA.
+
+**Erros corrigidos na revisão**
+- Rochas e relevo: a análise que tratava tabuleiro litorâneo como planalto não batia com a classificação de Ross; trocada pela comparação entre a depressão sertaneja e o Pantanal.
+- Experimento das placas: água e manto corrigidos perto da fossa; raiz da cordilheira refeita.
+- Morte no tremor de Pacajus (1980): retirada a ideia de que a de Itacarambi (2007) foi a primeira do país, porque as fontes divergem.
+
+**Conferido**: contas das análises e questões por script (energia dos terremotos, abertura do Atlântico, massa de solo perdida); os 7 desafios têm solução e nenhum começa cumprido; questões do Enem (2011-6, 2012-29, 2015-30, 2017-86, 2020-59, 2020-84, 2021-71) comparadas com os cadernos do Inep.
+
+**Fontes consultadas**: Wikipédia em português (verbetes citados nos capítulos); resumos de busca para os sismos brasileiros, Haiti e Chile, pico do Cabugi, solos da caatinga (Embrapa), desertificação (Funceme), relevo do Ceará e inselbergs de Quixadá.
+
+**Pendências**: magnitudes dos sismos brasileiros variam entre fontes (Pacajus de 5,2 a 5,5); temperatura do núcleo é estimativa; páginas da Funceme e da Embrapa não abertas direto.
+
+## Fotos reais
+Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
+Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
