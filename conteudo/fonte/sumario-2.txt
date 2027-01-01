@@ -126,16 +126,16 @@ Montesquieu, liberalismo e o Estado de direito | I5.2 | separacao-dos-poderes | 
 Kant e o utilitarismo | I4.3 I2.4 | imperativo-categorico | O dilema do trem: dever ou consequência? | CHS501 CHS502 | 23
 ## contemporanea Filosofia contemporânea
 Hegel e Marx: história e dialética | I5.2 I6.1 | | Tese, antítese e síntese nos textos | CHS101 CHS401 | 1 15
-Nietzsche e a crítica dos valores | I6.1 | nietzsche | | CHS501 CHS504 | 1 23
-Existencialismo: Sartre e Simone de Beauvoir | I7.2 | sartre-existencialismo | | CHS501 CHS502 | 23 25
+Nietzsche e a crítica dos valores | I6.1 | nietzsche | Bom para quem? | CHS501 CHS504 | 1 23
+Existencialismo: Sartre e Simone de Beauvoir | I7.2 | sartre-existencialismo | Desculpa ou limite? | CHS501 CHS502 | 23 25
 Hannah Arendt e a Escola de Frankfurt | I7.1 H11.4 | hannah-arendt | | CHS303 CHS503 CHS602 | 21 23 24
-Foucault: poder e disciplina | I7.2 | foucault-panoptico | | CHS503 CHS504 | 14 15
-Paulo Freire e o pensamento latino-americano, africano e indígena | I7.1 | paulo-freire-educacao | Leituras: Ailton Krenak e a filosofia ubuntu | CHS501 CHS601 CHS102 | 3 4 25
+Foucault: poder e disciplina | I7.2 | foucault-panoptico | A torre que ninguém vê por dentro | CHS503 CHS504 | 14 15
+Paulo Freire e o pensamento latino-americano, africano e indígena | I7.1 | paulo-freire-educacao | Um rio, três olhares | CHS501 CHS601 CHS102 | 3 4 25
 ## hoje Ética e política hoje
-Justiça e bem comum | I6.1 I5.3 | justica-da-agua | | CHS501 CHS502 | 12 23 25
+Justiça e bem comum | I6.1 I5.3 | justica-da-agua | Antes de nascer | CHS501 CHS502 | 12 23 25
 Bioética, tecnologia e ambiente | I6.1 | etica-ambiental | Inteligência artificial: quem decide? | CHS301 CHS501 CHS504 | 20 23 30
 ## estetica Estética
-O belo, o gosto e a arte | I2.2 | estetica | | CHS101 LGG602 | 1 3
+O belo, o gosto e a arte | I2.2 | estetica | Isto é arte? | CHS101 LGG602 | 1 3
 
 # S sociologia Sociologia CHS
 ## introducao O que é Sociologia

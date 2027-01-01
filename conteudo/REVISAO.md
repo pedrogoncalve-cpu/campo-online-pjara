@@ -1159,6 +1159,35 @@ Capítulos: Estrutura fundiária e conflitos no campo; Agricultura familiar, agr
 - **Debates com as correntes:** leituras de Maquiavel; resistência ao tirano; quem ficou fora do contrato; liberais clássicos, igualitários, socialistas e republicanos; papel dos juízes.
 - Enem: 2012-31, 2013-10, 2015-26, 2018-52, 2012-7 e 2013-22.
 
+## Filosofia, Unidade 6: Ética moderna (`filosofia/etica`)
+Um capítulo: Kant e o utilitarismo. Experimento novo: O dilema do trem.
+- **Conferido em resumo de busca** (os artigos não abrem por aqui): Seara Filosófica (UFPel), PUCRS, USP, Unesp e Unicamp. Ideias de Kant, Bentham, Mill, Foot (1967) e Gilligan. Nada localizado sobre Harriet Taylor além do conhecimento geral: **pendência** conferir.
+- **Contas refeitas por script:** humilhação (40 × 0,2 − 6 = 2), apelido (30 × 0,3 − 7 = 2), ponte e praça (200 e 180).
+- **Debates com as correntes:** deontologia, utilitarismo de atos e de regras, virtudes e cuidado. No caso da alavanca, o experimento avisa que kantianos discordam entre si.
+- Enem: 2017-48 e 2017-85.
+
+## Filosofia, Unidade 7: Filosofia contemporânea (`filosofia/contemporanea`)
+Seis capítulos. Experimentos novos: Tese, antítese e síntese nos textos; Bom para quem?; Desculpa ou limite?; A torre que ninguém vê por dentro; Um rio, três olhares.
+- **Corrigido na revisão:** a fórmula “tese, antítese, síntese” aparece como apoio didático, com a origem em Chalybäus (1837); Habermas com as datas 1929–2026; ano de nascimento de Krenak retirado (as fontes divergem, 1953 ou 1954); ubuntu com a ressalva dos estudiosos à tradução “eu sou porque nós somos”.
+- **Temas controversos com as correntes:** marxismo (críticas liberais, históricas e internas), Nietzsche e o uso nazista, retrato de Eichmann (Arendt e Stangneth), papéis de gênero, poder em Foucault e a crítica de Habermas, Paulo Freire e o ensino explícito, etnofilosofia (Hountondji e Ramose).
+- **Contas refeitas por script:** taxas de mais-valia (200%, 233%, 350%, 150%, 300%) e meta de vacinação (36 crianças).
+- **Pendências:** os textos originais foram conhecidos por estudos e resumos de busca; a frase do prefácio de 1859 é tradução nossa; conferir em edição impressa.
+- Enem: 2013-15, 2016-37, 2021-87, 2015-42, 2016-15, 2022-47, 2013-24, 2022-57, 2009-54 e 2023-52.
+
+## Filosofia, Unidade 8: Ética e política hoje (`filosofia/hoje`)
+Dois capítulos. Experimentos novos: Antes de nascer; Inteligência artificial: quem decide?
+- **Corrigido na revisão:** retirado um dado da vida de Hans Jonas que não foi confirmado; ortotanásia com a norma do Conselho Federal de Medicina (Resolução 1.805/2006).
+- **Dados com fonte:** Tuskegee (1932–1972); Gender Shades (2018), erro de até 0,8% e de até 34,7%.
+- **Contas refeitas por script:** sociedades de Rawls, imposto do show, acerto por grupo (96,1% e 94,4%) e o maior corte sustentável de lenha (4%).
+- **Pendência:** o projeto de lei da inteligência artificial estava em discussão na Câmara em dezembro de 2026; atualizar quando for decidido.
+- Enem: 2017-60, 2017-64, 2014-12 e 2016-25.
+
+## Filosofia, Unidade 9: Estética (`filosofia/estetica`)
+Um capítulo: O belo, o gosto e a arte. Experimento novo: Isto é arte?
+- **Conferido em resumo de busca:** Hume e Kant (UFF, UFMA, USP, UFPR), Duchamp e Danto (UFMG, PUC-Rio, UFRJ). Bell, Tolstói e Bourdieu pelo conhecimento geral: **pendência** conferir em fonte.
+- **Debates:** gosto e classe social, arte e artesanato, arte pela arte e arte engajada.
+- Enem: 2019-40 e 2022-10.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).

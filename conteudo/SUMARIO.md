@@ -47,14 +47,14 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Biologia | B | 10 | 44 | 40 | 26 |
 | História | H | 12 | 44 | 33 | 80 |
 | Geografia | G | 12 | 31 | 33 | 38 |
-| Filosofia | I | 9 | 25 | 24 | 21 |
+| Filosofia | I | 9 | 25 | 24 | 26 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
 | Inglês | N | 4 | 16 | 13 | 5 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **493** |
+| **Total** | | **120** | **419** | **396** | **498** |
 
 ## Física
 
@@ -781,31 +781,31 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| I6.1 | Kant e o utilitarismo | I4.3, I2.4 | imperativo-categorico | O dilema do trem: dever ou consequência? | CHS501, CHS502 | H23 | a fazer |
+| I6.1 | Kant e o utilitarismo | I4.3, I2.4 | imperativo-categorico | O dilema do trem: dever ou consequência? | CHS501, CHS502 | H23 | revisado por IA |
 
 ### I7. Filosofia contemporânea
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| I7.1 | Hegel e Marx: história e dialética | I5.2, I6.1 | – | Tese, antítese e síntese nos textos | CHS101, CHS401 | H1, H15 | a fazer |
-| I7.2 | Nietzsche e a crítica dos valores | I6.1 | nietzsche | – | CHS501, CHS504 | H1, H23 | a fazer |
-| I7.3 | Existencialismo: Sartre e Simone de Beauvoir | I7.2 | sartre-existencialismo | – | CHS501, CHS502 | H23, H25 | a fazer |
-| I7.4 | Hannah Arendt e a Escola de Frankfurt | I7.1, H11.4 | hannah-arendt | – | CHS303, CHS503, CHS602 | H21, H23, H24 | a fazer |
-| I7.5 | Foucault: poder e disciplina | I7.2 | foucault-panoptico | – | CHS503, CHS504 | H14, H15 | a fazer |
-| I7.6 | Paulo Freire e o pensamento latino-americano, africano e indígena | I7.1 | paulo-freire-educacao | Leituras: Ailton Krenak e a filosofia ubuntu | CHS501, CHS601, CHS102 | H3, H4, H25 | a fazer |
+| I7.1 | Hegel e Marx: história e dialética | I5.2, I6.1 | – | Tese, antítese e síntese nos textos | CHS101, CHS401 | H1, H15 | revisado por IA |
+| I7.2 | Nietzsche e a crítica dos valores | I6.1 | nietzsche | Bom para quem? | CHS501, CHS504 | H1, H23 | revisado por IA |
+| I7.3 | Existencialismo: Sartre e Simone de Beauvoir | I7.2 | sartre-existencialismo | Desculpa ou limite? | CHS501, CHS502 | H23, H25 | revisado por IA |
+| I7.4 | Hannah Arendt e a Escola de Frankfurt | I7.1, H11.4 | hannah-arendt | – | CHS303, CHS503, CHS602 | H21, H23, H24 | revisado por IA |
+| I7.5 | Foucault: poder e disciplina | I7.2 | foucault-panoptico | A torre que ninguém vê por dentro | CHS503, CHS504 | H14, H15 | revisado por IA |
+| I7.6 | Paulo Freire e o pensamento latino-americano, africano e indígena | I7.1 | paulo-freire-educacao | Um rio, três olhares | CHS501, CHS601, CHS102 | H3, H4, H25 | revisado por IA |
 
 ### I8. Ética e política hoje
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| I8.1 | Justiça e bem comum | I6.1, I5.3 | justica-da-agua | – | CHS501, CHS502 | H12, H23, H25 | a fazer |
-| I8.2 | Bioética, tecnologia e ambiente | I6.1 | etica-ambiental | Inteligência artificial: quem decide? | CHS301, CHS501, CHS504 | H20, H23, H30 | a fazer |
+| I8.1 | Justiça e bem comum | I6.1, I5.3 | justica-da-agua | Antes de nascer | CHS501, CHS502 | H12, H23, H25 | revisado por IA |
+| I8.2 | Bioética, tecnologia e ambiente | I6.1 | etica-ambiental | Inteligência artificial: quem decide? | CHS301, CHS501, CHS504 | H20, H23, H30 | revisado por IA |
 
 ### I9. Estética
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| I9.1 | O belo, o gosto e a arte | I2.2 | estetica | – | CHS101, LGG602 | H1, H3 | a fazer |
+| I9.1 | O belo, o gosto e a arte | I2.2 | estetica | Isto é arte? | CHS101, LGG602 | H1, H3 | revisado por IA |
 
 ## Sociologia
 
