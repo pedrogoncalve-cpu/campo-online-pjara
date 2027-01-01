@@ -58,21 +58,21 @@ Estratégias de leitura | P2.1 | skimming-scanning | Que palavras carregam a ide
 Cognatos e falsos cognatos | N1.1 | false-friends | Confie no contexto | LGG403 | 5
 Formação de palavras em inglês | N1.2 | prefixes-suffixes | Monte a palavra | LGG403 | 5 6
 ## grammar Gramática em contexto
-Presente, passado e futuro simples | N1.1 | simple-tenses | | LGG403 | 6 7
+Presente, passado e futuro simples | N1.1 | simple-tenses | Quem carrega o tempo? | LGG403 | 6 7
 Tempos contínuos e perfeitos | N2.1 | | A linha do tempo dos verbos | LGG403 | 6 7
-Pronomes e referência | N2.1 | reference-pronouns | | LGG403 LGG103 | 6 7
-Verbos modais | N2.1 | modal-verbs | | LGG403 | 6 7
-Phrasal verbs e expressões idiomáticas | N2.1 | phrasal-verbs | | LGG403 | 5
+Pronomes e referência | N2.1 | reference-pronouns | Troque o nome pelo pronome | LGG403 LGG103 | 6 7
+Verbos modais | N2.1 | modal-verbs | Qual é a força do aviso? | LGG403 | 6 7
+Phrasal verbs e expressões idiomáticas | N2.1 | phrasal-verbs | Uma partícula muda tudo | LGG403 | 5
 Conectivos, comparações e condicionais | N2.1 | | If: a condição e o resultado | LGG403 LGG103 | 6 7
 Voz passiva e discurso indireto | N2.2 | | Quem fez? Da ativa à passiva | LGG403 | 6 7
 ## genres Gêneros textuais
-Notícias, anúncios e redes sociais | N1.1 | english-genres | | LGG403 LGG103 | 6 7
-Charges, cartuns e campanhas | N3.1 | cartoons-and-campaigns | | LGG403 LGG302 | 6 7
-Rótulos, instruções e infográficos | N3.1 | pesticide-label water-infographic | | LGG403 CNT104 | 6 7
+Notícias, anúncios e redes sociais | N1.1 | english-genres | Que pistas entregam o gênero? | LGG403 LGG103 | 6 7
+Charges, cartuns e campanhas | N3.1 | cartoons-and-campaigns | Quem faz a piada? | LGG403 LGG302 | 6 7
+Rótulos, instruções e infográficos | N3.1 | pesticide-label water-infographic | Leia o rótulo antes de tomar | LGG403 CNT104 | 6 7
 Poemas e canções | N3.1 | | Leia o poema verso a verso | LGG403 LGG602 | 7 8
 ## society Inglês e sociedade
 O inglês no mundo | N1.2 | anglicisms | Mapa: onde e como se fala inglês | LGG401 LGG403 | 8
-Temas globais em inglês | N3.1 | global-issues | | LGG403 LGG303 | 7 8
+Temas globais em inglês | N3.1 | global-issues | O mesmo fato, quatro manchetes | LGG403 LGG303 | 7 8
 
 # E espanhol Espanhol LGG
 ## mundo O espanhol no mundo

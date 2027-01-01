@@ -1262,6 +1262,23 @@ Três capítulos. Experimentos novos: Que palavras carregam a ideia?; Confie no 
 - **Pendências:** dados das cisternas (16 mil litros, 2003) pelo conhecimento geral.
 - Enem: 2018-1, 2016-91, 2013-92, 2017-2, 2016-95 e 2022-4.
 
+## Inglês, Unidade 2: Gramática em contexto (7 capítulos, revisado por IA)
+- **Conteúdo**: tempos simples; contínuos e perfeitos; pronomes; modais; phrasal verbs e expressões; conectivos e condicionais; passiva e discurso indireto. Textos em inglês escritos para o livro. 7 experimentos novos.
+- **Enem**: 2012 (93), 2013 (91), 2014 (91), 2015 (91 e 94), 2017 (1 e 4), 2019 (1, 2 e 4), 2021 (1 e 3, lidas na imagem da prova), 2022 (1 e 2). Textos conferidos no caderno do Inep.
+- **Corrigido na revisão**: ampliados os 7 capítulos (perguntas com who/what, used to, have been + -ing, mine/one, modais com passado, conectivo implícito, perguntas indiretas).
+- **Pendência**: a gramática foi escrita por conhecimento geral; nenhum livro foi consultado.
+
+## Inglês, Unidade 3: Gêneros textuais (4 capítulos, revisado por IA)
+- **Conteúdo**: notícias, anúncios e redes; charges, cartuns e campanhas; rótulos, instruções e infográficos; poemas e canções. 4 experimentos novos. Poema de Emily Dickinson em domínio público, na versão de 1891.
+- **Enem**: 2010 (91 e 94), 2012 (92), 2014 (93), 2016 (92), 2018 (2), 2020 (4), 2021 (4). As descrições de cartuns e cartazes, entre colchetes, são nossas e estão avisadas.
+- **Pendências**: rótulos e anúncios são fictícios, avisados; o poema foi conferido em resumo de busca; uso mundial da água (70, 19 e 11%) são valores aproximados da FAO, a conferir na Aquastat.
+
+## Inglês, Unidade 4: Inglês e sociedade (2 capítulos, revisado por IA)
+- **Conteúdo**: o inglês no mundo (poder, variedades, estrangeirismos) e temas globais (campo lexical, enquadramento, fato e opinião). 2 experimentos novos.
+- **Enem**: 2012 (91), 2014 (95), 2018 (3), 2023 (3).
+- **Temas controversos**: língua franca como ponte ou imperialismo linguístico; estrangeirismos; nomes dados a migrantes. Apresentadas as posições.
+- **Pendências**: número de falantes conferido em resumo de busca; os três círculos de Kachru e a história da expansão, por conhecimento geral.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).

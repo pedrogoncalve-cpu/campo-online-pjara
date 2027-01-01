@@ -50,11 +50,11 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Filosofia | I | 9 | 25 | 24 | 26 |
 | Sociologia | S | 7 | 23 | 23 | 23 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
-| Inglês | N | 4 | 16 | 13 | 8 |
+| Inglês | N | 4 | 16 | 13 | 16 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **521** |
+| **Total** | | **120** | **419** | **396** | **529** |
 
 ## Física
 
@@ -973,29 +973,29 @@ Matriz do Enem: Linguagens.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| N2.1 | Presente, passado e futuro simples | N1.1 | simple-tenses | – | LGG403 | H6, H7 | a fazer |
-| N2.2 | Tempos contínuos e perfeitos | N2.1 | – | A linha do tempo dos verbos | LGG403 | H6, H7 | a fazer |
-| N2.3 | Pronomes e referência | N2.1 | reference-pronouns | – | LGG403, LGG103 | H6, H7 | a fazer |
-| N2.4 | Verbos modais | N2.1 | modal-verbs | – | LGG403 | H6, H7 | a fazer |
-| N2.5 | Phrasal verbs e expressões idiomáticas | N2.1 | phrasal-verbs | – | LGG403 | H5 | a fazer |
-| N2.6 | Conectivos, comparações e condicionais | N2.1 | – | If: a condição e o resultado | LGG403, LGG103 | H6, H7 | a fazer |
-| N2.7 | Voz passiva e discurso indireto | N2.2 | – | Quem fez? Da ativa à passiva | LGG403 | H6, H7 | a fazer |
+| N2.1 | Presente, passado e futuro simples | N1.1 | simple-tenses | Quem carrega o tempo? | LGG403 | H6, H7 | revisado por IA |
+| N2.2 | Tempos contínuos e perfeitos | N2.1 | – | A linha do tempo dos verbos | LGG403 | H6, H7 | revisado por IA |
+| N2.3 | Pronomes e referência | N2.1 | reference-pronouns | Troque o nome pelo pronome | LGG403, LGG103 | H6, H7 | revisado por IA |
+| N2.4 | Verbos modais | N2.1 | modal-verbs | Qual é a força do aviso? | LGG403 | H6, H7 | revisado por IA |
+| N2.5 | Phrasal verbs e expressões idiomáticas | N2.1 | phrasal-verbs | Uma partícula muda tudo | LGG403 | H5 | revisado por IA |
+| N2.6 | Conectivos, comparações e condicionais | N2.1 | – | If: a condição e o resultado | LGG403, LGG103 | H6, H7 | revisado por IA |
+| N2.7 | Voz passiva e discurso indireto | N2.2 | – | Quem fez? Da ativa à passiva | LGG403 | H6, H7 | revisado por IA |
 
 ### N3. Gêneros textuais
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| N3.1 | Notícias, anúncios e redes sociais | N1.1 | english-genres | – | LGG403, LGG103 | H6, H7 | a fazer |
-| N3.2 | Charges, cartuns e campanhas | N3.1 | cartoons-and-campaigns | – | LGG403, LGG302 | H6, H7 | a fazer |
-| N3.3 | Rótulos, instruções e infográficos | N3.1 | pesticide-label, water-infographic | – | LGG403, CNT104 | H6, H7 | a fazer |
-| N3.4 | Poemas e canções | N3.1 | – | Leia o poema verso a verso | LGG403, LGG602 | H7, H8 | a fazer |
+| N3.1 | Notícias, anúncios e redes sociais | N1.1 | english-genres | Que pistas entregam o gênero? | LGG403, LGG103 | H6, H7 | revisado por IA |
+| N3.2 | Charges, cartuns e campanhas | N3.1 | cartoons-and-campaigns | Quem faz a piada? | LGG403, LGG302 | H6, H7 | revisado por IA |
+| N3.3 | Rótulos, instruções e infográficos | N3.1 | pesticide-label, water-infographic | Leia o rótulo antes de tomar | LGG403, CNT104 | H6, H7 | revisado por IA |
+| N3.4 | Poemas e canções | N3.1 | – | Leia o poema verso a verso | LGG403, LGG602 | H7, H8 | revisado por IA |
 
 ### N4. Inglês e sociedade
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| N4.1 | O inglês no mundo | N1.2 | anglicisms | Mapa: onde e como se fala inglês | LGG401, LGG403 | H8 | a fazer |
-| N4.2 | Temas globais em inglês | N3.1 | global-issues | – | LGG403, LGG303 | H7, H8 | a fazer |
+| N4.1 | O inglês no mundo | N1.2 | anglicisms | Mapa: onde e como se fala inglês | LGG401, LGG403 | H8 | revisado por IA |
+| N4.2 | Temas globais em inglês | N3.1 | global-issues | O mesmo fato, quatro manchetes | LGG403, LGG303 | H7, H8 | revisado por IA |
 
 ## Espanhol
 
