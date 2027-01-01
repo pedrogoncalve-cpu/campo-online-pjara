@@ -1074,6 +1074,21 @@ Capítulos: Crescimento e transição demográfica; Estrutura da população bra
 
 **Pendências**: a distribuição por faixa de 5 anos nas pirâmides é aproximada (só as somas por cor são as do IBGE). A projeção do experimento é ilustrativa e não inclui migração. O efeito da imigração sobre salários está descrito em termos gerais, sem estudo específico citado.
 
+## Geografia, Unidade 8: Espaço agrário (`geografia/agrario`)
+Capítulos: Estrutura fundiária e conflitos no campo; Agricultura familiar, agronegócio e agroecologia. Estado: revisado por IA.
+
+**Erros corrigidos na revisão**
+- Merenda: o mínimo para a agricultura familiar é 45% desde 2026 (Lei 15.226/2025); a questão antiga do experimento "Agricultura familiar" ainda dizia 30% e foi atualizada.
+- "70% dos alimentos vêm da agricultura familiar" não entra como dado: não há estudo de origem conhecido (Hoffmann, 2014); o capítulo explica o problema e usa o Censo (23% do valor).
+- "A maioria dos agricultores familiares vende a produção" trocado por dado do Censo; a origem do nome "grileiro" passou a ser apresentada como a explicação mais conhecida.
+- Referência do artigo sobre o Caldeirão corrigida (Silva e Pinho, 2017); rótulo do gráfico da concentração, que tocava a linha, foi afastado.
+
+**Conferido**: contas das análises e das questões; os 4 desafios têm solução e nenhum começa cumprido; questões do Enem (2009-79, 2013-30, 2018-86, 2022-59) lidas nos cadernos do Inep; foto com licença livre (CC BY 3.0 BR).
+
+**Fontes consultadas**: Wikipédia em português; em resumo de busca: IBGE (Censo Agropecuário 2017), Incra (2025), CPT (2026), STF (ADI 3.865), Conab, Mapa, Anda, MapBiomas (RAD 2025), Hoffmann (2014), Ponisio e outros (2015), Embrapa.
+
+**Pendências**: o mapa dos destaques da agropecuária usa áreas esquemáticas. Os valores do caminho do alimento são ilustrativos. As estimativas de perdas (30% a 45%) têm medição fraca, e o texto avisa.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).

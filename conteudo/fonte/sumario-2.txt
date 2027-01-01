@@ -83,7 +83,7 @@ Crescimento e transição demográfica | | transicao-demografica | A família e 
 Estrutura da população brasileira | G7.1 | piramide-etaria | O Censo 2022 do seu município | CHS201 MAT406 | 6 8
 Migrações e refugiados | G7.1 | migracoes-e-refugiados | A conta da população | CHS201 CHS605 | 8 15 25
 ## agrario Espaço agrário
-Estrutura fundiária e conflitos no campo | H12.5 | estrutura-fundiaria | | CHS204 CHS606 | 10 15 19
+Estrutura fundiária e conflitos no campo | H12.5 | estrutura-fundiaria | A terra cumpre a função social? | CHS204 CHS606 | 10 15 19
 Agricultura familiar, agronegócio e agroecologia | G8.1 | agricultura-familiar | O caminho do alimento até o prato | CHS301 CHS302 CHS402 | 18 19 28
 ## industria Indústria, energia e transportes
 Industrialização no mundo | H7.2 | | Fordismo ou toyotismo? | CHS202 CHS403 | 16 18

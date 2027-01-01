@@ -46,7 +46,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 26 |
 | História | H | 12 | 44 | 33 | 80 |
-| Geografia | G | 12 | 31 | 33 | 28 |
+| Geografia | G | 12 | 31 | 33 | 29 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **470** |
+| **Total** | | **120** | **419** | **396** | **471** |
 
 ## Física
 
@@ -699,8 +699,8 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| G8.1 | Estrutura fundiária e conflitos no campo | H12.5 | estrutura-fundiaria | – | CHS204, CHS606 | H10, H15, H19 | a fazer |
-| G8.2 | Agricultura familiar, agronegócio e agroecologia | G8.1 | agricultura-familiar | O caminho do alimento até o prato | CHS301, CHS302, CHS402 | H18, H19, H28 | a fazer |
+| G8.1 | Estrutura fundiária e conflitos no campo | H12.5 | estrutura-fundiaria | A terra cumpre a função social? | CHS204, CHS606 | H10, H15, H19 | revisado por IA |
+| G8.2 | Agricultura familiar, agronegócio e agroecologia | G8.1 | agricultura-familiar | O caminho do alimento até o prato | CHS301, CHS302, CHS402 | H18, H19, H28 | revisado por IA |
 
 ### G9. Indústria, energia e transportes
 
