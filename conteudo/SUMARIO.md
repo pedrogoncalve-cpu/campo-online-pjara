@@ -46,7 +46,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 26 |
 | História | H | 12 | 44 | 33 | 80 |
-| Geografia | G | 12 | 31 | 33 | 36 |
+| Geografia | G | 12 | 31 | 33 | 38 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **478** |
+| **Total** | | **120** | **419** | **396** | **480** |
 
 ## Física
 
@@ -730,8 +730,8 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| G12.1 | Globalização e blocos econômicos | G9.4, H11.7 | globalizacao-e-blocos | – | CHS202, CHS604 | H7, H9, H18 | a fazer |
-| G12.2 | Ordem mundial e conflitos atuais | G12.1 | conflitos-e-recursos | Mapa: quem está em cada organização | CHS603, CHS604 | H7, H9, H15 | a fazer |
+| G12.1 | Globalização e blocos econômicos | G9.4, H11.7 | globalizacao-e-blocos | Por onde a mercadoria entra? | CHS202, CHS604 | H7, H9, H18 | revisado por IA |
+| G12.2 | Ordem mundial e conflitos atuais | G12.1 | conflitos-e-recursos | Mapa: quem está em cada organização; Aprova ou veta? | CHS603, CHS604 | H7, H9, H15 | revisado por IA |
 
 ## Filosofia
 

@@ -1114,6 +1114,13 @@ Capítulos: Estrutura fundiária e conflitos no campo; Agricultura familiar, agr
 - Enem: 2012-36, 2013-37, 2020-51, 2011-12, 2019-90 e 2016-19, com texto e gabarito do Inep.
 - **Pendências para o professor:** a lista completa dos municípios de cada região de planejamento do Ceará foi conferida por inteiro em cinco regiões; nas outras, conferi a quantidade e parte dos nomes. Vale comparar com a lei. Dados de renda, IDH e pobreza mudam a cada ano.
 
+### Geografia, Unidade 12: Geopolítica (revisado por IA, jan. 2027)
+- **Globalização e blocos econômicos.** Mercosul, União Europeia, euro, Brexit, OMC, tarifas de 2025 e 2026 e acordo Mercosul–União Europeia conferidos em resumo de busca. As três ideias de Milton Santos foram conferidas em resenhas, não no livro. O caso Uruguai–China ficou datado (2021 a 2023).
+- **Ordem mundial e conflitos atuais.** Votações da ONU, gasto militar (Sipri), número de conflitos (Prio e Uppsala), deslocados (Acnur), terras raras (ANM) e situação dos conflitos conferidos em resumo de busca. Ucrânia, Gaza e Venezuela separam fatos de interpretações. Corrigidos: opção E da questão 69 de 2022, que estava sem o artigo; explicação da questão 53 de 2019, que confundia energia nuclear com arma nuclear; regra de maioria da Assembleia Geral.
+- Experimentos novos: "Por onde a mercadoria entra?" (tarifa comum igual à média, com aviso), "Mapa: quem está em cada organização" e "Aprova ou veta?". Desafios testados em todas as combinações.
+- Enem: 2022-62, 2023-85, 2019-53 e 2022-69, com texto e gabarito do Inep.
+- **Pendências:** é a unidade que envelhece mais depressa. Reler a cada semestre a tabela de conflitos, os membros dos grupos (a Arábia Saudita no Brics varia conforme a fonte) e a situação do acordo Mercosul–União Europeia.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).

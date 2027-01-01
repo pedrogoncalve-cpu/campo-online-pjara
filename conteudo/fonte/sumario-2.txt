@@ -98,8 +98,8 @@ Regionalizações do Brasil | G1.4 | regionalizacoes-do-brasil | Mapa: cinco man
 O Nordeste e o Ceará | G11.1 G4.2 | | Mapa: as regiões de planejamento do Ceará | CHS203 CHS206 CHS606 | 6 9 26
 Desenvolvimento e desigualdade no mundo | G11.1 | idh-do-municipio | A fatia de cada um | CHS606 MAT104 | 9 25
 ## geopolitica Geopolítica
-Globalização e blocos econômicos | G9.4 H11.7 | globalizacao-e-blocos | | CHS202 CHS604 | 7 9 18
-Ordem mundial e conflitos atuais | G12.1 | conflitos-e-recursos | Mapa: quem está em cada organização | CHS603 CHS604 | 7 9 15
+Globalização e blocos econômicos | G9.4 H11.7 | globalizacao-e-blocos | Por onde a mercadoria entra? | CHS202 CHS604 | 7 9 18
+Ordem mundial e conflitos atuais | G12.1 | conflitos-e-recursos | Mapa: quem está em cada organização; Aprova ou veta? | CHS603 CHS604 | 7 9 15
 
 # I filosofia Filosofia CHS
 ## origem Origem da filosofia
