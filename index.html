@@ -34,6 +34,7 @@ a{color:inherit}
 .btn.p{background:var(--red);color:#fff;box-shadow:0 8px 22px rgba(200,16,46,.28)}
 .btn.s{background:var(--ink);color:#fff}
 .btn.g{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn.o{background:#f2b705;color:var(--ink)}
 .btn.sm{min-height:40px;padding:0 16px;font-size:14px}
 /* hero */
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:34px 0 60px}
@@ -43,6 +44,7 @@ h1{font:800 clamp(40px,6.4vw,72px)/1.0 Inter;letter-spacing:-.05em;margin:14px 0
 h1 span{color:var(--red)}
 .lead{font-size:clamp(17px,2.1vw,20px);color:var(--soft);max-width:34em}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cta .btn{font-size:17px;min-height:54px;padding:0 26px}.c2{margin-top:12px}.c2 .btn{font-size:15px;min-height:44px;padding:0 18px}
 .note{margin-top:14px;font-size:13px;color:var(--soft)}
 .art{position:relative;aspect-ratio:1;max-width:480px;justify-self:center;width:100%}
 .art::before{content:"";position:absolute;inset:6% 0 0 6%;border-radius:50%;background:var(--cream)}
@@ -95,7 +97,7 @@ footer .fe span{color:var(--red)}
 @media(max-width:860px){
  .nav nav{display:none}
  .hero{grid-template-columns:1fr;padding-top:10px}
- .art{max-width:360px;order:-1}
+ .art{max-width:210px;order:-1}.art .badge{transform:scale(.82)}.art .b1{left:-78px;top:6%}.art .b2{right:-84px}.hero{gap:16px}.cta{margin-top:20px;gap:10px}.cta:not(.c2){display:grid;grid-template-columns:1fr}.cta:not(.c2) .btn{justify-content:center}.c2{margin-top:10px}
  .strip .wrap{grid-template-columns:1fr 1fr}
  .mission,.cards{grid-template-columns:1fr}
  .who{grid-template-columns:1fr 1fr}
@@ -118,18 +120,19 @@ footer .fe span{color:var(--red)}
   <div>
    <span class="kick">Educação do campo · Enem</span>
    <h1>A ciência que <span>nasce da terra.</span></h1>
-   <p class="lead">O Lab do Campo é um laboratório no bolso para estudantes de escolas do campo: simulações e experimentos de todas as disciplinas do ensino médio, feitos a partir da realidade da roça e preparados para o Enem.</p>
-   <div class="cta"><a class="btn p" href="app.html">★ Começar a estudar</a> <a class="btn p" href="enem/" style="margin-left:8px">📝 Questões do Enem resolvidas</a><a class="btn g" href="#missao">Conhecer a proposta</a></div>
+   <p class="lead">O Lab do Campo é um laboratório no bolso para estudantes de escolas do campo: um livro digital, experimentos para mexer e aulas em slides, feitos a partir da realidade da roça e preparados para o Enem.</p>
+   <div class="cta"><a class="btn p" href="app.html#estudar">Estudar</a><a class="btn s" href="app.html#experimentos">Experimentos</a><a class="btn o" href="app.html#aulas">Modo aula</a></div>
+   <div class="cta c2"><a class="btn g" href="enem/">Questões do Enem resolvidas</a><a class="btn g" href="#missao">Conhecer a proposta</a></div>
    <p class="note">Funciona no navegador do celular e pode ser instalado como app. Depois de aberto, funciona até sem internet.</p>
   </div>
-  <div class="art"><img src="campina.webp" alt="Campina, o galo-de-campina mascote do Lab do Campo"><div class="badge b1"><b>384</b> experimentos</div><div class="badge b2">★ funciona offline</div></div>
+  <div class="art"><img src="campina.webp" alt="Campina, o galo-de-campina mascote do Lab do Campo"><div class="badge b1"><b>396</b> experimentos</div><div class="badge b2">★ funciona offline</div></div>
  </div>
 </div>
 
 <div class="strip"><div class="wrap">
- <div><big>384</big><span>simulações e experimentos</span></div>
+ <div><big>396</big><span>simulações e experimentos</span></div>
  <div><big>13</big><span>disciplinas do ensino médio</span></div>
- <div><big>3.840</big><span>questões no estilo do Enem</span></div>
+ <div><big>3.960</big><span>questões no estilo do Enem</span></div>
  <div><big>0</big><span>megas de internet depois de instalado</span></div>
 </div></div>
 
@@ -158,8 +161,8 @@ footer .fe span{color:var(--red)}
 
 <section id="disciplinas"><div class="wrap">
  <div class="sh"><span class="kick">Disciplinas</span><h2>Todo o ensino médio, <span>da roça ao Enem.</span></h2></div>
- <div class="area"><h4>Ciências da Natureza</h4><div class="disc"><span>Física<em>70</em></span><span>Biologia<em>39</em></span><span>Química<em>35</em></span></div></div>
- <div class="area"><h4>Matemática</h4><div class="disc"><span>Matemática<em>36</em></span></div></div>
+ <div class="area"><h4>Ciências da Natureza</h4><div class="disc"><span>Física<em>75</em></span><span>Biologia<em>40</em></span><span>Química<em>38</em></span></div></div>
+ <div class="area"><h4>Matemática</h4><div class="disc"><span>Matemática<em>39</em></span></div></div>
  <div class="area"><h4>Ciências Humanas</h4><div class="disc"><span>História<em>33</em></span><span>Geografia<em>33</em></span><span>Filosofia<em>24</em></span><span>Sociologia<em>23</em></span></div></div>
  <div class="area"><h4>Linguagens</h4><div class="disc"><span>Português<em>28</em></span><span>Artes<em>20</em></span><span>Educação Física<em>18</em></span><span>Inglês<em>13</em></span><span>Espanhol<em>12</em></span></div></div>
 </div></section>

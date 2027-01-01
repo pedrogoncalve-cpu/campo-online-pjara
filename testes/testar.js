@@ -57,8 +57,8 @@ let falhas = 0; const falha = (...a) => { falhas++; console.log('FALHA', ...a) }
     r.o.forEach(x => falha(x)); console.log('cenas', r.n); await p.context().close()
   }
   if (faz('paginas')) {
-    const p = await nova(360); await p.goto(U); await p.waitForSelector('.grid'); const ids = await p.evaluate(() => LAB.SIMS.map(s => s.id));
-    for (const h of ['inicio', 'simulado', 'jornada', 'trilha', 'turma', 'professor', 'enviar', 'bncc', 'aval', 'roteiro?s=' + ids[0]]) { await p.evaluate(h => { location.hash = '#' + h }, h); await p.waitForTimeout(350); await ver(p, '#' + h) }
+    const p = await nova(360); await p.goto(U + '#experimentos'); await p.waitForSelector('.grid'); const ids = await p.evaluate(() => LAB.SIMS.map(s => s.id));
+    for (const h of ['inicio', 'experimentos', 'aulas', 'simulado', 'jornada', 'trilha', 'turma', 'professor', 'enviar', 'bncc', 'aval', 'roteiro?s=' + ids[0]]) { await p.evaluate(h => { location.hash = '#' + h }, h); await p.waitForTimeout(350); await ver(p, '#' + h) }
     const [pi, pn] = (process.env.PARTE || '1/1').split('/').map(Number);
     for (const id of ids.filter((_, i) => i % pn === pi - 1)) { await p.evaluate(h => { location.hash = '#' + h }, id); await p.waitForTimeout(110); const t = await p.evaluate(id => { const s = LAB.sim(id), h = document.querySelector('h1'); return !!document.getElementById('sc') && h && document.querySelectorAll('.qq').length > 0 }, id); if (!t) falha(id, 'página do experimento não abriu'); await ver(p, '#' + id) }
     console.log('páginas', ids.length); await p.context().close()
