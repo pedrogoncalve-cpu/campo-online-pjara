@@ -50,11 +50,11 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Filosofia | I | 9 | 25 | 24 | 26 |
 | Sociologia | S | 7 | 23 | 23 | 23 |
 | Português e Literatura | P | 8 | 44 | 28 | 88 |
-| Inglês | N | 4 | 16 | 13 | 5 |
+| Inglês | N | 4 | 16 | 13 | 8 |
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **518** |
+| **Total** | | **120** | **419** | **396** | **521** |
 
 ## Física
 
@@ -965,9 +965,9 @@ Matriz do Enem: Linguagens.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| N1.1 | Estratégias de leitura | P2.1 | skimming-scanning | – | LGG403, LGG103 | H5, H6 | a fazer |
-| N1.2 | Cognatos e falsos cognatos | N1.1 | false-friends | – | LGG403 | H5 | a fazer |
-| N1.3 | Formação de palavras em inglês | N1.2 | prefixes-suffixes | – | LGG403 | H5, H6 | a fazer |
+| N1.1 | Estratégias de leitura | P2.1 | skimming-scanning | Que palavras carregam a ideia? | LGG403, LGG103 | H5, H6 | revisado por IA |
+| N1.2 | Cognatos e falsos cognatos | N1.1 | false-friends | Confie no contexto | LGG403 | H5 | revisado por IA |
+| N1.3 | Formação de palavras em inglês | N1.2 | prefixes-suffixes | Monte a palavra | LGG403 | H5, H6 | revisado por IA |
 
 ### N2. Gramática em contexto
 

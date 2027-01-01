@@ -1253,6 +1253,15 @@ Dois capítulos. Experimentos novos: Que óculos serve para esta cena?; Derrube 
 - **Pendências:** as obras dos intérpretes foram apresentadas pelo conhecimento geral, sem consulta aos livros.
 - Enem: 2015-14, 2018-9, 2018-70 e 2022-51.
 
+## Inglês, Unidade 1: Estratégias e vocabulário (`ingles/reading`)
+Três capítulos. Experimentos novos: Que palavras carregam a ideia?; Confie no contexto; Monte a palavra.
+- **Textos em inglês:** escritos para o livro (cisterna, carta da universitária, oficina de consertos), com trechos marcados em `lang="en"` para o leitor de tela. Os do Enem foram copiados do caderno oficial.
+- **Corrigido na revisão:** exemplo de *-ed* como adjetivo (usava *broken*, que é irregular); fonte da questão de 2018 conferida na imagem do caderno; tabela de falsos cognatos que passava da tela do celular.
+- **Simplificação avisada:** nem toda combinação de peças existe; o experimento responde "não se usa".
+- **Dados com fonte:** origem do vocabulário (Finkenstaedt e Wolff, 1973: 29% latim, 29% francês, 26% germânicas), lido em resumo de busca.
+- **Pendências:** dados das cisternas (16 mil litros, 2003) pelo conhecimento geral.
+- Enem: 2018-1, 2016-91, 2013-92, 2017-2, 2016-95 e 2022-4.
+
 ## Fotos reais
 Regra aprovada pelo professor em janeiro de 2027: no máximo 1 ou 2 por capítulo, só quando a foto ensina o que o desenho não mostra. Só domínio público ou licença que permita uso comercial, com autor, ano, página de origem e licença na legenda. Arquivos em `conteudo/<disciplina>/<unidade>/fotos/`, webp de até 960 px.
 Primeiras: Castanhão cheio, meridiano de Greenwich, mapa de Mercator e cultivo em curvas de nível (Cartografia); falha de San Andreas e monólitos de Quixadá (Geologia e relevo).
