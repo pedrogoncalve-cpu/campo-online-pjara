@@ -898,6 +898,22 @@ Capítulos: Independência e Primeiro Reinado; Regências e Segundo Reinado; Gue
 
 **Pendências**: série do café de Hélio Schlittler Silva vista só em reproduções; dia da morte de Tristão Gonçalves (30 ou 31/10/1824); frase de Aristides Lobo não conferida no jornal; números do Jenipapo e da Cabanagem são estimativas; lugar exato do monumento de Santa Rosa vem da imprensa (Diário do Nordeste).
 
+## História, Unidade 9: Imperialismo (`historia/imperialismo`)
+Capítulo: Nacionalismos e imperialismo na África e na Ásia. Estado: revisado por IA.
+
+**Erros corrigidos na revisão**
+- Conferência de Berlim: definiu regras, e não o mapa da África. Corrigido também o texto do experimento antigo "A partilha da África".
+- Cuba não foi anexada pelos Estados Unidos em 1898: a linha do tempo cita Porto Rico e Filipinas.
+- Congo: "76 vezes a Bélgica" trocado por "mais de 70 vezes".
+- Linha do tempo: a revolta de 1857 na Índia entra como resposta, e não como conquista.
+- Mapas: legenda sobreposta na lista dos somalis e título comprido dos hererós refeitos.
+
+**Conferido**: contas de exemplos, questões e experimentos por script; as 3 questões novas do Enem (2011-39, 2012-8, 2018-46) comparadas com o caderno do Inep; gabarito de 2018 com o oficial, e os de 2011 e 2012 com o banco de questões e o caderno marcado.
+
+**Fontes consultadas**: Wikipédia em português (verbetes citados no capítulo); resumos de busca para o Ato de Berlim, distâncias pelo canal de Suez, estimativas de Bairoch, borracha do Congo, Expo 58 e reconhecimento do genocídio na Namíbia; Natural Earth (mapas, domínio público).
+
+**Pendências**: texto integral do Ato de Berlim e da ordem de von Trotha não lidos no original (tradução nossa a partir de reproduções); mortos do Congo, de Maji Maji e dos hererós são estimativas; áreas dos povos no mapa são aproximadas; fala de Yaa Asantewaa vem da tradição oral.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.

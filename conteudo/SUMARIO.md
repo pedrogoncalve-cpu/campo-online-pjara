@@ -45,7 +45,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Matemática | M | 13 | 45 | 39 | 105 |
 | Química | Q | 16 | 36 | 38 | 31 |
 | Biologia | B | 10 | 44 | 40 | 26 |
-| História | H | 12 | 44 | 33 | 51 |
+| História | H | 12 | 44 | 33 | 54 |
 | Geografia | G | 12 | 31 | 33 | 15 |
 | Filosofia | I | 9 | 25 | 24 | 8 |
 | Sociologia | S | 7 | 23 | 23 | 3 |
@@ -54,7 +54,7 @@ Gerado por `node conteudo/fonte/gerar.js` a partir de `conteudo/fonte/sumario-*.
 | Espanhol | E | 4 | 14 | 12 | 4 |
 | Artes | A | 5 | 19 | 20 | 4 |
 | Educação Física | X | 5 | 15 | 18 | 2 |
-| **Total** | | **120** | **419** | **396** | **428** |
+| **Total** | | **120** | **419** | **396** | **431** |
 
 ## Física
 
@@ -605,7 +605,7 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| H9.1 | Nacionalismos e imperialismo na África e na Ásia | H7.2, H4.1 | partilha-da-africa | – | CHS203, CHS204 | H7, H9, H15 | a fazer |
+| H9.1 | Nacionalismos e imperialismo na África e na Ásia | H7.2, H4.1 | partilha-da-africa | Pelo Cabo ou por Suez?; Mapa: resistências na África; Um povo, várias fronteiras | CHS203, CHS204 | H7, H9, H15 | revisado por IA |
 
 ### H10. Primeira República
 
