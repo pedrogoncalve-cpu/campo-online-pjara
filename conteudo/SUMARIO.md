@@ -538,8 +538,8 @@ Matriz do Enem: Ciências Humanas.
 
 | Cap. | Título | Pré-requisitos | Existentes | Novos | BNCC | Enem | Estado |
 |---|---|---|---|---|---|---|---|
-| H1.1 | O trabalho do historiador: fontes, memória e tempo | – | fontes-historicas, linha-do-tempo-do-brasil | – | CHS101, CHS103, CHS104 | H1, H2, H4 | a fazer |
-| H1.2 | Origens humanas e povoamento da América | H1.1, B9.3 | – | Mapa: as rotas de povoamento; Datando a Serra da Capivara | CHS104, CHS105, CHS206 | H1, H2, H26 | a fazer |
+| H1.1 | O trabalho do historiador: fontes, memória e tempo | – | fontes-historicas, linha-do-tempo-do-brasil | – | CHS101, CHS103, CHS104 | H1, H2, H4 | revisado por IA |
+| H1.2 | Origens humanas e povoamento da América | H1.1, B9.3 | – | Mapa: as rotas de povoamento; Datando a Serra da Capivara | CHS104, CHS105, CHS206 | H1, H2, H26 | revisado por IA |
 
 ### H2. Antiguidade
 

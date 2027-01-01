@@ -783,6 +783,15 @@ Estado dos 6 capítulos: **revisado por IA**.
 - **Fontes lidas:** OpenStax Biology 2e (caps. 44 a 47); NOAA; Inpe; ICMBio; MCTI; Lei 9.985/2000 (edição do ICMBio); Wikipédia (biomas, ciclos, Minamata, mexilhão-dourado, algarobeira, camada de ozônio, população mundial).
 - **Pendências:** a taxa do Prodes 2026 para a Amazônia é estimativa e pode mudar na consolidação; notícias do ICMBio dão 788 e 798 espécies em trechos diferentes, a conferir na portaria; capacidade de suporte da caatinga (1,2 cabra por hectare) é só número de exemplo; gabaritos de 2009, 2011 e 2018 conferidos por resolução própria e pela base aberta.
 
+## História, Unidade 1: Introdução à História (revisado por IA, janeiro de 2027)
+
+- **O trabalho do historiador**: 3 experimentos (um novo, *Que século é esse?*), 4 figuras, 5 análises, 12 questões e 4 do Enem. Corrigido: afirmação de que “nada de especial” ocorreu em 1453 fora da Europa, trocada por frase precisa; quem declarava as pessoas escravizadas no censo de 1872; rótulos sobrepostos na régua das idades e nos cartões de calendário.
+- **Origens humanas e povoamento da América**: 2 experimentos novos (*Mapa: as rotas de povoamento* e *Datando a Serra da Capivara*), 4 figuras, 5 análises, 12 questões e 4 do Enem. Corrigido: temas das pinturas da tradição Nordeste, descrição da tradição Agreste, datas da cultura marajoara (400 a 1400), altura dos sambaquis (até 40 m), número de povos em 1500 (sem cifra, por falta de fonte aberta).
+- **Tema controverso**: as datas acima de 20 mil anos na Serra da Capivara aparecem com os argumentos dos dois lados (Guidon e colaboradores; críticos, incêndios naturais, lascas de macacos-prego) e com o que falta para resolver. White Sands está marcada como aceita pela maioria, ainda em debate.
+- **Fontes abertas**: Iphan (verbete Arte rupestre, 2026; Icó; Barbalha), Pesquisa FAPESP, Wikipédia, Wikisource (crônica de Machado de Assis de 19/5/1888 e Lei Áurea), provas do Inep. Mapa-base: Natural Earth, domínio público.
+- **Simplificações avisadas**: ano islâmico aproximado; setas do mapa; camadas ilustrativas da escavação; carbono-14 sem calibração.
+- **Pendências**: gabarito oficial das questões 2010-20 e 2015-111 não localizado no site do Inep (usado o do banco público, resolvido à parte com o mesmo resultado); revisão na SciELO sobre a Serra da Capivara (acesso recusado pelo site); data de abolição no Ceará (1884) a reconferir na Unidade do Império.
+
 ## Sumário
 - **Conferido por script**: os 396 experimentos aparecem uma vez cada; todo pré-requisito existe e nenhum depende de capítulo posterior da mesma disciplina; os códigos da BNCC existem na lista do app.
 - **Conferido em fonte**: habilidades H1 a H30 e anexo de conteúdos, com a Matriz de Referência do Enem (Inep, consultada em 30/12/2026). Foram corrigidos os códigos de 26 capítulos e anotados 28 conteúdos que os títulos não mostravam.
