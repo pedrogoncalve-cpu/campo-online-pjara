@@ -88,3 +88,4 @@ details.pg{display:block}
 @media(max-width:600px){.pld{padding:16px 14px}.pld td,.pld th{padding:7px 8px}.plc th{width:104px}.plo{grid-template-columns:1fr}}
 @media(min-width:600px) and (max-width:1100px){.mais>div:nth-child(2) .xacts{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 22px}}
 @media print{.pld{border:0;padding:0;color:#000;background:#fff}.pld tr,.plq{break-inside:avoid}.pld h2{break-after:avoid}#app:has(.pld) .plw>:not(.pld),.a11y{display:none!important}}
+.pld1{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin:8px 0}.pld1 label{margin:0}.pld1 label{flex-basis:100%}.pld1 .xa2[aria-pressed="true"]{background:var(--tx);color:var(--sf);border-color:var(--tx)}.pld1 input{width:130px;display:block;margin-top:6px;min-height:48px;box-sizing:border-box;font-weight:650}.pld1 .xa2{min-height:48px;cursor:pointer}#pvw p:last-child{margin-bottom:0}#pvw p{margin:0 0 6px}
