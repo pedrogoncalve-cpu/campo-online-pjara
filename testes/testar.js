@@ -63,6 +63,19 @@ let falhas = 0; const falha = (...a) => { falhas++; console.log('FALHA', ...a) }
     for (const id of ids.filter((_, i) => i % pn === pi - 1)) { await p.evaluate(h => { location.hash = '#' + h }, id); await p.waitForTimeout(110); const t = await p.evaluate(id => { const s = LAB.sim(id), h = document.querySelector('h1'); return !!document.getElementById('sc') && h && document.querySelectorAll('.qq').length > 0 }, id); if (!t) falha(id, 'página do experimento não abriu'); await ver(p, '#' + id) }
     console.log('páginas', ids.length); await p.context().close()
   }
+  if (faz('voltar')) { // Voltar sobe um nível por vez: [caminho percorrido, telas esperadas a cada Voltar]
+    const C = 'ler?c=fisica/cinematica/movimento-uniforme', C2 = 'ler?c=historia/antiguidade/grecia-antiga', F = ['estudar?d=fisica', 'estudar', 'inicio'], H = ['estudar?d=historia', 'estudar', 'inicio'], X = ['experimentos?d=fisica', 'experimentos', 'inicio'];
+    const casos = [[['inicio', 'estudar', 'estudar?d=fisica', C], F], [['inicio', C], F], [[C], F], [['estudar?d=historia', C2, C], F], [['inicio', 'estudar', 'estudar?d=fisica', C, 'ler?c=fisica/cinematica/movimento-circular', C2], H], [['trilha', 'estudar'], ['inicio']],
+      [['inicio', 'onibus-escolar'], X], [['onibus-escolar'], X], [['experimentos?d=fisica&u=cinematica', 'onibus-escolar', 'cafe-no-fogao'], X], [[C, 'onibus-escolar'], [C, ...F]], [['trilha', 'onibus-escolar', 'cafe-no-fogao'], ['trilha', 'inicio']], [['roteiro?s=onibus-escolar'], ['onibus-escolar', ...X]],
+      [[C + '&aula=1'], ['aulas?d=fisica', 'aulas', 'inicio']], [['inicio', 'simulado', 'jornada', 'enviar'], ['inicio']], [['estudar', 'inicio'], []], [['professor', 'bncc', 'onibus-escolar'], ['bncc', 'inicio']]];
+    for (const [ida, volta] of casos) for (const modo of ['celular', 'tela']) {
+      const p = await nova(360); await p.goto(U + '#' + ida[0]); await p.waitForTimeout(900); const em = () => p.evaluate(() => (location.hash.slice(1) || 'inicio').replace(/&u=[^&]*/, ''));
+      for (const h of ida.slice(1)) { await p.evaluate(h => { location.hash = '#' + h }, h); await p.waitForTimeout(450) }
+      const o = []; for (const q of volta) { const b = modo === 'tela' && await p.$('#navb:not([hidden]) button'); if (b) await b.click(); else await p.evaluate(() => history.back()); await p.waitForTimeout(450); o.push(await em()) }
+      if (o.join(' > ') !== volta.join(' > ')) falha('voltar', modo, ida.join(' > '), 'deu', o.join(' > ')); if (await em() === 'inicio' && !await p.$('.trib')) falha('voltar: tela inicial não apareceu', ida.join(' > ')); if (p.erros.length) falha('voltar', p.erros.slice(0, 2)); await p.context().close()
+    }
+    console.log('voltar', casos.length)
+  }
   if (faz('offline')) {
     const p = await nova(360); await p.goto(U); await p.evaluate(async () => { await navigator.serviceWorker.register('sw.js'); await navigator.serviceWorker.ready }); await p.waitForTimeout(1500); await p.goto(U + '#estudar'); await p.reload(); await p.waitForSelector('.pas');
     const c = await p.evaluate(() => Object.entries(INDICE).flatMap(([d, D]) => D.u.flatMap(u => u.c.filter(c => c.s).map(c => `${d}/${u.id}/${c.id}`)))[0]); await p.goto(U + '#ler?c=' + c); await p.waitForSelector('.cap'); await p.waitForTimeout(3500);

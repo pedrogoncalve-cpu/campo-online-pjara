@@ -13688,7 +13688,7 @@ XROUTES['roteiro']=()=>{kill3();const id=new URLSearchParams(location.hash.split
  <div class="xbox"><h2>3. Sistematização <small>(15 min)</small></h2><p>Ouça as regras das duplas, compare com os palpites iniciais e formalize com a turma:</p><p>${FR(s.con||'')}</p>${EXT[s.id]?`<p><b>Exemplo resolvido:</b> ${FR(EXT[s.id][0])}</p><p><b>No dia a dia:</b> ${FR(EXT[s.id][1])}</p>`:''}</div>
  <div class="xbox"><h2>4. Verificação <small>(10 min)</small></h2>${Q.map((q,i)=>`<p><b>${i+1}.</b> ${FR(q.p)}</p><ol type="a">${q.o.map(o=>`<li>${FR(o)}</li>`).join('')}</ol>`).join('')}<p class="xmut">Gabarito: ${Q.map((q,i)=>`${i+1}-${'abcde'[q.a]}`).join(' · ')}. As questões também estão no app, com correção automática; os resultados chegam ao professor pela turma.</p></div>
  <div class="xbox"><h2>Para continuar</h2><p>Avaliação diagnóstica: em <a class="lnk" href="#professor">Professor</a>, monte uma avaliação com as habilidades acima antes e depois da aula e compare.</p>${rel.length?`<p>Experimentos com as mesmas habilidades:</p><p class="bsims">${rel.map(x=>`<a class="xa2" href="#roteiro?s=${x.id}">${XE(x.t)}</a>`).join('')}</p>`:''}</div></main>`+foot};
-XROUTES['entrar']=()=>{history.replaceState(null,'','#turma'+(location.hash.split('?')[1]?'?'+location.hash.split('?')[1]:''));XROUTES['turma']()};
+XROUTES['entrar']=()=>{history.replaceState(history.state,'','#turma'+(location.hash.split('?')[1]?'?'+location.hash.split('?')[1]:''));NAV.H[NAV.i]=SCRN();NAV.salva();XROUTES['turma']()};
 async function profSync(msg){if(!SBON()||!PONL.length)return;let k=0,err=0;for(const p of PONL){try{const d=await rpc('lab_prof',{p_codigo:p.c,p_segredo:p.s});if(!d)continue;p.n=d.turma.nome;const lb=plab(p);
   (d.alunos||[]).forEach(a=>{const o=Object.assign({e:{},s:[]},a.dados||{});o.t=lb;o.n=a.nome;o.ts=Date.parse(a.atualizado)||o.ts||0;if(junta(o))k++});
   const AV=AVS();(d.avaliacoes||[]).forEach(x=>{AV[x.id]=Object.assign(AV[x.id]||{},{id:x.id,t:x.titulo,tu:lb,it:x.itens,ts:Date.parse(x.criado)||Date.now(),on:1});delete AV[x.id].rec});XSV('pjara-avs',AV);
@@ -13713,22 +13713,32 @@ Object.assign(SERIE['História'],{'Brasil Império':2});Object.assign(SERIE['Geo
 Object.assign(SERIE,{'Artes':{'Artes visuais':1,'Música':1,'História da arte e patrimônio':2,'Cultura popular e teatro':2,'Cinema e arte contemporânea':3},'Educação Física':{'Jogos, danças e lutas':1,'Corpo, saúde e exercício':2,'Esportes':3}});
 
 const SCRN=()=>{const h=location.hash;return(!h||h==='#'||h==='#inicio')?'#inicio':h};const SCRM={};let SCRK=SCRN();window.addEventListener('scroll',()=>{SCRM[SCRK]=window.scrollY},{passive:true});
-// Navegação: barra fixa com Voltar e Início. Cada tela tem um número no histórico; "← Física" e Início voltam até a tela já aberta em vez de empilhar outra.
+// Navegação: Voltar (botão da tela e do celular) sobe um nível por vez: capítulo > lista de capítulos > disciplinas > início.
+// Cada tela tem um número no histórico (H) e a tela de cima (pai) está sempre abaixo dela: se faltar, marca() a acrescenta; no Voltar, o popstate pula o que não for a tela de cima.
 const NAV={H:[],i:0,volta:false,troca:false,
  le(){const s=history.state;try{if(s&&s.i!=null)this.H=JSON.parse(sessionStorage.getItem('labnav'))||[]}catch(e){}if(!s||s.i==null||this.H[s.i]!==SCRN())this.H=[];else this.i=s.i},
- marca(){const h=SCRN(),s=history.state;if(s&&s.i!=null&&this.H[s.i]===h){this.volta=s.i!==this.i;this.i=s.i}else{this.volta=false;this.i=this.H.length&&!this.troca?this.i+1:this.i;this.H.length=this.i;this.H[this.i]=h;history.replaceState({i:this.i},'')}this.troca=false;this.salva()},
+ chave:h=>h.replace(/&u=[^&]*/,''),
+ tem(q,i){for(let j=i-1;j>=0;j--)if(this.chave(this.H[j])===this.chave(q))return j;return -1},
+ pai(h,i){if(h==='#inicio')return null;const[r,x]=h.slice(1).split('?'),p=new URLSearchParams(x||''),R=z=>(z||'').slice(1).split('?')[0],E=z=>SIMS.some(s=>s.id===z),L=['inicio','estudar','aulas','experimentos'];let j=i-1;if(E(r))while(j>0&&(E(R(this.H[j]))||R(this.H[j])==='roteiro'))j--;const a=j>=0?this.H[j]:'',b=R(a),de=b&&!L.includes(b)&&!E(b)&&b!=='roteiro';
+  if(r==='ler')return p.get('e')&&b==='experimentos'||de&&b!=='ler'?a:`#${p.get('aula')?'aulas':'estudar'}?d=${(p.get('c')||'').split('/')[0]}`;
+  if(E(r))return de?a:`#experimentos?d=${NDISC[SIMS.find(s=>s.id===r).d]}`;
+  if(r==='roteiro')return E(p.get('s'))?'#'+p.get('s'):'#inicio';if(r==='aval')return b==='professor'?a:'#turma';
+  return L.includes(r)&&p.get('d')?'#'+r:'#inicio'},
+ falta(h,i){const M=[];let q=this.pai(h,i);while(q&&this.tem(q,i)<0){M.unshift(q);q=this.pai(q,0)}return M},
+ marca(){const h=SCRN(),s=history.state;if(s&&s.i!=null&&this.H[s.i]===h){this.volta=s.i!==this.i;this.i=s.i}else{this.volta=false;let i=this.H.length&&!this.troca?this.i+1:this.i;this.H.length=i;const M=this.falta(h,i);M.forEach((m,k)=>{history[k?'pushState':'replaceState']({i:i+k},'',m);this.H.push(m)});i+=M.length;this.H[i]=h;this.i=i;history[M.length?'pushState':'replaceState']({i},'',M.length?h:undefined);if(h==='#inicio'&&i){this.livre=true;history.go(-i)}}this.troca=false;this.salva()},
  salva(){try{sessionStorage.setItem('labnav',JSON.stringify(this.H))}catch(e){}},
  abre(x){this.i++;this.H.length=this.i;this.H[this.i]=SCRN();history.pushState({i:this.i,...x},'');this.salva()},
- sobe(h){for(let j=this.i-1;j>=0;j--)if(this.H[j]===h){history.go(j-this.i);return true}return false},
+ sobe(h){const j=this.tem(h,this.i);if(j<0)return false;this.livre=true;history.go(j-this.i);return true},
+ volta1(s){const L=this.livre;this.livre=false;if(L||s.i!==this.i-1)return false;const a=this.H[this.i],b=SCRN(),q=this.pai(a,this.i);if(a===b||!q||this.chave(b)===this.chave(q))return false;const j=this.tem(q,s.i);if(j<0)return false;this.pula=true;history.go(j-s.i);return true},
  atras(){if(this.i>0)return history.back();const a=document.querySelector('#app .back');this.troca=true;location.replace(a&&a.getAttribute('href')||'#inicio')},
  barra(){const k=SCRN(),b=document.getElementById('navb'),on=k!=='#inicio'&&!/^#ler\b/.test(k);b.hidden=!on;document.body.classList.toggle('cnav',on)}};
 NAV.le();
 document.getElementById('navb').addEventListener('click',e=>{if(e.target.closest('button'))NAV.atras()});
-document.addEventListener('click',e=>{if(e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey)return;const a=e.target.closest('a.back,#navb a,#pnav a,.cbar a');if(a&&NAV.sobe(a.getAttribute('href')))e.preventDefault()});
-window.addEventListener('popstate',()=>{const s=history.state;if(SCRN()!==SCRK||!s||s.i==null)return;NAV.i=s.i;if(window.AULA&&AULA.viva&&!s.aula)AULA.viva.sair()});
+document.addEventListener('click',e=>{if(e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey)return;const a=e.target.closest('a.back,a[href="#inicio"],#navb a,#pnav a,.cbar a');if(a&&NAV.sobe(a.getAttribute('href')))e.preventDefault()});
+window.addEventListener('popstate',()=>{const s=history.state;if(s&&s.i!=null&&NAV.volta1(s))return;if(SCRN()!==SCRK||!s||s.i==null)return;NAV.i=s.i;if(window.AULA&&AULA.viva&&!s.aula)AULA.viva.sair()});
 function scrRest(k,isList){const y=isList||NAV.volta?SCRM[k]||0:0;window.scrollTo(0,y);if(y)requestAnimationFrame(()=>requestAnimationFrame(()=>window.scrollTo(0,y)))}
 function route(){cancelAnimationFrame(raf);const k=SCRN();SCRK='';NAV.marca();NAV.barra();const s=cur(),h=location.hash.slice(1).split('?')[0];if(!s&&XROUTES[h]){XROUTES[h]();scrRest(k,true);SCRK=k;return}s?page(s):home();scrRest(k,!s);SCRK=k}
-window.addEventListener('hashchange',()=>{const s=cur();if(R3&&(!s||s.id!==R3.id))kill3();route()});if(window.ESTUDAR)window.ESTUDAR({SIMS,XROUTES,TRI,DC,AREAS,AREA_LBL,FR,KIN,XE,SHEAD,foot,fv,br,cl,DRAG,ICO,kill3,TEO,LIVRO,HAB,BN,has:id=>SIMS.some(s=>s.id===id),sim:id=>SIMS.find(s=>s.id===id),app,RM,route,scrRest,NAV,P:{LOGO,TRIB,XGRP,standalone,lazyThumbs}});if(window.PORTAL&&window.LAB)PORTAL(LAB);route();
+window.addEventListener('hashchange',()=>{if(NAV.pula){NAV.pula=false;return}const s=cur();if(R3&&(!s||s.id!==R3.id))kill3();route()});if(window.ESTUDAR)window.ESTUDAR({SIMS,XROUTES,TRI,DC,AREAS,AREA_LBL,FR,KIN,XE,SHEAD,foot,fv,br,cl,DRAG,ICO,kill3,TEO,LIVRO,HAB,BN,has:id=>SIMS.some(s=>s.id===id),sim:id=>SIMS.find(s=>s.id===id),app,RM,route,scrRest,NAV,P:{LOGO,TRIB,XGRP,standalone,lazyThumbs}});if(window.PORTAL&&window.LAB)PORTAL(LAB);route();
 if('serviceWorker' in navigator&&location.protocol==='https:'){window.addEventListener('load',()=>{try{navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{})}catch(e){}})}
 }
 </script>

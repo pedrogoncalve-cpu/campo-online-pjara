@@ -47,7 +47,7 @@ Usuário: Pedro, professor de física em Jaguaretama (CE). Responder sempre em p
 - Aguardando o Pedro: URL e chave "anon public" do Supabase (preencher `const SB={url:'',key:''}` em app.html; nunca senha) e verificação no Google Search Console.
 
 ## Navegação
-Barra fixa `#navb` (Voltar e Início) em todas as telas, menos a inicial e os capítulos, que têm a `.cbar` própria. O objeto `NAV` do `app.html` numera as telas no histórico: os links de subir (`a.back`, `.cbar a`, Início) voltam até a tela já aberta em vez de empilhar outra. O Modo aula aberto pelo capítulo ganha uma entrada no histórico, para o Voltar do celular fechar só os slides.
+Barra fixa `#navb` (Voltar e Início) em todas as telas, menos a inicial e os capítulos, que têm a `.cbar` própria. O objeto `NAV` do `app.html` numera as telas no histórico e faz o Voltar (botão da tela e do celular) subir um nível por vez: capítulo > capítulos da disciplina > disciplinas > início; experimento > experimentos da disciplina > disciplinas > início. A tela de cima é `NAV.pai`; quem abriu um experimento por um capítulo, pela Trilha ou pela BNCC volta para lá. Tela nova com outro nível: incluir em `NAV.pai` e em `testes/testar.js voltar`. O Modo aula aberto pelo capítulo ganha uma entrada no histórico, para o Voltar fechar só os slides.
 
 ## Organização e visual (aprovados pelo Pedro em 1/1/2027)
 - `portal.js` + `portal.css`: tela inicial (busca, continuar, três botões), `#experimentos` na ordem do livro e barra `#pnav` no topo, só no computador (o Pedro pediu para tirar a barra de baixo do celular; lá ficam "Voltar" e "Início" em `#navb`). A lista de todos os experimentos (app + livro) é `conteudo/lista-experimentos.js`, gerada por `gerar.js`.
