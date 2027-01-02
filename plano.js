@@ -13,8 +13,8 @@ window.PLANO = LAB => {
   const junta = (L, e = 'e') => L.length < 2 ? L.join('') : L.slice(0, -1).join(', ') + ` ${e} ` + L[L.length - 1], tem = x => R.rec.includes(x);
 
   /* ---------- o que o capítulo oferece ---------- */
-  const lidos = {}; const ler = async k => {
-    if (lidos[k]) return lidos[k]; const { Q, E, h } = await LAB.capitulo(k), d = new DOMParser().parseFromString(h, 'text/html'), meta = JSON.parse($('script[data-j="meta"]', d).textContent), c = LAB.POR[k], nomes = Object.fromEntries((window.EXPI[k] || []).map(e => [e[0], e[1] || (LAB.sim(e[0]) || {}).t]));
+  const lidos = {}; const ler = async (k, anda) => {
+    if (lidos[k]) return lidos[k]; const { Q, E, h } = await LAB.capitulo(k, anda), d = new DOMParser().parseFromString(h, 'text/html'), meta = JSON.parse($('script[data-j="meta"]', d).textContent), c = LAB.POR[k], nomes = Object.fromEntries((window.EXPI[k] || []).map(e => [e[0], e[1] || (LAB.sim(e[0]) || {}).t]));
     const S = $$('section', d.body), z = S[S.length - 1], ult = /resum|erro|lembrar/i.test((z.dataset.t || '') + ($('h2', z) || z).textContent.slice(0, 80)) ? z : null;
     // erros comuns e resumo: caixas próprias ou, em parte das disciplinas, lista e parágrafos da última seção
     const frases = L => L.flatMap(p => tx(p.innerHTML).split(/(?<=[.!?])\s+(?=[A-ZÀ-Ú“"])/)).filter(f => f.length > 15), pega1 = (...L) => L.find(x => x.length) || [], li = q => $$(q, d).map(l => l.innerHTML);
@@ -50,7 +50,7 @@ window.PLANO = LAB => {
   const FALTA = [() => !R.c ? 'Escolha a disciplina, a unidade e o capítulo.' : R.s && !R.s.length ? 'Escolha pelo menos uma parte do capítulo.' : '', () => +R.dur >= 20 && +R.dur <= 180 ? '' : 'Escreva um tempo de 20 a 180 minutos por aula.', () => '', () => R.rec.length ? '' : 'Marque pelo menos um recurso.', () => '', () => R.aval.length ? '' : 'Marque pelo menos uma forma de avaliação.'];
   const poe = k => { const [d, u, cc] = k.split('/'); if (R.c !== k) { R.s = null; R.n = 0; R.tr = '' } Object.assign(R, { d, u, cc, c: k }); guarda() };
   const pergunta = async n => {
-    const h = location.hash; let C = null; try { if (R.c) C = await LAB.espera(ler(R.c)) } catch (e) { if (location.hash === h) app.innerHTML = LAB.aviso('Não deu para abrir o capítulo', LAB.SEMNET); return } if (!C && n > 1) return vai('#plano?p=1'); if (C && !R.n) { R.n = sug(C); guarda() }
+    const h = location.hash; let C = null; try { if (R.c) C = await LAB.espera(anda => ler(R.c, anda), 'Preparando o plano') } catch (e) { if (location.hash === h) app.innerHTML = LAB.aviso('Não deu para abrir o capítulo', LAB.SEMNET); return } if (!C && n > 1) return vai('#plano?p=1'); if (C && !R.n) { R.n = sug(C); guarda() }
     const [t, f] = PASSOS[n - 1], corpo = await f(C); if (location.hash !== h) return;
     app.innerHTML = SHEAD('Plano de aula', C && n > 1 ? `${C.c.dn}: ${C.c.t}` : 'Responda seis blocos de perguntas. O plano sai pronto para você ajustar, imprimir ou levar para o Word.', ICN.svg('roteiro')) + `<main class="wrap plw"><p class="plp"><span>Pergunta ${n} de 6</span><i style="--q:${n / 6}"></i></p><div class="xbox"><h2>${t}</h2>${corpo}<p class="ino" id="plm" role="status"></p></div><div class="xnav"><button class="btn sec" data-pa>${n > 1 ? 'Anterior' : 'Meus planos'}</button><button class="btn" data-pp>${n < 6 ? 'Continuar' : alt ? 'Refazer o plano' : 'Montar o plano'}</button></div></main>` + foot;
   };

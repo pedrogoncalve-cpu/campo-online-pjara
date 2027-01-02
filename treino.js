@@ -14,7 +14,7 @@ window.TREINO = LAB => {
   const nk = LAB.nk, ER = LAB.ER; let CAPS = null, POR = {};
 
   // se a carga falhar, a próxima tela tenta de novo
-  let carga; const pronto = () => carga = carga || Promise.all([LAB.indice(), LAB.script('conteudo/lista-experimentos.js'), LAB.script('conteudo/treino.js'), LAB.script('conteudo/totais.js')]).then(() => {
+  let carga, feitos = 0, ouve = () => { }; const conta = p => p.then(() => ouve(++feitos / 4)), pronto = anda => { if (anda) { ouve = anda; anda(feitos / 4) } return carga = carga || Promise.all([LAB.indice(), LAB.script('conteudo/lista-experimentos.js'), LAB.script('conteudo/treino.js'), LAB.script('conteudo/totais.js')].map(conta)).then(() => {
     CAPS = []; window.CAPN = {};
     Object.entries(window.INDICE).forEach(([d, D]) => D.u.forEach((u, ui) => u.c.forEach((c, ci) => {
       if (!c.s) return; const k = `${d}/${u.id}/${c.id}`, [nq, en, pula, h] = window.TREINOD[k] || [0, '', [], ''];
@@ -22,11 +22,11 @@ window.TREINO = LAB => {
       CAPS.push(C); POR[k] = C; window.CAPN[C.id] = { k, t: c.t, d: D.n, nq, h: h ? h.split(' ') : [] };
     })));
     return CAPS;
-  }).catch(e => { carga = null; throw e });
+  }).catch(e => { carga = null; feitos = 0; throw e }) };
   pronto().catch(() => { });
-  const comDados = async f => { const h = location.hash; try { await LAB.espera(pronto()) } catch (e) { if (location.hash === h) app.innerHTML = LAB.aviso('Conteúdo indisponível', LAB.SEMNET); return } if (location.hash === h) f() };
+  const comDados = async f => { const h = location.hash; try { await LAB.espera(pronto) } catch (e) { if (location.hash === h) app.innerHTML = LAB.aviso('Conteúdo indisponível', LAB.SEMNET); return } if (location.hash === h) f() };
 
-  LAB.comDados = comDados; LAB.POR = POR; LAB.capitulo = k => capitulo(k);
+  LAB.comDados = comDados; LAB.POR = POR; LAB.capitulo = (k, anda) => capitulo(k, anda);
 
   /* ---------- progresso ---------- */
   const P = k => PG[k] || { q: [], d: [] }, lido = c => !!(P(c.k).v || P(c.k).q.length || P(c.k).d.length);
@@ -54,7 +54,7 @@ window.TREINO = LAB => {
   // banco: referências de questão; o texto só é carregado para as sorteadas
   const banco = (L, tipo) => { const E = new Map(), B = []; if (tipo !== 'livro') { L.forEach(c => c.en.forEach((e, i) => { if (!E.has(e)) E.set(e, { q: 'e', k: c.k, i, e }) })); L.forEach(c => c.ex.forEach(x => ((window.ENQM || {})[x] || []).forEach(r => { const q = ENQD[r], e = q && nk(q.y, q.n, c.d); if (e && !E.has(e)) E.set(e, { q: 'o', k: c.k, r, e }) }))) }
     if (tipo !== 'enem') L.forEach(c => { for (let i = 0; i < c.nq; i++)if (!c.pula.includes(i)) B.push({ q: 'c', k: c.k, i }); c.ex.forEach(x => T.QS(LAB.sim(x)).forEach((_, i) => B.push({ q: 's', k: c.k, x, i }))) }); return [[...E.values()], B] };
-  const txt = {}; const capitulo = k => txt[k] = txt[k] || LAB.baixa(`conteudo/${k}.html`).then(h => { const J = t => { const m = h.match(new RegExp(`data-j="${t}">([\\s\\S]*?)</scr` + 'ipt>')); return m ? JSON.parse(m[1]) : null }; return { h, Q: J('questoes') || [], E: ((J('meta') || {}).enem || []).map(x => typeof x === 'string' ? ENQD[x] : x).filter(Boolean) } }).catch(e => { delete txt[k]; throw e });
+  const txt = {}; const capitulo = (k, anda) => txt[k] = txt[k] || LAB.baixa(`conteudo/${k}.html`, anda).then(h => { const J = t => { const m = h.match(new RegExp(`data-j="${t}">([\\s\\S]*?)</scr` + 'ipt>')); return m ? JSON.parse(m[1]) : null }; return { h, Q: J('questoes') || [], E: ((J('meta') || {}).enem || []).map(x => typeof x === 'string' ? ENQD[x] : x).filter(Boolean) } }).catch(e => { delete txt[k]; throw e });
   const enem = q => ({ en: `Enem ${q.y}, questão ${q.n}`, p: q.c.map(p => /^<table/.test(p) ? `<div class="tab">${p}</div>` : `<p>${p}</p>`).join('') + (q.f.length ? `<p class="xmut">${q.f.join(' ')}</p>` : '') + `<p><b>${q.i}</b></p>`, o: q.o, a: q.a, r: q.r });
   const resolve = async r => { const c = POR[r.k], b = { ...r, d: c.d, cap: c.t };
     if (r.q === 's') { const s = LAB.sim(r.x), q = T.QS(s)[r.i], o = T.XORD(r.x, r.i, q.o.length); return { ...b, f: 1, p: `<p>${q.p}</p>`, o: o.map(j => q.o[j]), a: o.indexOf(q.a), r: q.e, sim: s.t } }
@@ -76,16 +76,16 @@ window.TREINO = LAB => {
 <p id="tinfo" class="xmut" role="status"></p><button class="btn" id="tgo">Começar simulado</button></div>${H.length ? `<div class="xbox"><h2>Seus simulados</h2>${linhas(H)}</div>` : ''}</main>` + foot; atualiza();
   };
   const comeca = async () => {
-    const f = filtros(), n = +$('#tn').value, ct = $('#tc').checked, [E, B] = banco(filtra(f), f.tipo), b = $('#tgo'), h = location.hash; b.disabled = true; let feitas = 0; const passo = () => { b.textContent = `Montando a prova: ${Math.min(feitas++, n)} de ${n}` }; passo();
+    const f = filtros(), n = +$('#tn').value, ct = $('#tc').checked, [E, B] = banco(filtra(f), f.tipo), b = $('#tgo'), h = location.hash; b.disabled = true; $('#tinfo').textContent = 'Montando a prova…'; let feitas = 0;
+    const nome = id => { const e = $(id); return e.value === 'todas' || e.value === '0' ? '' : (e.selectedOptions[0].parentNode.label && e.selectedOptions[0].text === 'Toda a área' ? e.selectedOptions[0].parentNode.label : e.selectedOptions[0].text) }, titulo = [{ enem: 'Enem', livro: 'Livro', tudo: 'Misturado' }[f.tipo], nome('#td'), nome('#tu'), nome('#ts')].filter(Boolean).join(' · ');
     let R = [], sobra = []; if (f.tipo === 'tudo') { const a = sorteia(E, Math.ceil(n / 2)), c = sorteia(B, n - a[0].length); R = embaralha([...a[0], ...c[0]]); sobra = [...a[1], ...c[1]] } else[R, sobra] = sorteia(E.length ? E : B, n);
     // sem internet, a questão que não pôde ser carregada é trocada por outra já guardada no aparelho
     // questão que não chega em 10 segundos conta como não carregada: a prova nunca fica esperando por uma só
-    const ate = Date.now() + 10000, tenta = r => new Promise(ok => { const t = setTimeout(ok, Math.max(0, ate - Date.now()), null); resolve(r).then(q => { clearTimeout(t); ok(q) }, () => { clearTimeout(t); ok(null) }) }).then(q => { passo(); return q });
-    const o = await Promise.all(R.map(tenta)); let falta = o.filter(x => !x).length;
+    const ate = Date.now() + 10000, tenta = r => new Promise(ok => { const t = setTimeout(ok, Math.max(0, ate - Date.now()), null); resolve(r).then(q => { clearTimeout(t); ok(q) }, () => { clearTimeout(t); ok(null) }) }).then(q => { feitas++; anda(feitas / R.length, `Montando a prova: ${feitas} de ${R.length}`); return q });
+    let anda; const o = await LAB.espera(a => { anda = a; return Promise.all(R.map(tenta)) }, `Montando a prova: 0 de ${R.length}`); let falta = o.filter(x => !x).length;
     if (falta) for (const r of [...sobra.filter(r => 'so'.includes(r.q)), ...embaralha(banco(filtra(f), 'livro')[1].filter(r => r.q === 's'))]) { if (!o.includes(null)) break; o[o.indexOf(null)] = await resolve(r).catch(() => null) }
-    if (location.hash !== h) return; const Q = o.filter(Boolean); if (!Q.length) { $('#tinfo').textContent = 'Essas questões ainda não estão guardadas neste aparelho. Conecte-se à internet e tente de novo.'; b.disabled = false; b.textContent = 'Começar simulado'; return }
-    const nome = id => { const e = $(id); return e.value === 'todas' || e.value === '0' ? '' : (e.selectedOptions[0].parentNode.label && e.selectedOptions[0].text === 'Toda a área' ? e.selectedOptions[0].parentNode.label : e.selectedOptions[0].text) };
-    SI = { Q, R: {}, i: 0, t0: Date.now(), lim: ct ? Q.length * 180 : 0, troca: falta, f: [{ enem: 'Enem', livro: 'Livro', tudo: 'Misturado' }[f.tipo], nome('#td'), nome('#tu'), nome('#ts')].filter(Boolean).join(' · ') }; guarda(); prova(); scrollTo(0, 0);
+    if (location.hash !== h) return; const Q = o.filter(Boolean); if (!Q.length) { menu(); [['#tt', f.tipo], ['#td', f.d], ['#ts', f.s], ['#tn', n]].forEach(([a, v]) => { $(a).value = v }); atualiza(); $('#tu').value = f.u; atualiza(); $('#tinfo').textContent = 'Essas questões ainda não estão guardadas neste aparelho. Conecte-se à internet e tente de novo.'; return }
+    SI = { Q, R: {}, i: 0, t0: Date.now(), lim: ct ? Q.length * 180 : 0, troca: falta, f: titulo }; guarda(); prova(); scrollTo(0, 0);
   };
   const relogio = () => { const el = $('#trel'); if (!el || !SI || SI.fim) return; const s = Math.floor((Date.now() - SI.t0) / 1000), r = SI.lim ? SI.lim - s : s; if (SI.lim && r <= 0) return termina(); el.textContent = Math.floor(r / 60) + ':' + String(r % 60).padStart(2, '0'); el.classList.toggle('xwarn', !!SI.lim && r < 300) };
   const fonteQ = q => `<p class="trf">${SELO(q.d, 'p')}<span>${q.en ? `<b>${q.en}</b>` : `<b>${window.INDICE[q.d].n}</b>`}<small>${q.sim ? 'Experimento: ' + q.sim : q.cap}</small></span></p>`;

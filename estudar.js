@@ -108,10 +108,17 @@ window.ESTUDAR = LAB => {
   const SEMNET = 'Este conteúdo ainda não foi guardado neste aparelho. Conecte-se à internet e abra de novo. Depois disso, a unidade inteira funciona sem internet.';
   const fonte = () => { if ($('#livro-fonte')) return; const l = document.createElement('link'); l.id = 'livro-fonte'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap'; document.head.append(l) };
 
-  // texto de um capítulo; conexão travada vira erro depois de 30 s, em vez de espera sem fim
-  const baixa = async u => { const a = new AbortController(), t = setTimeout(() => a.abort(), 30000); try { const r = await fetch(u, { signal: a.signal }); if (!r.ok) throw Error(r.status); return await r.text() } finally { clearTimeout(t) } };
-  // tela de espera, só quando demora mais de meio segundo
-  const espera = async f => { const h = location.hash, t = setTimeout(() => { if (location.hash === h) app.innerHTML = `<main class="wrap"><div class="xbox" role="status"><h2>Carregando…</h2><p>A internet está lenta. Aguarde um pouco.</p></div></main>` + foot }, 600); try { return await f } finally { clearTimeout(t) } };
+  // texto de um capítulo, avisando quanto já chegou; conexão travada vira erro depois de 30 s, em vez de espera sem fim
+  const baixa = async (u, anda = () => { }) => {
+    const a = new AbortController(), t = setTimeout(() => a.abort(), 30000);
+    try {
+      const r = await fetch(u, { signal: a.signal }); if (!r.ok) throw Error(r.status); if (!r.body) return await r.text();
+      const L = r.body.getReader(), D = new TextDecoder(), tam = !r.headers.get('content-encoding') && +r.headers.get('content-length') || 35000; let s = '', n = 0;
+      for (; ;) { const { done, value } = await L.read(); if (done) return s + D.decode(); n += value.length; s += D.decode(value, { stream: true }); anda(Math.min(.97, n / tam)) }
+    } finally { clearTimeout(t) }
+  };
+  // f recebe anda(0..1). A tela de carregamento (carga.js) só entra se demorar
+  const espera = async (f, txt = 'Carregando', ms = 250) => { const h = location.hash; let v = 0, tx = txt; const abre = () => { if (location.hash === h) { CARGA.abre(tx); CARGA.passo(v) } }, t = ms ? setTimeout(abre, ms) : abre(); try { return await f((x, y) => { v = x; tx = y || tx; if (location.hash === h) CARGA.passo(x, y) }) } finally { clearTimeout(t) } };
   Object.assign(LAB, { PG, grava, tex, indice, script, fonte, aviso, SEMNET, baixa, espera });
 
   /* --- sumário: disciplina > unidade > capítulo --- */
@@ -133,13 +140,13 @@ window.ESTUDAR = LAB => {
   /* --- leitura --- */
   LAB.XROUTES['ler'] = async () => {
     LAB.kill3(); fonte(); const h0 = location.hash, id = (param().get('c') || '').replace(/[^a-z0-9/-]/g, ''), [d, u, c] = id.split('/');
-    app.innerHTML = '<main class="wrap"><p class="ctx" style="padding:40px 0">Abrindo o capítulo…</p></main>';
+    CARGA.abre('Abrindo o capítulo');
     let I, D, U, k, txt;
     try {
       I = await indice(); D = I[d]; U = D && D.u.find(x => x.id === u); k = U ? U.c.findIndex(x => x.id === c) : -1;
       if (k < 0 || !U.c[k].s) { if (location.hash === h0) app.innerHTML = aviso('Capítulo em preparação', 'Este capítulo ainda não foi publicado.'); return }
       const base = `conteudo/${d}/${u}/`;
-      [txt] = await espera(Promise.all([baixa(base + c + '.html'), U.x ? script(base + 'experimentos.js') : 0]));
+      [txt] = await espera(anda => Promise.all([baixa(base + c + '.html', x => anda(.1 + x * .8)), U.x ? script(base + 'experimentos.js') : 0]), 'Abrindo o capítulo', 0);
     } catch (e) { if (location.hash === h0) app.innerHTML = aviso('Não deu para abrir o capítulo', SEMNET); return }
     if (location.hash !== h0) return;
     monta({ id, d, u, D, U, k, C: U.c[k], txt });
