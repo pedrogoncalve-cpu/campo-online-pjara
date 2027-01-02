@@ -120,7 +120,7 @@ ${R.adapt.length ? `${h2('acesso', 'Adaptações')}${ul(R.adapt.map(a => AD[a]))
 ${anexo.length ? `${h2('chave', 'Gabarito das questões usadas')}<p class="plk">${anexo.map(i => `<span>${i + 1}: <b>${'ABCDE'[C.Q[i].a]}</b></span>`).join(' ')}</p>` : ''}
 ${h2('livros', 'Referências')}${ul([`Lab do Campo. ${C.c.dn}, unidade “${C.c.un}”, capítulo “${C.c.t}”.`, ...(C.meta.ref || [])])}
 <p class="plr">Plano montado pelo Lab do Campo a partir das suas respostas. Leia e ajuste antes de usar.</p>
-${anexo.length && comAnexo ? `<div class="plz"><div class="plm" contenteditable="false">${LOGO}</div><h2>${ICN.svg('questoes')}Folha de questões: ${C.c.t}</h2><table class="plc"><tr>${cel('Nome', '', 4)}${cel('Turma', XE(R.turma || ''), 2)}</tr></table><div class="plqs">${anexo.map(i => `<div class="plq"><p><b>${i + 1}.</b> ${C.Q[i].p}</p><p>${C.Q[i].o.map((o, j) => `${'abcde'[j]}) ${o}`).join('<br>')}</p></div>`).join('')}</div></div>` : ''}`);
+${anexo.length && comAnexo ? `<div class="plz"><div class="plm" contenteditable="false">${LOGO}</div><h2>${ICN.svg('questoes')}Folha de questões: ${C.c.t}</h2><table class="plc"><tr>${cel('Nome', '', 6)}</tr><tr>${cel('Turma', XE(R.turma || ''), 3)}${cel('Data', data, 3)}</tr></table><div class="plqs">${anexo.map(i => `<div class="plq"><p><b>${i + 1}.</b> ${C.Q[i].p}</p><p>${C.Q[i].o.map((o, j) => `${'abcde'[j]}) ${o}`).join('<br>')}</p></div>`).join('')}</div></div>` : ''}`);
   };
 
   /* ---------- plano pronto ---------- */
