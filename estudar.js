@@ -108,7 +108,7 @@ window.ESTUDAR = LAB => {
   const SEMNET = 'Este conteúdo ainda não foi guardado neste aparelho. Conecte-se à internet e abra de novo. Depois disso, a unidade inteira funciona sem internet.';
   const fonte = () => { if ($('#livro-fonte')) return; const l = document.createElement('link'); l.id = 'livro-fonte'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap'; document.head.append(l) };
 
-  Object.assign(LAB, { PG, indice, script, fonte, aviso, SEMNET });
+  Object.assign(LAB, { PG, grava, tex, indice, script, fonte, aviso, SEMNET });
 
   /* --- sumário: disciplina > unidade > capítulo --- */
   // #aulas é o mesmo sumário, mas cada capítulo abre direto nos slides
