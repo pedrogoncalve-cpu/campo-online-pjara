@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lab do Campo · a ciência que nasce da terra</title>
-<meta name="description" content="Lab do Campo: 396 simulações e experimentos de todas as disciplinas do ensino médio, ligados à realidade do campo e preparados para o Enem. Funciona no celular, até sem internet.">
+<meta name="description" content="Livro digital do ensino médio com experimentos dentro das explicações: 419 capítulos, 945 experimentos e questões do Enem, ligados à vida no campo. Funciona no celular, até sem internet.">
 <link rel="canonical" href="https://labdocampo.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Lab do Campo · a ciência que nasce da terra">
-<meta property="og:description" content="396 simulações de todas as disciplinas do ensino médio, ligadas à realidade do campo e preparadas para o Enem.">
+<meta property="og:description" content="Livro digital do ensino médio com experimentos dentro das explicações: 419 capítulos, 945 experimentos e questões do Enem, ligados à vida no campo. Funciona no celular, até sem internet.">
 <meta property="og:url" content="https://labdocampo.com.br/">
 <meta property="og:image" content="https://labdocampo.com.br/icons/icon-512.png">
 <meta property="og:locale" content="pt_BR">
@@ -16,184 +16,77 @@
 <link rel="icon" href="icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<style>
-:root{--red:#c8102e;--gold:#f2b705;--ink:#16100c;--soft:#6f665d;--line:#ebe5dc;--cream:#f3e9d2;--bg:#fff}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Inter,"Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-/* topo */
-.nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
-.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
-.logo svg{width:40px;height:40px}
-.wm{font:800 25px/1 Inter;letter-spacing:-.05em}.wm b{color:var(--red);font-weight:800}
-.wm i{font-style:normal;position:relative;display:inline-block}.wm i::after{content:"★";position:absolute;right:-.34em;top:-.36em;font-size:.5em;color:var(--gold)}
-.nav nav{display:flex;gap:22px;font-weight:600;font-size:15px}.nav nav a{text-decoration:none;color:var(--soft)}.nav nav a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
-.btn.p{background:var(--red);color:#fff;box-shadow:0 8px 22px rgba(200,16,46,.28)}
-.btn.s{background:var(--ink);color:#fff}
-.btn.g{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
-.btn.o{background:#f2b705;color:var(--ink)}
-.btn.sm{min-height:40px;padding:0 16px;font-size:14px}
-/* hero */
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:34px 0 60px}
-.kick{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--red);text-transform:uppercase}
-.kick::before{content:"★";color:var(--gold);font-size:14px}
-h1{font:800 clamp(40px,6.4vw,72px)/1.0 Inter;letter-spacing:-.05em;margin:14px 0 18px}
-h1 span{color:var(--red)}
-.lead{font-size:clamp(17px,2.1vw,20px);color:var(--soft);max-width:34em}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.cta .btn{font-size:17px;min-height:54px;padding:0 26px}.c2{margin-top:12px}.c2 .btn{font-size:15px;min-height:44px;padding:0 18px}
-.note{margin-top:14px;font-size:13px;color:var(--soft)}
-.art{position:relative;aspect-ratio:1;max-width:480px;justify-self:center;width:100%}
-.art::before{content:"";position:absolute;inset:6% 0 0 6%;border-radius:50%;background:var(--cream)}
-.art::after{content:"";position:absolute;inset:20% 14% 6% 22%;background:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50 5 L61 38 L96 38 L68 59 L79 93 L50 72 L21 93 L32 59 L4 38 L39 38Z" fill="%23c8102e" opacity=".13"/></svg>') no-repeat center/contain}
-.art img{position:relative;z-index:1;width:92%;margin:4% 0 0 4%}
-.badge{position:absolute;z-index:2;background:#fff;border-radius:16px;padding:10px 14px;box-shadow:0 10px 28px rgba(22,16,12,.14);font-size:13px;font-weight:700;display:flex;align-items:center;gap:8px}
-.badge b{font-size:20px;color:var(--red)}
-.b1{left:-4%;top:18%}.b2{right:-2%;bottom:16%}
-/* faixa */
-.strip{background:var(--ink);color:#fff}
-.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:30px 22px}
-.strip big{display:block;font:800 clamp(30px,4vw,44px)/1 Inter;letter-spacing:-.04em;color:var(--gold)}
-.strip span{font-size:14px;color:#d9cfc2}
-/* seções */
-section{padding:84px 0}
-.sh{max-width:46em;margin-bottom:38px}
-.sh h2{font:800 clamp(30px,4.4vw,46px)/1.05 Inter;letter-spacing:-.045em;margin:12px 0 14px}
-.sh h2 span{color:var(--red)}
-.sh p{font-size:18px;color:var(--soft)}
-.mission{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:start}
-.quote{background:var(--cream);border-radius:28px;padding:34px;position:relative}
-.quote p{font:700 clamp(21px,2.6vw,27px)/1.3 Inter;letter-spacing:-.02em}
-.quote small{display:block;margin-top:14px;color:var(--soft);font-size:14px}
-.quote::before{content:"“";position:absolute;top:-6px;left:22px;font:900 90px/1 Inter;color:var(--red);opacity:.25}
-.mission .txt p{font-size:17.5px;color:#3b332c;margin-bottom:16px}
-.mission .txt strong{color:var(--ink)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 1px 2px rgba(22,16,12,.04),0 8px 22px rgba(22,16,12,.06);background:#fff}
-.card .ic{width:58px;height:58px;border-radius:50%;background:#fff;box-shadow:0 6px 18px rgba(22,16,12,.14);display:grid;place-items:center;margin-bottom:18px}
-.card h3{font:800 20px/1.2 Inter;letter-spacing:-.02em;margin-bottom:8px}
-.card p{color:var(--soft);font-size:15.5px}
-.card .n{font:800 13px/1 Inter;color:var(--red);letter-spacing:.12em}
-.alt{background:#faf7f2}
-.disc{display:flex;flex-wrap:wrap;gap:10px}
-.disc span{padding:10px 16px;border-radius:999px;background:#fff;border:1.5px solid var(--line);font-weight:700;font-size:15px}
-.disc span em{font-style:normal;color:var(--soft);font-weight:600;margin-left:6px}
-.area{margin-bottom:22px}.area h4{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
-.who{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.who div{border-radius:22px;padding:22px;background:#fff;border:1px solid var(--line)}
-.who b{display:block;font-size:17px;margin-bottom:6px}.who p{font-size:14.5px;color:var(--soft)}
-.author{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;background:var(--ink);color:#fff;border-radius:30px;padding:34px}
-.author .av{width:96px;height:96px;border-radius:50%;background:var(--red);display:grid;place-items:center;font:800 34px Inter;color:var(--gold)}
-.author h3{font:800 24px/1.2 Inter;letter-spacing:-.02em}.author p{color:#d9cfc2;margin-top:8px;font-size:16px}
-.final{text-align:center;padding:90px 0}
-.final h2{font:800 clamp(32px,5vw,54px)/1.03 Inter;letter-spacing:-.05em;margin-bottom:16px}.final h2 span{color:var(--red)}
-.final p{color:var(--soft);font-size:18px;margin-bottom:26px}
-footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--soft);font-size:13.5px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between;align-items:center}
-footer .fe span{color:var(--red)}
-@media(max-width:860px){
- .nav nav{display:none}
- .hero{grid-template-columns:1fr;padding-top:10px}
- .art{max-width:210px;order:-1}.art .badge{transform:scale(.82)}.art .b1{left:-78px;top:6%}.art .b2{right:-84px}.hero{gap:16px}.cta{margin-top:20px;gap:10px}.cta:not(.c2){display:grid;grid-template-columns:1fr}.cta:not(.c2) .btn{justify-content:center}.c2{margin-top:10px}
- .strip .wrap{grid-template-columns:1fr 1fr}
- .mission,.cards{grid-template-columns:1fr}
- .who{grid-template-columns:1fr 1fr}
- .author{grid-template-columns:1fr;text-align:left}
- section{padding:60px 0}
-}
+<link rel="stylesheet" href="disciplinas.css"><style>
+:root{--red:#c8102e;--gold:#f2b705;--ink:#16100c;--soft:#5f5852;--line:#e6e3df;--cx:#f5f3f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:#fff}body{margin:0;font:400 17px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}a{color:inherit}.w{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.08;letter-spacing:-.03em;margin:0;font-weight:800;text-wrap:balance}h1{font-size:clamp(42px,6.4vw,76px)}h2{font-size:clamp(30px,4vw,46px)}h3{font-size:clamp(24px,2.6vw,32px);line-height:1.15}p{margin:0;color:var(--soft)}
+.nav{display:flex;align-items:center;gap:28px;height:76px}.nav nav{display:flex;gap:24px;margin-left:auto}.nav nav a{text-decoration:none;font-weight:500;font-size:16px;color:var(--soft)}.nav nav a:hover{color:var(--ink)}
+.logo{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;font-size:22px;letter-spacing:-.04em;white-space:nowrap}.logo svg{width:34px;height:34px;flex:none}
+.wm{font:800 23px/1 Inter,sans-serif;letter-spacing:-.05em}.wm b{color:var(--red);font-weight:800}.wm i{font-style:normal;position:relative;display:inline-block}.wm i::after{content:"★";position:absolute;right:-.34em;top:-.36em;font-size:.5em;color:var(--gold)}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:14px;background:var(--ink);color:#fff;font-weight:650;text-decoration:none;white-space:nowrap}.bt:hover{background:#352a23}.bt.c{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}.bt.c:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}.bt.m{min-height:44px;padding:0 18px;font-size:16px;border-radius:12px}
+a:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:8px}
+.he{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center;padding:36px 0 72px}.he p{font-size:20px;line-height:1.55;margin:24px 0 32px;max-width:33em}.ct{display:flex;flex-wrap:wrap;gap:12px}.he small{display:block;margin-top:20px;color:var(--soft);font-size:15px}
+.tel{width:min(300px,78vw);margin:0 auto;border:9px solid var(--ink);border-radius:42px;overflow:hidden;background:#fff}.pal{border-radius:36px;padding:44px 20px 0;background:linear-gradient(150deg,#ffe3a0,#fff3d4 70%);overflow:hidden}.pal .tel{border-bottom:0;border-radius:42px 42px 0 0}.pal img{aspect-ratio:390/640;object-fit:cover;object-position:top}
+.num{border-block:1px solid var(--line)}.num .w{display:grid;grid-template-columns:repeat(4,1fr)}.num div div{padding:28px 0 28px 24px;border-left:1px solid var(--line);color:var(--soft);font-size:16px}.num div div:first-child{padding-left:0;border:0}.num b{display:block;font-size:clamp(28px,3.4vw,42px);letter-spacing:-.04em;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
+section{padding:96px 0 0}.ab{max-width:36em;margin-bottom:36px}.ab p{margin-top:14px;font-size:19px}
+.mx{display:grid;grid-template-columns:1.3fr 1fr;border:1px solid var(--line);border-radius:28px;overflow:hidden}.mx svg{display:block;width:100%;height:auto;background:#e6f1fb}.mx>div{padding:32px;display:flex;flex-direction:column;justify-content:center;gap:16px}.mx label{display:flex;justify-content:space-between;font-weight:650}.mx label b{color:var(--red)}.mx input{width:100%;height:32px;accent-color:var(--red);margin:0;cursor:pointer}.mx output{font-size:44px;font-weight:800;letter-spacing:-.04em;line-height:1}.mx small{color:var(--soft);font-size:15px;line-height:1.5}
+.jt{stroke:#3b82c9;stroke-linecap:round;stroke-dasharray:9 8;animation:cai .5s linear infinite}@keyframes cai{to{stroke-dashoffset:-17}}
+.li{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-top:72px}.li:first-of-type{margin-top:0}.li p{margin-top:14px;font-size:18px}.li .bt{margin-top:24px}.li.v>:first-child{order:2}.pa{border-radius:28px;overflow:hidden;padding:40px 24px 0}.pa.z{background:linear-gradient(150deg,#bfd6ff,#eaf1ff)}.pa.r{background:linear-gradient(150deg,#ffc9c4,#fff0ee)}.pa.r .tel{border-bottom:0;border-radius:42px 42px 0 0}.pa.r img{aspect-ratio:390/470;object-fit:cover;object-position:top}.pa.z{padding:44px 28px}.pa.z img{border-radius:12px;border:6px solid var(--ink)}
+.ps{counter-reset:p;display:grid;grid-template-columns:repeat(3,1fr);gap:36px;padding:0;margin:0;list-style:none}.ps li{counter-increment:p;border-top:3px solid var(--ink);padding-top:18px}.ps li::before{content:counter(p);font-weight:800;font-size:22px;color:var(--red)}.ps h3{font-size:22px;margin:6px 0 8px}
+.ts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.ti{min-height:132px;padding:18px;border-radius:20px;background:linear-gradient(120deg,var(--gr));color:var(--pt);text-decoration:none;display:flex;flex-direction:column}.ti svg{width:34px;height:34px;margin:0 0 auto;display:block;fill:none}.icn .l{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.icn .a{fill:var(--pa)}.ti b{font-size:18px;line-height:1.2;letter-spacing:-.02em;margin-top:18px}.ti small{font-size:15px}.ti:hover b{text-decoration:underline;text-underline-offset:4px}.ti.q{background:var(--ink);color:#fff;grid-column:span 3}
+.mi{display:grid;grid-template-columns:1fr 1.15fr;gap:64px}.mi p+p{margin-top:16px}.mi strong{color:var(--ink)}blockquote{margin:28px 0 0;padding-left:18px;border-left:3px solid var(--gold);font-size:19px;color:var(--ink)}blockquote small{display:block;font-size:15px;color:var(--soft);margin-top:6px}
+.qm{margin-top:56px;padding-top:28px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1.15fr;gap:64px}.qm h3{font-size:24px}
+.fi{margin-top:96px;background:var(--ink);color:#fff;text-align:center;padding:84px 0}.fi p{color:#d8d0c9;margin:16px 0 30px;font-size:19px}.fi .bt{background:var(--gold);color:var(--ink)}.fi .bt:hover{background:#ffcb2e}
+footer{padding:28px 0;font-size:15px;color:var(--soft)}footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:860px){body{font-size:16px}.w{padding:0 20px}.nav nav{display:none}.nav .bt{margin-left:auto}.he,.li,.mi,.qm,.mx{grid-template-columns:1fr;gap:32px}.mx{gap:0}.mx>div{padding:24px 20px}.he{padding:20px 0 48px}.he p{font-size:18px;margin:18px 0 24px}.li.v>:first-child{order:0}.num .w{grid-template-columns:1fr 1fr;padding-block:10px}.num div div,.num div div:first-child{padding:14px 0;border:0}section{padding-top:72px}.ps{grid-template-columns:1fr;gap:24px}.ts{grid-template-columns:1fr 1fr}.ti{min-height:118px;padding:15px}.ti.q{grid-column:auto}.pa.z{padding:28px 14px}.fi{margin-top:72px;padding:64px 0}.qm{gap:14px}}
+@media(max-width:420px){.ct .bt{flex:1 1 auto}.logo{font-size:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.jt{animation:none}}
 </style>
 <script>try{var h=location.hash;if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||(h&&!/^#(missao|como|disciplinas|quem)?$/.test(h)))location.replace('app.html'+h)}catch(e){}</script>
 <link rel="manifest" href="manifest.json">
 </head>
-<body>
-<div class="wrap">
- <header class="nav">
-  <a class="logo" href="#" aria-label="Lab do Campo"><svg viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="30" fill="#c8102e"/><path transform="translate(60 62) scale(3)" d="M0 -14 L3.3 -4.6 13.3 -4.3 5.4 1.8 8.2 11.3 0 5.7 -8.2 11.3 -5.4 1.8 -13.3 -4.3 -3.3 -4.6Z" fill="#f2b705" stroke="#f2b705" stroke-width="1.6" stroke-linejoin="round"/><path d="M60 84 V62" stroke="#c8102e" stroke-width="4" stroke-linecap="round"/><path d="M60 68 C50 68 42 60 42 50 C52 50 60 58 60 68Z" fill="#c8102e"/><path d="M60 64 C60 54 68 46 78 47 C77 57 70 64 60 64Z" fill="#c8102e"/></svg><span class="wm"><i>lab</i><b>docampo</b></span></a>
-  <nav><a href="#missao">Missão</a><a href="#como">Como funciona</a><a href="#disciplinas">Disciplinas</a><a href="#quem">Quem faz</a></nav>
-  <a class="btn s sm" href="app.html">Abrir o app</a>
- </header>
-
- <div class="hero">
-  <div>
-   <span class="kick">Educação do campo · Enem</span>
-   <h1>A ciência que <span>nasce da terra.</span></h1>
-   <p class="lead">O Lab do Campo é um laboratório no bolso para estudantes de escolas do campo: um livro digital, experimentos para mexer e aulas em slides, feitos a partir da realidade da roça e preparados para o Enem.</p>
-   <div class="cta"><a class="btn p" href="app.html#estudar">Estudar</a><a class="btn s" href="app.html#experimentos">Experimentos</a><a class="btn o" href="app.html#aulas">Modo aula</a></div>
-   <div class="cta c2"><a class="btn g" href="enem/">Questões do Enem resolvidas</a><a class="btn g" href="#missao">Conhecer a proposta</a></div>
-   <p class="note">Funciona no navegador do celular e pode ser instalado como app. Depois de aberto, funciona até sem internet.</p>
-  </div>
-  <div class="art"><img src="campina.webp" alt="Campina, o galo-de-campina mascote do Lab do Campo"><div class="badge b1"><b>396</b> experimentos</div><div class="badge b2">★ funciona offline</div></div>
+<body class="papel">
+<div class="w">
+ <header class="nav"><a class="logo" href="#" aria-label="Lab do Campo"><svg viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="30" fill="#c8102e"/><path transform="translate(60 62) scale(3)" d="M0 -14 L3.3 -4.6 13.3 -4.3 5.4 1.8 8.2 11.3 0 5.7 -8.2 11.3 -5.4 1.8 -13.3 -4.3 -3.3 -4.6Z" fill="#f2b705" stroke="#f2b705" stroke-width="1.6" stroke-linejoin="round"/><path d="M60 84 V62" stroke="#c8102e" stroke-width="4" stroke-linecap="round"/><path d="M60 68 C50 68 42 60 42 50 C52 50 60 58 60 68Z" fill="#c8102e"/><path d="M60 64 C60 54 68 46 78 47 C77 57 70 64 60 64Z" fill="#c8102e"/></svg><span class="wm"><i>lab</i><b>docampo</b></span></a><nav aria-label="Nesta página"><a href="#como">Como funciona</a><a href="#disciplinas">Disciplinas</a><a href="#missao">Missão</a></nav><a class="bt m" href="app.html">Abrir o app</a></header>
+ <div class="he">
+  <div><h1>A ciência que nasce da terra</h1>
+   <p>O livro digital do ensino médio em que você mexe nos experimentos dentro da própria explicação. Feito em uma escola do campo, no sertão do Ceará, e preparado para o Enem.</p>
+   <div class="ct"><a class="bt" href="app.html#estudar">Começar a estudar</a><a class="bt c" href="#como">Ver como funciona</a></div>
+   <small>Abre no navegador do celular. Depois de guardado no aparelho, funciona sem internet.</small></div>
+  <div class="pal"><div class="tel"><img src="apresenta/capitulo.webp" width="640" height="1247" alt="Tela do app: experimento do ônibus escolar na estrada de terra, com controles de velocidade e distância"></div></div>
  </div>
 </div>
+<div class="num"><div class="w"><div><b>419</b>capítulos em 13 disciplinas</div><div><b>945</b>experimentos para mexer</div><div><b>10.433</b>exercícios com resolução</div><div><b>1.445</b>questões oficiais do Enem</div></div></div>
 
-<div class="strip"><div class="wrap">
- <div><big>396</big><span>simulações e experimentos</span></div>
- <div><big>13</big><span>disciplinas do ensino médio</span></div>
- <div><big>3.960</big><span>questões no estilo do Enem</span></div>
- <div><big>0</big><span>megas de internet depois de instalado</span></div>
-</div></div>
-
-<section id="missao"><div class="wrap">
- <div class="mission">
-  <div>
-   <div class="sh"><span class="kick">Nossa missão</span><h2>Educação <span>do campo</span>, no campo e para o campo.</h2></div>
-   <div class="quote"><p>Os homens se educam entre si, mediatizados pelo mundo.</p><small>Paulo Freire, Pedagogia do Oprimido</small></div>
-  </div>
-  <div class="txt">
-   <p>Muitas escolas do campo não têm laboratório, e quase nenhum material didático fala da vida de quem mora na roça. O Lab do Campo nasceu para mudar isso: <strong>levar o laboratório para dentro do celular</strong> e fazer da realidade do campo o ponto de partida do estudo.</p>
-   <p>Aqui, a física se aprende com o gotejamento da caixa-d'água e a energia solar do sítio; a química, com o solo e a palma; a biologia, com a caatinga; a história e a geografia, com as secas, os açudes, a luta pela terra e os movimentos do campo.</p>
-   <p>O objetivo é duplo: que o estudante <strong>compreenda e transforme a realidade onde vive</strong> e que chegue ao Enem e à universidade em condições de igualdade com quem estuda na cidade.</p>
-  </div>
- </div>
+<section id="como"><div class="w">
+ <div class="ab"><h2>Mexa em um agora</h2><p>Por que o chuveiro fica fraco quando a caixa está baixa? Levante a caixa-d'água e observe o jato.</p></div>
+ <div class="mx"><svg viewBox="0 0 480 330" role="img" aria-label="Caixa-d'água ligada por um cano a um chuveiro"><circle cx="420" cy="48" r="24" fill="#f9c63a"/><path d="M0 292q120-46 250-14t230-10v62H0z" fill="#dcc08c"/><path d="M0 296h480v34H0z" fill="#b98e56"/><g id="torre" stroke="#6b4a2b" stroke-width="7" stroke-linecap="round"></g><path id="cano" fill="none" stroke="#7a8794" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><g id="caixa"><rect x="-42" y="-8" width="84" height="50" rx="7" fill="#2f74b5"/><rect x="-47" y="-15" width="94" height="11" rx="5" fill="#235c93"/></g><g id="med" stroke="#c8102e" stroke-width="2.5" fill="none"></g><text id="mt" x="222" font-size="18" font-weight="700" fill="#c8102e" paint-order="stroke" stroke="#e6f1fb" stroke-width="5"></text><path d="M352 218h44l-6-11h-32z" fill="#4b555f"/><g id="jato"></g></svg><div><label for="alt">Altura da água acima do chuveiro <b id="av"></b></label><input id="alt" type="range" min="1" max="10" step="0.5" value="3"><div><output id="pr" for="alt"></output><p>de pressão no chuveiro, com a água parada</p></div><small>Cada metro de altura acrescenta 9,8 kPa. O que conta é a altura, não a quantidade de água na caixa.</small></div></div>
 </div></section>
 
-<section id="como" class="alt"><div class="wrap">
- <div class="sh"><span class="kick">Como funciona</span><h2>Experimentar, entender, <span>praticar.</span></h2><p>Cada conteúdo é um pequeno laboratório interativo, com explicação aprofundada e questões no nível dos vestibulares.</p></div>
- <div class="cards">
-  <div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="30" height="30"><circle cx="12" cy="13" r="8" fill="#c8102e"/><path d="M12 8 v5 l3 2" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/><rect x="10" y="2" width="4" height="3" rx="1" fill="#f2b705"/></svg></div><span class="n">01</span><h3>Mexa no experimento</h3><p>Mude a altura da caixa-d'água, a chuva do mês ou o tamanho da roça e veja o resultado na hora, com cenas animadas e em 3D.</p></div>
-  <div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="30" height="30"><rect x="4.5" y="3.5" width="15" height="18" rx="3" fill="#c8102e"/><rect x="8.5" y="2" width="7" height="4" rx="1.5" fill="#f2b705"/><path d="M8.3 12 l2.4 2.4 l5 -5" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="n">02</span><h3>Responda questões</h3><p>Dez questões por conteúdo, no estilo do Enem, com correção na hora, explicação e um simulado completo com cronômetro.</p></div>
-  <div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="30" height="30"><rect x="2.5" y="3.5" width="19" height="12.5" rx="2" fill="#c8102e"/><path d="M7 20.5 l2 -4.5 M17 20.5 l-2 -4.5" stroke="#c8102e" stroke-width="2" stroke-linecap="round"/><path d="M6.5 8 h6 M6.5 11.5 h4" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><path d="M17 6.6 l.8 1.6 1.8.3 -1.3 1.2 .3 1.8 -1.6 -.8 -1.6 .8 .3 -1.8 -1.3 -1.2 1.8 -.3z" fill="#f2b705"/></svg></div><span class="n">03</span><h3>O professor acompanha</h3><p>Os resultados vão para o professor por QR code ou WhatsApp, mesmo sem internet na escola, e viram relatório da turma.</p></div>
- </div>
+<section><div class="w">
+ <div class="li"><div class="pa z"><img src="apresenta/slides.webp" width="1120" height="630" loading="lazy" alt="Slide de abertura da aula Movimento uniforme, com gráfico"></div><div><h3>Todo capítulo vira aula</h3><p>Um toque transforma o capítulo em slides, com os experimentos funcionando na tela, caneta para riscar e notas para o professor.</p><a class="bt c" href="app.html#aulas">Abrir o Modo aula</a></div></div>
+ <div class="li v"><div class="pa r"><div class="tel"><img src="apresenta/plano.webp" width="640" height="1247" loading="lazy" alt="Plano de aula pronto, com turma, período, duração e objetivos"></div></div><div><h3>O plano de aula sai pronto</h3><p>O professor responde seis perguntas, como o tempo da aula e a porção da realidade da turma. O app monta o plano com habilidades da BNCC e folha de questões, para editar, imprimir ou levar para o Word.</p><a class="bt c" href="app.html#plano">Criar um plano</a></div></div>
 </div></section>
 
-<section id="disciplinas"><div class="wrap">
- <div class="sh"><span class="kick">Disciplinas</span><h2>Todo o ensino médio, <span>da roça ao Enem.</span></h2></div>
- <div class="area"><h4>Ciências da Natureza</h4><div class="disc"><span>Física<em>75</em></span><span>Biologia<em>40</em></span><span>Química<em>38</em></span></div></div>
- <div class="area"><h4>Matemática</h4><div class="disc"><span>Matemática<em>39</em></span></div></div>
- <div class="area"><h4>Ciências Humanas</h4><div class="disc"><span>História<em>33</em></span><span>Geografia<em>33</em></span><span>Filosofia<em>24</em></span><span>Sociologia<em>23</em></span></div></div>
- <div class="area"><h4>Linguagens</h4><div class="disc"><span>Português<em>28</em></span><span>Artes<em>20</em></span><span>Educação Física<em>18</em></span><span>Inglês<em>13</em></span><span>Espanhol<em>12</em></span></div></div>
+<section><div class="w"><div class="ab"><h2>Errar também ensina</h2><p>Aqui não adianta chutar até acertar. O erro leva de volta ao conteúdo.</p></div>
+ <ol class="ps"><li><h3>Responda</h3><p>Marque a alternativa e diga se tem certeza ou se foi um palpite.</p></li><li><h3>Releia</h3><p>Errou? O app mostra o trecho que explica e abre uma segunda chance.</p></li><li><h3>Volte outro dia</h3><p>O que ainda ficou difícil reaparece na revisão, com outra questão do assunto.</p></li></ol>
 </div></section>
 
-<section class="alt"><div class="wrap">
- <div class="sh"><span class="kick">Para quem</span><h2>Feito para quem <span>vive e ensina</span> no campo.</h2></div>
- <div class="who">
-  <div><b>Estudantes</b><p>Estudo com a cara da sua comunidade, no celular, no seu ritmo.</p></div>
-  <div><b>Professores</b><p>Experimentos prontos para a aula e acompanhamento da turma.</p></div>
-  <div><b>Escolas do campo</b><p>Um laboratório completo, sem custo de estrutura nem internet.</p></div>
-  <div><b>Movimentos e comunidades</b><p>Ferramenta para a formação de jovens no próprio território.</p></div>
- </div>
+<section id="disciplinas"><div class="w"><div class="ab"><h2>Escolha por onde começar</h2></div><div class="ts"><a class="ti d-fisica" href="app.html#estudar?d=fisica" data-ic="fisica"><b>Física</b><small>63 capítulos</small></a><a class="ti d-quimica" href="app.html#estudar?d=quimica" data-ic="quimica"><b>Química</b><small>36 capítulos</small></a><a class="ti d-biologia" href="app.html#estudar?d=biologia" data-ic="biologia"><b>Biologia</b><small>44 capítulos</small></a><a class="ti d-matematica" href="app.html#estudar?d=matematica" data-ic="matematica"><b>Matemática</b><small>45 capítulos</small></a><a class="ti d-historia" href="app.html#estudar?d=historia" data-ic="historia"><b>História</b><small>44 capítulos</small></a><a class="ti d-geografia" href="app.html#estudar?d=geografia" data-ic="geografia"><b>Geografia</b><small>31 capítulos</small></a><a class="ti d-filosofia" href="app.html#estudar?d=filosofia" data-ic="filosofia"><b>Filosofia</b><small>25 capítulos</small></a><a class="ti d-sociologia" href="app.html#estudar?d=sociologia" data-ic="sociologia"><b>Sociologia</b><small>23 capítulos</small></a><a class="ti d-portugues" href="app.html#estudar?d=portugues" data-ic="portugues"><b>Português e Literatura</b><small>44 capítulos</small></a><a class="ti d-ingles" href="app.html#estudar?d=ingles" data-ic="ingles"><b>Inglês</b><small>16 capítulos</small></a><a class="ti d-espanhol" href="app.html#estudar?d=espanhol" data-ic="espanhol"><b>Espanhol</b><small>14 capítulos</small></a><a class="ti d-artes" href="app.html#estudar?d=artes" data-ic="artes"><b>Artes</b><small>19 capítulos</small></a><a class="ti d-educacao-fisica" href="app.html#estudar?d=educacao-fisica" data-ic="educacao-fisica"><b>Educação Física</b><small>15 capítulos</small></a><a class="ti q" href="enem/"><b style="margin-top:auto">Questões do Enem resolvidas</b><small>Por assunto</small></a></div></div></section>
+
+<section id="missao"><div class="w"><div class="mi">
+ <div><h2>Educação do campo, no campo e para o campo</h2><blockquote>“Os homens se educam entre si, mediatizados pelo mundo.”<small>Paulo Freire, Pedagogia do Oprimido</small></blockquote></div>
+ <div><p>Muitas escolas do campo não têm laboratório, e pouco material didático fala da vida na roça. O Lab do Campo <strong>leva o laboratório para o celular</strong> e parte da realidade de quem estuda.</p><p>A física passa pela caixa-d'água e pela energia solar do sítio. A química, pelo solo e pela palma. A biologia, pela caatinga. A história e a geografia, pelas secas, pelos açudes e pela luta pela terra.</p><p>O objetivo é que o estudante <strong>compreenda e transforme o lugar onde vive</strong> e chegue ao Enem em igualdade com quem estuda na cidade.</p></div></div>
+ <div class="qm" id="quem"><h3>Pedro Gonçalves de Oliveira Silva</h3><p>Professor de física da rede estadual do Ceará, em escola do campo de Jaguaretama. Criou o Lab do Campo a partir das próprias aulas.</p></div>
 </div></section>
 
-<section id="quem"><div class="wrap">
- <div class="author">
-  <div class="av">PG</div>
-  <div><span class="kick" style="color:#f2b705">Quem faz</span><h3>Pedro Gonçalves de Oliveira Silva</h3><p>Professor de física da rede estadual do Ceará, em escola do campo de Jaguaretama. O Lab do Campo nasceu da sala de aula: da vontade de ensinar ciência a partir da vida dos estudantes.</p></div>
- </div>
-</div></section>
-
-<div class="final"><div class="wrap">
- <h2>Bora aprender ciência <span>com a nossa roça?</span></h2>
- <p>Abra no celular, instale e estude até sem internet.</p>
- <a class="btn p" href="app.html">★ Abrir o Lab do Campo</a>
-</div></div>
-
-<footer><div class="wrap">
- <span>© 2026 Pedro Gonçalves de Oliveira Silva. Todos os direitos reservados.</span>
- <span class="fe"><span>★</span> feito no sertão, por quem trabalha a terra</span>
-</div><p><a href="enem/">Questões do Enem resolvidas por assunto</a></p></footer>
+<div class="fi"><div class="w"><h2>Bora aprender com a nossa roça?</h2><p>Abra no celular e instale. Sem cadastro.</p><a class="bt" href="app.html">Abrir o Lab do Campo</a></div></div>
+<footer><div class="w"><span>© 2026 Pedro Gonçalves de Oliveira Silva. Todos os direitos reservados.</span><span>Feito no sertão, por quem trabalha a terra</span></div></footer>
+<script src="icones.js"></script><script>
+document.querySelectorAll('.ti[data-ic]').forEach(a=>a.insertAdjacentHTML('afterbegin',ICN.svg(a.dataset.ic)));
+(()=>{const $=i=>document.getElementById(i),h=$('alt'),f=()=>{const m=+h.value,y=214-17*m,b=y+42,p=9.8*m;$('caixa').setAttribute('transform',`translate(110 ${y})`);$('torre').innerHTML=`<path d="M78 ${b}V296M142 ${b}V296M70 ${b+2}H150"/>`;$('cano').setAttribute('d',`M110 ${b}V282H374V207`);$('med').innerHTML=`<path d="M206 ${y}V214M198 ${y}h16M198 214h16"/>`;const t=$('mt');t.setAttribute('y',(y+214)/2+6);t.textContent=m.toLocaleString('pt-BR')+' m';$('jato').innerHTML=[-16,-8,0,8,16].map(x=>`<path class="jt" d="M${374+x} 224L${374+x*(1+m*.07)} 292" style="stroke-width:${1.5+m*.32};animation-duration:${(.9/Math.sqrt(m)).toFixed(2)}s"/>`).join('');$('av').textContent=m.toLocaleString('pt-BR')+' m';$('pr').textContent=p.toLocaleString('pt-BR',{maximumFractionDigits:1})+' kPa'};h.oninput=f;f()})();
+</script>
 <script>if('serviceWorker' in navigator&&location.protocol==='https:'){addEventListener('load',()=>{navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{})})}</script>
 </body>
 </html>
