@@ -25,6 +25,8 @@ window.TREINO = LAB => {
   pronto.catch(() => { });
   const comDados = async f => { const h = location.hash; try { await pronto } catch (e) { if (location.hash === h) app.innerHTML = LAB.aviso('Conteúdo indisponível', LAB.SEMNET); return } if (location.hash === h) f() };
 
+  LAB.comDados = comDados; LAB.POR = POR; LAB.capitulo = k => capitulo(k);
+
   /* ---------- progresso ---------- */
   const P = k => PG[k] || { q: [], d: [] }, lido = c => !!(P(c.k).v || P(c.k).q.length || P(c.k).d.length);
   const tot = c => c.nq + c.en.length, certas = c => P(c.k).q.length + c.en.filter(e => ER[e]).length, soma = (L, f) => L.reduce((a, c) => a + f(c), 0);
@@ -51,7 +53,7 @@ window.TREINO = LAB => {
   // banco: referências de questão; o texto só é carregado para as sorteadas
   const banco = (L, tipo) => { const E = new Map(), B = []; if (tipo !== 'livro') { L.forEach(c => c.en.forEach((e, i) => { if (!E.has(e)) E.set(e, { q: 'e', k: c.k, i, e }) })); L.forEach(c => c.ex.forEach(x => ((window.ENQM || {})[x] || []).forEach(r => { const q = ENQD[r], e = q && nk(q.y, q.n, c.d); if (e && !E.has(e)) E.set(e, { q: 'o', k: c.k, r, e }) }))) }
     if (tipo !== 'enem') L.forEach(c => { for (let i = 0; i < c.nq; i++)if (!c.pula.includes(i)) B.push({ q: 'c', k: c.k, i }); c.ex.forEach(x => T.QS(LAB.sim(x)).forEach((_, i) => B.push({ q: 's', k: c.k, x, i }))) }); return [[...E.values()], B] };
-  const txt = {}; const capitulo = k => txt[k] = txt[k] || fetch(`conteudo/${k}.html`).then(r => { if (!r.ok) throw Error(k); return r.text() }).then(h => { const J = t => { const m = h.match(new RegExp(`data-j="${t}">([\\s\\S]*?)</scr` + 'ipt>')); return m ? JSON.parse(m[1]) : null }; return { Q: J('questoes') || [], E: ((J('meta') || {}).enem || []).map(x => typeof x === 'string' ? ENQD[x] : x).filter(Boolean) } }).catch(e => { delete txt[k]; throw e });
+  const txt = {}; const capitulo = k => txt[k] = txt[k] || fetch(`conteudo/${k}.html`).then(r => { if (!r.ok) throw Error(k); return r.text() }).then(h => { const J = t => { const m = h.match(new RegExp(`data-j="${t}">([\\s\\S]*?)</scr` + 'ipt>')); return m ? JSON.parse(m[1]) : null }; return { h, Q: J('questoes') || [], E: ((J('meta') || {}).enem || []).map(x => typeof x === 'string' ? ENQD[x] : x).filter(Boolean) } }).catch(e => { delete txt[k]; throw e });
   const enem = q => ({ en: `Enem ${q.y}, questão ${q.n}`, p: q.c.map(p => /^<table/.test(p) ? `<div class="tab">${p}</div>` : `<p>${p}</p>`).join('') + (q.f.length ? `<p class="xmut">${q.f.join(' ')}</p>` : '') + `<p><b>${q.i}</b></p>`, o: q.o, a: q.a, r: q.r });
   const resolve = async r => { const c = POR[r.k], b = { ...r, d: c.d, cap: c.t };
     if (r.q === 's') { const s = LAB.sim(r.x), q = T.QS(s)[r.i], o = T.XORD(r.x, r.i, q.o.length); return { ...b, f: 1, p: `<p>${q.p}</p>`, o: o.map(j => q.o[j]), a: o.indexOf(q.a), r: q.e, sim: s.t } }

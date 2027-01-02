@@ -47,10 +47,14 @@ window.CICLO = LAB => {
   };
   // trecho do capítulo que mais combina com a questão (palavras raras em comum); no experimento, a simulação
   const PAL = s => (s.replace(/<[^>]+>|\\[a-z]+/gi, ' ').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().match(/[a-z]{4,}/g) || []).map(p => p.slice(0, 6));
+  // índice da parte [título, texto] que mais combina com a pergunta
+  LAB.combina = (q, S) => {
+    const D = S.map(([h, x]) => { const o = {}; PAL(x).forEach(p => o[p] = (o[p] || 0) + 1); PAL(h).forEach(p => o[p] = (o[p] || 0) + 3); return o }), W = [...new Set(PAL(q))]; let m = -1, r = 0;
+    D.forEach((o, i) => { const n = Math.sqrt(Object.values(o).reduce((x, y) => x + y, 0)), v = W.reduce((x, p) => x + (o[p] ? (1 + Math.log(o[p])) * Math.log(1 + S.length / D.filter(z => z[p]).length) : 0), 0) / Math.sqrt(n); if (v > m) { m = v; r = i } }); return r;
+  };
   const alvo = b => {
     if (b.al) return b.al; const S = $$('.cap main > section:not(#sq):not(#se):not(#sr)').filter(s => $('h2', s) && !/resumo|erros comuns/i.test($('h2', s).textContent)); if (!S.length) return b.al = { el: $('#sc') || app, t: 'Voltar à simulação' };
-    const D = S.map(s => { const o = {}; PAL(s.textContent).forEach(p => o[p] = (o[p] || 0) + 1); PAL($('h2', s).textContent).forEach(p => o[p] = (o[p] || 0) + 3); return o }), q = [...new Set(PAL(b.tx))]; let m = -1, s = S[0];
-    D.forEach((o, i) => { const n = Math.sqrt(Object.values(o).reduce((x, y) => x + y, 0)), v = q.reduce((x, p) => x + (o[p] ? (1 + Math.log(o[p])) * Math.log(1 + S.length / D.filter(z => z[p]).length) : 0), 0) / Math.sqrt(n); if (v > m) { m = v; s = S[i] } });
+    const s = S[LAB.combina(b.tx, S.map(s => [$('h2', s).textContent, s.textContent]))];
     return b.al = { el: s, t: `Reler: ${$('h2', s).textContent.replace(/^\d+\.\s*/, '')}` };
   };
   const tira = () => { if (volta) { clearInterval(volta.t); volta.el.remove(); volta = null } };
