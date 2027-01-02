@@ -63,6 +63,10 @@ let falhas = 0; const falha = (...a) => { falhas++; console.log('FALHA', ...a) }
     for (const id of ids.filter((_, i) => i % pn === pi - 1)) { await p.evaluate(h => { location.hash = '#' + h }, id); await p.waitForTimeout(110); const t = await p.evaluate(id => { const s = LAB.sim(id), h = document.querySelector('h1'); return !!document.getElementById('sc') && h && document.querySelectorAll('.qq').length > 0 }, id); if (!t) falha(id, 'página do experimento não abriu'); await ver(p, '#' + id) }
     console.log('páginas', ids.length); await p.context().close()
   }
+  if (faz('voltar')) for (const [w, h, toque] of [[768, 1024, 1], [1180, 820, 1], [1366, 1024, 1], [1280, 800, 0]]) { // tablet sem menu no topo; computador com menu
+    const c = await b.newContext({ viewport: { width: w, height: h }, hasTouch: !!toque, isMobile: !!toque }), p = await c.newPage(); p.erros = []; p.on('pageerror', e => p.erros.push(e.message)); await p.goto(U + '#inicio'); await p.waitForTimeout(700);
+    for (const r of ['inicio', 'estudar', 'estudar?d=fisica', 'simulado', 'onibus-escolar', 'jornada']) { await p.evaluate(r => { location.hash = '#' + r }, r); await p.waitForTimeout(350); const v = await p.evaluate(() => ['pnav', 'navb'].map(i => document.getElementById(i).offsetHeight > 0)), e = toque ? [false, r !== 'inicio'] : [true, false]; if (v.join() !== e.join()) falha('barra do topo', w, r, v.join()); await ver(p, 'barra ' + w + ' ' + r) } await c.close()
+  }
   if (faz('voltar')) { // Voltar sobe um nível por vez: [caminho percorrido, telas esperadas a cada Voltar]
     const C = 'ler?c=fisica/cinematica/movimento-uniforme', C2 = 'ler?c=historia/antiguidade/grecia-antiga', F = ['estudar?d=fisica', 'estudar', 'inicio'], H = ['estudar?d=historia', 'estudar', 'inicio'], X = ['experimentos?d=fisica', 'experimentos', 'inicio'];
     const casos = [[['inicio', 'estudar', 'estudar?d=fisica', C], F], [['inicio', C], F], [[C], F], [['estudar?d=historia', C2, C], F], [['inicio', 'estudar', 'estudar?d=fisica', C, 'ler?c=fisica/cinematica/movimento-circular', C2], H], [['trilha', 'estudar'], ['inicio']],
