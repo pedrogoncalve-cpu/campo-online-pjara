@@ -50,7 +50,7 @@ Usuário: Pedro, professor de física em Jaguaretama (CE). Responder sempre em p
 Barra fixa `#navb` (Voltar e Início) em todas as telas, menos a inicial e os capítulos, que têm a `.cbar` própria. O objeto `NAV` do `app.html` numera as telas no histórico: os links de subir (`a.back`, `.cbar a`, Início) voltam até a tela já aberta em vez de empilhar outra. O Modo aula aberto pelo capítulo ganha uma entrada no histórico, para o Voltar do celular fechar só os slides.
 
 ## Organização e visual (aprovados pelo Pedro em 1/1/2027)
-- `portal.js` + `portal.css`: tela inicial (busca, continuar, três botões), `#experimentos` na ordem do livro e barra de navegação `#pnav`. A lista de todos os experimentos (app + livro) é `conteudo/lista-experimentos.js`, gerada por `gerar.js`.
+- `portal.js` + `portal.css`: tela inicial (busca, continuar, três botões), `#experimentos` na ordem do livro e barra `#pnav` no topo, só no computador (o Pedro pediu para tirar a barra de baixo do celular; lá ficam "Voltar" e "Início" em `#navb`). A lista de todos os experimentos (app + livro) é `conteudo/lista-experimentos.js`, gerada por `gerar.js`.
 - `tema.css` (regras) + `disciplinas.css` (cores): visual limpo, fundo branco, paleta vermelho, preto e amarelo. Cada disciplina tem a sua cor, em classes `.d-<disciplina>`; `portal.js` põe `temd d-<disciplina>` no `<body>`.
 - Degradê de uma cor para outra só nos botões Estudar, Experimentos e Modo aula; no resto, uma cor só, do tom mais forte ao mais claro.
 - Sem emojis na tela: `icones.js` tem os ícones próprios (`ICN.svg(nome)`) e troca os emojis que aparecerem em textos (`ICN.troca`) e cenas (`ICN.cena`). Símbolo novo: incluir no mapa `E`.

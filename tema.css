@@ -44,3 +44,5 @@
 .temd .k-at{background:linear-gradient(150deg,var(--gr));color:var(--ink)}.temd .k-at .dsu,.temd .k-at .dnu{color:var(--pt)}.temd .k-at .t-b::before{background:var(--dz)}
 .temd .k-fim{background:linear-gradient(150deg,var(--gr));color:var(--pt)}.temd .dk .ds.k-fim *{color:var(--pt)}
 .hc .pb input{box-shadow:inset 0 0 0 2px var(--tx)!important}.hc .hero{background:var(--fd)!important}
+/* celular: sem barra embaixo; "Voltar" e "Início" ficam no alto */
+@media(max-width:860px){#pnav{display:none}.cpnav{padding-bottom:0!important}.cpnav .a11y{bottom:12px}.cpnav #navb a{display:inline-flex;color:var(--hj);font-weight:650}.temd #navb a{color:var(--pt)!important}}
