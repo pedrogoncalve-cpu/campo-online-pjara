@@ -108,7 +108,11 @@ window.ESTUDAR = LAB => {
   const SEMNET = 'Este conteúdo ainda não foi guardado neste aparelho. Conecte-se à internet e abra de novo. Depois disso, a unidade inteira funciona sem internet.';
   const fonte = () => { if ($('#livro-fonte')) return; const l = document.createElement('link'); l.id = 'livro-fonte'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap'; document.head.append(l) };
 
-  Object.assign(LAB, { PG, grava, tex, indice, script, fonte, aviso, SEMNET });
+  // texto de um capítulo; conexão travada vira erro depois de 30 s, em vez de espera sem fim
+  const baixa = async u => { const a = new AbortController(), t = setTimeout(() => a.abort(), 30000); try { const r = await fetch(u, { signal: a.signal }); if (!r.ok) throw Error(r.status); return await r.text() } finally { clearTimeout(t) } };
+  // tela de espera, só quando demora mais de meio segundo
+  const espera = async f => { const h = location.hash, t = setTimeout(() => { if (location.hash === h) app.innerHTML = `<main class="wrap"><div class="xbox" role="status"><h2>Carregando…</h2><p>A internet está lenta. Aguarde um pouco.</p></div></main>` + foot }, 600); try { return await f } finally { clearTimeout(t) } };
+  Object.assign(LAB, { PG, grava, tex, indice, script, fonte, aviso, SEMNET, baixa, espera });
 
   /* --- sumário: disciplina > unidade > capítulo --- */
   // #aulas é o mesmo sumário, mas cada capítulo abre direto nos slides
@@ -135,8 +139,7 @@ window.ESTUDAR = LAB => {
       I = await indice(); D = I[d]; U = D && D.u.find(x => x.id === u); k = U ? U.c.findIndex(x => x.id === c) : -1;
       if (k < 0 || !U.c[k].s) { if (location.hash === h0) app.innerHTML = aviso('Capítulo em preparação', 'Este capítulo ainda não foi publicado.'); return }
       const base = `conteudo/${d}/${u}/`;
-      const [r] = await Promise.all([fetch(base + c + '.html'), U.x ? script(base + 'experimentos.js') : 0]);
-      if (!r.ok) throw Error(r.status); txt = await r.text();
+      [txt] = await espera(Promise.all([baixa(base + c + '.html'), U.x ? script(base + 'experimentos.js') : 0]));
     } catch (e) { if (location.hash === h0) app.innerHTML = aviso('Não deu para abrir o capítulo', SEMNET); return }
     if (location.hash !== h0) return;
     monta({ id, d, u, D, U, k, C: U.c[k], txt });
