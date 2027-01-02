@@ -70,7 +70,7 @@ window.PORTAL = LAB => {
       const t = window.TOTAIS, L = [[Object.keys(I).length, 'disciplinas'], [nc, 'capítulos'], [ne, 'experimentos'], [H.NQ + t.q + t.en, 'exercícios'], [t.en, 'questões do Enem']].map(([n, x]) => [mil(n), x]), fita = L.map(([n, x]) => `<span><b>${n}</b> ${x}</span>${ICN.svg('estrela')}`).join(''), pt = $('#ptag');
       pt.innerHTML = `<p class="soler">${L.map(x => x.join(' ')).join(', ')}.</p><div class="lt" aria-hidden="true"><div>${fita}</div><div>${fita}</div></div>`; pt.onclick = () => pt.classList.toggle('para');
       if (u && u.c) { const [d, n] = u.c.split('/'), U = I[d] && I[d].u.find(x => x.id === n); if (U) $('#pup').style.setProperty('--p', U.c.filter(c => lido(`${d}/${n}/${c.id}`)).length / U.c.length * 100 + '%') }
-      $('.porta-e small').textContent = `${nc} capítulos, com os experimentos dentro da explicação`; $('.porta-x small').textContent = `${ne} simulações, na ordem do livro`;
+      $('.porta-e small').textContent = `${nc} capítulos com experimentos`; $('.porta-x small').textContent = `${ne} simulações, na ordem do livro`;
     } catch (e) { }
   };
   LAB.PAREAS = areas; LAB.BUSCA = BUSCA;
