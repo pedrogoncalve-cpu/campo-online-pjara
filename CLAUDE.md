@@ -54,3 +54,4 @@ Barra fixa `#navb` (Voltar e Início) em todas as telas, menos a inicial e os ca
 - `tema.css` (regras) + `disciplinas.css` (cores): visual limpo, fundo branco, paleta vermelho, preto e amarelo. Cada disciplina tem a sua cor, em classes `.d-<disciplina>`; `portal.js` põe `temd d-<disciplina>` no `<body>`.
 - Degradê de uma cor para outra só nos botões Estudar, Experimentos e Modo aula; no resto, uma cor só, do tom mais forte ao mais claro.
 - Sem emojis na tela: `icones.js` tem os ícones próprios (`ICN.svg(nome)`) e troca os emojis que aparecerem em textos (`ICN.troca`) e cenas (`ICN.cena`). Símbolo novo: incluir no mapa `E`.
+- Busca (`portal.js`): usa `conteudo/busca.js` (seções, termos em destaque e palavras de cada capítulo). Letreiro da tela inicial: números de `conteudo/totais.js` mais as questões dos experimentos. Os dois são gerados por `gerar.js`: rodar depois de mudar capítulo ou questão.

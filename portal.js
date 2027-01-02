@@ -4,36 +4,71 @@ window.PORTAL = LAB => {
   const { app, XE, foot, P: H } = LAB, $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
   const mil = n => String(n).replace(/\B(?=(\d{3})+$)/g, '.'), pl = (n, a, b) => `${mil(n)} ${n === 1 ? a : b}`;
   const AREAS = [['Ciências da Natureza', ['fisica', 'quimica', 'biologia']], ['Matemática', ['matematica']], ['Ciências Humanas', ['historia', 'geografia', 'filosofia', 'sociologia']], ['Linguagens', ['portugues', 'ingles', 'espanhol', 'artes', 'educacao-fisica']]];
-  const dados = () => Promise.all([LAB.indice(), LAB.script('conteudo/lista-experimentos.js')]).then(() => [window.INDICE, window.EXPI]);
+  const dados = () => Promise.all([LAB.indice(), LAB.script('conteudo/lista-experimentos.js'), LAB.script('conteudo/totais.js')]).then(() => [window.INDICE, window.EXPI]);
   const caps = D => D.u.flatMap(u => u.c.filter(c => c.s)), lido = k => LAB.PG[k] && (LAB.PG[k].v || LAB.PG[k].q.length || LAB.PG[k].d.length);
   const qtd = (X, d) => Object.keys(X).reduce((a, k) => a + (k.startsWith(d + '/') ? X[k].length : 0), 0);
   const nome = e => e[1] || (LAB.sim(e[0]) || {}).t || e[0], vai = (k, e) => e[1] ? `#ler?c=${k}&amp;e=${e[0]}` : '#' + e[0];
   const areas = (I, f) => AREAS.map(([a, L]) => `<section class="pa"><h2>${a}</h2><div class="pd">${L.filter(d => I[d]).map(f).join('')}</div></section>`).join('');
 
   /* busca por capítulo e por experimento */
-  const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const BUSCA = `<form class="pb" role="search"><label for="pbq">Buscar assunto</label><input id="pbq" type="search" autocomplete="off" placeholder="Buscar: fotossíntese, crase, juros…">${ICN.svg('busca')}<div class="pbr" id="pbr" aria-live="polite"></div></form>`;
-  let tb = [];
-  const busca = async q => {
-    const [I, X] = await dados();
-    if (!tb.length) Object.entries(I).forEach(([d, D]) => D.u.forEach(u => u.c.forEach(c => { if (!c.s) return; const k = `${d}/${u.id}/${c.id}`; tb.push({ n: norm(c.t), s: norm(D.n + ' ' + u.t), t: c.t, l: `${D.n} · ${u.t}`, h: '#ler?c=' + k, c: 1, d }); (X[k] || []).forEach(e => tb.push({ n: norm(nome(e)), s: norm(D.n + ' ' + c.t), t: nome(e), l: `${D.n} · ${c.t}`, h: vai(k, e), d })) })));
-    const P = norm(q).split(/\s+/).filter(Boolean), nota = x => P.reduce((a, p) => a && ((i => i < 0 ? (x.s.includes(p) ? 1 : 0) : i && x.n[i - 1] !== ' ' ? 2 : 4)(x.n.indexOf(p)) && a + ((i => i < 0 ? 1 : i && x.n[i - 1] !== ' ' ? 2 : 4)(x.n.indexOf(p)))), 1);
-    const R = tb.map(x => [nota(x), x]).filter(r => r[0]).sort((a, b) => b[0] - a[0]).map(r => r[1]), g = (L, t) => L.length ? `<h3>${t}</h3>${L.slice(0, 6).map(x => `<a href="${x.h}">${SELO(x.d, 'p')}<b>${x.t}</b><small>${x.l}</small></a>`).join('')}` : '';
-    return g(R.filter(x => x.c), 'No livro') + g(R.filter(x => !x.c), 'Experimentos') || '<p>Nada encontrado. Tente uma palavra mais curta.</p>';
+  // Cada capítulo entra com título, seções, termos em destaque e palavras do texto (conteudo/busca.js); acento, plural, letra dobrada e erro pequeno de digitação não atrapalham.
+  const norm = s => String(s).normalize('NFD').replace(/[\u0300-\u036fºª°]/g, '').toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+  const rad = w => w.length < 4 ? w : w.replace(/^h/, '').replace(/ph/g, 'f').replace(/z/g, 's').replace(/y/g, 'i').replace(/([a-z])\1+/g, '$1').replace(/oes$|aes$/, 'ao').replace(/([aeou])is$/, '$1l').replace(/ns$/, 'm').replace(/([^s])s$/, '$1');
+  const VAZIAS = new Set('a o as os um uma de do da dos das e em no na nos nas com por para que qual quais como ao aos se sobre the of calcular fazer tudo aula exercicio exercicios'.split(' ')), NUM = { primeiro: '1', primeira: '1', segundo: '2', segunda: '2', terceiro: '3', terceira: '3' };
+  const pal = s => norm(s).split(' ').filter(w => w && !VAZIAS.has(w)).map(rad);
+  const BUSCA = `<form class="pb" role="search"><label for="pbq">Buscar assunto</label><input id="pbq" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Buscar: fotossíntese, crase, juros…">${ICN.svg('busca')}<div class="pbr" id="pbr" aria-live="polite"></div></form>`;
+  const TELAS = [['Simulado Enem', 'simulado', 'questoes provas vestibular treinar'], ['Modo aula', 'aulas', 'slides apresentacao projetar'], ['Experimentos', 'experimentos', 'simulacoes laboratorio'], ['Trilha por série', 'trilha', 'serie temas geradores'], ['Minha jornada', 'jornada', 'medalhas progresso pontos'], ['Minha turma', 'turma', 'codigo professor'], ['Enviar resultados ao professor', 'enviar', 'qr code whatsapp'], ['BNCC e descritores', 'bncc', 'habilidades saeb'], ['Professor', 'professor', 'turmas avaliacoes diagnostico']];
+  let tb, voc, ordem = 0;
+  const indexa = async () => {
+    const [I, X] = await dados(); await LAB.script('conteudo/busca.js'); if (tb) return; const B = window.BUSCAI, L = [];
+    const doc = (x, F) => { x.p = new Map(); F.forEach(([w, txt, sec]) => pal(txt).forEach(t => { const a = x.p.get(t); if (!a || a[0] < w) x.p.set(t, [w, sec]) })); x.f = F.filter(f => f[0] > 4).map(f => [f[0], ' ' + pal(f[1]).join(' '), f[2]]); L.push(x) };
+    Object.entries(I).forEach(([d, D]) => {
+      doc({ g: 0, t: D.n, l: `${caps(D).length} capítulos`, h: '#estudar?d=' + d, d }, [[12, D.n]]);
+      D.u.forEach(u => u.c.forEach(c => {
+        if (!c.s) return; const k = `${d}/${u.id}/${c.id}`, [S, T, K] = B[k] || [[], '', ''];
+        doc({ g: 1, t: c.t, l: `${D.n} · ${u.t}`, h: '#ler?c=' + k, d, S }, [[12, c.t], ...S.map((s, i) => [/^(Erros|Resumo|Para não errar|Em resumo)/.test(s) ? 1 : 7, s, i]), [5, T.replace(/\|/g, ' ')], [4, u.t], [3, D.n], [2, K]]);
+        (X[k] || []).forEach(e => { const s = LAB.sim(e[0]) || {}; doc({ g: 2, t: nome(e), l: `${D.n} · ${c.t}`, h: vai(k, e), d }, [[12, nome(e)], [6, s.enem || ''], [5, c.t], [3, (s.ctx || '').replace(/<[^>]+>/g, ' ')], [3, D.n], [1.5, T.replace(/\|/g, ' ')]]) })
+      }))
+    });
+    TELAS.forEach(([t, h, x]) => doc({ g: 0, t, l: 'Abrir esta tela', h: '#' + h, ic: h }, [[12, t], [7, x]]));
+    voc = new Map(); L.forEach(x => x.p.forEach((_, w) => voc.set(w, (voc.get(w) || 0) + 1))); tb = L;
   };
-  document.addEventListener('input', async e => { if (e.target.id !== 'pbq') return; const q = e.target.value.trim(), r = $('#pbr'); if (q.length < 2) { r.innerHTML = ''; return } try { const h = await busca(q); if (e.target.value.trim() === q) r.innerHTML = h } catch (x) { r.innerHTML = '<p>A busca precisa de internet na primeira vez.</p>' } });
-  document.addEventListener('submit', e => { if (e.target.matches('.pb')) { e.preventDefault(); const a = $('#pbr a'); if (a) location.hash = a.getAttribute('href') } });
+  // distância de edição, só até o limite m
+  const longe = (a, b, m) => { if (Math.abs(a.length - b.length) > m) return 9; let v = [...Array(b.length + 1).keys()], w; for (let i = 1; i <= a.length; i++) { const n = [i]; let q = i; for (let j = 1; j <= b.length; j++) { n[j] = Math.min(v[j] + 1, n[j - 1] + 1, v[j - 1] + (a[i - 1] !== b[j - 1])); if (w && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) n[j] = Math.min(n[j], w[j - 2] + 1); if (n[j] < q) q = n[j] } if (q > m) return 9; w = v; v = n } return v[b.length] };
+  const parecidas = t => { const o = new Map(), c = t.length; voc.forEach((_, w) => { if (w === t) o.set(w, 1); else if (w.startsWith(t)) o.set(w, c < 3 ? .3 : .5 + .4 * c / w.length); else if (c > 5) { let i = 0; while (i < c && w[i] === t[i]) i++; if (i >= 5 && i >= c * .7 && i >= w.length * .6) o.set(w, .45) } }); if (NUM[t] && voc.has(NUM[t])) o.set(NUM[t], .9); if (c > 4 && ![...o.values()].some(v => v > .6)) { const m = c > 8 ? 2 : 1; voc.forEach((_, w) => { const q = w.length > 3 && longe(t, w, m); if (q && q <= m && (o.get(w) || 0) < .6) o.set(w, q === 1 ? .6 : .4) }) } return o };
+  const acha = q => {
+    const P = [...new Set(pal(q))], T = (P.length ? P : norm(q).split(' ').map(rad)).map(parecidas), fr = ' ' + P.join(' '), N = tb.length;
+    const peso = T.map(o => { let n = 0; o.forEach((v, w) => { if (v > .55) n += voc.get(w) }); return 1 + Math.log(N / Math.min(N, Math.max(1, n))) }), tot = peso.reduce((a, b) => a + b, 0);
+    const R = []; tb.forEach(x => {
+      let s = 0, cob = 0, sec, ms = 0; T.forEach((o, i) => { let m = 0, c; if (o.size < x.p.size) o.forEach((v, w) => { const a = x.p.get(w); if (a && a[0] * v > m) { m = a[0] * v; c = a[1] } }); else x.p.forEach((a, w) => { const v = o.get(w); if (v && a[0] * v > m) { m = a[0] * v; c = a[1] } }); if (m) { s += m * peso[i]; cob += peso[i]; if (c != null && m > ms) { ms = m; sec = c } } });
+      if (!cob) return; if (T.length > 1 || fr.length > 4) { let b = 0; x.f.forEach(([w, t, c]) => { const v = w * (w === 12 ? .8 : 1.2); if (v > b && (t + ' ').includes(fr)) { b = v; if (c != null) sec = c; else if (w === 12) sec = null } }); s += b * tot } cob /= tot; if (cob < .5) return; if (x.g === 0 && (cob < 1 || s < 6 * tot)) return; R.push([s / tot * cob * cob, x, sec, cob > .99]) });
+    const topo = R.reduce((m, r) => Math.max(m, r[0]), 0), qual = (x, c) => { let b = 0, k = c; x.S.forEach((t, i) => { const W = pal(t); let n = 0; T.forEach((o, j) => { n += Math.max(0, ...W.map(w => o.get(w) || 0)) * peso[j] }); if (n > b + 1e-9) { b = n; k = i } }); return k };
+    return [0, 1, 2].map(g => { let L = R.filter(r => r[1].g === g).sort((a, b) => b[0] - a[0]); if (L.some(r => r[3])) L = L.filter(r => r[3]); return L.filter(r => r[0] > Math.max(L[0][0] * .22, topo * .12)).map(([n, x, c]) => ({ ...x, n, sec: c == null ? c : qual(x, c) })) });
+  };
+  const linha = x => `<a href="${x.h}${x.sec != null ? `&amp;s=${x.sec + 1}` : ''}">${x.ic ? `<span class="selo p">${ICN.svg(x.ic)}</span>` : SELO(x.d, 'p')}<b>${x.t}</b><small>${x.l}${x.sec != null ? `<br>Seção ${x.sec + 1}: ${x.S[x.sec]}` : ''}</small></a>`;
+  const grupo = (L, t) => L.length ? `<section><h3>${t}</h3>${L.slice(0, 6).map(linha).join('')}${L.length > 6 ? `<div hidden>${L.slice(6, 30).map(linha).join('')}</div><button type="button" class="pmais">Mostrar mais ${Math.min(24, L.length - 6)}</button>` : ''}</section>` : '';
+  const busca = async q => {
+    await indexa(); const [D, C, E] = acha(q), g = [grupo(C, 'No livro'), grupo(E, 'Experimentos')]; if (location.hash.startsWith('#experimentos')) g.reverse();
+    return grupo(D, 'Ir para') + g.join('') || `<p>Nada encontrado para “${XE(q)}”. Confira a escrita ou tente outra palavra.</p>`;
+  };
+  LAB.ACHA = async q => { await indexa(); return acha(q) };
+  document.addEventListener('focusin', e => { if (e.target.id === 'pbq') indexa().catch(() => { }) });
+  document.addEventListener('input', async e => { if (e.target.id !== 'pbq') return; const q = e.target.value.trim(), r = $('#pbr'), n = ++ordem; if (q.length < 2) { r.innerHTML = ''; return } if (!tb && !r.innerHTML) r.innerHTML = '<p>Buscando…</p>'; try { const h = await busca(q); if (n === ordem) r.innerHTML = h } catch (x) { if (n === ordem) r.innerHTML = '<p>A busca precisa de internet na primeira vez.</p>' } });
+  document.addEventListener('click', e => { const b = e.target.closest('.pmais'); if (b) { const d = b.previousElementSibling; d.hidden = false; b.remove(); $('a', d).focus() } });
+  document.addEventListener('submit', e => { if (e.target.matches('.pb')) { e.preventDefault(); const a = $('#pbr a'); if (a) a.focus(); else document.activeElement.blur() } });
 
   /* tela inicial */
   const inicio = async () => {
     LAB.kill3(); const h0 = location.hash; let u; try { u = JSON.parse(localStorage.getItem('lab-ult')) } catch (e) { }
-    app.innerHTML = `<header class="hero"><div class="wrap"><div class="htop">${H.LOGO}<button class="inst${H.standalone ? '' : ' on'}" id="inst">⬇ Instalar app</button></div><h1 class="brand">O que vamos aprender <span>hoje?</span></h1><p class="tag" id="ptag">O livro digital do ensino médio, com os experimentos dentro da explicação.</p><div class="ajuda" id="ajuda"></div>${BUSCA}</div></header>
-<div class="wrap">${u && u.c ? `<a class="pu d-${XE(u.c.split('/')[0])}" href="#ler?c=${XE(u.c)}">${SELO(XE(u.c.split('/')[0]))}<small>Continue de onde parou</small><b>${XE(u.t)}</b><span>${XE(u.l)}</span><i class="pp" id="pup"></i></a>` : ''}${H.TRIB()}</div>
+    app.innerHTML = `<header class="hero"><div class="wrap"><div class="htop">${H.LOGO}<button class="inst${H.standalone ? '' : ' on'}" id="inst">⬇ Instalar app</button></div><h1 class="brand">O que vamos aprender <span>hoje?</span></h1><div class="let" id="ptag"></div><div class="ajuda" id="ajuda"></div>${BUSCA}</div></header>
+<div class="wrap">${H.TRIB()}${u && u.c ? `<a class="pu d-${XE(u.c.split('/')[0])}" href="#ler?c=${XE(u.c)}">${SELO(XE(u.c.split('/')[0]))}<small>Continue de onde parou</small><b>${XE(u.t)}</b><span>${XE(u.l)}</span><i class="pp" id="pup"></i></a>` : ''}</div>
 <main class="wrap">${H.XGRP()}</main>` + foot;
     try {
       const [I, X] = await dados(); if (location.hash !== h0) return;
       const nc = Object.values(I).reduce((a, D) => a + caps(D).length, 0), ne = Object.values(X).reduce((a, L) => a + L.length, 0);
-      $('#ptag').textContent = `${Object.keys(I).length} disciplinas, ${nc} capítulos e ${ne} experimentos.`;
+      // letreiro: exercícios = questões dos experimentos (LAB.P.NQ) + questões dos capítulos + questões oficiais do Enem
+      const t = window.TOTAIS, L = [[Object.keys(I).length, 'disciplinas'], [nc, 'capítulos'], [ne, 'experimentos'], [H.NQ + t.q + t.en, 'exercícios'], [t.en, 'questões do Enem']].map(([n, x]) => [mil(n), x]), fita = L.map(([n, x]) => `<span><b>${n}</b> ${x}</span>${ICN.svg('estrela')}`).join(''), pt = $('#ptag');
+      pt.innerHTML = `<p class="soler">${L.map(x => x.join(' ')).join(', ')}.</p><div class="lt" aria-hidden="true"><div>${fita}</div><div>${fita}</div></div>`; pt.onclick = () => pt.classList.toggle('para');
       if (u && u.c) { const [d, n] = u.c.split('/'), U = I[d] && I[d].u.find(x => x.id === n); if (U) $('#pup').style.setProperty('--p', U.c.filter(c => lido(`${d}/${n}/${c.id}`)).length / U.c.length * 100 + '%') }
       $('.porta-e small').textContent = `${nc} capítulos, com os experimentos dentro da explicação`; $('.porta-x small').textContent = `${ne} simulações, na ordem do livro`;
     } catch (e) { }

@@ -76,6 +76,14 @@ let falhas = 0; const falha = (...a) => { falhas++; console.log('FALHA', ...a) }
     }
     console.log('voltar', casos.length)
   }
+  if (faz('busca')) { // [o que o aluno digita, texto que tem de aparecer entre os três primeiros capítulos ou experimentos]
+    const casos = [['forca de atrito', 'tração e atrito'], ['fotosintese', 'Fotossíntese'], ['velocidade media', 'Movimento uniforme'], ['bhaskara', 'Função quadrática'], ['segundo grau', '2º grau'], ['verbo to be', 'Presente'], ['revolucao franceza', 'Revolução Francesa'], ['leis de newton', 'As três leis de Newton'], ['ph', 'pH, hidrólise'], ['forró', 'Música nordestina'], ['capoeira', 'Capoeira'], ['como calcular porcentagem', 'Porcentagem'], ['simulado', 'Simulado Enem'], ['física', 'Física'], ['celulas', 'A célula'], ['juros', 'Juros simples']];
+    const p = await nova(360); await p.goto(U + '#inicio'); await p.waitForSelector('#pbq');
+    for (const [q, t] of casos) { await p.fill('#pbq', q); try { await p.waitForFunction(t => [...document.querySelectorAll('#pbr section')].some(s => [...s.querySelectorAll('a')].slice(0, 3).some(a => a.textContent.includes(t))), t, { timeout: 5000 }) } catch (e) { falha('busca', q, 'não mostrou', t) } await ver(p, 'busca ' + q) }
+    await p.fill('#pbq', 'xqzwk'); await p.waitForTimeout(400); if (!/Nada encontrado/.test(await p.textContent('#pbr'))) falha('busca sem resultado sem aviso');
+    await p.fill('#pbq', 'agua'); await p.waitForSelector('.pmais'); const n = await p.locator('#pbr a:visible').count(); await p.click('.pmais'); if (await p.locator('#pbr a:visible').count() <= n) falha('mostrar mais');
+    await p.fill('#pbq', 'velocidade media'); await p.waitForTimeout(400); await p.click('#pbr a[href*="movimento-uniforme&s="]'); await p.waitForSelector('.cap'); await p.waitForTimeout(700); const y = await p.evaluate(() => { const s = new URLSearchParams(location.hash.split('?')[1]).get('s'), r = document.getElementById('s' + s).getBoundingClientRect(); return r.top }); if (y < -5 || y > 200) falha('busca não abriu na seção', y); if (p.erros.length) falha('busca', p.erros.slice(0, 2)); console.log('busca', casos.length); await p.context().close()
+  }
   if (faz('offline')) {
     const p = await nova(360); await p.goto(U); await p.evaluate(async () => { await navigator.serviceWorker.register('sw.js'); await navigator.serviceWorker.ready }); await p.waitForTimeout(1500); await p.goto(U + '#estudar'); await p.reload(); await p.waitForSelector('.pas');
     const c = await p.evaluate(() => Object.entries(INDICE).flatMap(([d, D]) => D.u.flatMap(u => u.c.filter(c => c.s).map(c => `${d}/${u.id}/${c.id}`)))[0]); await p.goto(U + '#ler?c=' + c); await p.waitForSelector('.cap'); await p.waitForTimeout(3500);

@@ -142,6 +142,7 @@ window.ESTUDAR = LAB => {
     monta({ id, d, u, D, U, k, C: U.c[k], txt });
     if (POS[id]) scrollTo(0, POS[id]);
     guardaUnidade(d, U); pg(id).v = 1; grava(); try { localStorage.setItem('lab-ult', JSON.stringify({ c: id, t: U.c[k].t, l: `${D.n} · Unidade ${D.u.indexOf(U) + 1}: ${U.t}` })) } catch (e) { }
+    const sc = param().get('s'), es = sc && !param().get('e') && document.getElementById('s' + sc.replace(/\D/g, '')); if (es) setTimeout(() => es.scrollIntoView(), 60);
     const ex = param().get('e'), el = ex && document.querySelector(`.cap [data-exp="${ex.replace(/[^a-z0-9-]/g, '')}"]:not([data-fig])`); if (el) setTimeout(() => el.scrollIntoView({ block: 'start' }), 60);
     if (param().get('aula')) $('#aula').click();
   };
