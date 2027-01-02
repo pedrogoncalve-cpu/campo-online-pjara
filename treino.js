@@ -10,15 +10,15 @@ window.TREINO = LAB => {
   const SER = { fisica: [7, 11], matematica: [5, 9], quimica: [8, 15], biologia: [3, 7], historia: [5, 9], geografia: [5, 9], filosofia: [3, 6], sociologia: [3, 5], ingles: [1, 2], espanhol: [2, 3], artes: [2, 4], 'educacao-fisica': [1, 3] };
   const serie = (d, u, c) => d === 'portugues' ? [1, 1, 2, 2, 3, 3, 1, c < 4 ? 1 : c < 8 ? 2 : 3][u] : u < SER[d][0] ? 1 : u < SER[d][1] ? 2 : 3;
   const curto = k => { let h = 2166136261; for (const c of k) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0; return 'c_' + h.toString(36) };
-  const nk = (y, n, d) => `${String(y).replace(/\s+/g, '')}-${String(n).replace(/\(.*\)|\s+|-(in|es)$/g, '')}${d === 'ingles' ? '-in' : d === 'espanhol' ? '-es' : ''}`;
-  let ER = T.XLS('lab-enem', {}), CAPS = null, POR = {};
+
+  const nk = LAB.nk, ER = LAB.ER; let CAPS = null, POR = {};
 
   const pronto = Promise.all([LAB.indice(), LAB.script('conteudo/lista-experimentos.js'), LAB.script('conteudo/treino.js'), LAB.script('conteudo/totais.js')]).then(() => {
     CAPS = []; window.CAPN = {};
     Object.entries(window.INDICE).forEach(([d, D]) => D.u.forEach((u, ui) => u.c.forEach((c, ci) => {
       if (!c.s) return; const k = `${d}/${u.id}/${c.id}`, [nq, en, pula, h] = window.TREINOD[k] || [0, '', [], ''];
       const C = { k, d, dn: D.n, u: u.id, ui, un: u.t, t: c.t, n: ci + 1, s: serie(d, ui, ci), nq, pula, en: en ? en.split(' ') : [], ex: (window.EXPI[k] || []).filter(e => !e[1] && LAB.sim(e[0])).map(e => e[0]), id: curto(k) };
-      CAPS.push(C); POR[k] = C; window.CAPN[C.id] = { k, t: c.t, d: D.n, h: h ? h.split(' ') : [] };
+      CAPS.push(C); POR[k] = C; window.CAPN[C.id] = { k, t: c.t, d: D.n, nq, h: h ? h.split(' ') : [] };
     })));
     return CAPS;
   });
@@ -32,19 +32,18 @@ window.TREINO = LAB => {
   // medalha da unidade: questões certas dos capítulos e do Enem; as dos experimentos da unidade também contam
   const prog = L => { const t = soma(L, tot), r = Math.min(t, soma(L, c => certas(c) + soma(c.ex, T.nOK))); return { t, r, f: t ? r / t : 0 } };
   const medal = f => f >= 1 ? 3 : f >= 2 / 3 ? 2 : f >= 1 / 3 ? 1 : 0, MNOME = ['Sem medalha', 'Bronze', 'Prata', 'Ouro'], MICO = ['', '🥉', '🥈', '🥇'];
-  const jaFeito = new Set(); let fila = null;
-  // primeira resposta a cada questão do capítulo ou do Enem: dia de estudo, acerto, medalha e envio à turma
-  document.addEventListener('click', e => {
-    const b = e.target.closest('.cq [data-lo], .enqq .aop'); if (!b || b.disabled || !CAPS) return; const q = b.closest('.cq, .enqq'); if (jaFeito.has(q)) return; jaFeito.add(q); T.marcaDia();
-    const p = location.hash.slice(1).split('?'), k = p[0] === 'ler' ? new URLSearchParams(p[1]).get('c') : '', c = POR[k], s = LAB.sim(p[0]), U = c && CAPS.filter(x => x.d === c.d && x.u === c.u), m0 = U && medal(prog(U).f);
-    if (q.matches('.enqq') && b.dataset.ej === q.dataset.ea) { const m = $('.enqs', q).textContent.match(/Enem (\d{4}.*?),?\s+questão (\d+)/); if (m) { ER[nk(m[1], m[2], c ? c.d : s ? NDISC[s.d] : '')] = 1; T.XSV('lab-enem', ER) } }
-    if (!c) return; PG[k] = PG[k] || { q: [], d: [] }; PG[k].n = (PG[k].n || 0) + 1; LAB.grava();
-    setTimeout(() => { const m = medal(prog(U).f); if (m > m0) T.toast(`<span>${MICO[m]}</span><div><b>Medalha de ${MNOME[m]}!</b><br>${c.un}</div>`); if (T.turma()) { if (fila && fila.c !== c) { clearTimeout(fila.t); manda(fila.c) } if (fila) clearTimeout(fila.t); fila = { c, t: setTimeout(() => { manda(c); fila = null }, 8000) } } }, 60);
-  }, true);
-  const manda = c => T.enviar({ tipo: 'capitulo', exp: c.id, titulo: c.t, disc: c.dn, acertos: certas(c), total: tot(c), tentativas: P(c.k).n || 0, min: 0, prevOk: 0, prevN: 0, explica: '' });
+  let fila = null, mu = null;
+  // cada resposta que conta: medalha da unidade e envio à turma
+  const unidadeDe = x => { const [t, a] = x.k.split('|'), c = POR[x.ctx || (t === 'c' ? a : '')] || (CAPS || []).find(c => t === 's' && c.ex.includes(a)); return c && CAPS.filter(y => y.d === c.d && y.u === c.u) };
+  document.addEventListener('ciclo-antes', e => { const U = unidadeDe(e.detail); mu = U && medal(prog(U).f) });
+  document.addEventListener('ciclo-depois', e => {
+    const U = unidadeDe(e.detail); if (!U) return; const m = medal(prog(U).f); if (m > mu) T.toast(`<span>${MICO[m]}</span><div><b>Medalha de ${MNOME[m]}!</b><br>${U[0].un}</div>`);
+    const c = POR[e.detail.ctx]; if (!c || !T.turma()) return; if (fila && fila.c !== c) manda(fila.c); if (fila) clearTimeout(fila.t); fila = { c, t: setTimeout(() => { manda(c); fila = null }, 8000) };
+  });
+  const manda = c => T.enviar({ tipo: 'capitulo', exp: c.id, titulo: c.t, disc: c.dn, acertos: certas(c), total: tot(c), tentativas: P(c.k).n || 0, min: 0, prevOk: 0, prevN: 0, explica: LAB.resumo('c', c.k, c.en, c.nq) });
   addEventListener('hashchange', () => { if (fila) { clearTimeout(fila.t); manda(fila.c); fila = null } });
-  // capítulos no código do estudante (QR, WhatsApp e turma): [certas, total, respondidas, minutos, 0, 0]
-  LAB.RETR = () => { const o = {}; (CAPS || []).forEach(c => { const a = certas(c), n = P(c.k).n || 0; if (a || n) o[c.id] = [a, tot(c), Math.max(a, n), 0, 0, 0] }); return o };
+  // capítulos no código do estudante (QR, WhatsApp e turma): [certas, total, tentativas, minutos, 0, 0, resumo por questão]
+  LAB.RETR = () => { const o = {}; (CAPS || []).forEach(c => { const a = certas(c), n = P(c.k).n || 0; if (a || n) { o[c.id] = [a, tot(c), Math.max(a, n), 0, 0, 0]; const s = LAB.resumo('c', c.k, c.en, c.nq); if (s) o[c.id].push(s) } }); return o };
 
   /* ---------- simulado ---------- */
   let SI = T.XLS('lab-simu', null), tq = null; const guarda = () => T.XSV('lab-simu', SI), embaralha = L => { for (let i = L.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1));[L[i], L[j]] = [L[j], L[i]] } return L };
@@ -95,8 +94,8 @@ window.TREINO = LAB => {
   };
   const termina = () => {
     clearInterval(tq); SI.fim = Date.now(); SI.ok = SI.Q.filter((q, i) => SI.R[i] === q.a).length;
-    // o acerto no simulado também vale para o capítulo e para a medalha
-    SI.Q.forEach((q, i) => { if (SI.R[i] == null) return; const ok = SI.R[i] === q.a; if (q.q === 'c') { const g = PG[q.k] = PG[q.k] || { q: [], d: [] }; g.n = (g.n || 0) + 1; if (ok && !g.q.includes(q.i)) g.q.push(q.i) } else if (q.e && ok) ER[q.e] = 1; else if (q.q === 's' && ok) T.acerto(q.x, q.i) }); LAB.grava(); T.XSV('lab-enem', ER);
+    // a resposta do simulado também vale para o capítulo; como a correção já aparece, o que foi errado vai para a revisão
+    SI.Q.forEach((q, i) => { if (SI.R[i] != null) LAB.registra(q.q === 'c' ? `c|${q.k}|${q.i}` : q.q === 's' ? `s|${q.x}|${q.i}` : `e|${q.e}`, SI.R[i] === q.a, 3, -1, q.k, 1) });
     const H = historico(); H.push({ data: new Date().toLocaleDateString('pt-BR'), f: SI.f, n: SI.Q.length, ok: SI.ok }); T.XSV('pjara-simh', H.slice(-50)); guarda(); T.marcaDia(); T.enviar({ tipo: 'simulado', exp: 'simulado', titulo: `Simulado (${SI.f})`, disc: SI.f, acertos: SI.ok, total: SI.Q.length, tentativas: 1, min: Math.round((SI.fim - SI.t0) / 60000) }); resultado(); scrollTo(0, 0);
   };
   const resultado = () => {
@@ -117,6 +116,26 @@ ${rev.length ? `<h2 class="jh">O que revisar</h2><div class="trl">${rev.map(([k,
     if (t('[data-td]')) { if (confirm('Desistir deste simulado?')) { SI = null; guarda(); menu(); scrollTo(0, 0) } return }
     if (t('[data-tv]')) T.falar([...$$('.trq .tre, .trq .op')].map(x => x.innerText).join('. '));
   });
+
+  /* ---------- para revisar: o que foi errado duas vezes volta em outro dia, com outra questão do mesmo assunto ---------- */
+  let RV = null; const sorte = L => L[Math.floor(Math.random() * L.length)];
+  const troca = async k => { // outra questão do mesmo capítulo ou experimento; sem outra, a mesma com as alternativas em nova ordem
+    const [t, a, i] = k.split('|'), x = LAB.cicloDe(k), ctx = String(x[4] || ''), s = t === 's' ? a : ctx.startsWith('s:') ? ctx.slice(2) : '';
+    if (s) { const c = CAPS.find(c => c.ex.includes(s)) || { k: '', d: '', t: '' }, sm = LAB.sim(s), Q = T.QS(sm).map((_, j) => j).filter(j => t !== 's' || j !== +i), j = Q.length ? sorte(Q) : +i, q = T.QS(sm)[j]; return { f: 1, d: NDISC[sm.d], sim: sm.t, cap: c.t, p: `<p>${q.p}</p>`, o: q.o, a: q.a, r: q.e, h: s } }
+    const cp = t === 'c' ? a : ctx, c = POR[cp], { Q } = await capitulo(cp), n = t === 'c' ? Q[i].n : 'Aprofundamento', V = Q.map((_, j) => j).filter(j => !(t === 'c' && j === +i) && !c.pula.includes(j)), N = V.filter(j => Q[j].n === n), q = Q[N.length ? sorte(N) : V.length ? sorte(V) : +i]; return { d: c.d, cap: c.t, p: `<p>${q.p}</p>`, o: q.o, a: q.a, r: q.r, h: 'ler?c=' + cp };
+  };
+  const revisa = async () => {
+    const F = LAB.revisa(), h = location.hash, cab = SHEAD('Para revisar', 'O que você errou volta em outro dia, com outra questão do mesmo assunto.', ICN.svg('sequencia')), N = LAB.contas();
+    if (!F.length) return app.innerHTML = cab + `<main class="wrap"><div class="xbox"><h2>Nada para revisar hoje</h2><p>${N[3] ? `${pl(N[3], 'questão volta', 'questões voltam')} a partir de amanhã.` : 'Quando você errar uma questão nas duas chances, o assunto aparece aqui no dia seguinte.'}</p><p><a class="btn" href="#estudar">Estudar</a></p></div></main>` + foot;
+    const k = F[0]; let q; try { q = await troca(k) } catch (e) { if (location.hash === h) app.innerHTML = cab + `<main class="wrap"><div class="xbox"><p>Esta questão ainda não está guardada neste aparelho. Conecte-se à internet e tente de novo.</p></div></main>` + foot; return }
+    if (location.hash !== h) return; RV = { k, q, o: embaralha(q.o.map((_, j) => j)), m: null, fim: false, n: F.length, cab }; rev();
+  };
+  const rev = () => {
+    const { q, o, m, fim, n, cab } = RV, ok = m === q.a; app.innerHTML = cab + `<main class="wrap trp"><div class="trb"><b>${pl(n, 'questão para hoje', 'questões para hoje')}</b></div><div class="xbox trq">${fonteQ(q)}<div class="tre">${mostra(q, q.p)}</div>${o.map((j, i) => fim ? `<div class="op${j === q.a ? ' certo' : j === m ? ' errado' : ''}"><b>${'ABCDE'[i]})</b><span>${mostra(q, q.o[j])}</span></div>` : `<button type="button" class="op${m === j ? ' xsel' : ''}" data-ra="${j}" aria-pressed="${m === j}"><b>${'ABCDE'[i]})</b><span>${mostra(q, q.o[j])}</span></button>`).join('')}
+${fim ? `<p role="status"><b class="${ok ? 'iok' : 'ino'}">${ok ? 'Certo. Assunto aprendido.' : 'Ainda não.'}</b> ${ok ? 'Agora ele conta como aprendido depois do erro.' : 'Leia a resolução e volte ao conteúdo. O assunto aparece de novo amanhã.'}</p><div class="tre"><p><b>Resolução:</b> ${mostra(q, q.r)}</p></div><div class="xnav"><a class="btn sec" href="#${q.h}">Abrir o conteúdo</a>${LAB.revisa().length ? '<button class="btn" data-rp>Próxima</button>' : '<a class="btn" href="#jornada">Concluir</a>'}</div>` : `<div class="xnav"><a class="btn sec" href="#${q.h}">Reler o conteúdo</a><button class="btn" data-rr${m == null ? ' disabled' : ''}>Responder</button></div>`}</div></main>` + foot;
+  };
+  XROUTES['revisar'] = () => { LAB.kill3(); LAB.fonte(); comDados(revisa) };
+  document.addEventListener('click', e => { if (location.hash !== '#revisar' || !RV) return; const t = s => e.target.closest(s), b = t('[data-ra]'), y = scrollY; if (b) { RV.m = +b.dataset.ra; rev(); scrollTo(0, y) } else if (t('[data-rr]') && RV.m != null && !RV.fim) { RV.fim = true; LAB.revisada(RV.k, RV.m === RV.q.a); rev(); scrollTo(0, y) } else if (t('[data-rp]')) { RV = null; revisa(); scrollTo(0, 0) } });
 
   /* ---------- trilha por série ---------- */
   const estado = c => { const t = tot(c), r = certas(c); return lido(c) && t && r / t >= .6 ? 'cheio' : lido(c) ? 'meio' : '' };
@@ -142,6 +161,7 @@ ${Object.keys(window.INDICE).map(d => { const V = U.filter(u => u.d === d); if (
       app.innerHTML = SHEAD('Minha jornada', 'Seu progresso no livro, nas questões e nos experimentos. Fica guardado neste aparelho.', '🏆') + `<main class="wrap"><div class="xbox jr"><div class="fogo"><span class="fg">${ICN.svg('fogo')}</span><b>${sq.n}</b><small>dia${sq.n === 1 ? '' : 's'} seguido${sq.n === 1 ? '' : 's'}</small></div><div><p>${sq.hoje ? 'Você já estudou hoje. Volte amanhã para manter a sequência!' : sq.n ? 'Estude hoje para não perder a sequência!' : 'Responda uma questão hoje para começar sua sequência.'}</p><div class="wk">${T.semana()}</div><p class="xmut">${pl(sq.tot, 'dia', 'dias')} de estudo no total.</p></div></div>
 ${px ? `<a class="trc trn" href="#ler?c=${px.k}">${SELO(px.d)}<span><small>${px === ul ? 'Continue estudando' : 'Próximo capítulo'}</small><b>${px.t}</b><small>${px.dn} · ${px.un}</small></span></a>` : ''}
 <div class="jn">${[[mil(CAPS.filter(lido).length), `de ${CAPS.length} capítulos lidos`], [mil(qL + qE + qX), `de ${mil(todas)} questões certas`], [mil(qE), `de ${mil(tt.en)} questões do Enem certas`], [mil(vis), `de ${S.length} experimentos com questões explorados`], [mil(H.length), H.length === 1 ? 'simulado feito' : 'simulados feitos']].map(x => `<div class="jc"><b>${x[0]}</b><small>${x[1]}</small></div>`).join('')}</div>
+${(N => N.some(Boolean) ? `<h2 class="jh">Como você está aprendendo</h2><div class="jn">${[[N[1], 'de primeira'], [N[2], 'aprendidas depois do erro'], [N[0] + N[3], 'para revisar']].map(x => `<div class="jc"><b>${mil(x[0])}</b><small>${x[1]}</small></div>`).join('')}</div>${LAB.revisa().length ? `<p><a class="btn" href="#revisar">Revisar agora (${LAB.revisa().length})</a></p>` : ''}` : '')(LAB.contas())}
 <h2 class="jh">Por disciplina</h2><p class="xmut">Cada unidade vale uma medalha. Bronze: 1/3 das questões certas. Prata: 2/3. Ouro: todas. Você tem ${med[3]} de ouro, ${med[2]} de prata e ${med[1]} de bronze.</p>
 ${Object.keys(window.INDICE).map(d => { const V = U.filter(u => u.d === d), A = V.flatMap(u => u.L), a = A.filter(lido).length, r = V.reduce((x, u) => x + u.p.r, 0), t = V.reduce((x, u) => x + u.p.t, 0); return `<details class="trs d-${d}"><summary>${SELO(d)}<span><b>${window.INDICE[d].n}</b><small>${a} de ${A.length} capítulos · ${mil(r)} de ${mil(t)} questões</small><i style="--q:${t ? r / t : 0}"></i></span></summary><div class="trl">${V.map(u => { const m = medal(u.p.f), c = u.L.find(x => !lido(x)) || u.L.find(x => estado(x) !== 'cheio') || u.L[0]; return `<a class="trc" href="#ler?c=${c.k}"><em class="trm">${MICO[m] || '<i class="tri"></i>'}</em><span><b>${u.n}. ${u.t}</b><small>${MNOME[m]} · ${u.p.r} de ${u.p.t} questões</small></span></a>` }).join('')}</div></details>` }).join('')}
 <h2 class="jh">Simulados</h2>${H.length ? `<div class="xbox">${linhas(H)}</div>` : '<p class="xmut">Nenhum simulado ainda.</p>'}<p><a class="btn" href="#simulado">Fazer um simulado</a> <a class="btn sec" href="#trilha">Ver a trilha por série</a></p></main>` + foot;

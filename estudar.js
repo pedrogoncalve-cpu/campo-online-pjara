@@ -142,7 +142,8 @@ window.ESTUDAR = LAB => {
     monta({ id, d, u, D, U, k, C: U.c[k], txt });
     if (POS[id]) scrollTo(0, POS[id]);
     guardaUnidade(d, U); pg(id).v = 1; grava(); try { localStorage.setItem('lab-ult', JSON.stringify({ c: id, t: U.c[k].t, l: `${D.n} · Unidade ${D.u.indexOf(U) + 1}: ${U.t}` })) } catch (e) { }
-    const sc = param().get('s'), es = sc && !param().get('e') && document.getElementById('s' + sc.replace(/\D/g, '')); if (es) setTimeout(() => es.scrollIntoView(), 60);
+    const sc = param().get('s'), es = sc && !/^q/.test(sc) && !param().get('e') && document.getElementById('s' + sc.replace(/\D/g, '')); if (es) setTimeout(() => es.scrollIntoView(), 60);
+    const nq = (sc || '').match(/^q(\d+)$/), eq = nq && document.querySelectorAll('.cap .cq, .cap .enqq'); if (nq) setTimeout(() => { const L = [...eq], c = L.filter(x => x.matches('.cq')), i = nq[1] - 1, x = i < c.length ? c.find(y => +y.dataset.lq === i) : L.filter(y => y.matches('.enqq'))[i - c.length]; if (x) x.scrollIntoView() }, 80);
     const ex = param().get('e'), el = ex && document.querySelector(`.cap [data-exp="${ex.replace(/[^a-z0-9-]/g, '')}"]:not([data-fig])`); if (el) setTimeout(() => el.scrollIntoView({ block: 'start' }), 60);
     if (param().get('aula')) $('#aula').click();
   };
@@ -165,12 +166,13 @@ window.ESTUDAR = LAB => {
     const pre = (meta.pre || []).map(p => { const m = String(p).match(/^([a-z-]+\/[a-z0-9-]+\/[a-z0-9-]+)\|(.+)$/); return m ? `<a href="#ler?c=${m[1]}">${m[2]}</a>` : p });
     const qn = secs.length + 1, NIV = ['Fixação', 'Aprofundamento', 'Desafio'];
     const viz = i => U.c[i] && U.c[i].s ? `<a href="#ler?c=${A.d}/${A.u}/${U.c[i].id}"><small>${i < k ? 'Capítulo anterior' : 'Próximo capítulo'}</small>${i + 1}. ${U.c[i].t}</a>` : '<span></span>';
+    LAB.QCAP = { id, Q };
     app.innerHTML = `<div class="cap" data-cap="${id}"><div class="cbar"><div class="cw"><a href="#${param().get('aula') ? 'aulas' : 'estudar'}?d=${A.d}">← ${D.n}</a><a class="cini" href="#inicio">Início</a><button type="button" id="aula">Modo aula<span> (slides)</span></button></div></div>
 <header class="capa"><div class="cw cg${meta.capa ? '' : ' so'}"><div><div class="csup">${SELO(A.d)}<span>${D.n} · Unidade ${ui}: ${U.t} · Capítulo ${n}</span></div><h1>${C.t}</h1>${ab ? ab.innerHTML : ''}</div>${meta.capa ? `<div class="cena" data-capa></div>` : ''}</div>
 <div class="rot"><nav class="cw" aria-label="Seções do capítulo">${secs.map((s, i) => `<button type="button" data-vai="${s.id}">${rot[i] || (s.querySelector('h2') || {}).textContent || ''}</button>`).join('')}${Q.length ? '<button type="button" data-vai="sq">Questões</button>' : ''}</nav></div></header>
 ${C.s === 'rascunho' ? '<p class="casc cw">Capítulo em rascunho: o texto ainda vai passar por revisão.</p>' : ''}${pre.length ? `<div class="cw cpre"><b>Antes de começar, vale saber:</b> ${pre.join('; ')}.</div>` : ''}
 <main>${secs.map(s => s.outerHTML).join('')}
-${Q.length ? `<section id="sq"><h2>${qn}. Questões</h2><p class="qpl" aria-live="polite"></p>${NIV.map(nv => { const L = Q.map((q, i) => [q, i]).filter(([q]) => q.n === nv); return L.length ? `<h3>${nv}</h3>` + L.map(([q, i]) => `<div class="cq" data-lq="${i}"><div class="cqp"><b>${i + 1}.</b> ${tex(q.p)}</div>${q.o.map((o, j) => `<button type="button" data-lo="${j}"><b>${'ABCDE'[j]}</b><span>${tex(o)}</span></button>`).join('')}<div class="cr" hidden></div></div>`).join('') : '' }).join('')}</section>` : ''}
+${Q.length ? `<section id="sq"><h2>${qn}. Questões</h2><p class="qpl" aria-live="polite"></p>${NIV.map(nv => { const L = Q.map((q, i) => [q, i]).filter(([q]) => q.n === nv); return L.length ? `<h3>${nv}</h3>` + L.map(([q, i]) => `<div class="cq" data-lq="${i}"><div class="cqp"><b>${i + 1}.</b> ${tex(q.p)}</div>${q.o.map((o, j) => `<button type="button" data-lo="${j}"><b>${'ABCDE'[j]}</b><span>${tex(o)}</span></button>`).join('')}</div>`).join('') : '' }).join('')}</section>` : ''}
 ${EN.length ? `<section id="se"><h2>${qn + (Q.length ? 1 : 0)}. Questões oficiais do Enem</h2><p>Questões de provas aplicadas pelo Inep. A resolução é do Lab do Campo.</p>${EN.map(q => `<div class="qq enqq" data-ea="${q.a}"><p class="enqs"><b>Enem ${q.y}</b>, questão ${q.n}</p>${q.c.map(p => /^<table/.test(p) ? `<div class="tab">${tex(p)}</div>` : `<p>${tex(p)}</p>`).join('')}${q.f.length ? `<p class="cfon">${q.f.join(' ')}</p>` : ''}<p><b>${tex(q.i)}</b></p>${q.o.map((o, j) => `<button type="button" class="aop" data-ej="${j}"><b>${'ABCDE'[j]})</b> ${tex(o)}</button>`).join('')}<div class="fb enr" hidden><p></p><p><b>Resolução:</b> ${LAB.KIN(q.r)}</p></div></div>`).join('')}</section>` : ''}
 <section id="sr" class="cref">${hab ? `<h2>Habilidades da BNCC</h2><ul>${hab}</ul>` : ''}${(meta.ref || []).length ? `<h2>Referências</h2><ul>${meta.ref.map(r => `<li>${r}</li>`).join('')}</ul>` : ''}</section></main>
 <div class="cw cviz">${viz(k - 1)}${viz(k + 1)}</div></div>` + foot;
@@ -212,9 +214,6 @@ ${EN.length ? `<section id="se"><h2>${qn + (Q.length ? 1 : 0)}. Questões oficia
     const placar = () => { const p = $('.qpl', raiz); if (p) p.textContent = `Você acertou ${pg(id).q.length} de ${Q.length}.` }; placar();
     raiz.addEventListener('click', e => {
       const vai = e.target.closest('[data-vai]'); if (vai) { $('#' + vai.dataset.vai).scrollIntoView({ behavior: RM ? 'auto' : 'smooth' }); return }
-      const b = e.target.closest('.cq [data-lo]'); if (!b || b.disabled) return; const p = b.closest('.cq'), q = Q[p.dataset.lq], ok = +b.dataset.lo === q.a;
-      $$('[data-lo]', p).forEach((x, j) => { x.disabled = true; if (j === q.a) x.classList.add('c') }); if (!ok) b.classList.add('e'); else { marca(id, 'q', +p.dataset.lq); placar() }
-      const r = $('.cr', p); r.hidden = false; r.innerHTML = `<b>${ok ? 'Certo.' : `Não foi dessa vez. A resposta é ${'ABCDE'[q.a]}.`}</b> ${tex(q.r)}`
     });
 
     /* modo aula: o capítulo vira uma apresentação de slides (aula.js) */
