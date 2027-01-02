@@ -11,7 +11,7 @@ let falhas = 0; const falha = (...a) => { falhas++; console.log('FALHA', ...a) }
 
   if (faz('livro')) {
     let caps; for (const w of [360, 1200]) {
-      const p = await nova(w); await p.goto(U + '#estudar'); await p.waitForSelector('.lds'); await ver(p, 'estudar ' + w);
+      const p = await nova(w); await p.goto(U + '#estudar'); await p.waitForSelector('.pas'); await ver(p, 'estudar ' + w);
       caps = await p.evaluate(() => Object.entries(INDICE).flatMap(([d, D]) => D.u.flatMap(u => u.c.filter(c => c.s).map(c => `${d}/${u.id}/${c.id}`))));
       for (const d of await p.evaluate(() => Object.keys(INDICE))) { await p.goto(U + '#estudar?d=' + d); await p.waitForSelector('.lu'); await ver(p, 'estudar ' + d + ' ' + w) }
       for (const c of caps.filter((_, i) => { const [k, n] = (process.env.PARTE || '1/1').split('/').map(Number); return i % n === k - 1 })) {
@@ -32,7 +32,7 @@ let falhas = 0; const falha = (...a) => { falhas++; console.log('FALHA', ...a) }
   if (faz('slides')) {
     const [pk, pn] = (process.env.PARTE || '1/1').split('/').map(Number);
     for (const [w, h] of [[1280, 720], [390, 844]]) {
-      const p = await nova(w, h); await p.goto(U + '#estudar'); await p.waitForSelector('.lds');
+      const p = await nova(w, h); await p.goto(U + '#estudar'); await p.waitForSelector('.pas');
       const caps = (await p.evaluate(() => Object.entries(INDICE).flatMap(([d, D]) => D.u.flatMap(u => u.c.filter(c => c.s).map(c => `${d}/${u.id}/${c.id}`))))).filter((_, i) => i % pn === pk - 1);
       for (const c of caps) {
         await p.goto(U + '#ler?c=' + c); try { await p.waitForSelector(`.cap[data-cap="${c}"]`, { timeout: 8000 }); await p.evaluate(() => document.querySelector('#aula').click()); await p.waitForSelector('#deck .ds h1', { timeout: 8000 }) } catch (e) { falha(c, 'slides não abriram'); continue }
@@ -52,19 +52,19 @@ let falhas = 0; const falha = (...a) => { falhas++; console.log('FALHA', ...a) }
     }
   }
   if (faz('cenas')) {
-    const p = await nova(360); await p.goto(U + '#estudar'); await p.waitForSelector('.lds');
+    const p = await nova(360); await p.goto(U + '#estudar'); await p.waitForSelector('.pas');
     const r = await p.evaluate(() => { const o = [], t = new Set(Object.values(TRILHA).flatMap(d => d.flatMap(u => u[1]))); LAB.SIMS.forEach(s => { if (!t.has(s.id)) o.push(s.id + ' fora da trilha'); for (const q of ['v', 'min', 'max']) { const v = { seed: 7 }; s.c.forEach(c => v[c.id] = c.opts ? (q === 'v' ? c.v : c.opts[q === 'min' ? 0 : c.opts.length - 1][0]) : c[q]); try { const r = s.run(v), h0 = s.draw(v, r, 1, 4), h = CENA.uid(h0, 'z'), def = i => h0.includes(`id="${i}"`); if (/NaN(?!O(₂|₃|<sub>)|₃|<sub>3)|undefined/.test(h + r.big + r.fx)) o.push(s.id + ' inválido em ' + q); const ids = new Set([...h.matchAll(/\sid="([^"]+)"/g)].map(m => m[1])); for (const m of h.matchAll(/url\(#([^)]+)\)/g)) if (!ids.has(m[1]) && def(m[1].slice(0, -2))) { o.push(s.id + ' referência sem id ' + m[1]); break } } catch (e) { o.push(s.id + ' ' + q + ' ' + e.message) } } }); return { o, n: LAB.SIMS.length } });
     r.o.forEach(x => falha(x)); console.log('cenas', r.n); await p.context().close()
   }
   if (faz('paginas')) {
-    const p = await nova(360); await p.goto(U + '#experimentos'); await p.waitForSelector('.grid'); const ids = await p.evaluate(() => LAB.SIMS.map(s => s.id));
-    for (const h of ['inicio', 'experimentos', 'aulas', 'simulado', 'jornada', 'trilha', 'turma', 'professor', 'enviar', 'bncc', 'aval', 'roteiro?s=' + ids[0]]) { await p.evaluate(h => { location.hash = '#' + h }, h); await p.waitForTimeout(350); await ver(p, '#' + h) }
+    const p = await nova(360); await p.goto(U + '#experimentos'); await p.waitForSelector('.pd'); const ids = await p.evaluate(() => LAB.SIMS.map(s => s.id));
+    for (const h of ['inicio', 'experimentos', 'aulas', 'simulado', 'jornada', 'trilha', 'turma', 'professor', 'enviar', 'bncc', 'aval', 'roteiro?s=' + ids[0], ...['fisica', 'quimica', 'biologia', 'matematica', 'historia', 'geografia', 'filosofia', 'sociologia', 'portugues', 'ingles', 'espanhol', 'artes', 'educacao-fisica'].flatMap(d => ['estudar', 'aulas', 'experimentos'].map(r => r + '?d=' + d))]) { await p.evaluate(h => { location.hash = '#' + h }, h); await p.waitForTimeout(350); await ver(p, '#' + h) }
     const [pi, pn] = (process.env.PARTE || '1/1').split('/').map(Number);
     for (const id of ids.filter((_, i) => i % pn === pi - 1)) { await p.evaluate(h => { location.hash = '#' + h }, id); await p.waitForTimeout(110); const t = await p.evaluate(id => { const s = LAB.sim(id), h = document.querySelector('h1'); return !!document.getElementById('sc') && h && document.querySelectorAll('.qq').length > 0 }, id); if (!t) falha(id, 'página do experimento não abriu'); await ver(p, '#' + id) }
     console.log('páginas', ids.length); await p.context().close()
   }
   if (faz('offline')) {
-    const p = await nova(360); await p.goto(U); await p.evaluate(async () => { await navigator.serviceWorker.register('sw.js'); await navigator.serviceWorker.ready }); await p.waitForTimeout(1500); await p.goto(U + '#estudar'); await p.reload(); await p.waitForSelector('.lds');
+    const p = await nova(360); await p.goto(U); await p.evaluate(async () => { await navigator.serviceWorker.register('sw.js'); await navigator.serviceWorker.ready }); await p.waitForTimeout(1500); await p.goto(U + '#estudar'); await p.reload(); await p.waitForSelector('.pas');
     const c = await p.evaluate(() => Object.entries(INDICE).flatMap(([d, D]) => D.u.flatMap(u => u.c.filter(c => c.s).map(c => `${d}/${u.id}/${c.id}`)))[0]); await p.goto(U + '#ler?c=' + c); await p.waitForSelector('.cap'); await p.waitForTimeout(3500);
     await p.context().setOffline(true); await p.reload(); try { await p.waitForSelector('.cap .cena svg', { timeout: 8000 }); console.log('offline: capítulo ok') } catch (e) { falha('capítulo não abre offline') }
     for (const h of ['#estudar', '#cafe-no-fogao']) { await p.goto(U + h); await p.reload(); await p.waitForTimeout(800); await ver(p, 'offline ' + h) }

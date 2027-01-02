@@ -6,7 +6,7 @@
 window.CENA = (() => {
   let n = 0;
   // Torna únicos os ids de um SVG em texto, para que cenas iguais convivam na mesma página.
-  const uid = (svg, u = 'u' + (++n)) => svg
+  const uid = (svg, u = 'u' + (++n)) => (window.ICN ? ICN.cena(svg) : svg)
     .replace(/(\s)id="([^"]+)"/g, (_, e, i) => `${e}id="${i}_${u}"`)
     .replace(/url\((&quot;|['"]?)#([^)'"&]+)\1\)/g, (_, q, i) => `url(#${i}_${u})`)
     .replace(/href="#([^"]+)"/g, (_, i) => `href="#${i}_${u}"`);
@@ -108,9 +108,12 @@ window.ESTUDAR = LAB => {
   const SEMNET = 'Este conteúdo ainda não foi guardado neste aparelho. Conecte-se à internet e abra de novo. Depois disso, a unidade inteira funciona sem internet.';
   const fonte = () => { if ($('#livro-fonte')) return; const l = document.createElement('link'); l.id = 'livro-fonte'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap'; document.head.append(l) };
 
+  Object.assign(LAB, { PG, indice, script, fonte, aviso, SEMNET });
+
   /* --- sumário: disciplina > unidade > capítulo --- */
   // #aulas é o mesmo sumário, mas cada capítulo abre direto nos slides
   LAB.XROUTES['aulas'] = () => LAB.XROUTES['estudar'](1);
+  const visto = k => PG[k] && (PG[k].v || PG[k].q.length || PG[k].d.length);
   LAB.XROUTES['estudar'] = async au => {
     const R = au ? 'aulas' : 'estudar';
     LAB.kill3(); fonte(); const h0 = location.hash; let I;
@@ -118,9 +121,9 @@ window.ESTUDAR = LAB => {
     if (location.hash !== h0) return;
     const d = param().get('d'), D = d && I[d], nc = D => D.u.reduce((a, u) => a + u.c.length, 0), np = D => D.u.reduce((a, u) => a + u.c.filter(c => c.s).length, 0);
     if (!D) {
-      app.innerHTML = `<header class="shead xh"><div class="wrap"><a class="back" href="#inicio">← Lab do Campo</a><h1 class="disp">${au ? 'Modo aula' : 'Estudar'}</h1><p class="ctx">${au ? 'Cada capítulo vira uma apresentação de slides, com os experimentos funcionando na tela. Escolha a disciplina e depois o capítulo.' : 'O livro digital do Lab do Campo. A teoria vem completa, com os experimentos dentro da explicação. Escolha a disciplina.'}</p></div></header><main class="wrap livro">${ABAS(au ? 3 : 1)}<div class="lds">${Object.entries(I).map(([k, D]) => `<a class="ld ${LAB.DC[D.n] || ''}" href="#${R}?d=${k}"><b>${D.n}</b><span>${D.u.length} unidades, ${nc(D)} capítulos</span><small>${np(D) ? np(D) + (np(D) > 1 ? ' disponíveis' : ' disponível') : 'em preparação'}</small></a>`).join('')}</div></main>` + foot; return
+      app.innerHTML = `<header class="shead xh"><div class="wrap"><a class="back" href="#inicio">← Lab do Campo</a><h1 class="disp">${au ? 'Modo aula' : 'Estudar'}</h1><p class="ctx">${au ? 'Cada capítulo vira uma apresentação de slides, com os experimentos funcionando na tela. Escolha a disciplina e depois o capítulo.' : 'O livro digital do Lab do Campo. A teoria vem completa, com os experimentos dentro da explicação. Escolha a disciplina.'}</p></div></header><main class="wrap livro">${LAB.BUSCA || ''}<div class="pas">${LAB.PAREAS(I, k => { const D = I[k], n = nc(D), v = D.u.reduce((a, u) => a + u.c.filter(c => visto(`${k}/${u.id}/${c.id}`)).length, 0); return `<a href="#${R}?d=${k}">${window.SELO ? SELO(k) : ''}<b>${D.n}</b><small>${!au && v ? `${v} de ${n} capítulos` : `${n} capítulos`}</small>${!au && v ? `<i class="lp d-${k}" style="--q:${Math.max(.03, v / n)}"></i>` : ''}</a>` })}</div></main>` + foot; return
     }
-    app.innerHTML = `<header class="shead xh"><div class="wrap"><a class="back" href="#${R}">← Todas as disciplinas</a><h1 class="disp">${D.n}${au ? ' em slides' : ''}</h1><p class="ctx">${D.u.length} unidades na sequência de estudo.${au ? ' Toque no capítulo para abrir a apresentação.' : ''} Os capítulos em cinza ainda estão em preparação.</p></div></header><main class="wrap livro ${LAB.DC[D.n] || ''}">${D.u.map((u, i) => `<section class="lu"><h2>Unidade ${i + 1}. ${u.t}</h2><ol>${u.c.map((c, j) => { const k = `${d}/${u.id}/${c.id}`, P = PG[k]; return c.s ? `<li><a href="#ler?c=${k}${au ? '&amp;aula=1' : ''}"><b>${j + 1}. ${c.t}</b>${!au && P && P.q.length ? `<small>${P.q.length} ${P.q.length > 1 ? 'questões certas' : 'questão certa'}</small>` : ''}</a></li>` : `<li class="falta">${j + 1}. ${c.t}</li>` }).join('')}</ol></section>`).join('')}</main>` + foot
+    app.innerHTML = `<header class="shead xh"><div class="wrap"><a class="back" href="#${R}">← Todas as disciplinas</a><h1 class="disp">${window.SELO ? SELO(d) : ''}${D.n}${au ? ' em slides' : ''}</h1><p class="ctx">${D.u.length} unidades na sequência de estudo.${au ? ' Toque no capítulo para abrir a apresentação.' : ''}</p></div></header><main class="wrap livro ${LAB.DC[D.n] || ''}">${D.u.map((u, i) => `<section class="lu"><h2>Unidade ${i + 1}. ${u.t}</h2><ol>${u.c.map((c, j) => { const k = `${d}/${u.id}/${c.id}`, P = PG[k]; return c.s ? `<li><a${!au && visto(k) ? ' class="lido"' : ''} href="#ler?c=${k}${au ? '&amp;aula=1' : ''}"><b>${j + 1}. ${c.t}</b>${!au && P && P.q.length ? `<small>${P.q.length} ${P.q.length > 1 ? 'questões certas' : 'questão certa'}</small>` : ''}</a></li>` : `<li class="falta">${j + 1}. ${c.t}</li>` }).join('')}</ol></section>`).join('')}</main>` + foot
   };
 
   /* --- leitura --- */
@@ -138,7 +141,8 @@ window.ESTUDAR = LAB => {
     if (location.hash !== h0) return;
     monta({ id, d, u, D, U, k, C: U.c[k], txt });
     if (POS[id]) scrollTo(0, POS[id]);
-    guardaUnidade(d, U);
+    guardaUnidade(d, U); pg(id).v = 1; grava(); try { localStorage.setItem('lab-ult', JSON.stringify({ c: id, t: U.c[k].t, l: `${D.n} · Unidade ${D.u.indexOf(U) + 1}: ${U.t}` })) } catch (e) { }
+    const ex = param().get('e'), el = ex && document.querySelector(`.cap [data-exp="${ex.replace(/[^a-z0-9-]/g, '')}"]:not([data-fig])`); if (el) setTimeout(() => el.scrollIntoView({ block: 'start' }), 60);
     if (param().get('aula')) $('#aula').click();
   };
   // Deixa a unidade toda no cache do navegador, para estudar sem internet.
@@ -161,7 +165,7 @@ window.ESTUDAR = LAB => {
     const qn = secs.length + 1, NIV = ['Fixação', 'Aprofundamento', 'Desafio'];
     const viz = i => U.c[i] && U.c[i].s ? `<a href="#ler?c=${A.d}/${A.u}/${U.c[i].id}"><small>${i < k ? 'Capítulo anterior' : 'Próximo capítulo'}</small>${i + 1}. ${U.c[i].t}</a>` : '<span></span>';
     app.innerHTML = `<div class="cap" data-cap="${id}"><div class="cbar"><div class="cw"><a href="#${param().get('aula') ? 'aulas' : 'estudar'}?d=${A.d}">← ${D.n}</a><a class="cini" href="#inicio">Início</a><button type="button" id="aula">Modo aula<span> (slides)</span></button></div></div>
-<header class="capa"><div class="cw cg${meta.capa ? '' : ' so'}"><div><div class="csup">${D.n} · Unidade ${ui}: ${U.t} · Capítulo ${n}</div><h1>${C.t}</h1>${ab ? ab.innerHTML : ''}</div>${meta.capa ? `<div class="cena" data-capa></div>` : ''}</div>
+<header class="capa"><div class="cw cg${meta.capa ? '' : ' so'}"><div><div class="csup">${SELO(A.d)}<span>${D.n} · Unidade ${ui}: ${U.t} · Capítulo ${n}</span></div><h1>${C.t}</h1>${ab ? ab.innerHTML : ''}</div>${meta.capa ? `<div class="cena" data-capa></div>` : ''}</div>
 <div class="rot"><nav class="cw" aria-label="Seções do capítulo">${secs.map((s, i) => `<button type="button" data-vai="${s.id}">${rot[i] || (s.querySelector('h2') || {}).textContent || ''}</button>`).join('')}${Q.length ? '<button type="button" data-vai="sq">Questões</button>' : ''}</nav></div></header>
 ${C.s === 'rascunho' ? '<p class="casc cw">Capítulo em rascunho: o texto ainda vai passar por revisão.</p>' : ''}${pre.length ? `<div class="cw cpre"><b>Antes de começar, vale saber:</b> ${pre.join('; ')}.</div>` : ''}
 <main>${secs.map(s => s.outerHTML).join('')}
